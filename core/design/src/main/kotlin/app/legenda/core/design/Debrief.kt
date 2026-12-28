@@ -269,7 +269,7 @@ fun DebriefContent(
                                             },
                                         )
                                     }
-                                    Text("days in a row", style = type.small, color = colors.inkMuted)
+                                    Text(if (reward.streak.count == 1) "day in a row" else "days in a row", style = type.small, color = colors.inkMuted)
                                 }
                             }
                             if (reward.ordersCompleted.isNotEmpty()) {

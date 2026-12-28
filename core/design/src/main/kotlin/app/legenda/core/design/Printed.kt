@@ -114,6 +114,7 @@ internal fun PrintedFace(
                 role = Role.Button,
                 onClick = onClick,
             ),
+        propagateMinConstraints = true,
     ) {
         Box(
             modifier = Modifier
@@ -122,7 +123,7 @@ internal fun PrintedFace(
                 .clip(shape)
                 .background(edge),
         )
-        Box(modifier = Modifier.padding(bottom = depth)) {
+        Box(modifier = Modifier.padding(bottom = depth), propagateMinConstraints = true) {
             Box(
                 modifier = faceModifier
                     .offset { IntOffset(sideways.value.dp.roundToPx(), travel.roundToPx()) }
