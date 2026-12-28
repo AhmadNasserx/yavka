@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_wall">#FF0E1918</color>
+    <color name="widget_surface">#FF162523</color>
+    <color name="widget_raised">#FF1E312E</color>
+    <color name="widget_ink">#FFE8F0EB</color>
+    <color name="widget_ink_muted">#FFA2B4AE</color>
+    <color name="widget_line">#FF2D423E</color>
+    <color name="widget_teal">#FF55B8AE</color>
+    <color name="widget_teal_edge">#FF2F7C75</color>
+    <color name="widget_on_teal">#FF07201D</color>
+    <color name="widget_teal_soft">#FF1C3F3B</color>
+    <color name="widget_red">#FFF2705A</color>
+    <color name="widget_red_edge">#FFA83F2C</color>
+    <color name="widget_red_soft">#FF47231C</color>
+    <color name="widget_mustard">#FFF3C250</color>
+    <color name="widget_mustard_edge">#FFA67C1D</color>
+    <color name="widget_mustard_soft">#FF43361A</color>
+    <color name="widget_stage_1">#FFF2705A</color>
+    <color name="widget_stage_2">#FFF3C250</color>
+    <color name="widget_stage_3">#FF55B8AE</color>
+    <color name="widget_stage_4">#FF7FB0E6</color>
+    <color name="widget_stage_5">#FFD08DAF</color>
+    <color name="widget_notification_icon">#FFFFFFFF</color>
+</resources>

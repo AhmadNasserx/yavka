@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_app_name">Legenda</string>
+    <string name="widget_channel_name">Daily reminder</string>
+    <string name="widget_match_label">Match</string>
+    <string name="widget_match_description">Voron and your streak. Tap to open the next step.</string>
+    <string name="widget_pocket_label">Pocket card</string>
+    <string name="widget_pocket_description">Review words: reveal the meaning, then grade it.</string>
+    <string name="widget_orders_label">Orders</string>
+    <string name="widget_orders_description">Today\'s three orders and your XP against the goal.</string>
+    <string name="widget_next_label">Next stop</string>
+    <string name="widget_next_description">The next station on the line. Tap to continue.</string>
+    <string name="widget_open_to_start">Open Legenda to start your first lesson.</string>
+    <string name="widget_unavailable">Legenda could not read your progress. Open the app to refresh it.</string>
+    <string name="widget_match_done">Done for today. The match stays lit.</string>
+    <string name="widget_match_few_minutes">A few minutes keeps the match lit.</string>
+    <string name="widget_match_evening">Evening. A few minutes keeps the match lit.</string>
+    <string name="widget_match_lit_description">Match lit today</string>
+    <string name="widget_match_unlit_description">Match not lit yet today</string>
+    <string name="widget_voron_glad">Voron is glad</string>
+    <string name="widget_voron_alert">Voron is alert</string>
+    <string name="widget_voron_asleep">Voron is asleep</string>
+    <string name="widget_voron_idle">Voron is waiting</string>
+    <string name="widget_reveal">Tap to reveal</string>
+    <string name="widget_forgot">Forgot</string>
+    <string name="widget_knew_it">Knew it</string>
+    <string name="widget_next">Next</string>
+    <string name="widget_tag_due">Due</string>
+    <string name="widget_tag_practice">Practice</string>
+    <string name="widget_tag_preview">Preview</string>
+    <string name="widget_pocket_empty">No words yet. Open Legenda to start.</string>
+    <string name="widget_orders_title">Today\'s orders</string>
+    <string name="widget_xp_today">XP today %1$d of %2$d</string>
+    <string name="widget_order_done">Done</string>
+    <string name="widget_order_progress">%1$d of %2$d</string>
+    <string name="widget_continue">Continue</string>
+    <string name="widget_step">Step %1$d of %2$d</string>
+    <string name="widget_reminder_due">%1$d words are fading. 3 minutes.</string>
+    <string-array name="widget_reminder_lines">
+        <item>The match is in the box. A few minutes will light it.</item>
+        <item>Voron has kept your place on the line.</item>
+        <item>Nothing is urgent. One short step keeps the cover warm.</item>
+        <item>The next station is ready when you are.</item>
+        <item>A quiet evening is a good time for one lesson.</item>
+        <item>Short work, same cover. That is all Voron asks today.</item>
+    </string-array>
+</resources>
