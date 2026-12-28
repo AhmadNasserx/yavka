@@ -22,7 +22,7 @@ internal object ProgressAssembler {
     ): ProgressState {
         val words = index.words.associateBy { it.id }
         val cardInfos = stored.cards.mapNotNull { (id, memory) -> words[id]?.let { CardInfo(it, memory) } }
-        val hasReviews = stored.cards.isNotEmpty()
+        val hasReviews = stored.hasReviews(today)
         val orders = DailyOrders.forDay(today, hasReviews, speaking).map { order ->
             order.copy(progress = stored.todayOrders[order.type]?.progress ?: 0)
         }

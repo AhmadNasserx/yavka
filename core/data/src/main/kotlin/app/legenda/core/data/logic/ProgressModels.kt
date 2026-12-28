@@ -24,4 +24,10 @@ internal data class StoredProgress(
     val totals: Totals,
     val games: Map<String, Int>,
     val cipherDone: Set<String>,
-)
+) {
+    /**
+     * Reviews count from the day after the first practised day, and only with cards. Today's activity never
+     * switches them on, so the daily orders stay the same for the whole day.
+     */
+    fun hasReviews(today: Long): Boolean = days.keys.any { it < today } && cards.isNotEmpty()
+}

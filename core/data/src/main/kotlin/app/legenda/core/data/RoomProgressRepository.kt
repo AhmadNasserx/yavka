@@ -111,7 +111,7 @@ class RoomProgressRepository(
                     stored = stored,
                     dailyGoalXp = appSettings.dailyGoalXp,
                     speaking = appSettings.speaking,
-                    hasReviews = stored.cards.isNotEmpty(),
+                    hasReviews = stored.hasReviews(today),
                 ),
             )
             val streak = plan.streak

@@ -4,10 +4,16 @@ import app.legenda.core.engine.model.CourseIndex
 import app.legenda.core.engine.model.Stage
 import app.legenda.core.engine.model.UnitStep
 import app.legenda.core.engine.model.UnitSummary
+import app.legenda.core.engine.progress.DailyOrders
+import app.legenda.core.engine.progress.OrderType
 import app.legenda.core.engine.progress.Ranks
+import app.legenda.core.engine.progress.SessionResult
 import app.legenda.core.engine.progress.StreakState
+import app.legenda.core.engine.session.SessionKind
 import app.legenda.core.engine.srs.MemoryState
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class ProgressAssemblerTest {
@@ -70,5 +76,70 @@ class ProgressAssemblerTest {
         )
         val week = ProgressAssembler.assemble(now, today, index, stored(days = days), speaking = false).week
         assertEquals(listOf(5, 0, 0, 0, 0, 0, 30), week)
+    }
+
+    private fun finishedLesson() = SessionResult(
+        kind = SessionKind.LESSON,
+        source = "lesson",
+        unitId = "s1u01",
+        step = UnitStep.LESSON_1,
+        correct = 8,
+        total = 10,
+        fastAnswers = 0,
+        bestCombo = 3,
+        spoken = 0,
+        listened = 0,
+        durationMs = 120_000L,
+    )
+
+    @Test
+    fun hasReviewsNeedsAnEarlierDayAndCards() {
+        val card = mapOf("s1u01w01" to memory(due = now))
+        assertFalse(stored().hasReviews(today))
+        assertFalse(stored(cards = card, days = mapOf(today to DayTotals(10, 0L))).hasReviews(today))
+        assertFalse(stored(days = mapOf(today - 1 to DayTotals(10, 0L))).hasReviews(today))
+        assertTrue(stored(cards = card, days = mapOf(today - 1 to DayTotals(10, 0L))).hasReviews(today))
+    }
+
+    @Test
+    fun ordersHoldStillThroughTheFirstLessonOfDayOne() {
+        val before = ProgressAssembler.assemble(now, today, index, stored(), speaking = true).orders.map { it.type }
+        val afterLesson = stored(
+            cards = mapOf("s1u01w01" to memory(due = now + 1)),
+            days = mapOf(today to DayTotals(xp = 25, minutesMs = 0L)),
+        )
+        val after = ProgressAssembler.assemble(now, today, index, afterLesson, speaking = true).orders.map { it.type }
+        assertEquals(before, after)
+        assertFalse(OrderType.REVIEW_WORDS in before)
+
+        val planned = FinishPlanner.plan(
+            FinishInput(
+                result = finishedLesson(),
+                today = today,
+                index = index,
+                stored = stored(),
+                dailyGoalXp = 40,
+                speaking = true,
+                hasReviews = stored().hasReviews(today),
+            ),
+        ).orderProgress.keys.toList()
+        assertEquals(before, planned)
+    }
+
+    @Test
+    fun reviewOrdersAppearOnTheDayAfterTheFirstPracticedDay() {
+        val day = (today until today + 60).first { candidate ->
+            DailyOrders.forDay(candidate, hasReviews = true, speaking = true).any { it.type == OrderType.REVIEW_WORDS }
+        }
+        val cards = mapOf("s1u01w01" to memory(due = now + 1))
+        val state = ProgressAssembler.assemble(
+            now,
+            day,
+            index,
+            stored(cards = cards, days = mapOf(day - 1 to DayTotals(xp = 25, minutesMs = 0L))),
+            speaking = true,
+        )
+        assertEquals(DailyOrders.forDay(day, hasReviews = true, speaking = true).map { it.type }, state.orders.map { it.type })
+        assertTrue(OrderType.REVIEW_WORDS in state.orders.map { it.type })
     }
 }
