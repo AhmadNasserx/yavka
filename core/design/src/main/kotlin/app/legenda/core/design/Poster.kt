@@ -39,18 +39,22 @@ import kotlin.math.cos
 import kotlin.math.hypot
 import kotlin.math.sin
 
-/** Background print of a [Poster], one tone away from its ground. */
+/** Background print of a [Poster], one tone away from its ground; gold on black. */
 enum class PosterPattern { RAYS, STRIPES, DOTS, NONE }
 
 private const val DarkSaturation = 0.8f
 private const val DarkValue = 0.46f
 private const val PatternMix = 0.11f
+private const val GoldOnBlackMix = 0.2f
+private const val BlackGround = 0.03f
+private const val NeutralSaturation = 0.15f
+private val BlackGroundDark = Color(0xFF29292D)
 private const val PatternMixBright = 0.32f
 private const val BrightGround = 0.35f
 private const val RayPairs = 11
-private val PosterInk = Color(0xFF14201E)
-private val PosterPaper = Color(0xFFF6FAF5)
-private val PosterPaperDark = Color(0xFFE8F0EB)
+private val PosterInk = Color(0xFF17171A)
+private val PosterPaper = Color(0xFFF7F7F5)
+private val PosterPaperDark = Color(0xFFF1F1EE)
 
 /**
  * A full strength ink as a large ground. The dark theme uses a deep, saturated version of it: big
@@ -62,6 +66,7 @@ fun posterGround(ink: Color): Color {
     return remember(ink) {
         val hsv = FloatArray(3)
         android.graphics.Color.colorToHSV(ink.toArgb(), hsv)
+        if (hsv[1] < NeutralSaturation) return@remember BlackGroundDark
         Color.hsv(hsv[0], maxOf(hsv[1], DarkSaturation), minOf(hsv[2], DarkValue))
     }
 }
@@ -91,7 +96,11 @@ fun Poster(
     val ground = posterGround(ink)
     val on = onPoster(ground)
     val bright = ground.luminance() > BrightGround
-    val print = if (bright) lerp(ground, PosterPaper, PatternMixBright) else lerp(ground, on, PatternMix)
+    val print = when {
+        bright -> lerp(ground, PosterPaper, PatternMixBright)
+        ground.luminance() < BlackGround -> lerp(ground, Lg.colors.mustard, GoldOnBlackMix)
+        else -> lerp(ground, on, PatternMix)
+    }
     Box(
         modifier = modifier
             .background(ground)

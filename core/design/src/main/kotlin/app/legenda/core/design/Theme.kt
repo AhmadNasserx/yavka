@@ -28,10 +28,13 @@ data class LgColors(
     val ink: Color,
     val inkMuted: Color,
     val line: Color,
-    val teal: Color,
-    val tealEdge: Color,
-    val onTeal: Color,
-    val tealSoft: Color,
+    val primary: Color,
+    val primaryEdge: Color,
+    val onPrimary: Color,
+    val primarySoft: Color,
+    val good: Color,
+    val goodEdge: Color,
+    val goodSoft: Color,
     val red: Color,
     val redEdge: Color,
     val onRed: Color,
@@ -41,7 +44,12 @@ data class LgColors(
     val onMustard: Color,
     val mustardSoft: Color,
     val isDark: Boolean,
-)
+) {
+    val teal: Color get() = primary
+    val tealEdge: Color get() = primaryEdge
+    val onTeal: Color get() = onPrimary
+    val tealSoft: Color get() = primarySoft
+}
 
 data class LgSpace(
     val xs: Dp = 4.dp,
@@ -60,43 +68,49 @@ data class LgShape(
 )
 
 private val LightPalette = LgColors(
-    wall = Color(0xFFE6EEE7),
-    surface = Color(0xFFF6FAF5),
+    wall = Color(0xFFE8E8E6),
+    surface = Color(0xFFF7F7F5),
     raised = Color(0xFFFFFFFF),
-    ink = Color(0xFF14201E),
-    inkMuted = Color(0xFF50605B),
-    line = Color(0xFFC3D0C8),
-    teal = Color(0xFF1D6B66),
-    tealEdge = Color(0xFF114541),
-    onTeal = Color(0xFFFFFFFF),
-    tealSoft = Color(0xFFCFE5E0),
-    red = Color(0xFFC93A22),
+    ink = Color(0xFF17171A),
+    inkMuted = Color(0xFF58585D),
+    line = Color(0xFFC9C9C6),
+    primary = Color(0xFF1C1C20),
+    primaryEdge = Color(0xFFD2371E),
+    onPrimary = Color(0xFFFFFFFF),
+    primarySoft = Color(0xFFDEDEDA),
+    good = Color(0xFF2F7D3B),
+    goodEdge = Color(0xFF1D5527),
+    goodSoft = Color(0xFFD3E8D3),
+    red = Color(0xFFCB351D),
     redEdge = Color(0xFF862212),
     onRed = Color(0xFFFFFFFF),
     redSoft = Color(0xFFF8DAD2),
-    mustard = Color(0xFFEDB024),
+    mustard = Color(0xFFF2B51D),
     mustardEdge = Color(0xFFA87608),
-    onMustard = Color(0xFF14201E),
-    mustardSoft = Color(0xFFFAE9BF),
+    onMustard = Color(0xFF17171A),
+    mustardSoft = Color(0xFFFBE8B8),
     isDark = false,
 )
 
 private val DarkPalette = LgColors(
-    wall = Color(0xFF0E1918),
-    surface = Color(0xFF162523),
-    raised = Color(0xFF1E312E),
-    ink = Color(0xFFE8F0EB),
-    inkMuted = Color(0xFFA2B4AE),
-    line = Color(0xFF2D423E),
-    teal = Color(0xFF55B8AE),
-    tealEdge = Color(0xFF2F7C75),
-    onTeal = Color(0xFF07201D),
-    tealSoft = Color(0xFF1C3F3B),
-    red = Color(0xFFF2705A),
+    wall = Color(0xFF131315),
+    surface = Color(0xFF1E1E21),
+    raised = Color(0xFF28282C),
+    ink = Color(0xFFF1F1EE),
+    inkMuted = Color(0xFFABABAF),
+    line = Color(0xFF3B3B40),
+    primary = Color(0xFFF1F1EE),
+    primaryEdge = Color(0xFFE0452A),
+    onPrimary = Color(0xFF17171A),
+    primarySoft = Color(0xFF35353A),
+    good = Color(0xFF7CC47F),
+    goodEdge = Color(0xFF3E7D45),
+    goodSoft = Color(0xFF20382A),
+    red = Color(0xFFF0705A),
     redEdge = Color(0xFFA83F2C),
     onRed = Color(0xFF2A0A04),
     redSoft = Color(0xFF47231C),
-    mustard = Color(0xFFF3C250),
+    mustard = Color(0xFFF5C54A),
     mustardEdge = Color(0xFFA67C1D),
     onMustard = Color(0xFF1F1604),
     mustardSoft = Color(0xFF43361A),
@@ -104,19 +118,19 @@ private val DarkPalette = LgColors(
 )
 
 private val StageLight = listOf(
-    Color(0xFFC93A22),
-    Color(0xFFD9990F),
-    Color(0xFF1D6B66),
-    Color(0xFF2A5D9C),
-    Color(0xFF7B3A5C),
+    Color(0xFFCB351D),
+    Color(0xFFE0A012),
+    Color(0xFF1C1C20),
+    Color(0xFF24489E),
+    Color(0xFF8B1E4E),
 )
 
 private val StageDark = listOf(
-    Color(0xFFF2705A),
-    Color(0xFFF3C250),
-    Color(0xFF55B8AE),
-    Color(0xFF7FB0E6),
-    Color(0xFFD08DAF),
+    Color(0xFFF0705A),
+    Color(0xFFF5C54A),
+    Color(0xFFF1F1EE),
+    Color(0xFF86A8F0),
+    Color(0xFFE07FA8),
 )
 
 val LocalLgColors = staticCompositionLocalOf { LightPalette }

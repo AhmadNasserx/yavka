@@ -149,16 +149,16 @@ See docs/ui.md for look and behaviour.
 ```kotlin
 @Composable fun LegendaTheme(dark: Boolean, content: @Composable () -> Unit)
 object Lg { val colors: LgColors @Composable get; val type: LgType @Composable get; val space: LgSpace; val shape: LgShape }
-data class LgColors(val wall, surface, raised, ink, inkMuted, line, teal, tealEdge, onTeal, tealSoft, red, redEdge, onRed, redSoft, mustard, mustardEdge, onMustard, mustardSoft: Color, val isDark: Boolean)
+data class LgColors(val wall, surface, raised, ink, inkMuted, line, primary, primaryEdge, onPrimary, primarySoft, good, goodEdge, goodSoft, red, redEdge, onRed, redSoft, mustard, mustardEdge, onMustard, mustardSoft: Color, val isDark: Boolean)
 fun stageColor(stage: Int, dark: Boolean): Color
 data class LgType(val poster, title, heading, body, bodyStrong, label, small, russianHero, russian, cursive: TextStyle)
 @Composable fun Screen(title: String?, onBack: (() -> Unit)?, actions: @Composable RowScope.() -> Unit = {}, bottomBar: @Composable () -> Unit = {}, content: @Composable (PaddingValues) -> Unit)
-@Composable fun PressButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, tone: Tone = Tone.TEAL, enabled: Boolean = true, icon: LgIcon? = null)   // Tone: TEAL, RED, MUSTARD, PLAIN
+@Composable fun PressButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, tone: Tone = Tone.PRIMARY, enabled: Boolean = true, icon: LgIcon? = null)   // Tone: PRIMARY, RED, MUSTARD, PLAIN
 @Composable fun QuietButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, icon: LgIcon? = null)
 @Composable fun ChoiceCard(text: String, state: ChoiceState, onClick: () -> Unit, modifier: Modifier = Modifier, supporting: String? = null, russian: Boolean = false)  // ChoiceState: IDLE, SELECTED, CORRECT, WRONG, DIMMED
 @Composable fun Tile(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, state: ChoiceState = ChoiceState.IDLE)
 @Composable fun Panel(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, padding: PaddingValues = PaddingValues(16.dp), content: @Composable ColumnScope.() -> Unit)
-@Composable fun ProgressStrip(progress: Float, modifier: Modifier = Modifier, color: Color = Lg.colors.teal)
+@Composable fun ProgressStrip(progress: Float, modifier: Modifier = Modifier, color: Color = Lg.colors.primary)
 @Composable fun StatRow / LabelValue(label: String, value: String, modifier: Modifier = Modifier)
 @Composable fun RussianText(text: String, modifier: Modifier = Modifier, style: TextStyle = Lg.type.russian, color: Color = Lg.colors.ink, showStress: Boolean = LocalShowStress.current)
 @Composable fun SpeakerButton(onClick: () -> Unit, modifier: Modifier = Modifier, playing: Boolean = false, large: Boolean = false, contentDescription: String = "Play")

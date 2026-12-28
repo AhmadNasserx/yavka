@@ -53,7 +53,7 @@ private const val WaveCycleMillis = 1400
 fun ProgressStrip(
     progress: Float,
     modifier: Modifier = Modifier,
-    color: Color = Lg.colors.teal,
+    color: Color = Lg.colors.primary,
 ) {
     val track = Lg.colors.line
     val target = progress.coerceIn(0f, 1f)
@@ -122,7 +122,7 @@ fun WeekBars(
                                 .fillMaxWidth()
                                 .height(bar)
                                 .clip(RoundedCornerShape(BarCorner))
-                                .background(if (reached) colors.teal else colors.tealSoft),
+                                .background(if (reached) colors.mustard else colors.line),
                         )
                     }
                 }
@@ -192,7 +192,7 @@ fun Waveform(level: Float, modifier: Modifier = Modifier, active: Boolean = true
         val minHeight = 4.dp.toPx()
         val barWidth = 4.dp.toPx()
         val gap = (size.width - WaveBars * barWidth) / (WaveBars - 1)
-        val tint = if (active) colors.teal else colors.line
+        val tint = if (active) colors.primary else colors.line
         for (index in 0 until WaveBars) {
             val swing = if (moving) 0.55f + 0.45f * abs(sin(cycle + index * 0.7f)) else 1f
             val height = minHeight + (size.height - minHeight) * amplitude * swing

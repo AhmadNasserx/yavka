@@ -5,19 +5,21 @@ Soviet matchbox labels: three spot inks printed slightly by hand on pale stock. 
 The print idea must show in flat ink shapes, solid offset edges and strong poster headlines. Never use gradients, glows, blurs, glass, drop shadows, sparkles, purple, or text in all caps with wide tracking. Sentence case everywhere. No emoji except Kim's tray items.
 
 ## Colour
+Black, red and gold, as on lacquered Khokhloma ware and early posters, on neutral paper. No teal.
 | token | light | dark |
 |---|---|---|
-| wall (screen) | #E6EEE7 | #0E1918 |
-| surface (panels) | #F6FAF5 | #162523 |
-| raised (inputs, idle cards) | #FFFFFF | #1E312E |
-| ink | #14201E | #E8F0EB |
-| inkMuted | #50605B | #A2B4AE |
-| line | #C3D0C8 | #2D423E |
-| teal / edge / onTeal / soft | #1D6B66 / #114541 / #FFFFFF / #CFE5E0 | #55B8AE / #2F7C75 / #07201D / #1C3F3B |
-| red / edge / onRed / soft | #C93A22 / #862212 / #FFFFFF / #F8DAD2 | #F2705A / #A83F2C / #2A0A04 / #47231C |
-| mustard / edge / onMustard / soft | #EDB024 / #A87608 / #14201E / #FAE9BF | #F3C250 / #A67C1D / #1F1604 / #43361A |
-Meaning is fixed: teal = progress, primary action, correct. Red = wrong, danger. Mustard = reward, streak, attention. Correct and wrong always also carry an icon and words.
-Stage line colours (light / dark): 1 #C93A22/#F2705A, 2 #D9990F/#F3C250, 3 #1D6B66/#55B8AE, 4 #2A5D9C/#7FB0E6, 5 #7B3A5C/#D08DAF.
+| wall (screen) | #E8E8E6 | #131315 |
+| surface (panels) | #F7F7F5 | #1E1E21 |
+| raised (inputs, idle cards) | #FFFFFF | #28282C |
+| ink | #17171A | #F1F1EE |
+| inkMuted | #58585D | #ABABAF |
+| line | #C9C9C6 | #3B3B40 |
+| primary / edge / onPrimary / soft | #1C1C20 / #D2371E / #FFFFFF / #DEDEDA | #F1F1EE / #E0452A / #17171A / #35353A |
+| good / edge / soft | #2F7D3B / #1D5527 / #D3E8D3 | #7CC47F / #3E7D45 / #20382A |
+| red / edge / onRed / soft | #CB351D / #862212 / #FFFFFF / #F8DAD2 | #F0705A / #A83F2C / #2A0A04 / #47231C |
+| mustard (the gold) / edge / onMustard / soft | #F2B51D / #A87608 / #17171A / #FBE8B8 | #F5C54A / #A67C1D / #1F1604 / #43361A |
+Meaning is fixed: primary = action and selection, black with a red printed edge. Good = correct and done, nothing else. Red on an answer = wrong. Gold = reward, streak, XP, attention; as a fill, bar or rim, never as text on paper. Correct and wrong always also carry an icon and words.
+Stage line colours (light / dark): 1 #CB351D/#F0705A, 2 #E0A012/#F5C54A, 3 #1C1C20/#F1F1EE, 4 #24489E/#86A8F0, 5 #8B1E4E/#E07FA8.
 
 ## Type
 Fonts in :core:design res/font: `rubik.ttf` (variable), `oswald.ttf` (variable), `marck_script.ttf`; sources are in docs/fonts-src (all SIL OFL; ship the licence note in Settings > About).
@@ -28,26 +30,26 @@ Corners 6dp (panels, buttons), 4dp (tiles, chips), never pills except the streak
 PressButton: 52dp high, full width by default, solid colour with a 4dp darker edge below (a printed offset); on press the face moves down 4dp onto the edge in 60 ms, releases with a spring. ChoiceCard and Tile use the same press with a 3dp edge in `line`.
 
 ## Motion
-Short and physical: 120 to 260 ms, springs for things you touch. Correct: card presses in, turns teal soft, check stamps in at 1.25 to 1.0 scale. Wrong: 3 small horizontal jolts, red soft. Combo at 5, 10, 15: mustard strip slides in under the progress bar with the count. Unit complete: matchbox label is stamped onto the screen (scale 1.6 to 1, slight rotation settles at -3 degrees, heavy haptic, STAMP sound). Exercises slide horizontally 24dp with fade. The streak match flickers slowly. Voron blinks every 4 to 7 s. With LocalReduceMotion true: fades only.
+Short and physical: 120 to 260 ms, springs for things you touch. Correct: card presses in, turns good soft (green), check stamps in at 1.25 to 1.0 scale. Wrong: 3 small horizontal jolts, red soft. Combo at 5, 10, 15: mustard strip slides in under the progress bar with the count. Unit complete: matchbox label is stamped onto the screen (scale 1.6 to 1, slight rotation settles at -3 degrees, heavy haptic, STAMP sound). Exercises slide horizontally 24dp with fade. The streak match flickers slowly. Voron blinks every 4 to 7 s. With LocalReduceMotion true: fades only.
 
 ## Voron
-A raven with keyhole eyes. The app icon is his portrait in profile. Inside the app he is a full-body chibi: big round head, small body, stubby feet. Reference sheet: `art/voron-sheet.png`. Layer data for every mood: `art/voron/voron.json` (named paths back to front, viewport, pivots); the same moods as vector drawables in `art/voron/voron_<mood>.xml` for widgets and notifications. Draw the in-app version on Canvas from the JSON path data (as Kotlin constants) so parts can move. In dark theme body, head, tuft and tail are #0A1211 with a 2 unit outline in #55B8AE at 55 percent.
+A raven with keyhole eyes. The app icon is his portrait in profile. Inside the app he is a full-body chibi: big round head, small body, stubby feet. Reference sheet: `art/voron-sheet.png`. Layer data for every mood: `art/voron/voron.json` (named paths back to front, viewport, pivots); the same moods as vector drawables in `art/voron/voron_<mood>.xml` for widgets and notifications. Draw the in-app version on Canvas from the JSON path data (as Kotlin constants) so parts can move. In dark theme body, head, tuft and tail are #0C0C0E with a 2 unit outline in gold (#F2B51D) at 55 percent.
 Moods: IDLE (blink every 4 to 7 s by squashing the eyes vertically, breathing 1 to 1.5 percent from the body pivot), TALKING (beak alternates between the idle and talk beaks about 6 times a second while his line or audio plays, right wing raised and gently waving), GLAD (happy closed eyes, wings up, two small hops), ALERT (wide eyes, wings half open, tuft springs up), ASLEEP (closed eyes, head sunk, slow breathing). Crossfade between moods in 160 ms, wings and head rotate with a spring.
 Where he appears: onboarding (he speaks every step), the Route header (mood follows streak and time of day, one short line), briefing tips, the verdict sheet (glad or alert), the debrief, empty states, reminders and the Match widget. Tapping him anywhere gives a small hop. His lines are short, dry and kind. He never scolds.
 The lit match is a separate drawing (StreakMatch) used only for the streak, always next to its number.
 
 ## Posters: colour carries the screen
-Pale paper with small teal buttons is the resting state, not the look. Every main screen has one large field of flat printed colour, and only one, so it stays a poster and not a patchwork. Tools in `:core:design`: `Poster(ink, modifier, pattern, rayCentre)` (rays, stripes, dots; content reads its text colour from LocalContentColor), `VoronMedallion` (Voron on a paper disc, needed on any coloured ground), `VoronSays` (his speech panel, the only way he talks), `StampMark` (a tilted rubber stamp: "Earned", "Passed", "New best"), `PosterSheet` (paper that overlaps the lower edge of a poster).
+Pale paper with small buttons is the resting state, not the look. Every main screen has one large field of flat printed colour, and only one, so it stays a poster and not a patchwork. Tools in `:core:design`: `Poster(ink, modifier, pattern, rayCentre)` (rays, stripes, dots; content reads its text colour from LocalContentColor), `VoronMedallion` (Voron on a paper disc, needed on any coloured ground), `VoronSays` (his speech panel, the only way he talks), `StampMark` (a tilted rubber stamp: "Earned", "Passed", "New best"), `PosterSheet` (paper that overlaps the lower edge of a poster).
 Rules
 - Posters run edge to edge and under the status bar; their content respects the insets. Text on them is poster, title, heading or bodyStrong, never small muted text.
-- Colour has a job: a stage uses its line colour. Onboarding red, alphabet teal, numbers station blue (stage 4), Kim's tray mustard, shadowing teal, operation red, intercept blue, legend plum (stage 5), archive and file plain paper with one coloured block.
+- Colour has a job: a stage uses its line colour. Onboarding red, alphabet black with gold rays, numbers station blue (stage 4), Kim's tray gold, shadowing black, operation red, intercept blue, legend black with gold rays, archive and file plain paper with one coloured block.
 - Big type does the work. Numbers that matter are poster size. Do not repeat the same line of small text on every row; say it once or on tap.
 - One primary button per screen, at thumb height, pinned at the bottom when the screen is a single step. No half-empty screens with the button floating in the middle: centre the subject in the free space and make it larger.
 - Lists are dense: a word row is about 64dp high, not a card of 170dp.
 - Entry: the subject settles in once (Voron or label scales from 0.92 with a spring, rows follow 40 ms apart, at most 6), then stays still. Fades only with LocalReduceMotion.
 
 ## MatchboxLabel
-Aspect 3:4 portrait, like a vintage label: outer paper margin, 2-ink frame, big central motif, unit number at a corner, short Russian title in Oswald at the bottom band. Fully drawn on Canvas and deterministic from the unit id: 16 motifs (match, raven, key, radio mast, tram, samovar, envelope, eye, snowflake, bridge, spyglass, tea glass in holder, mushroom, fish, book, moon over roofs) x 6 ink combinations taken from the palette, plus one of 4 background patterns (rays, stripes, grid of dots, plain two-tone). Neighbouring units never share a motif. Flat geometric shapes, at least 6 shapes per motif, recognisable at 72dp wide. Locked: a pale proof of the same print (motif in its second ink mixed far into the paper) with a small lock in the band, so that the route shows what is coming.
+Aspect 3:4 portrait, like a vintage label: outer paper margin, 2-ink frame, big central motif, unit number at a corner, short Russian title in Oswald at the bottom band. Fully drawn on Canvas and deterministic from the unit id: 16 motifs (match, raven, key, radio mast, tram, samovar, envelope, eye, snowflake, bridge, spyglass, tea glass in holder, mushroom, fish, book, moon over roofs) x 6 prints in black, red and gold (some on a black, red or gold ground), plus one of 4 background patterns (rays, stripes, grid of dots, plain two-tone). Neighbouring units never share a motif. Flat geometric shapes, at least 6 shapes per motif, recognisable at 72dp wide. Locked: a pale proof of the same print (motif in a coloured ink mixed far into the paper) with a small lock in the band, so that the route shows what is coming.
 
 ## Screens
 **Onboarding** (6 quick steps, progress strip, back always works): 1 Voron and one line "You have a new name to learn. And a language." Start button. 2 Real interaction before any setup: decode three words you can already read (а́том, такт, ма́ма style) from alphabet.json group 1 with instant feedback. 3 Choose or shuffle a cover identity (big ID card: name, patronymic, surname, town, job; shuffle button, gender switch). 4 Where are you now: from zero / I can read Cyrillic / I get by / I am comfortable, which sets the unlocked stage (1, 1 with cipher marked done, 2 and up to 3; say that a stage exam can open more). 5 Daily pace: 5, 10, 15, 25 minutes (20, 40, 70, 110 XP) with an honest line each, for example "10 minutes a day: the whole course in about a year" (5 min: about two years, 15: about eight months, 25: about five months). 6 Reminder time with the notification permission asked only on tapping "Remind me", and the voice check: if the Russian voice is missing offer to install it. Done goes to the cipher if zero, otherwise the map.

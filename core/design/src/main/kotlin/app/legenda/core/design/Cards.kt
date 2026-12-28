@@ -157,8 +157,8 @@ private fun cardLook(state: ChoiceState): CardLook {
     val colors = Lg.colors
     return when (state) {
         ChoiceState.IDLE -> CardLook(colors.raised, colors.line, colors.line)
-        ChoiceState.SELECTED -> CardLook(colors.raised, colors.teal, colors.teal)
-        ChoiceState.CORRECT -> CardLook(colors.tealSoft, colors.tealEdge, null)
+        ChoiceState.SELECTED -> CardLook(colors.raised, colors.primary, colors.primary)
+        ChoiceState.CORRECT -> CardLook(colors.goodSoft, colors.goodEdge, null)
         ChoiceState.WRONG -> CardLook(colors.redSoft, colors.redEdge, null)
         ChoiceState.DIMMED -> CardLook(colors.surface, colors.surface, null)
     }
@@ -176,8 +176,8 @@ private fun Modifier.stateDescribed(state: ChoiceState): Modifier {
 
 /** Ink for verdict words and icons; the dark theme uses the brighter tone to keep contrast on soft fills. */
 internal fun verdictInk(correct: Boolean, colors: LgColors): Color = when {
-    correct && colors.isDark -> colors.teal
-    correct -> colors.tealEdge
+    correct && colors.isDark -> colors.good
+    correct -> colors.goodEdge
     colors.isDark -> colors.red
     else -> colors.redEdge
 }

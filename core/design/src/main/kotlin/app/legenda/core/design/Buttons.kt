@@ -34,7 +34,17 @@ import androidx.compose.ui.unit.dp
 import kotlin.math.PI
 import kotlin.math.sin
 
-enum class Tone { TEAL, RED, MUSTARD, PLAIN }
+enum class Tone {
+    PRIMARY,
+    RED,
+    MUSTARD,
+    PLAIN,
+    ;
+
+    companion object {
+        val TEAL = PRIMARY
+    }
+}
 
 private val ButtonDepth = 4.dp
 private val ButtonFaceHeight = 52.dp
@@ -44,7 +54,7 @@ fun PressButton(
     text: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier.fillMaxWidth(),
-    tone: Tone = Tone.TEAL,
+    tone: Tone = Tone.PRIMARY,
     enabled: Boolean = true,
     icon: LgIcon? = null,
 ) {
@@ -53,7 +63,7 @@ fun PressButton(
     val (face, edge, content) = when {
         !enabled -> Triple(colors.surface, colors.surface, colors.inkMuted)
         else -> when (tone) {
-            Tone.TEAL -> Triple(colors.teal, colors.tealEdge, colors.onTeal)
+            Tone.PRIMARY -> Triple(colors.primary, colors.primaryEdge, colors.onPrimary)
             Tone.RED -> Triple(colors.red, colors.redEdge, colors.onRed)
             Tone.MUSTARD -> Triple(colors.mustard, colors.mustardEdge, colors.onMustard)
             Tone.PLAIN -> Triple(colors.raised, colors.line, colors.ink)
@@ -92,10 +102,10 @@ fun QuietButton(
 ) {
     TextButton(onClick = onClick, modifier = modifier.defaultMinSize(minHeight = 48.dp)) {
         if (icon != null) {
-            LgIconView(icon = icon, contentDescription = null, tint = Lg.colors.teal)
+            LgIconView(icon = icon, contentDescription = null, tint = Lg.colors.primary)
             Spacer(Modifier.width(Lg.space.sm))
         }
-        Text(text, style = Lg.type.bodyStrong, color = Lg.colors.teal)
+        Text(text, style = Lg.type.bodyStrong, color = Lg.colors.primary)
     }
 }
 
@@ -110,9 +120,9 @@ fun SpeakerButton(
     val colors = Lg.colors
     val source = remember { MutableInteractionSource() }
     val side = if (large) 72.dp else 48.dp
-    val face = if (playing) colors.mustard else colors.teal
-    val edge = if (playing) colors.mustardEdge else colors.tealEdge
-    val glyph = if (playing) colors.onMustard else colors.onTeal
+    val face = if (playing) colors.mustard else colors.primary
+    val edge = if (playing) colors.mustardEdge else colors.primaryEdge
+    val glyph = if (playing) colors.onMustard else colors.onPrimary
     val glyphSize = if (large) 36.dp else 24.dp
     PrintedFace(
         modifier = modifier

@@ -48,8 +48,9 @@ fun MatchboxLabel(
     val posterStyle = Lg.type.poster
     val style = LabelStyle(
         locked = locked,
-        inkA = PrintInkPairs[layout.inkPair].first,
-        inkB = PrintInkPairs[layout.inkPair].second,
+        paper = Prints[layout.inkPair].paper,
+        inkA = Prints[layout.inkPair].first,
+        inkB = Prints[layout.inkPair].second,
         surface = colors.surface,
         line = colors.line,
         muted = colors.inkMuted,
@@ -66,7 +67,7 @@ fun MatchboxLabel(
             .semantics { contentDescription = description }
             .drawWithCache {
                 val geometry = LabelGeometry(size.width, size.height)
-                val numberColour = if (locked) style.muted else PRINT_PAPER
+                val numberColour = if (locked) style.muted else style.paper
                 val number = measurer.measure(
                     text = layout.place.toString(),
                     style = posterStyle.copy(
@@ -76,14 +77,14 @@ fun MatchboxLabel(
                 )
                 val titleText = title.orEmpty().replace(STRESS_MARK, "")
                 val titleLayout = if (!locked && title != null && size.width >= 90.dp.toPx()) {
-                    fitTitle(measurer, titleText, posterStyle, geometry, density)
+                    fitTitle(measurer, titleText, posterStyle.copy(color = style.paper), geometry, density)
                 } else {
                     null
                 }
                 val pattern = if (locked) null else patternPath(layout.pattern, geometry)
                 val patternColour = lerp(
                     style.inkB,
-                    PRINT_PAPER,
+                    style.paper,
                     if (layout.pattern == PLAIN_PATTERN) PLAIN_TINT else PATTERN_TINT,
                 )
                 onDrawBehind {
@@ -130,37 +131,39 @@ private const val TITLE_SMALLEST_RATIO = 0.055f
 private const val TITLE_SHRINK_STEP = 0.92f
 private val TWO_PI = 2f * kotlin.math.PI.toFloat()
 
-private val PRINT_PAPER = Color(0xFFF6FAF5)
-private val PRINT_INK = Color(0xFF14201E)
-private val PRINT_TEAL = Color(0xFF1D6B66)
-private val PRINT_RED = Color(0xFFC93A22)
-private val PRINT_MUSTARD = Color(0xFFEDB024)
+private val PRINT_PAPER = Color(0xFFF7F7F5)
+private val PRINT_INK = Color(0xFF17171A)
+private val PRINT_RED = Color(0xFFCB351D)
+private val PRINT_MUSTARD = Color(0xFFF2B51D)
 
-/**
- * Print ink pairs indexed by [MatchboxLayout.inkPair]: frame and motif ink first, trim and
- * pattern ink second. Each pair is used by at least one unit in every stage.
- */
-private val PrintInkPairs = listOf(
-    PRINT_INK to PRINT_RED,
-    PRINT_INK to PRINT_TEAL,
-    PRINT_TEAL to PRINT_RED,
-    PRINT_RED to PRINT_TEAL,
-    PRINT_TEAL to PRINT_MUSTARD,
-    PRINT_RED to PRINT_MUSTARD,
+/** Paper and inks of one print: [first] for frame, motif and band, [second] for trim and pattern. */
+private class PrintInks(val paper: Color, val first: Color, val second: Color)
+
+/** The prints indexed by [MatchboxLayout.inkPair]. Black, red and gold, on paper or on a solid ground. */
+private val Prints = listOf(
+    PrintInks(PRINT_PAPER, PRINT_INK, PRINT_RED),
+    PrintInks(PRINT_MUSTARD, PRINT_INK, PRINT_RED),
+    PrintInks(PRINT_PAPER, PRINT_RED, PRINT_MUSTARD),
+    PrintInks(PRINT_INK, PRINT_MUSTARD, PRINT_RED),
+    PrintInks(PRINT_PAPER, PRINT_RED, PRINT_INK),
+    PrintInks(PRINT_RED, PRINT_PAPER, PRINT_MUSTARD),
 )
 
 private class LabelStyle(
     val locked: Boolean,
+    val paper: Color,
     val inkA: Color,
     val inkB: Color,
     val surface: Color,
     val line: Color,
     val muted: Color,
 ) {
-    /** Motif colours of a label that is not earned yet: its second ink mixed far into the paper. */
+    private val proofInk = if (inkB == PRINT_INK) inkA else inkB
+
+    /** Motif colours of a label that is not earned yet: a coloured ink mixed far into the paper. */
     fun proof(role: MotifRole): Color = when (role) {
-        MotifRole.PRIMARY -> lerp(inkB, surface, PROOF_MIX)
-        MotifRole.SECONDARY -> lerp(inkB, surface, PROOF_MIX_SECOND)
+        MotifRole.PRIMARY -> lerp(proofInk, surface, PROOF_MIX)
+        MotifRole.SECONDARY -> lerp(proofInk, surface, PROOF_MIX_SECOND)
         MotifRole.PAPER -> surface
     }
 }
@@ -195,7 +198,7 @@ private fun fitTitle(
     while (size >= smallest) {
         val layout = measurer.measure(
             text = text,
-            style = style.copy(fontSize = (size / density).sp, color = PRINT_PAPER),
+            style = style.copy(fontSize = (size / density).sp),
             maxLines = 1,
             overflow = TextOverflow.Clip,
             softWrap = false,
@@ -206,7 +209,7 @@ private fun fitTitle(
     }
     return measurer.measure(
         text = text,
-        style = style.copy(fontSize = (smallest / density).sp, color = PRINT_PAPER),
+        style = style.copy(fontSize = (smallest / density).sp),
         maxLines = 2,
         overflow = TextOverflow.Ellipsis,
         constraints = Constraints(maxWidth = maxWidth),
@@ -267,7 +270,7 @@ private fun DrawScope.drawLabel(
 ) {
     val frameColour = if (style.locked) style.line else style.inkA
     val trimColour = if (style.locked) style.line else style.inkB
-    val paper = if (style.locked) style.surface else PRINT_PAPER
+    val paper = if (style.locked) style.surface else style.paper
 
     drawRect(paper)
     if (pattern != null) {
@@ -300,7 +303,7 @@ private fun DrawScope.drawLabel(
                 style.locked -> style.proof(role)
                 role == MotifRole.PRIMARY -> style.inkA
                 role == MotifRole.SECONDARY -> style.inkB
-                else -> PRINT_PAPER
+                else -> style.paper
             }
             drawPath(path, colour)
         }
