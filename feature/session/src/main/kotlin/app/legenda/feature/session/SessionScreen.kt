@@ -139,7 +139,7 @@ fun SessionScreen(route: Route.Session, navigate: Navigate, onExit: () -> Unit) 
                 onContinue = vm::next,
                 modifier = Modifier.align(Alignment.BottomCenter),
             ) {
-                val play = verdict?.play
+                val play: String? = verdict?.play
                 if (play != null && state.voice == TtsStatus.READY) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         SpeakerButton(onClick = { vm.play(play) }, playing = state.playing)
