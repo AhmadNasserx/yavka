@@ -33,7 +33,7 @@ import kotlin.math.sin
 /**
  * A matchbox label for [unitId]: a framed print with a background pattern, a medallion holding
  * the motif, the course place on a corner tab and the Russian [title] in a bottom band. A locked
- * label is a flat silhouette in the line colour with a lock on top.
+ * label is a pale proof of the same print with a lock in the band.
  */
 @Composable
 fun MatchboxLabel(
@@ -116,8 +116,9 @@ private const val MEDALLION_RATIO = 0.40f
 private const val MOTIF_WIDTH_RATIO = 0.70f
 private const val TAB_WIDTH_RATIO = 0.24f
 private const val TAB_HEIGHT_RATIO = 0.20f
-private const val LOCK_RATIO = 0.24f
-private const val LOCK_PLATE_RATIO = 0.21f
+private const val LOCK_RATIO = 0.17f
+private const val PROOF_MIX = 0.5f
+private const val PROOF_MIX_SECOND = 0.7f
 private const val MOTIF_UNITS = 100f
 private const val LOCK_UNITS = 24f
 private const val RAY_COUNT = 12
@@ -155,7 +156,14 @@ private class LabelStyle(
     val surface: Color,
     val line: Color,
     val muted: Color,
-)
+) {
+    /** Motif colours of a label that is not earned yet: its second ink mixed far into the paper. */
+    fun proof(role: MotifRole): Color = when (role) {
+        MotifRole.PRIMARY -> lerp(inkB, surface, PROOF_MIX)
+        MotifRole.SECONDARY -> lerp(inkB, surface, PROOF_MIX_SECOND)
+        MotifRole.PAPER -> surface
+    }
+}
 
 private class LabelGeometry(val width: Float, val height: Float) {
     val margin = width * MARGIN_RATIO
@@ -270,16 +278,14 @@ private fun DrawScope.drawLabel(
     drawFrame(geometry, geometry.margin, frameColour)
     drawFrame(geometry, geometry.margin + geometry.gap, trimColour)
 
-    if (!style.locked) {
-        val medallion = geometry.innerWidth * MEDALLION_RATIO
-        drawCircle(PRINT_PAPER, radius = medallion, center = Offset(geometry.centreX, geometry.centreY))
-        drawCircle(
-            color = style.inkB,
-            radius = medallion,
-            center = Offset(geometry.centreX, geometry.centreY),
-            style = Stroke(width = geometry.frame),
-        )
-    }
+    val medallion = geometry.innerWidth * MEDALLION_RATIO
+    drawCircle(paper, radius = medallion, center = Offset(geometry.centreX, geometry.centreY))
+    drawCircle(
+        color = trimColour,
+        radius = medallion,
+        center = Offset(geometry.centreX, geometry.centreY),
+        style = Stroke(width = geometry.frame),
+    )
 
     val motifScale = MOTIF_WIDTH_RATIO * geometry.innerWidth / MOTIF_UNITS
     withTransform({
@@ -291,7 +297,7 @@ private fun DrawScope.drawLabel(
     }) {
         for ((role, path) in motif.paths) {
             val colour = when {
-                style.locked -> style.line
+                style.locked -> style.proof(role)
                 role == MotifRole.PRIMARY -> style.inkA
                 role == MotifRole.SECONDARY -> style.inkB
                 else -> PRINT_PAPER
@@ -344,12 +350,11 @@ private fun DrawScope.drawFrame(geometry: LabelGeometry, inset: Float, colour: C
 
 private fun DrawScope.drawLock(geometry: LabelGeometry, style: LabelStyle) {
     val scale = LOCK_RATIO * geometry.width / LOCK_UNITS
-    val centre = Offset(geometry.centreX, geometry.centreY)
-    drawCircle(style.surface, radius = LOCK_PLATE_RATIO * geometry.width, center = centre)
+    val centre = Offset(geometry.centreX, (geometry.bandTop + geometry.bottom) / 2f)
     withTransform({
         translate(centre.x - LOCK_UNITS / 2f * scale, centre.y - LOCK_UNITS / 2f * scale)
         scale(scale, scale, Offset.Zero)
     }) {
-        drawPath(lgIconPath(LgIcon.LOCK), style.line)
+        drawPath(lgIconPath(LgIcon.LOCK), style.muted)
     }
 }
