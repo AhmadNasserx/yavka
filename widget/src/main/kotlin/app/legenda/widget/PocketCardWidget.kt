@@ -176,9 +176,9 @@ private fun PocketReady(card: PocketCard, stressMarks: Boolean) {
                                 PocketKeys.GRADE to Grade.GOOD.name,
                             ),
                         ),
-                        face = WidgetColors.teal,
-                        edge = WidgetColors.tealEdge,
-                        textColor = WidgetColors.onTeal,
+                        face = WidgetColors.primary,
+                        edge = WidgetColors.primaryEdge,
+                        textColor = WidgetColors.onPrimary,
                         modifier = GlanceModifier.defaultWeight(),
                     )
                 }
@@ -186,9 +186,9 @@ private fun PocketReady(card: PocketCard, stressMarks: Boolean) {
                 InkButton(
                     text = context.getString(R.string.widget_next),
                     action = actionRunCallback<PocketAdvanceAction>(actionParametersOf(PocketKeys.WORD to wordId)),
-                    face = WidgetColors.teal,
-                    edge = WidgetColors.tealEdge,
-                    textColor = WidgetColors.onTeal,
+                    face = WidgetColors.primary,
+                    edge = WidgetColors.primaryEdge,
+                    textColor = WidgetColors.onPrimary,
                     modifier = GlanceModifier.fillMaxWidth(),
                 )
             }

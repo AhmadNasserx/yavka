@@ -117,7 +117,7 @@ private fun CompactOrderRow(context: Context, order: DailyOrder) {
         LinearProgressIndicator(
             progress = fraction(order),
             modifier = GlanceModifier.width(44.dp).height(6.dp),
-            color = WidgetColors.teal,
+            color = WidgetColors.mustard,
             backgroundColor = WidgetColors.line,
         )
         Spacer(modifier = GlanceModifier.width(6.dp))
@@ -147,7 +147,7 @@ private fun ExpandedOrderRow(context: Context, order: DailyOrder, modifier: Glan
         LinearProgressIndicator(
             progress = fraction(order),
             modifier = GlanceModifier.fillMaxWidth().height(8.dp),
-            color = WidgetColors.teal,
+            color = WidgetColors.mustard,
             backgroundColor = WidgetColors.line,
         )
         Spacer(modifier = GlanceModifier.defaultWeight())
@@ -165,7 +165,7 @@ private fun countLabel(context: Context, order: DailyOrder): String =
     }
 
 private fun countStyle(order: DailyOrder) = textStyle(
-    if (order.done) WidgetColors.teal else WidgetColors.inkMuted,
+    if (order.done) WidgetColors.good else WidgetColors.inkMuted,
     12.sp,
     if (order.done) FontWeight.Bold else FontWeight.Normal,
 )

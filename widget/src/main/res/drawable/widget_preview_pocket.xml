@@ -9,5 +9,5 @@
     <path android:fillColor="@color/widget_ink" android:pathData="M20,22 H110 V34 H20 Z" />
     <path android:fillColor="@color/widget_ink_muted" android:pathData="M20,40 H150 V46 H20 Z" />
     <path android:fillColor="@color/widget_red_soft" android:pathData="M10,66 H120 V100 H10 Z" />
-    <path android:fillColor="@color/widget_teal" android:pathData="M130,66 H240 V100 H130 Z" />
+    <path android:fillColor="@color/widget_primary" android:pathData="M130,66 H240 V100 H130 Z" />
 </vector>

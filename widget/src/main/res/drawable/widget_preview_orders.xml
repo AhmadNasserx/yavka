@@ -7,8 +7,8 @@
     <path android:fillColor="@color/widget_surface" android:pathData="M0,0 H250 V110 H0 Z" />
     <path android:fillColor="@color/widget_ink" android:pathData="M12,14 H120 V22 H12 Z" />
     <path android:fillColor="@color/widget_line" android:pathData="M140,40 H236 V46 H140 Z" />
-    <path android:fillColor="@color/widget_teal" android:pathData="M140,40 H200 V46 H140 Z" />
+    <path android:fillColor="@color/widget_mustard" android:pathData="M140,40 H200 V46 H140 Z" />
     <path android:fillColor="@color/widget_ink" android:pathData="M12,52 H120 V60 H12 Z" />
     <path android:fillColor="@color/widget_line" android:pathData="M140,78 H236 V84 H140 Z" />
-    <path android:fillColor="@color/widget_teal" android:pathData="M140,78 H236 V84 H140 Z" />
+    <path android:fillColor="@color/widget_mustard" android:pathData="M140,78 H236 V84 H140 Z" />
 </vector>

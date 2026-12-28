@@ -17,9 +17,11 @@ import androidx.glance.appwidget.cornerRadius
 import androidx.glance.appwidget.provideContent
 import androidx.glance.background
 import androidx.glance.layout.Alignment
+import androidx.glance.layout.Box
 import androidx.glance.layout.Column
 import androidx.glance.layout.Row
 import androidx.glance.layout.Spacer
+import androidx.glance.layout.fillMaxHeight
 import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.fillMaxWidth
 import androidx.glance.layout.padding
@@ -72,7 +74,7 @@ private fun MatchReady(state: WidgetState.Ready) {
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
-            .background(WidgetColors.surface)
+            .background(WidgetColors.poster)
             .cornerRadius(6.dp)
             .padding(8.dp)
             .clickable(actionStartActivity(WidgetLinks.open(context, WidgetLinks.nextRoute(progress)))),
@@ -88,18 +90,33 @@ private fun MatchReady(state: WidgetState.Ready) {
             Spacer(modifier = GlanceModifier.width(4.dp))
             Text(
                 text = streak.toString(),
-                style = textStyle(WidgetColors.ink, 16.sp, FontWeight.Bold),
+                style = textStyle(WidgetColors.mustard, 20.sp, FontWeight.Bold),
                 maxLines = 1,
             )
         }
-        ArtImage(
-            resId = voronResource(mood),
-            description = context.getString(voronDescription(mood)),
+        // Voron sits on a paper disc, as everywhere on a coloured ground.
+        Box(
             modifier = GlanceModifier.defaultWeight().fillMaxWidth(),
-        )
+            contentAlignment = Alignment.Center,
+        ) {
+            Box(
+                modifier = GlanceModifier
+                    .fillMaxHeight()
+                    .background(WidgetColors.surface)
+                    .cornerRadius(999.dp)
+                    .padding(6.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                ArtImage(
+                    resId = voronResource(mood),
+                    description = context.getString(voronDescription(mood)),
+                    modifier = GlanceModifier.fillMaxHeight(),
+                )
+            }
+        }
         Text(
             text = context.getString(lineResource(line)),
-            style = textStyle(WidgetColors.ink, 12.sp),
+            style = textStyle(WidgetColors.onPoster, 12.sp),
             maxLines = 3,
         )
     }

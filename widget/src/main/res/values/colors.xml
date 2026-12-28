@@ -1,25 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="widget_wall">#FFE6EEE7</color>
-    <color name="widget_surface">#FFF6FAF5</color>
+    <!-- Black, red and gold from docs/ui.md. Night values are in values-night. -->
+    <color name="widget_wall">#FFE8E8E6</color>
+    <color name="widget_surface">#FFF7F7F5</color>
     <color name="widget_raised">#FFFFFFFF</color>
-    <color name="widget_ink">#FF14201E</color>
-    <color name="widget_ink_muted">#FF50605B</color>
-    <color name="widget_line">#FFC3D0C8</color>
-    <color name="widget_teal">#FF1D6B66</color>
-    <color name="widget_teal_edge">#FF114541</color>
-    <color name="widget_on_teal">#FFFFFFFF</color>
-    <color name="widget_teal_soft">#FFCFE5E0</color>
-    <color name="widget_red">#FFC93A22</color>
+    <color name="widget_ink">#FF17171A</color>
+    <color name="widget_ink_muted">#FF58585D</color>
+    <color name="widget_line">#FFC9C9C6</color>
+    <color name="widget_primary">#FF1C1C20</color>
+    <color name="widget_primary_edge">#FFD2371E</color>
+    <color name="widget_on_primary">#FFFFFFFF</color>
+    <color name="widget_primary_soft">#FFDEDEDA</color>
+    <color name="widget_good">#FF2F7D3B</color>
+    <color name="widget_good_edge">#FF1D5527</color>
+    <color name="widget_red">#FFCB351D</color>
     <color name="widget_red_edge">#FF862212</color>
     <color name="widget_red_soft">#FFF8DAD2</color>
-    <color name="widget_mustard">#FFEDB024</color>
+    <color name="widget_mustard">#FFF2B51D</color>
     <color name="widget_mustard_edge">#FFA87608</color>
-    <color name="widget_mustard_soft">#FFFAE9BF</color>
-    <color name="widget_stage_1">#FFC93A22</color>
-    <color name="widget_stage_2">#FFD9990F</color>
-    <color name="widget_stage_3">#FF1D6B66</color>
-    <color name="widget_stage_4">#FF2A5D9C</color>
-    <color name="widget_stage_5">#FF7B3A5C</color>
+    <color name="widget_mustard_soft">#FFFBE8B8</color>
+    <!-- The poster ground of the Match widget and the paper text on it. -->
+    <color name="widget_poster">#FF17171A</color>
+    <color name="widget_on_poster">#FFF7F7F5</color>
+    <color name="widget_stage_1">#FFCB351D</color>
+    <color name="widget_stage_2">#FFE0A012</color>
+    <color name="widget_stage_3">#FF1C1C20</color>
+    <color name="widget_stage_4">#FF24489E</color>
+    <color name="widget_stage_5">#FF8B1E4E</color>
     <color name="widget_notification_icon">#FFFFFFFF</color>
 </resources>

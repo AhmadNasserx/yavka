@@ -104,9 +104,9 @@ private fun NextStopReady(state: WidgetState.Ready, unit: UnitSummary) {
         InkButton(
             text = context.getString(R.string.widget_continue),
             action = actionStartActivity(WidgetLinks.open(context, WidgetLinks.nextRoute(progress))),
-            face = WidgetColors.teal,
-            edge = WidgetColors.tealEdge,
-            textColor = WidgetColors.onTeal,
+            face = WidgetColors.primary,
+            edge = WidgetColors.primaryEdge,
+            textColor = WidgetColors.onPrimary,
             modifier = GlanceModifier.width(96.dp),
         )
     }
