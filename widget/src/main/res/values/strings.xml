@@ -12,9 +12,12 @@
     <string name="widget_next_description">The next station on the line. Tap to continue.</string>
     <string name="widget_open_to_start">Open Legenda to start your first lesson.</string>
     <string name="widget_unavailable">Legenda could not read your progress. Open the app to refresh it.</string>
-    <string name="widget_match_done">Done for today. The match stays lit.</string>
-    <string name="widget_match_few_minutes">A few minutes keeps the match lit.</string>
-    <string name="widget_match_evening">Evening. A few minutes keeps the match lit.</string>
+    <string name="widget_match_done">Done for today.</string>
+    <string name="widget_match_done_description">Done for today. The match stays lit.</string>
+    <string name="widget_match_few_minutes">Keep the match lit.</string>
+    <string name="widget_match_few_minutes_description">A few minutes keeps the match lit.</string>
+    <string name="widget_match_evening">Evening. Keep it lit.</string>
+    <string name="widget_match_evening_description">Evening. A few minutes keeps the match lit.</string>
     <string name="widget_match_lit_description">Match lit today</string>
     <string name="widget_match_unlit_description">Match not lit yet today</string>
     <string name="widget_voron_glad">Voron is glad</string>
@@ -30,7 +33,10 @@
     <string name="widget_tag_preview">Preview</string>
     <string name="widget_pocket_empty">No words yet. Open Legenda to start.</string>
     <string name="widget_orders_title">Today\'s orders</string>
-    <string name="widget_xp_today">XP today %1$d of %2$d</string>
+    <string name="widget_xp_label">XP today</string>
+    <string name="widget_xp_goal">of %1$d</string>
+    <string name="widget_open">Open</string>
+    <string name="widget_step_current">Current station</string>
     <string name="widget_order_done">Done</string>
     <string name="widget_order_progress">%1$d of %2$d</string>
     <string name="widget_continue">Continue</string>

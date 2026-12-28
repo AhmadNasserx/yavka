@@ -35,6 +35,7 @@ import androidx.glance.state.GlanceStateDefinition
 import androidx.glance.state.PreferencesGlanceStateDefinition
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
+import androidx.glance.text.TextAlign
 import app.legenda.core.engine.nav.Route
 import app.legenda.core.engine.session.SessionKind
 import app.legenda.core.engine.srs.Grade
@@ -89,6 +90,10 @@ internal fun PocketContent(state: WidgetState, card: PocketCard?) {
     }
 }
 
+/**
+ * The word is the hero, centred. A long word steps down from 30sp so it is never cut. The tag sits in the top
+ * corner, and the bottom line is a printed button: "Tap to reveal", then the grades.
+ */
 @Composable
 private fun PocketReady(card: PocketCard, stressMarks: Boolean) {
     val context = LocalContext.current
@@ -102,23 +107,22 @@ private fun PocketReady(card: PocketCard, stressMarks: Boolean) {
             PocketSource.PREVIEW -> R.string.widget_tag_preview
         },
     )
-    val meaning = if (card.revealed) card.word.en else context.getString(R.string.widget_reveal)
-    val wordSize = if (expanded) 26.sp else 18.sp
-    val meaningSize = if (expanded) 15.sp else 13.sp
+    val compact = LocalSize.current.height < 120.dp
+    val wordSize = fitSp(wordSize(word.length, expanded, card.revealed), compact)
+    val meaningSize = fitSp(if (expanded) 20f else 16f, compact)
+    val tagSize = fitSp(11f, compact)
 
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
             .background(WidgetColors.surface)
             .cornerRadius(6.dp)
-            .padding(6.dp),
+            .padding(horizontal = 10.dp, vertical = 2.dp),
     ) {
         Box(
             modifier = GlanceModifier
                 .defaultWeight()
                 .fillMaxWidth()
-                .background(WidgetColors.line)
-                .padding(1.dp)
                 .clickable(
                     if (card.revealed) {
                         actionStartActivity(WidgetLinks.open(context, Route.Session(SessionKind.REVIEW)))
@@ -128,70 +132,89 @@ private fun PocketReady(card: PocketCard, stressMarks: Boolean) {
                 ),
         ) {
             Column(
-                modifier = GlanceModifier
-                    .fillMaxSize()
-                    .background(WidgetColors.raised)
-                    .cornerRadius(5.dp)
-                    .padding(horizontal = 8.dp, vertical = 4.dp),
+                modifier = GlanceModifier.fillMaxSize(),
+                horizontalAlignment = Alignment.Horizontal.CenterHorizontally,
             ) {
-                Row(verticalAlignment = Alignment.Vertical.CenterVertically) {
-                    Text(
-                        text = word,
-                        style = textStyle(WidgetColors.ink, wordSize, FontWeight.Bold),
-                        maxLines = 1,
-                    )
-                    Spacer(modifier = GlanceModifier.width(6.dp))
-                    Text(text = tag, style = textStyle(WidgetColors.inkMuted, 11.sp), maxLines = 1)
-                }
+                Spacer(modifier = GlanceModifier.defaultWeight())
                 Text(
-                    text = meaning,
-                    style = textStyle(WidgetColors.inkMuted, meaningSize),
-                    maxLines = 1,
+                    text = word,
+                    style = textStyle(WidgetColors.ink, wordSize, FontWeight.Bold, TextAlign.Center),
+                    maxLines = 2,
                 )
+                if (card.revealed) {
+                    Text(
+                        text = card.word.en,
+                        style = textStyle(WidgetColors.ink, meaningSize, FontWeight.Bold, TextAlign.Center),
+                        maxLines = 2,
+                    )
+                }
+                Spacer(modifier = GlanceModifier.defaultWeight())
+            }
+            Box(modifier = GlanceModifier.fillMaxSize(), contentAlignment = Alignment.TopEnd) {
+                Text(text = tag, style = textStyle(WidgetColors.inkMuted, tagSize), maxLines = 1)
             }
         }
-        if (card.revealed) {
-            Spacer(modifier = GlanceModifier.height(4.dp))
-            if (card.source == PocketSource.DUE) {
-                Row(modifier = GlanceModifier.fillMaxWidth()) {
-                    InkButton(
-                        text = context.getString(R.string.widget_forgot),
-                        action = actionRunCallback<PocketGradeAction>(
-                            actionParametersOf(
-                                PocketKeys.WORD to wordId,
-                                PocketKeys.GRADE to Grade.AGAIN.name,
-                            ),
-                        ),
-                        face = WidgetColors.redSoft,
-                        edge = WidgetColors.redEdge,
-                        textColor = WidgetColors.ink,
-                        modifier = GlanceModifier.defaultWeight(),
-                    )
-                    Spacer(modifier = GlanceModifier.width(6.dp))
-                    InkButton(
-                        text = context.getString(R.string.widget_knew_it),
-                        action = actionRunCallback<PocketGradeAction>(
-                            actionParametersOf(
-                                PocketKeys.WORD to wordId,
-                                PocketKeys.GRADE to Grade.GOOD.name,
-                            ),
-                        ),
-                        face = WidgetColors.teal,
-                        edge = WidgetColors.tealEdge,
-                        textColor = WidgetColors.onTeal,
-                        modifier = GlanceModifier.defaultWeight(),
-                    )
-                }
-            } else {
+        Spacer(modifier = GlanceModifier.height(4.dp))
+        if (!card.revealed) {
+            InkButton(
+                text = context.getString(R.string.widget_reveal),
+                action = actionRunCallback<PocketRevealAction>(actionParametersOf(PocketKeys.WORD to wordId)),
+                face = WidgetColors.primary,
+                edge = WidgetColors.primaryEdge,
+                textColor = WidgetColors.onPrimary,
+                modifier = GlanceModifier.fillMaxWidth(),
+            )
+        } else if (card.source == PocketSource.DUE) {
+            Row(modifier = GlanceModifier.fillMaxWidth()) {
                 InkButton(
-                    text = context.getString(R.string.widget_next),
-                    action = actionRunCallback<PocketAdvanceAction>(actionParametersOf(PocketKeys.WORD to wordId)),
-                    face = WidgetColors.teal,
-                    edge = WidgetColors.tealEdge,
-                    textColor = WidgetColors.onTeal,
-                    modifier = GlanceModifier.fillMaxWidth(),
+                    text = context.getString(R.string.widget_forgot),
+                    action = actionRunCallback<PocketGradeAction>(
+                        actionParametersOf(
+                            PocketKeys.WORD to wordId,
+                            PocketKeys.GRADE to Grade.AGAIN.name,
+                        ),
+                    ),
+                    face = WidgetColors.redSoft,
+                    edge = WidgetColors.redEdge,
+                    textColor = WidgetColors.ink,
+                    modifier = GlanceModifier.defaultWeight(),
+                )
+                Spacer(modifier = GlanceModifier.width(6.dp))
+                InkButton(
+                    text = context.getString(R.string.widget_knew_it),
+                    action = actionRunCallback<PocketGradeAction>(
+                        actionParametersOf(
+                            PocketKeys.WORD to wordId,
+                            PocketKeys.GRADE to Grade.GOOD.name,
+                        ),
+                    ),
+                    face = WidgetColors.primary,
+                    edge = WidgetColors.primaryEdge,
+                    textColor = WidgetColors.onPrimary,
+                    modifier = GlanceModifier.defaultWeight(),
                 )
             }
+        } else {
+            InkButton(
+                text = context.getString(R.string.widget_next),
+                action = actionRunCallback<PocketAdvanceAction>(actionParametersOf(PocketKeys.WORD to wordId)),
+                face = WidgetColors.primary,
+                edge = WidgetColors.primaryEdge,
+                textColor = WidgetColors.onPrimary,
+                modifier = GlanceModifier.fillMaxWidth(),
+            )
         }
     }
+}
+
+/** The hero size: 30sp for a short word, stepping down to 18sp for a long one. A revealed card gives up 4sp so the meaning fits. */
+private fun wordSize(length: Int, expanded: Boolean, revealed: Boolean): Float {
+    val base = when {
+        length <= 12 -> 30f
+        length <= 18 -> 24f
+        length <= 24 -> 20f
+        else -> 18f
+    }
+    val scaled = if (expanded) base + 10f else base
+    return if (revealed && base == 30f) scaled - 6f else scaled
 }

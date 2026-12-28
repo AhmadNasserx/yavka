@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+    <path
+        android:fillColor="@color/widget_poster"
+        android:pathData="M0,0 H300 V300 H0 Z" />
+    <path
+        android:fillColor="@color/widget_poster_ray"
+        android:pathData="M225,80 L825.0,80.0 L804.6,235.3 Z M225,80 L744.6,380.0 L649.3,504.3 Z M225,80 L525.0,599.6 L380.3,659.6 Z M225,80 L225.0,680.0 L69.7,659.6 Z M225,80 L-75.0,599.6 L-199.3,504.3 Z M225,80 L-294.6,380.0 L-354.6,235.3 Z M225,80 L-375.0,80.0 L-354.6,-75.3 Z M225,80 L-294.6,-220.0 L-199.3,-344.3 Z M225,80 L-75.0,-439.6 L69.7,-499.6 Z M225,80 L225.0,-520.0 L380.3,-499.6 Z M225,80 L525.0,-439.6 L649.3,-344.3 Z M225,80 L744.6,-220.0 L804.6,-75.3 Z" />
+</vector>

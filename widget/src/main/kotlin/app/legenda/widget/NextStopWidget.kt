@@ -8,6 +8,7 @@ import androidx.compose.ui.unit.sp
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.LocalContext
+import androidx.glance.LocalSize
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
@@ -76,6 +77,8 @@ internal fun NextStopContent(state: WidgetState) {
 private fun NextStopReady(state: WidgetState.Ready, unit: UnitSummary) {
     val context = LocalContext.current
     val progress = state.progress
+    val expanded = LocalSize.current.height >= 90.dp
+    val compact = !expanded
     val stageColor = WidgetColors.stage(unit.stage)
     val stepLabel = context.getString(
         R.string.widget_step,
@@ -88,39 +91,41 @@ private fun NextStopReady(state: WidgetState.Ready, unit: UnitSummary) {
             .fillMaxSize()
             .background(WidgetColors.surface)
             .cornerRadius(6.dp)
-            .padding(horizontal = 8.dp, vertical = 4.dp),
+            .padding(horizontal = 10.dp, vertical = 4.dp),
         verticalAlignment = Alignment.Vertical.CenterVertically,
     ) {
         Column(modifier = GlanceModifier.defaultWeight()) {
             Text(
                 text = unit.title,
-                style = textStyle(WidgetColors.ink, 13.sp, FontWeight.Bold),
+                style = textStyle(WidgetColors.ink, fitSp(if (expanded) 18f else 13f, compact), FontWeight.Bold),
                 maxLines = 1,
             )
-            MetroStrip(MetroLogic.stopStates(progress.nextStep), stageColor)
-            Text(text = stepLabel, style = textStyle(WidgetColors.inkMuted, 11.sp), maxLines = 1)
+            MetroStrip(MetroLogic.stopStates(progress.nextStep), stageColor, compact)
+            Text(text = stepLabel, style = textStyle(WidgetColors.inkMuted, fitSp(12f, compact)), maxLines = 1)
         }
         Spacer(modifier = GlanceModifier.width(8.dp))
         InkButton(
             text = context.getString(R.string.widget_continue),
             action = actionStartActivity(WidgetLinks.open(context, WidgetLinks.nextRoute(progress))),
-            face = WidgetColors.teal,
-            edge = WidgetColors.tealEdge,
-            textColor = WidgetColors.onTeal,
+            face = WidgetColors.primary,
+            edge = WidgetColors.primaryEdge,
+            textColor = WidgetColors.onPrimary,
             modifier = GlanceModifier.width(96.dp),
         )
     }
 }
 
 /**
- * Six stations on a line. The line is one row of six cells, coloured in the stage colour up to the current
- * station; the stations are a second row of six cells laid over it. Every container has six children, well
- * under the limit of ten, and no weighted child sits inside another weighted row.
+ * Six round stations on a line. The line is one row of six cells, in the stage colour up to the current station;
+ * the stations are a second row of six cells laid over it. Passed stations and the current one take the stage
+ * colour, the current one is larger with a paper centre, and the rest are muted. Every container has six
+ * children, well under the limit of ten.
  */
 @Composable
-private fun MetroStrip(states: List<StopState>, stageColor: ColorProvider) {
+private fun MetroStrip(states: List<StopState>, stageColor: ColorProvider, compact: Boolean) {
+    val height = if (compact) 12.dp else 16.dp
     Box(
-        modifier = GlanceModifier.fillMaxWidth().height(14.dp),
+        modifier = GlanceModifier.fillMaxWidth().height(height),
         contentAlignment = Alignment.Center,
     ) {
         Row(
@@ -142,18 +147,47 @@ private fun MetroStrip(states: List<StopState>, stageColor: ColorProvider) {
         ) {
             states.forEach { state ->
                 Box(
-                    modifier = GlanceModifier.defaultWeight().height(14.dp),
+                    modifier = GlanceModifier.defaultWeight().height(height),
                     contentAlignment = Alignment.Center,
                 ) {
-                    val current = state == StopState.CURRENT
-                    Box(
-                        modifier = GlanceModifier
-                            .size(if (current) 14.dp else 10.dp)
-                            .cornerRadius(7.dp)
-                            .background(if (state == StopState.TODO) WidgetColors.inkMuted else stageColor),
-                    ) {}
+                    Station(state, stageColor, compact)
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun Station(state: StopState, stageColor: ColorProvider, compact: Boolean) {
+    val context = LocalContext.current
+    val dot = if (compact) 8.dp else 10.dp
+    val current = if (compact) 10.dp else 16.dp
+    when (state) {
+        StopState.DONE -> ArtImage(
+            resId = R.drawable.widget_station_dot,
+            description = null,
+            modifier = GlanceModifier.size(dot),
+            tint = stageColor,
+        )
+        StopState.CURRENT -> Box(modifier = GlanceModifier.size(current), contentAlignment = Alignment.Center) {
+            ArtImage(
+                resId = R.drawable.widget_station_dot,
+                description = context.getString(R.string.widget_step_current),
+                modifier = GlanceModifier.fillMaxSize(),
+                tint = stageColor,
+            )
+            ArtImage(
+                resId = R.drawable.widget_station_dot,
+                description = null,
+                modifier = GlanceModifier.size(current / 2.5f),
+                tint = WidgetColors.paper,
+            )
+        }
+        StopState.TODO -> ArtImage(
+            resId = R.drawable.widget_station_dot,
+            description = null,
+            modifier = GlanceModifier.size(dot),
+            tint = WidgetColors.inkMuted,
+        )
     }
 }

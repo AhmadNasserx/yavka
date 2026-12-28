@@ -26,6 +26,7 @@ import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.fillMaxWidth
 import androidx.glance.layout.height
 import androidx.glance.layout.padding
+import androidx.glance.layout.size
 import androidx.glance.layout.width
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
@@ -64,52 +65,131 @@ internal fun OrdersContent(state: WidgetState) {
     }
 }
 
+/**
+ * A stage-4 blue band with the title and today's XP as a bold numeral, then the orders. The rows share the
+ * height that is left, so they stay evenly spaced at every size.
+ */
 @Composable
 private fun OrdersReady(state: WidgetState.Ready) {
     val context = LocalContext.current
-    val expanded = LocalSize.current.height >= 150.dp
-    val xpLine = context.getString(R.string.widget_xp_today, state.progress.todayXp, state.settings.dailyGoalXp)
 
+    val compact = LocalSize.current.height < 120.dp
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
             .background(WidgetColors.surface)
             .cornerRadius(6.dp)
-            .padding(8.dp)
             .clickable(actionStartActivity(WidgetLinks.open(context, Route.Main()))),
     ) {
         Row(
-            modifier = GlanceModifier.fillMaxWidth(),
+            modifier = GlanceModifier
+                .fillMaxWidth()
+                .height(30.dp)
+                .background(WidgetColors.band)
+                .padding(horizontal = 10.dp),
             verticalAlignment = Alignment.Vertical.CenterVertically,
         ) {
             Text(
                 text = context.getString(R.string.widget_orders_title),
-                style = textStyle(WidgetColors.ink, 13.sp, FontWeight.Bold),
+                style = textStyle(WidgetColors.onBand, fitSp(13f, compact), FontWeight.Bold),
+                modifier = GlanceModifier.defaultWeight(),
                 maxLines = 1,
             )
-            Spacer(modifier = GlanceModifier.defaultWeight())
-            Text(text = xpLine, style = textStyle(WidgetColors.inkMuted, 12.sp), maxLines = 1)
+            Text(
+                text = context.getString(R.string.widget_xp_label),
+                style = textStyle(WidgetColors.onBand, fitSp(11f, compact)),
+                maxLines = 1,
+            )
+            Spacer(modifier = GlanceModifier.width(4.dp))
+            Text(
+                text = state.progress.todayXp.toString(),
+                style = textStyle(WidgetColors.onBand, fitSp(16f, compact), FontWeight.Bold),
+                maxLines = 1,
+            )
+            Spacer(modifier = GlanceModifier.width(4.dp))
+            Text(
+                text = context.getString(R.string.widget_xp_goal, state.settings.dailyGoalXp),
+                style = textStyle(WidgetColors.onBand, fitSp(11f, compact)),
+                maxLines = 1,
+            )
         }
-        state.progress.orders.forEach { order ->
-            if (expanded) {
-                ExpandedOrderRow(context, order, GlanceModifier.defaultWeight())
-            } else {
-                CompactOrderRow(context, order)
+        Column(
+            modifier = GlanceModifier
+                .defaultWeight()
+                .fillMaxWidth()
+                .padding(horizontal = 10.dp, vertical = 2.dp),
+        ) {
+            state.progress.orders.forEach { order ->
+                if (compact) {
+                    OrderRow(context, order, GlanceModifier.defaultWeight(), compact)
+                } else {
+                    LargeOrder(context, order, GlanceModifier.defaultWeight())
+                }
             }
         }
     }
 }
 
-/** The title takes the free width and truncates; the bar and the count keep their places. */
+/**
+ * One order in the large layout: the title and count on one row, and a full-width strip below. Each order takes an
+ * equal share of the height, and its content is centred in that share.
+ */
 @Composable
-private fun CompactOrderRow(context: Context, order: DailyOrder) {
+private fun LargeOrder(context: Context, order: DailyOrder, modifier: GlanceModifier) {
+    Column(modifier = modifier.fillMaxWidth()) {
+        Spacer(modifier = GlanceModifier.defaultWeight())
+        Row(
+            modifier = GlanceModifier.fillMaxWidth(),
+            verticalAlignment = Alignment.Vertical.CenterVertically,
+        ) {
+            if (order.done) {
+                ArtImage(
+                    resId = R.drawable.widget_check,
+                    description = context.getString(R.string.widget_order_done),
+                    modifier = GlanceModifier.size(16.dp),
+                    tint = WidgetColors.good,
+                )
+                Spacer(modifier = GlanceModifier.width(4.dp))
+            }
+            Text(
+                text = order.title,
+                style = textStyle(WidgetColors.ink, 15.sp),
+                modifier = GlanceModifier.defaultWeight(),
+                maxLines = 1,
+            )
+            Spacer(modifier = GlanceModifier.width(6.dp))
+            Text(text = countLabel(context, order), style = countStyle(order, false), maxLines = 1)
+        }
+        Spacer(modifier = GlanceModifier.height(5.dp))
+        LinearProgressIndicator(
+            progress = fraction(order),
+            modifier = GlanceModifier.fillMaxWidth().height(10.dp),
+            color = WidgetColors.mustard,
+            backgroundColor = WidgetColors.line,
+        )
+        Spacer(modifier = GlanceModifier.defaultWeight())
+    }
+}
+
+/** One order in the compact layout: a check when done, the title, a fixed bar and the count. The title takes the free width. */
+@Composable
+private fun OrderRow(context: Context, order: DailyOrder, modifier: GlanceModifier, compact: Boolean) {
     Row(
-        modifier = GlanceModifier.fillMaxWidth().height(22.dp),
+        modifier = modifier.fillMaxWidth(),
         verticalAlignment = Alignment.Vertical.CenterVertically,
     ) {
+        if (order.done) {
+            ArtImage(
+                resId = R.drawable.widget_check,
+                description = context.getString(R.string.widget_order_done),
+                modifier = GlanceModifier.size(14.dp),
+                tint = WidgetColors.good,
+            )
+            Spacer(modifier = GlanceModifier.width(4.dp))
+        }
         Text(
             text = order.title,
-            style = textStyle(WidgetColors.ink, 12.sp),
+            style = textStyle(WidgetColors.ink, fitSp(13f, compact)),
             modifier = GlanceModifier.defaultWeight(),
             maxLines = 1,
         )
@@ -117,40 +197,11 @@ private fun CompactOrderRow(context: Context, order: DailyOrder) {
         LinearProgressIndicator(
             progress = fraction(order),
             modifier = GlanceModifier.width(44.dp).height(6.dp),
-            color = WidgetColors.teal,
+            color = WidgetColors.mustard,
             backgroundColor = WidgetColors.line,
         )
         Spacer(modifier = GlanceModifier.width(6.dp))
-        Text(text = countLabel(context, order), style = countStyle(order), maxLines = 1)
-    }
-}
-
-/** One order in its share of the height. Spacers above and below centre it in that share. */
-@Composable
-private fun ExpandedOrderRow(context: Context, order: DailyOrder, modifier: GlanceModifier) {
-    Column(modifier = modifier.fillMaxWidth()) {
-        Spacer(modifier = GlanceModifier.defaultWeight())
-        Row(
-            modifier = GlanceModifier.fillMaxWidth(),
-            verticalAlignment = Alignment.Vertical.CenterVertically,
-        ) {
-            Text(
-                text = order.title,
-                style = textStyle(WidgetColors.ink, 14.sp),
-                modifier = GlanceModifier.defaultWeight(),
-                maxLines = 1,
-            )
-            Spacer(modifier = GlanceModifier.width(6.dp))
-            Text(text = countLabel(context, order), style = countStyle(order), maxLines = 1)
-        }
-        Spacer(modifier = GlanceModifier.height(4.dp))
-        LinearProgressIndicator(
-            progress = fraction(order),
-            modifier = GlanceModifier.fillMaxWidth().height(8.dp),
-            color = WidgetColors.teal,
-            backgroundColor = WidgetColors.line,
-        )
-        Spacer(modifier = GlanceModifier.defaultWeight())
+        Text(text = countLabel(context, order), style = countStyle(order, compact), maxLines = 1)
     }
 }
 
@@ -164,8 +215,9 @@ private fun countLabel(context: Context, order: DailyOrder): String =
         context.getString(R.string.widget_order_progress, order.progress, order.target)
     }
 
-private fun countStyle(order: DailyOrder) = textStyle(
-    if (order.done) WidgetColors.teal else WidgetColors.inkMuted,
-    12.sp,
+@Composable
+private fun countStyle(order: DailyOrder, compact: Boolean) = textStyle(
+    if (order.done) WidgetColors.good else WidgetColors.inkMuted,
+    fitSp(12f, compact),
     if (order.done) FontWeight.Bold else FontWeight.Normal,
 )
