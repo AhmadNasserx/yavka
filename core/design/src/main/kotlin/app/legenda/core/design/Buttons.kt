@@ -39,11 +39,6 @@ enum class Tone {
     RED,
     MUSTARD,
     PLAIN,
-    ;
-
-    companion object {
-        val TEAL = PRIMARY
-    }
 }
 
 private val ButtonDepth = 4.dp

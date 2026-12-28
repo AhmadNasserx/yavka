@@ -44,12 +44,7 @@ data class LgColors(
     val onMustard: Color,
     val mustardSoft: Color,
     val isDark: Boolean,
-) {
-    val teal: Color get() = primary
-    val tealEdge: Color get() = primaryEdge
-    val onTeal: Color get() = onPrimary
-    val tealSoft: Color get() = primarySoft
-}
+)
 
 data class LgSpace(
     val xs: Dp = 4.dp,
@@ -173,8 +168,8 @@ fun LegendaTheme(dark: Boolean, content: @Composable () -> Unit) {
         LocalContentColor provides palette.ink,
         LocalTextStyle provides type.body,
         LocalTextSelectionColors provides TextSelectionColors(
-            handleColor = palette.teal,
-            backgroundColor = palette.tealSoft,
+            handleColor = palette.primary,
+            backgroundColor = palette.primarySoft,
         ),
     ) {
         MaterialTheme(colorScheme = scheme, typography = typography, content = content)
@@ -184,13 +179,13 @@ fun LegendaTheme(dark: Boolean, content: @Composable () -> Unit) {
 private fun LgColors.materialScheme(): ColorScheme {
     val base = if (isDark) darkColorScheme() else lightColorScheme()
     return base.copy(
-        primary = teal,
-        onPrimary = onTeal,
-        primaryContainer = tealSoft,
-        onPrimaryContainer = tealEdge,
-        inversePrimary = teal,
-        secondary = tealEdge,
-        onSecondary = onTeal,
+        primary = this.primary,
+        onPrimary = this.onPrimary,
+        primaryContainer = primarySoft,
+        onPrimaryContainer = ink,
+        inversePrimary = mustard,
+        secondary = ink,
+        onSecondary = wall,
         secondaryContainer = line,
         onSecondaryContainer = ink,
         tertiary = mustard,
@@ -207,7 +202,7 @@ private fun LgColors.materialScheme(): ColorScheme {
         onSurface = ink,
         surfaceVariant = line,
         onSurfaceVariant = inkMuted,
-        surfaceTint = teal,
+        surfaceTint = surface,
         inverseSurface = ink,
         inverseOnSurface = wall,
         outline = inkMuted,
