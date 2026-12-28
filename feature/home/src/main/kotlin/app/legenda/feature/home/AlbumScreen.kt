@@ -96,7 +96,6 @@ fun AlbumScreen(onBack: () -> Unit) {
 /** A stage band with the earned count as a poster numeral. */
 @Composable
 private fun AlbumBand(albumStage: AlbumStage) {
-    val content = LocalContentColor.current
     val earned = albumStage.units.count { it.earned }
     Poster(
         ink = stageInk(albumStage.stage.number),
@@ -111,7 +110,7 @@ private fun AlbumBand(albumStage: AlbumStage) {
             verticalArrangement = Arrangement.spacedBy(Lg.space.xs),
         ) {
             Text(albumStage.stage.title, style = Lg.type.poster)
-            RussianText(albumStage.stage.titleRu, style = Lg.type.heading, color = content)
+            RussianText(albumStage.stage.titleRu, style = Lg.type.heading, color = LocalContentColor.current)
             Row {
                 Text("$earned", style = Lg.type.poster, modifier = Modifier.alignByBaseline())
                 Spacer(Modifier.width(Lg.space.sm))

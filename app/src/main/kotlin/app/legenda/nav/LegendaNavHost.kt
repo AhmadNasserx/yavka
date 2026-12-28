@@ -2,6 +2,7 @@ package app.legenda.nav
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.lifecycle.Lifecycle
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
@@ -32,12 +33,21 @@ fun LegendaNavHost(
     onRouteConsumed: () -> Unit,
 ) {
     val navController = rememberNavController()
-    val navigate: Navigate = { route -> navController.navigate(route) }
-    val back: () -> Unit = { navController.popBackStack() }
+    // Only the screen in front may move on, so a double tap neither opens a screen twice nor leaves twice.
+    fun inFront(): Boolean =
+        navController.currentBackStackEntry?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) == true
+    val navigate: Navigate = { route -> if (inFront()) navController.navigate(route) }
+    val back: () -> Unit = {
+        if (inFront() && navController.previousBackStackEntry != null) navController.popBackStack()
+    }
 
     LaunchedEffect(incomingRoute) {
         val route = incomingRoute ?: return@LaunchedEffect
-        navController.navigate(route)
+        if (route is Route.Main) {
+            navController.navigate(route) { popUpTo<Route.Main> { inclusive = true } }
+        } else {
+            navController.navigate(route)
+        }
         onRouteConsumed()
     }
 

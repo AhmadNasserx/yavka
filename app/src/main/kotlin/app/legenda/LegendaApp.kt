@@ -8,5 +8,6 @@ class LegendaApp : Application() {
     override fun onCreate() {
         super.onCreate()
         Widgets.install(AppGraph.get(this))
+        Widgets.ensureRefreshScheduled(this)
     }
 }

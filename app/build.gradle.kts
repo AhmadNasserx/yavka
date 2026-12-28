@@ -45,6 +45,7 @@ android {
 dependencies {
     implementation(project(":core:engine"))
     implementation(project(":core:data"))
+    implementation(project(":core:audio"))
     implementation(project(":core:design"))
     implementation(project(":feature:home"))
     implementation(project(":feature:session"))

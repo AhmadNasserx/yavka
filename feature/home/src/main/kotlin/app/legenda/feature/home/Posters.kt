@@ -48,7 +48,6 @@ fun stageInk(stage: Int): Color = stageColor(stage, Lg.colors.isDark)
 /** A full-width stage band: poster type title, Russian title, CEFR and ILR, and why it is shut when it is. */
 @Composable
 fun StageBand(stage: Stage, locked: Boolean, opensAfter: String?, modifier: Modifier = Modifier) {
-    val content = LocalContentColor.current
     Poster(
         ink = stageInk(stage.number),
         modifier = modifier.fillMaxWidth(),
@@ -62,7 +61,7 @@ fun StageBand(stage: Stage, locked: Boolean, opensAfter: String?, modifier: Modi
             verticalArrangement = Arrangement.spacedBy(Lg.space.xs),
         ) {
             Text(stage.title, style = Lg.type.poster)
-            RussianText(stage.titleRu, style = Lg.type.heading, color = content)
+            RussianText(stage.titleRu, style = Lg.type.heading, color = LocalContentColor.current)
             Row(horizontalArrangement = Arrangement.spacedBy(Lg.space.sm)) {
                 PosterTag("CEFR ${stage.cefr}")
                 PosterTag("ILR ${stage.ilr}")
