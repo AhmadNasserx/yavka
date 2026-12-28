@@ -70,7 +70,7 @@ fun MethodsScreen(onBack: () -> Unit) {
                 when (val state = load) {
                     Load.Loading -> LoadingPlaceholder()
                     is Load.Failed -> FailedNote(state.message, onRetry = { attempt++ })
-                    is Load.Ready -> Column(verticalArrangement = Arrangement.spacedBy(Lg.space.md)) {
+                    is Load.Ready<List<MethodCard>> -> Column(verticalArrangement = Arrangement.spacedBy(Lg.space.md)) {
                         state.value.forEach { card -> MethodPanel(card) }
                     }
                 }

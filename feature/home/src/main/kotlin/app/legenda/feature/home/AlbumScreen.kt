@@ -78,13 +78,13 @@ fun AlbumScreen(onBack: () -> Unit) {
                 .padding(padding)
                 .verticalScroll(rememberScrollState()),
         ) {
-            val stages = (load as? Load.Ready)?.value.orEmpty()
+            val stages = (load as? Load.Ready<List<Stage>>)?.value.orEmpty()
             AlbumPoster(earned = earned.size, total = stages.sumOf { it.units.size })
             PosterSheet(overlap = 20.dp, padding = PaddingValues(Lg.space.gutter)) {
                 when (val state = load) {
                     Load.Loading -> LoadingPlaceholder()
                     is Load.Failed -> FailedNote(state.message, onRetry = { attempt++ })
-                    is Load.Ready -> state.value.forEach { stage ->
+                    is Load.Ready<List<Stage>> -> state.value.forEach { stage ->
                         StageLabels(stage, earned) { open = it }
                         Spacer(Modifier.height(Lg.space.xl))
                     }
