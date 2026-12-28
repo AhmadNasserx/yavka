@@ -21,11 +21,16 @@ internal class EffectPlayer {
         worker.execute { playNow(effect) }
     }
 
+    /** A device without a free audio track stays silent; a sound effect must never end the app. */
     private fun playNow(effect: Effect) {
-        val track = tracks.getOrPut(effect) { create(effect) }
-        track.stop()
-        track.setPlaybackHeadPosition(0)
-        track.play()
+        try {
+            val track = tracks.getOrPut(effect) { create(effect) }
+            track.stop()
+            track.setPlaybackHeadPosition(0)
+            track.play()
+        } catch (e: RuntimeException) {
+            tracks.remove(effect)?.release()
+        }
     }
 
     private fun create(effect: Effect): AudioTrack {

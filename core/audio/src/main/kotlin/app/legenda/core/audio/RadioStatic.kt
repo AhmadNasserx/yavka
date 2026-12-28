@@ -11,11 +11,20 @@ import android.media.AudioTrack
 internal class RadioStatic(initialVolume: Float, seed: Int) {
 
     private val stream = StaticStream(RATE, seed, initialVolume)
-    private val thread = Thread({ playLoop() }, "legenda-radio").apply { isDaemon = true }
+    private val thread = Thread({ playSafely() }, "legenda-radio").apply { isDaemon = true }
 
     fun start() = thread.start()
 
     fun fadeOut() = stream.requestStop()
+
+    /** The voice still plays without static when no audio track is free. */
+    private fun playSafely() {
+        try {
+            playLoop()
+        } catch (e: RuntimeException) {
+            stream.requestStop()
+        }
+    }
 
     private fun playLoop() {
         val minBuffer = AudioTrack.getMinBufferSize(RATE, AudioFormat.CHANNEL_OUT_MONO, AudioFormat.ENCODING_PCM_16BIT)
@@ -39,7 +48,7 @@ internal class RadioStatic(initialVolume: Float, seed: Int) {
                 if (track.write(block, 0, block.size) < 0) break
             }
         } finally {
-            track.stop()
+            if (track.state == AudioTrack.STATE_INITIALIZED) track.stop()
             track.release()
         }
     }
