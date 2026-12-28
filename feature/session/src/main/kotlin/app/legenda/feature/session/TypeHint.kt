@@ -2,6 +2,9 @@ package app.legenda.feature.session
 
 import app.legenda.core.engine.text.Ru
 
+/** Room for the longest typed answer in the course, with a few letters to spare for a slip. */
+internal const val MAX_TYPED = 40
+
 /** The typing hint: the answer line is set to the correct letters, plus the next one. */
 internal object TypeHint {
 

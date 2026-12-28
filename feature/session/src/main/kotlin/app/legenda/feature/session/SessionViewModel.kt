@@ -359,7 +359,6 @@ class SessionViewModel(
     private fun now(): Long = graph.clock.nowMillis()
 
     companion object {
-        private const val MAX_TYPED = 24
         private const val CONFIRM_AFTER = 3
         private const val LISTEN_MS = 8_000L
         private const val MISMATCH_MS = 700L
