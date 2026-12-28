@@ -1,20 +1,25 @@
 package app.legenda.core.design
 
+import android.provider.Settings
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.LocalTextSelectionColors
+import androidx.compose.foundation.text.selection.TextSelectionColors
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
-import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
-import androidx.compose.foundation.shape.RoundedCornerShape
 
 data class LgColors(
     val wall: Color,
@@ -38,19 +43,6 @@ data class LgColors(
     val isDark: Boolean,
 )
 
-data class LgType(
-    val poster: TextStyle = TextStyle(fontSize = 40.sp, lineHeight = 44.sp, fontWeight = FontWeight.Bold),
-    val title: TextStyle = TextStyle(fontSize = 28.sp, lineHeight = 34.sp, fontWeight = FontWeight.Bold),
-    val heading: TextStyle = TextStyle(fontSize = 22.sp, lineHeight = 28.sp, fontWeight = FontWeight.SemiBold),
-    val body: TextStyle = TextStyle(fontSize = 16.sp, lineHeight = 22.sp),
-    val bodyStrong: TextStyle = TextStyle(fontSize = 16.sp, lineHeight = 22.sp, fontWeight = FontWeight.SemiBold),
-    val label: TextStyle = TextStyle(fontSize = 13.sp, lineHeight = 18.sp, fontWeight = FontWeight.Medium),
-    val small: TextStyle = TextStyle(fontSize = 12.sp, lineHeight = 16.sp),
-    val russianHero: TextStyle = TextStyle(fontFamily = FontFamily.Serif, fontSize = 36.sp, lineHeight = 42.sp),
-    val russian: TextStyle = TextStyle(fontFamily = FontFamily.Serif, fontSize = 20.sp, lineHeight = 26.sp),
-    val cursive: TextStyle = TextStyle(fontFamily = FontFamily.Cursive, fontSize = 24.sp, lineHeight = 30.sp),
-)
-
 data class LgSpace(
     val xs: Dp = 4.dp,
     val sm: Dp = 8.dp,
@@ -58,56 +50,73 @@ data class LgSpace(
     val lg: Dp = 16.dp,
     val xl: Dp = 24.dp,
     val xxl: Dp = 32.dp,
+    val gutter: Dp = 20.dp,
 )
 
 data class LgShape(
-    val small: Shape = RoundedCornerShape(8.dp),
-    val medium: Shape = RoundedCornerShape(14.dp),
-    val large: Shape = RoundedCornerShape(22.dp),
+    val small: Shape = RoundedCornerShape(4.dp),
+    val medium: Shape = RoundedCornerShape(6.dp),
+    val large: Shape = RoundedCornerShape(6.dp),
 )
 
 private val LightPalette = LgColors(
-    wall = Color(0xFFF4EEE2),
-    surface = Color(0xFFFFFBF3),
+    wall = Color(0xFFE6EEE7),
+    surface = Color(0xFFF6FAF5),
     raised = Color(0xFFFFFFFF),
-    ink = Color(0xFF1E1B18),
-    inkMuted = Color(0xFF6B6259),
-    line = Color(0xFFD9CFBE),
-    teal = Color(0xFF1F6F6A),
-    tealEdge = Color(0xFF144F4B),
+    ink = Color(0xFF14201E),
+    inkMuted = Color(0xFF50605B),
+    line = Color(0xFFC3D0C8),
+    teal = Color(0xFF1D6B66),
+    tealEdge = Color(0xFF114541),
     onTeal = Color(0xFFFFFFFF),
-    tealSoft = Color(0xFFD5E9E5),
-    red = Color(0xFFB8412E),
-    redEdge = Color(0xFF842A1D),
+    tealSoft = Color(0xFFCFE5E0),
+    red = Color(0xFFC93A22),
+    redEdge = Color(0xFF862212),
     onRed = Color(0xFFFFFFFF),
-    redSoft = Color(0xFFF3D9D3),
-    mustard = Color(0xFFD9A036),
-    mustardEdge = Color(0xFF9C6F17),
-    onMustard = Color(0xFF1E1B18),
-    mustardSoft = Color(0xFFF5E7C4),
+    redSoft = Color(0xFFF8DAD2),
+    mustard = Color(0xFFEDB024),
+    mustardEdge = Color(0xFFA87608),
+    onMustard = Color(0xFF14201E),
+    mustardSoft = Color(0xFFFAE9BF),
     isDark = false,
 )
 
 private val DarkPalette = LgColors(
-    wall = Color(0xFF141816),
-    surface = Color(0xFF1D2220),
-    raised = Color(0xFF262D2A),
-    ink = Color(0xFFF1EBDD),
-    inkMuted = Color(0xFFA9A193),
-    line = Color(0xFF3A413D),
-    teal = Color(0xFF4FB3A9),
-    tealEdge = Color(0xFF2C7A72),
-    onTeal = Color(0xFF0F1A18),
-    tealSoft = Color(0xFF21403C),
-    red = Color(0xFFE0695A),
-    redEdge = Color(0xFF9E3D31),
-    onRed = Color(0xFF1D0E0B),
-    redSoft = Color(0xFF4A2A25),
-    mustard = Color(0xFFE8B94F),
-    mustardEdge = Color(0xFFA9802A),
-    onMustard = Color(0xFF1E1600),
-    mustardSoft = Color(0xFF45391F),
+    wall = Color(0xFF0E1918),
+    surface = Color(0xFF162523),
+    raised = Color(0xFF1E312E),
+    ink = Color(0xFFE8F0EB),
+    inkMuted = Color(0xFFA2B4AE),
+    line = Color(0xFF2D423E),
+    teal = Color(0xFF55B8AE),
+    tealEdge = Color(0xFF2F7C75),
+    onTeal = Color(0xFF07201D),
+    tealSoft = Color(0xFF1C3F3B),
+    red = Color(0xFFF2705A),
+    redEdge = Color(0xFFA83F2C),
+    onRed = Color(0xFF2A0A04),
+    redSoft = Color(0xFF47231C),
+    mustard = Color(0xFFF3C250),
+    mustardEdge = Color(0xFFA67C1D),
+    onMustard = Color(0xFF1F1604),
+    mustardSoft = Color(0xFF43361A),
     isDark = true,
+)
+
+private val StageLight = listOf(
+    Color(0xFFC93A22),
+    Color(0xFFD9990F),
+    Color(0xFF1D6B66),
+    Color(0xFF2A5D9C),
+    Color(0xFF7B3A5C),
+)
+
+private val StageDark = listOf(
+    Color(0xFFF2705A),
+    Color(0xFFF3C250),
+    Color(0xFF55B8AE),
+    Color(0xFF7FB0E6),
+    Color(0xFFD08DAF),
 )
 
 val LocalLgColors = staticCompositionLocalOf { LightPalette }
@@ -127,43 +136,90 @@ object Lg {
     val shape: LgShape = LgShape()
 }
 
-/** Stage accent colours: teal, mustard, red, deep teal, ink. */
+/** Stage line colour for stages 1 to 5, values outside that range clamp to the nearest stage. */
 fun stageColor(stage: Int, dark: Boolean): Color {
-    val palette = if (dark) DarkPalette else LightPalette
-    return when (stage) {
-        1 -> palette.teal
-        2 -> palette.mustard
-        3 -> palette.red
-        4 -> palette.tealEdge
-        else -> palette.ink
-    }
+    val palette = if (dark) StageDark else StageLight
+    return palette[stage.coerceIn(1, palette.size) - 1]
 }
 
 @Composable
 fun LegendaTheme(dark: Boolean, content: @Composable () -> Unit) {
     val palette = if (dark) DarkPalette else LightPalette
-    val scheme = if (dark) {
-        darkColorScheme(
-            primary = palette.teal,
-            onPrimary = palette.onTeal,
-            background = palette.wall,
-            surface = palette.surface,
-            onSurface = palette.ink,
-        )
-    } else {
-        lightColorScheme(
-            primary = palette.teal,
-            onPrimary = palette.onTeal,
-            background = palette.wall,
-            surface = palette.surface,
-            onSurface = palette.ink,
-        )
+    val type = remember { LgType() }
+    val scheme = remember(palette) { palette.materialScheme() }
+    val typography = remember(type) { type.materialTypography() }
+    val context = LocalContext.current
+    val reduceMotion = remember(context) {
+        Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
     }
     CompositionLocalProvider(
         LocalLgColors provides palette,
-        LocalLgType provides LgType(),
+        LocalLgType provides type,
+        LocalReduceMotion provides reduceMotion,
+        LocalContentColor provides palette.ink,
+        LocalTextStyle provides type.body,
+        LocalTextSelectionColors provides TextSelectionColors(
+            handleColor = palette.teal,
+            backgroundColor = palette.tealSoft,
+        ),
     ) {
-        MaterialTheme(colorScheme = scheme, content = content)
+        MaterialTheme(colorScheme = scheme, typography = typography, content = content)
     }
 }
 
+private fun LgColors.materialScheme(): ColorScheme {
+    val base = if (isDark) darkColorScheme() else lightColorScheme()
+    return base.copy(
+        primary = teal,
+        onPrimary = onTeal,
+        primaryContainer = tealSoft,
+        onPrimaryContainer = tealEdge,
+        inversePrimary = teal,
+        secondary = tealEdge,
+        onSecondary = onTeal,
+        secondaryContainer = line,
+        onSecondaryContainer = ink,
+        tertiary = mustard,
+        onTertiary = onMustard,
+        tertiaryContainer = mustardSoft,
+        onTertiaryContainer = ink,
+        error = red,
+        onError = onRed,
+        errorContainer = redSoft,
+        onErrorContainer = ink,
+        background = wall,
+        onBackground = ink,
+        surface = surface,
+        onSurface = ink,
+        surfaceVariant = line,
+        onSurfaceVariant = inkMuted,
+        surfaceTint = teal,
+        inverseSurface = ink,
+        inverseOnSurface = wall,
+        outline = inkMuted,
+        outlineVariant = line,
+        scrim = ink.copy(alpha = 0.4f),
+        surfaceBright = raised,
+        surfaceDim = wall,
+        surfaceContainerLowest = wall,
+        surfaceContainerLow = surface,
+        surfaceContainer = surface,
+        surfaceContainerHigh = raised,
+        surfaceContainerHighest = raised,
+    )
+}
+
+private fun LgType.materialTypography(): Typography = Typography(
+    headlineLarge = poster,
+    headlineMedium = title,
+    headlineSmall = title,
+    titleLarge = heading,
+    titleMedium = bodyStrong,
+    titleSmall = label,
+    bodyLarge = body,
+    bodyMedium = body,
+    bodySmall = small,
+    labelLarge = label,
+    labelMedium = label,
+    labelSmall = small,
+)

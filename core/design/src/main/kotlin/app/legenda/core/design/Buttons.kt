@@ -1,54 +1,85 @@
 package app.legenda.core.design
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import kotlin.math.PI
+import kotlin.math.sin
 
 enum class Tone { TEAL, RED, MUSTARD, PLAIN }
+
+private val ButtonDepth = 4.dp
+private val ButtonFaceHeight = 52.dp
 
 @Composable
 fun PressButton(
     text: String,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier.fillMaxWidth(),
     tone: Tone = Tone.TEAL,
     enabled: Boolean = true,
     icon: LgIcon? = null,
 ) {
     val colors = Lg.colors
-    val (container, content) = when (tone) {
-        Tone.TEAL -> colors.teal to colors.onTeal
-        Tone.RED -> colors.red to colors.onRed
-        Tone.MUSTARD -> colors.mustard to colors.onMustard
-        Tone.PLAIN -> colors.raised to colors.ink
-    }
-    Button(
-        onClick = onClick,
-        enabled = enabled,
-        modifier = modifier.defaultMinSize(minHeight = 48.dp),
-        colors = ButtonDefaults.buttonColors(containerColor = container, contentColor = content),
-    ) {
-        if (icon != null) {
-            LgIconView(icon = icon, contentDescription = null, tint = content)
-            Spacer(Modifier.width(8.dp))
+    val source = remember { MutableInteractionSource() }
+    val (face, edge, content) = when {
+        !enabled -> Triple(colors.surface, colors.surface, colors.inkMuted)
+        else -> when (tone) {
+            Tone.TEAL -> Triple(colors.teal, colors.tealEdge, colors.onTeal)
+            Tone.RED -> Triple(colors.red, colors.redEdge, colors.onRed)
+            Tone.MUSTARD -> Triple(colors.mustard, colors.mustardEdge, colors.onMustard)
+            Tone.PLAIN -> Triple(colors.raised, colors.line, colors.ink)
         }
-        Text(text, style = Lg.type.bodyStrong)
+    }
+    PrintedFace(
+        modifier = modifier,
+        faceModifier = Modifier.fillMaxWidth().defaultMinSize(minHeight = ButtonFaceHeight),
+        interactionSource = source,
+        enabled = enabled,
+        onClick = onClick,
+        shape = Lg.shape.medium,
+        depth = ButtonDepth,
+        faceColor = face,
+        edgeColor = edge,
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = Lg.space.lg, vertical = Lg.space.sm),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            if (icon != null) {
+                LgIconView(icon = icon, contentDescription = null, tint = content)
+                Spacer(Modifier.width(Lg.space.sm))
+            }
+            Text(text, style = Lg.type.bodyStrong, color = content)
+        }
     }
 }
 
@@ -62,7 +93,7 @@ fun QuietButton(
     TextButton(onClick = onClick, modifier = modifier.defaultMinSize(minHeight = 48.dp)) {
         if (icon != null) {
             LgIconView(icon = icon, contentDescription = null, tint = Lg.colors.teal)
-            Spacer(Modifier.width(8.dp))
+            Spacer(Modifier.width(Lg.space.sm))
         }
         Text(text, style = Lg.type.bodyStrong, color = Lg.colors.teal)
     }
@@ -77,21 +108,67 @@ fun SpeakerButton(
     contentDescription: String = "Play",
 ) {
     val colors = Lg.colors
-    val size = if (large) 72.dp else 48.dp
-    Row(
+    val source = remember { MutableInteractionSource() }
+    val side = if (large) 72.dp else 48.dp
+    val face = if (playing) colors.mustard else colors.teal
+    val edge = if (playing) colors.mustardEdge else colors.tealEdge
+    val glyph = if (playing) colors.onMustard else colors.onTeal
+    val glyphSize = if (large) 36.dp else 24.dp
+    PrintedFace(
         modifier = modifier
-            .size(size)
-            .clip(CircleShape)
-            .background(if (playing) colors.mustard else colors.teal)
-            .clickable(onClick = onClick)
+            .size(side)
             .semantics { this.contentDescription = contentDescription },
-        verticalAlignment = Alignment.CenterVertically,
+        faceModifier = Modifier.fillMaxSize(),
+        interactionSource = source,
+        enabled = true,
+        onClick = onClick,
+        shape = Lg.shape.medium,
+        depth = ButtonDepth,
+        faceColor = face,
+        edgeColor = edge,
     ) {
-        LgIconView(
-            icon = LgIcon.SPEAKER,
-            contentDescription = null,
-            tint = if (playing) colors.onMustard else colors.onTeal,
-            modifier = Modifier.size(size),
-        )
+        if (playing) {
+            WaveGlyph(tint = glyph, glyph = glyphSize)
+        } else {
+            LgIconView(
+                icon = LgIcon.SPEAKER,
+                contentDescription = null,
+                tint = glyph,
+                modifier = Modifier.size(glyphSize),
+            )
+        }
     }
 }
+
+@Composable
+private fun WaveGlyph(tint: Color, glyph: Dp) {
+    val reduceMotion = LocalReduceMotion.current
+    val transition = rememberInfiniteTransition(label = "speaker wave")
+    val cycle by transition.animateFloat(
+        initialValue = 0f,
+        targetValue = 1f,
+        animationSpec = infiniteRepeatable(
+            animation = tween(durationMillis = 700, easing = LinearEasing),
+            repeatMode = RepeatMode.Restart,
+        ),
+        label = "speaker wave cycle",
+    )
+    val phase = if (reduceMotion) 0f else cycle
+    Canvas(Modifier.size(glyph)) {
+        val barWidth = 3.dp.toPx()
+        val gap = (size.width - BarCount * barWidth) / (BarCount - 1)
+        for (index in 0 until BarCount) {
+            val swing = 0.5f + 0.5f * sin(TwoPi * (phase + index * 0.33f))
+            val height = size.height * (0.35f + 0.65f * swing)
+            drawRoundRect(
+                color = tint,
+                topLeft = Offset(index * (barWidth + gap), (size.height - height) / 2f),
+                size = Size(barWidth, height),
+                cornerRadius = CornerRadius(barWidth / 2f),
+            )
+        }
+    }
+}
+
+private const val BarCount = 3
+private val TwoPi = 2f * PI.toFloat()

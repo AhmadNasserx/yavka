@@ -7,7 +7,99 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontVariation
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.sp
+
+private const val STRESS_MARK = "\u0301"
+
+private fun rubikWeight(weight: Int, value: FontWeight): Font = Font(
+    resId = R.font.rubik,
+    weight = value,
+    variationSettings = FontVariation.Settings(FontVariation.weight(weight)),
+)
+
+private val RubikFamily = FontFamily(
+    rubikWeight(400, FontWeight.Normal),
+    rubikWeight(500, FontWeight.Medium),
+    rubikWeight(600, FontWeight.SemiBold),
+)
+
+private val OswaldFamily = FontFamily(
+    Font(
+        resId = R.font.oswald,
+        weight = FontWeight.SemiBold,
+        variationSettings = FontVariation.Settings(FontVariation.weight(600)),
+    ),
+)
+
+private val MarckScriptFamily = FontFamily(Font(resId = R.font.marck_script))
+
+data class LgType(
+    val poster: TextStyle = TextStyle(
+        fontFamily = OswaldFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 40.sp,
+        lineHeight = 42.sp,
+    ),
+    val title: TextStyle = TextStyle(
+        fontFamily = OswaldFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 28.sp,
+        lineHeight = 32.sp,
+    ),
+    val heading: TextStyle = TextStyle(
+        fontFamily = RubikFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 19.sp,
+        lineHeight = 25.sp,
+    ),
+    val body: TextStyle = TextStyle(
+        fontFamily = RubikFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 16.sp,
+        lineHeight = 24.sp,
+    ),
+    val bodyStrong: TextStyle = TextStyle(
+        fontFamily = RubikFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 16.sp,
+        lineHeight = 24.sp,
+    ),
+    val label: TextStyle = TextStyle(
+        fontFamily = RubikFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 14.sp,
+        lineHeight = 20.sp,
+    ),
+    val small: TextStyle = TextStyle(
+        fontFamily = RubikFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 13.sp,
+        lineHeight = 18.sp,
+    ),
+    val russianHero: TextStyle = TextStyle(
+        fontFamily = RubikFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 34.sp,
+        lineHeight = 44.sp,
+    ),
+    val russian: TextStyle = TextStyle(
+        fontFamily = RubikFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 22.sp,
+        lineHeight = 32.sp,
+    ),
+    val cursive: TextStyle = TextStyle(
+        fontFamily = MarckScriptFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 34.sp,
+        lineHeight = 44.sp,
+    ),
+)
 
 @Composable
 fun RussianText(
@@ -18,9 +110,24 @@ fun RussianText(
     showStress: Boolean = LocalShowStress.current,
 ) {
     Text(
-        text = if (showStress) text else text.replace("\u0301", ""),
+        text = if (showStress) text else text.replace(STRESS_MARK, ""),
         modifier = modifier,
         style = style,
+        color = color,
+    )
+}
+
+/** Cursive script has no stress mark glyphs, so stress marks are always removed here. */
+@Composable
+fun CursiveText(
+    text: String,
+    modifier: Modifier = Modifier,
+    color: Color = Lg.colors.ink,
+) {
+    Text(
+        text = text.replace(STRESS_MARK, ""),
+        modifier = modifier,
+        style = Lg.type.cursive,
         color = color,
     )
 }
