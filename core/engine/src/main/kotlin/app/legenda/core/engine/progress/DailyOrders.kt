@@ -13,7 +13,7 @@ object DailyOrders {
     private val templates = listOf(
         Template(OrderType.EARN_XP, "Earn 30 XP", target = 30, reward = 10),
         Template(OrderType.REVIEW_WORDS, "Review 10 words", target = 10, reward = 8),
-        Template(OrderType.PERFECT_SESSION, "Finish one session with no mistakes", target = 1, reward = 12),
+        Template(OrderType.PERFECT_SESSION, "Finish a perfect session", target = 1, reward = 12),
         Template(OrderType.LISTEN, "Answer 6 items by ear", target = 6, reward = 8),
         Template(OrderType.SPEAK, "Say 3 sentences aloud", target = 3, reward = 10),
         Template(OrderType.FAST_ANSWERS, "Give 8 quick answers", target = 8, reward = 6),
