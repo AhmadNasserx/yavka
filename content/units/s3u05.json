@@ -1,0 +1,146 @@
+{
+  "id": "s3u05", "stage": 3, "order": 5,
+  "title": "Heard it on the radio", "titleRu": "По ра́дио сказа́ли",
+  "goal": "Pass on news, questions and orders in your own words, and show how far you trust the source.",
+  "briefing": {
+    "title": "Reporting without shifting the tense",
+    "blocks": [
+      {"kind": "text", "text": "English moves the tense back: 'I live here' becomes 'he said he lived here'. Russian keeps the tense of the original words. You only change the person."},
+      {"kind": "table", "rows": [
+        ["original words", "reported", "English"],
+        ["«Я живу́ здесь.»", "Он сказа́л, что живёт здесь.", "He said he lived here."],
+        ["«Я приду́.»", "Он сказа́л, что придёт.", "He said he would come."],
+        ["«Вы до́ма?»", "Он спроси́л, до́ма ли мы.", "He asked whether we were at home."],
+        ["«Жди́те!»", "Он сказа́л, что́бы мы жда́ли.", "He told us to wait."]
+      ]},
+      {"kind": "text", "text": "For yes or no questions, put the word you are asking about first, then ли, then the rest. English 'if' in the sense of 'whether' is always ли here, never е́сли."},
+      {"kind": "example", "ru": "Неизве́стно, пра́вда ли э́то.", "en": "It is not known whether this is true."},
+      {"kind": "example", "ru": "Он я́кобы уе́хал в о́тпуск.", "en": "He has supposedly gone on holiday."},
+      {"kind": "tip", "text": "Keep your distance from a claim. По слова́м plus the genitive names the source, and я́кобы says you do not quite believe it. Either way, nobody can quote you."}
+    ]
+  },
+  "words": [
+    {"id": "s3u05w01", "ru": "объявля́ть", "en": "to announce", "pos": "verb", "hint": "Объявле́ние is an announcement or a small ad.", "gender": null, "pair": "объяви́ть"},
+    {"id": "s3u05w02", "ru": "утвержда́ть", "en": "to claim, to assert", "pos": "verb", "hint": "Hidden inside is твёрдый, 'firm'.", "gender": null, "pair": null},
+    {"id": "s3u05w03", "ru": "ли", "en": "whether", "pos": "part", "hint": "Never first: it follows the word you are asking about.", "gender": null, "pair": null},
+    {"id": "s3u05w04", "ru": "слух", "en": "rumour", "pos": "noun", "hint": "From the same root as слу́шать. Also the sense of hearing.", "gender": "m", "pair": null},
+    {"id": "s3u05w05", "ru": "исто́чник", "en": "source", "pos": "noun", "hint": "Also a natural spring of water.", "gender": "m", "pair": null},
+    {"id": "s3u05w06", "ru": "веду́щий", "en": "presenter, host", "pos": "noun", "hint": "From вести́, 'to lead'. Declines like an adjective. A woman is веду́щая.", "gender": "m", "pair": null},
+    {"id": "s3u05w07", "ru": "заголо́вок", "en": "headline", "pos": "noun", "hint": "Contains голова́, 'head', just like the English word.", "gender": "m", "pair": null},
+    {"id": "s3u05w08", "ru": "вы́пуск", "en": "bulletin, edition, issue", "pos": "noun", "hint": "From выпуска́ть, 'to let out, to release'.", "gender": "m", "pair": null},
+    {"id": "s3u05w09", "ru": "репорта́ж", "en": "news report (on air)", "pos": "noun", "hint": "Compare 'reportage'. A report for your boss is отчёт.", "gender": "m", "pair": null},
+    {"id": "s3u05w10", "ru": "заявля́ть", "en": "to state, to declare", "pos": "verb", "hint": "Заявле́ние is a statement, and also an application form.", "gender": null, "pair": "заяви́ть"},
+    {"id": "s3u05w11", "ru": "подтвержда́ть", "en": "to confirm", "pos": "verb", "hint": "Твёрдый, 'firm', again: you make it firm.", "gender": null, "pair": "подтверди́ть"},
+    {"id": "s3u05w12", "ru": "отрица́ть", "en": "to deny", "pos": "verb", "hint": "Used without a perfective partner.", "gender": null, "pair": null},
+    {"id": "s3u05w13", "ru": "опроверга́ть", "en": "to refute, to disprove", "pos": "verb", "hint": "Stronger than отрица́ть: you show that it is false.", "gender": null, "pair": "опрове́ргнуть"},
+    {"id": "s3u05w14", "ru": "выясня́ть", "en": "to find out, to clarify", "pos": "verb", "hint": "Contains я́сный, 'clear'.", "gender": null, "pair": "вы́яснить"},
+    {"id": "s3u05w15", "ru": "достове́рный", "en": "reliable (of information)", "pos": "adj", "hint": "Contains ве́ра, 'faith'. For people use надёжный.", "gender": null, "pair": null},
+    {"id": "s3u05w16", "ru": "ло́жный", "en": "false", "pos": "adj", "hint": "From ложь, 'a lie'.", "gender": null, "pair": null},
+    {"id": "s3u05w17", "ru": "подро́бность", "en": "detail", "pos": "noun", "hint": "Mostly plural: подро́бности.", "gender": "f", "pair": null},
+    {"id": "s3u05w18", "ru": "происше́ствие", "en": "incident", "pos": "noun", "hint": "The usual word in local news for anything unplanned.", "gender": "n", "pair": null},
+    {"id": "s3u05w19", "ru": "ссыла́ться", "en": "to refer to, to cite", "pos": "verb", "hint": "Takes на plus the accusative. Ссы́лка is a link.", "gender": null, "pair": "сосла́ться"},
+    {"id": "s3u05w20", "ru": "прямо́й эфи́р", "en": "live broadcast", "pos": "phrase", "hint": "Эфи́р is 'ether', the airwaves. On air live: в прямо́м эфи́ре.", "gender": null, "pair": null},
+    {"id": "s3u05w21", "ru": "я́кобы", "en": "supposedly, allegedly", "pos": "part", "hint": "One word that says 'so they claim, but I have doubts'.", "gender": null, "pair": null},
+    {"id": "s3u05w22", "ru": "по слова́м", "en": "according to (a person)", "pos": "phrase", "hint": "Takes the genitive: по слова́м сосе́да.", "gender": null, "pair": null},
+    {"id": "s3u05w23", "ru": "распространя́ть", "en": "to spread, to distribute", "pos": "verb", "hint": "Shares a root with простра́нство, 'space'.", "gender": null, "pair": "распространи́ть"},
+    {"id": "s3u05w24", "ru": "неизве́стно", "en": "it is not known", "pos": "adv", "hint": "Often followed by a question word or by ли.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u05s01", "ru": "Веду́щий сказа́л, что за́втра бу́дет снег.", "en": "The presenter said that it would snow tomorrow.", "focus": "бу́дет", "distractors": ["был", "бы́ло", "быть"]},
+    {"id": "s3u05s02", "ru": "Она́ спроси́ла, слы́шал ли я после́дние но́вости.", "en": "She asked whether I had heard the latest news.", "focus": "ли", "distractors": ["е́сли", "что", "бы"]},
+    {"id": "s3u05s03", "ru": "Мы пока́ не зна́ем, пра́вда ли э́то.", "en": "We do not know yet whether this is true.", "focus": "пра́вда ли", "distractors": ["ли пра́вда", "е́сли пра́вда", "пра́вда е́сли"]},
+    {"id": "s3u05s04", "ru": "По слова́м журнали́ста, происше́ствие случи́лось но́чью.", "en": "According to the journalist, the incident happened at night.", "focus": "журнали́ста", "distractors": ["журнали́сту", "журнали́ст", "журнали́стом"]},
+    {"id": "s3u05s05", "ru": "Дире́ктор заяви́л, что музе́й ско́ро откро́ется.", "en": "The director stated that the museum would open soon.", "focus": "откро́ется", "distractors": ["откро́ет", "откры́ться", "откро́ются"]},
+    {"id": "s3u05s06", "ru": "Исто́чник утвержда́ет, что э́та информа́ция ло́жная.", "en": "The source claims that this information is false.", "focus": "утвержда́ет", "distractors": ["утвержда́ют", "утвержда́ть", "утвержда́ешь"]},
+    {"id": "s3u05s07", "ru": "Пока́ никто́ не подтверди́л и не опрове́рг э́ти слу́хи.", "en": "So far no one has confirmed or disproved these rumours.", "focus": "слу́хи", "distractors": ["слу́хов", "слу́хам", "слу́хами"]},
+    {"id": "s3u05s08", "ru": "Он ссыла́ется на исто́чник, кото́рому нельзя́ ве́рить.", "en": "He is citing a source that cannot be trusted.", "focus": "исто́чник", "distractors": ["исто́чника", "исто́чнику", "исто́чнике"]},
+    {"id": "s3u05s09", "ru": "Он попроси́л, что́бы мы не распространя́ли э́тот слух.", "en": "He asked us not to spread this rumour.", "focus": "распространя́ли", "distractors": ["распространя́ем", "распространи́м", "распространя́ть"]},
+    {"id": "s3u05s10", "ru": "Неизве́стно, бу́дет ли репорта́ж в прямо́м эфи́ре.", "en": "It is not known whether the report will be broadcast live.", "focus": "эфи́ре", "distractors": ["эфи́р", "эфи́ра", "эфи́ром"]},
+    {"id": "s3u05s11", "ru": "Он я́кобы уе́хал, но никто́ не зна́ет подро́бностей.", "en": "He has supposedly left, but nobody knows the details.", "focus": "подро́бностей", "distractors": ["подро́бностям", "подро́бностями", "подро́бностях"]},
+    {"id": "s3u05s12", "ru": "Я хочу́ вы́яснить, достове́рна ли э́та информа́ция.", "en": "I want to find out whether this information is reliable.", "focus": "вы́яснить", "distractors": ["вы́ясню", "вы́яснил", "вы́яснит"]}
+  ],
+  "drills": [
+    {"id": "s3u05d1", "kind": "transformation", "instruction": "A man asked you this. Report his question with ли.",
+     "model": {"cue": "«Вы до́ма?»", "answer": "Он спроси́л, до́ма ли мы."},
+     "items": [
+       {"cue": "«Ты зна́ешь её?»", "answer": "Он спроси́л, зна́ю ли я её.", "distractors": ["Он спроси́л, е́сли я зна́ю её.", "Он спроси́л, ли я зна́ю её.", "Он спроси́л, зна́ешь ли ты её."]},
+       {"cue": "«Вы придёте?»", "answer": "Он спроси́л, придём ли мы.", "distractors": ["Он спроси́л, пришли́ ли мы.", "Он спроси́л, е́сли мы придём.", "Он спроси́л, ли мы придём."]},
+       {"cue": "«Она́ звони́ла?»", "answer": "Он спроси́л, звони́ла ли она́.", "distractors": ["Он спроси́л, ли она́ звони́ла.", "Он спроси́л, звони́т ли она́.", "Он спроси́л, е́сли она́ звони́ла."]},
+       {"cue": "«Э́то пра́вда?»", "answer": "Он спроси́л, пра́вда ли э́то.", "distractors": ["Он спроси́л, е́сли э́то пра́вда.", "Он спроси́л, что э́то пра́вда.", "Он спроси́л, ли э́то пра́вда."]},
+       {"cue": "«Магази́н откры́т?»", "answer": "Он спроси́л, откры́т ли магази́н.", "distractors": ["Он спроси́л, что магази́н откры́т.", "Он спроси́л, ли магази́н откры́т.", "Он спроси́л, е́сли магази́н откры́т."]},
+       {"cue": "«Тебе́ хо́лодно?»", "answer": "Он спроси́л, хо́лодно ли мне.", "distractors": ["Он спроси́л, хо́лодно ли тебе́.", "Он спроси́л, е́сли мне хо́лодно.", "Он спроси́л, ли мне хо́лодно."]}
+     ]},
+    {"id": "s3u05d2", "kind": "transformation", "instruction": "A woman said this to you and a friend. Pass it on with что or что́бы.",
+     "model": {"cue": "«Я рабо́таю до́ма.»", "answer": "Она́ сказа́ла, что рабо́тает до́ма."},
+     "items": [
+       {"cue": "«Я живу́ ря́дом.»", "answer": "Она́ сказа́ла, что живёт ря́дом.", "distractors": ["Она́ сказа́ла, что живу́ ря́дом.", "Она́ сказа́ла, что жила́ ря́дом.", "Она́ сказа́ла, что́бы живёт ря́дом."]},
+       {"cue": "«Я приду́ за́втра.»", "answer": "Она́ сказа́ла, что придёт за́втра.", "distractors": ["Она́ сказа́ла, что пришла́ за́втра.", "Она́ сказа́ла, что́бы придёт за́втра.", "Она́ сказа́ла, что приду́ за́втра."]},
+       {"cue": "«Я всё зна́ю.»", "answer": "Она́ сказа́ла, что всё зна́ет.", "distractors": ["Она́ сказа́ла, что всё зна́ла.", "Она́ сказа́ла, что всё зна́ю.", "Она́ сказа́ла, что́бы всё зна́ет."]},
+       {"cue": "«Я не чита́ла газе́ту.»", "answer": "Она́ сказа́ла, что не чита́ла газе́ту.", "distractors": ["Она́ сказа́ла, е́сли не чита́ла газе́ту.", "Она́ сказа́ла, что не чита́ет газе́ту.", "Она́ сказа́ла, что не чита́л газе́ту."]},
+       {"cue": "«Жди́те меня́!»", "answer": "Она́ сказа́ла, что́бы мы её жда́ли.", "distractors": ["Она́ сказа́ла, что мы её жда́ли.", "Она́ сказа́ла, что́бы мы её ждём.", "Она́ сказа́ла, что́бы мы меня́ жда́ли."]},
+       {"cue": "«Не звони́те мне!»", "answer": "Она́ сказа́ла, что́бы мы ей не звони́ли.", "distractors": ["Она́ сказа́ла, что́бы мы ей не звони́м.", "Она́ сказа́ла, что́бы мы мне не звони́ли.", "Она́ сказа́ла, что мы ей не звони́ли."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u05i", "title": "The bridge", "setting": "Two neighbours compare what they heard on the morning news.",
+    "lines": [
+      {"speaker": "А", "ru": "Ты слы́шал у́тренний вы́пуск? Про наш мост говори́ли.", "en": "Did you hear the morning bulletin? They were talking about our bridge."},
+      {"speaker": "Б", "ru": "Нет. А что объяви́ли?", "en": "No. What did they announce?"},
+      {"speaker": "А", "ru": "Что его́ закро́ют на ме́сяц. Я́кобы на ремо́нт.", "en": "That it will be closed for a month. Supposedly for repairs."},
+      {"speaker": "Б", "ru": "Я́кобы? Ты ду́маешь, э́то непра́вда?", "en": "Supposedly? You think it is not true?"},
+      {"speaker": "А", "ru": "Веду́щая не сказа́ла, отку́да у неё э́та информа́ция.", "en": "The presenter did not say where she got the information."},
+      {"speaker": "Б", "ru": "А мэ́рия э́то подтвержда́ет и́ли отрица́ет?", "en": "And does the city hall confirm or deny it?"},
+      {"speaker": "А", "ru": "Пока́ неизве́стно. Но сосе́д утвержда́ет, что мост уже́ закры́т.", "en": "It is not known yet. But my neighbour claims the bridge is already closed."},
+      {"speaker": "Б", "ru": "Твой сосе́д утвержда́ет, что его́ кот понима́ет по-англи́йски.", "en": "Your neighbour claims that his cat understands English."}
+    ],
+    "questions": [
+      {"q": "What did the bulletin report?", "choices": ["The bridge will be closed for a month", "A new bridge will open soon", "There was an accident on the bridge"], "answer": 0},
+      {"q": "Why does the first speaker have doubts?", "choices": ["The city hall denied it", "The presenter named no source", "The bridge was repaired last year"], "answer": 1},
+      {"q": "What does the second speaker think of the neighbour?", "choices": ["He is always well informed", "He works at the city hall", "He is not a reliable source"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s3u05o", "title": "Light in the lighthouse", "setting": "A harbour café, early morning.",
+    "brief": "Last night someone saw a light in the old lighthouse. It was you, reading. A local journalist is asking around. Repeat only what others say, confirm nothing and stay friendly.",
+    "npc": {"name": "И́нна", "role": "Local journalist"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брое у́тро! Вы слы́шали, что но́чью на маяке́ горе́л свет?", "en": "Good morning! Have you heard that there was a light on in the lighthouse last night?",
+       "replies": [
+         {"ru": "До́брое у́тро! Да, сосе́ди говоря́т, что кто-то ви́дел свет.", "en": "Good morning! Yes, the neighbours say someone saw a light.", "quality": "good", "feedback": "You pass on what others say and add nothing of your own.", "next": "n2"},
+         {"ru": "Наве́рное, про́сто слу́хи.", "en": "Probably just rumours.", "quality": "ok", "feedback": "Reasonable, but waving it away may make her more curious.", "next": "n2"},
+         {"ru": "Нет, по́сле полу́ночи там бы́ло пу́сто.", "en": "No, it was empty there after midnight.", "quality": "bad", "feedback": "She did not mention midnight. You did.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Я хочу́ вы́яснить, был ли там кто-то. Вы что-то зна́ете?", "en": "I want to find out whether anyone was there. Do you know anything?",
+       "replies": [
+         {"ru": "Я не зна́ю, е́сли там кто-то был.", "en": "I do not know if anyone was there. (wrong word)", "quality": "bad", "feedback": "'If' meaning 'whether' is ли: я не зна́ю, был ли там кто-то. This mistake gives away an English speaker.", "next": "n4"},
+         {"ru": "К сожале́нию, я не зна́ю, был ли там кто-то.", "en": "Unfortunately, I do not know whether anyone was there.", "quality": "good", "feedback": "Clean ли clause: verb first, then ли. Polite and empty.", "next": "n4"},
+         {"ru": "Нет, ничего́.", "en": "No, nothing.", "quality": "ok", "feedback": "Fine, though a little abrupt for a small town.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Как интере́сно! А отку́да вы зна́ете, что там бы́ло пу́сто?", "en": "How interesting! And how do you know it was empty?",
+       "replies": [
+         {"ru": "Так говоря́т.", "en": "So they say.", "quality": "ok", "feedback": "Vague, but it moves the claim away from you.", "next": "n4"},
+         {"ru": "Я там ча́сто быва́ю по ноча́м.", "en": "I am often there at night.", "quality": "bad", "feedback": "She now has her story, and you are in it.", "next": "n5"},
+         {"ru": "По слова́м рыбако́в, там давно́ никого́ нет.", "en": "According to the fishermen, nobody has been there for a long time.", "quality": "good", "feedback": "По слова́м plus the genitive puts the claim on someone else. Good recovery.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Оди́н исто́чник утвержда́ет, что э́то был сигна́л. Вы мо́жете э́то подтверди́ть?", "en": "One source claims it was a signal. Can you confirm that?",
+       "replies": [
+         {"ru": "Без коммента́риев.", "en": "No comment.", "quality": "ok", "feedback": "Correct, but it is what people with secrets say.", "next": "n6"},
+         {"ru": "Да, но э́то был о́чень коро́ткий сигна́л.", "en": "Yes, but it was a very short signal.", "quality": "bad", "feedback": "You confirmed it and added a detail. Two gifts in one sentence.", "next": "n5"},
+         {"ru": "Нет. Лу́чше спроси́те в администра́ции по́рта.", "en": "No. You had better ask at the port office.", "quality": "good", "feedback": "You deny nothing dramatic and send her to an official source.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Отли́чно! Мо́жно сосла́ться на вас в прямо́м эфи́ре?", "en": "Excellent! May I cite you on live radio?",
+       "replies": [
+         {"ru": "Лу́чше не на́до. Я то́лько повторя́ю чужи́е слова́.", "en": "Better not. I am only repeating what others said.", "quality": "good", "feedback": "A soft refusal with a reason. A second-hand witness is of little use to her.", "next": "n6"},
+         {"ru": "Да, запиши́те моё и́мя и а́дрес.", "en": "Yes, write down my name and address.", "quality": "bad", "feedback": "Your cover identity does not need an audience.", "next": "n6"},
+         {"ru": "Нет.", "en": "No.", "quality": "ok", "feedback": "Safe, but a bare no sounds as if there is something to hide.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ну хорошо́. А како́й заголо́вок вы бы предложи́ли?", "en": "Well, all right. And what headline would you suggest?",
+       "replies": [
+         {"ru": "«Свет на маяке́».", "en": "'Light in the lighthouse'.", "quality": "ok", "feedback": "Neutral, but it states the light as a fact.", "next": "END"},
+         {"ru": "«На маяке́ я́кобы ви́дели свет».", "en": "'Light allegedly seen in the lighthouse'.", "quality": "good", "feedback": "Я́кобы does the work: reported, doubted and soon forgotten.", "next": "END"},
+         {"ru": "«Та́йный сигна́л: все подро́бности».", "en": "'Secret signal: all the details'.", "quality": "bad", "feedback": "Half the town will be at the lighthouse by evening.", "next": "END"}
+       ]}
+    ]
+  }
+}

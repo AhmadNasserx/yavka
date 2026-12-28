@@ -1,0 +1,146 @@
+{
+  "id": "s2u08", "stage": 2, "order": 8,
+  "title": "Description of a stranger", "titleRu": "Портре́т незнако́мца",
+  "goal": "Describe what people look like and wear, and compare one person with another.",
+  "briefing": {
+    "title": "People change more than things do",
+    "blocks": [
+      {"kind": "text", "text": "When you see, look for or remember a man, the word for him changes: брат becomes бра́та. A masculine object stays as it is. In the plural the same rule covers everyone, women included."},
+      {"kind": "table", "rows": [["I see...", "a thing", "a living being"], ["masculine", "шарф", "бра́та"], ["feminine", "ша́пку", "сестру́"], ["plural", "очки́", "друзе́й, сестёр"], ["adjective, masculine", "но́вый шарф", "но́вого сосе́да"]]},
+      {"kind": "text", "text": "To compare, most adjectives take -ее: тёмный, темне́е. The most common ones are short and irregular, so learn them as words. 'Than' is чем, or simply the genitive: вы́ше, чем я, or вы́ше меня́."},
+      {"kind": "table", "rows": [["adjective", "comparative"], ["высо́кий", "вы́ше"], ["молодо́й", "моло́же"], ["ста́рый (a person)", "ста́рше"], ["дорого́й", "доро́же"], ["дешёвый", "деше́вле"], ["све́тлый", "светле́е"]]},
+      {"kind": "example", "ru": "Я ищу́ мужчи́ну в очка́х.", "en": "I am looking for a man in glasses."},
+      {"kind": "tip", "text": "For clothes use в plus the prepositional: челове́к в пальто́, же́нщина в ша́пке. For things that grow on a person use с: мужчи́на с бородо́й."}
+    ]
+  },
+  "words": [
+    {"id": "s2u08w01", "ru": "незнако́мец", "en": "stranger", "pos": "noun", "hint": "Не plus the root of знать: a man you do not know.", "gender": "m", "pair": null},
+    {"id": "s2u08w02", "ru": "вне́шность", "en": "appearance, looks", "pos": "noun", "hint": "Related to вне, outside: how a person looks on the outside.", "gender": "f", "pair": null},
+    {"id": "s2u08w03", "ru": "рост", "en": "height (of a person)", "pos": "noun", "hint": "Same root as расти́, to grow.", "gender": "m", "pair": null},
+    {"id": "s2u08w04", "ru": "во́зраст", "en": "age", "pos": "noun", "hint": "Contains the same idea of growing as рост.", "gender": "m", "pair": null},
+    {"id": "s2u08w05", "ru": "во́лосы", "en": "hair", "pos": "noun", "hint": "Plural in Russian: у неё тёмные во́лосы.", "gender": "pl", "pair": null},
+    {"id": "s2u08w06", "ru": "борода́", "en": "beard", "pos": "noun", "hint": "A distant relative of the English word. Accusative: бо́роду.", "gender": "f", "pair": null},
+    {"id": "s2u08w07", "ru": "усы́", "en": "moustache", "pos": "noun", "hint": "Plural, because there are two sides. Cats have them too.", "gender": "pl", "pair": null},
+    {"id": "s2u08w08", "ru": "очки́", "en": "glasses", "pos": "noun", "hint": "Related to о́чи, an old poetic word for eyes.", "gender": "pl", "pair": null},
+    {"id": "s2u08w09", "ru": "пальто́", "en": "coat", "pos": "noun", "hint": "Never changes: в пальто́, без пальто́.", "gender": "n", "pair": null},
+    {"id": "s2u08w10", "ru": "ша́пка", "en": "hat (warm, without a brim)", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s2u08w11", "ru": "шарф", "en": "scarf", "pos": "noun", "hint": "Sounds close to its English translation.", "gender": "m", "pair": null},
+    {"id": "s2u08w12", "ru": "пла́тье", "en": "dress", "pos": "noun", "hint": null, "gender": "n", "pair": null},
+    {"id": "s2u08w13", "ru": "руба́шка", "en": "shirt", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s2u08w14", "ru": "брю́ки", "en": "trousers", "pos": "noun", "hint": "Plural only, like the English word.", "gender": "pl", "pair": null},
+    {"id": "s2u08w15", "ru": "сапоги́", "en": "boots (tall)", "pos": "noun", "hint": "One boot is сапо́г. 'Without boots' is без сапо́г, with no ending.", "gender": "pl", "pair": null},
+    {"id": "s2u08w16", "ru": "носи́ть", "en": "to wear (usually); to carry", "pos": "verb", "hint": "For habits. What someone has on today is в: он в ша́пке.", "gender": null, "pair": null},
+    {"id": "s2u08w17", "ru": "вы́глядеть", "en": "to look, appear", "pos": "verb", "hint": "Same root as взгляд, a glance. Как он вы́глядит?", "gender": null, "pair": null},
+    {"id": "s2u08w18", "ru": "замеча́ть", "en": "to notice", "pos": "verb", "hint": "A trainee's favourite verb.", "gender": null, "pair": "заме́тить"},
+    {"id": "s2u08w19", "ru": "похо́жий", "en": "similar, alike", "pos": "adj", "hint": "Short form with на and the accusative: он похо́ж на отца́.", "gender": null, "pair": null},
+    {"id": "s2u08w20", "ru": "высо́кий", "en": "tall, high", "pos": "adj", "hint": "People and buildings alike. Comparative: вы́ше.", "gender": null, "pair": null},
+    {"id": "s2u08w21", "ru": "худо́й", "en": "thin, slim", "pos": "adj", "hint": null, "gender": null, "pair": null},
+    {"id": "s2u08w22", "ru": "кудря́вый", "en": "curly, curly-haired", "pos": "adj", "hint": "Works for the hair and for its owner.", "gender": null, "pair": null},
+    {"id": "s2u08w23", "ru": "све́тлый", "en": "light, fair", "pos": "adj", "hint": "From свет, light.", "gender": null, "pair": null},
+    {"id": "s2u08w24", "ru": "лы́сый", "en": "bald", "pos": "adj", "hint": null, "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u08s01", "ru": "Вы ви́дите высо́кого мужчи́ну в очка́х?", "en": "Do you see the tall man in glasses?", "focus": "высо́кого", "distractors": ["высо́кий", "высо́кую", "высо́ком"]},
+    {"id": "s2u08s02", "ru": "Я хорошо́ по́мню э́того незнако́мца.", "en": "I remember this stranger well.", "focus": "незнако́мца", "distractors": ["незнако́мец", "незнако́мцу", "незнако́мцем"]},
+    {"id": "s2u08s03", "ru": "Я ищу́ де́вушку в кра́сном пла́тье.", "en": "I am looking for a young woman in a red dress.", "focus": "де́вушку", "distractors": ["де́вушка", "де́вушке", "де́вушкой"]},
+    {"id": "s2u08s04", "ru": "Мой брат вы́ше, чем я.", "en": "My brother is taller than me.", "focus": "вы́ше", "distractors": ["высо́кий", "высоко́", "высо́кого"]},
+    {"id": "s2u08s05", "ru": "Он на пять лет ста́рше меня́.", "en": "He is five years older than me.", "focus": "меня́", "distractors": ["я", "мне", "мной"]},
+    {"id": "s2u08s06", "ru": "Её во́лосы темне́е, чем на фотогра́фии.", "en": "Her hair is darker than in the photo.", "focus": "темне́е", "distractors": ["тёмные", "темно́", "тёмных"]},
+    {"id": "s2u08s07", "ru": "Он похо́ж на на́шего дире́ктора.", "en": "He looks like our director.", "focus": "дире́ктора", "distractors": ["дире́ктор", "дире́ктору", "дире́ктором"]},
+    {"id": "s2u08s08", "ru": "Без бороды́ он вы́глядит моло́же.", "en": "He looks younger without a beard.", "focus": "моло́же", "distractors": ["молодо́й", "молодо́го", "молодо́му"]},
+    {"id": "s2u08s09", "ru": "Вы заме́тили люде́й о́коло вхо́да?", "en": "Did you notice the people near the entrance?", "focus": "люде́й", "distractors": ["лю́ди", "лю́дям", "людьми́"]},
+    {"id": "s2u08s10", "ru": "Э́та руба́шка деше́вле, чем та.", "en": "This shirt is cheaper than that one.", "focus": "деше́вле", "distractors": ["дешёвая", "дёшево", "дешёвую"]},
+    {"id": "s2u08s11", "ru": "Я зна́ю э́тих кудря́вых бра́тьев.", "en": "I know these curly-haired brothers.", "focus": "бра́тьев", "distractors": ["бра́тья", "бра́тьям", "бра́тьями"]},
+    {"id": "s2u08s12", "ru": "Вчера́ лы́сый мужчи́на иска́л твоего́ сосе́да.", "en": "Yesterday a bald man was looking for your neighbour.", "focus": "сосе́да", "distractors": ["сосе́д", "сосе́ду", "сосе́дом"]}
+  ],
+  "drills": [
+    {"id": "s2u08d1", "kind": "substitution", "instruction": "Report what or whom you see.",
+     "model": {"cue": "сосе́д", "answer": "Я ви́жу сосе́да."},
+     "items": [
+       {"cue": "высо́кий мужчи́на", "answer": "Я ви́жу высо́кого мужчи́ну.", "distractors": ["Я ви́жу высо́кий мужчи́на.", "Я ви́жу высо́кого мужчи́на.", "Я ви́жу высо́кую мужчи́ну."]},
+       {"cue": "се́рый шарф", "answer": "Я ви́жу се́рый шарф.", "distractors": ["Я ви́жу се́рого ша́рфа.", "Я ви́жу се́рого шарф.", "Я ви́жу се́рому ша́рфу."]},
+       {"cue": "но́вый студе́нт", "answer": "Я ви́жу но́вого студе́нта.", "distractors": ["Я ви́жу но́вый студе́нт.", "Я ви́жу но́вого студе́нт.", "Я ви́жу но́вому студе́нту."]},
+       {"cue": "твоя́ сестра́", "answer": "Я ви́жу твою́ сестру́.", "distractors": ["Я ви́жу твоя́ сестра́.", "Я ви́жу твое́й сестре́.", "Я ви́жу твою́ сестра́."]},
+       {"cue": "твои́ друзья́", "answer": "Я ви́жу твои́х друзе́й.", "distractors": ["Я ви́жу твои́ друзья́.", "Я ви́жу твои́м друзья́м.", "Я ви́жу твои́х друзья́."]},
+       {"cue": "чёрные сапоги́", "answer": "Я ви́жу чёрные сапоги́.", "distractors": ["Я ви́жу чёрных сапо́г.", "Я ви́жу чёрных сапоги́.", "Я ви́жу чёрным сапога́м."]}
+     ]},
+    {"id": "s2u08d2", "kind": "transformation", "instruction": "The second one has more of it. Compare them with чем.",
+     "model": {"cue": "Анто́н высо́кий. А Лев?", "answer": "Лев вы́ше, чем Анто́н."},
+     "items": [
+       {"cue": "И́ра молода́я. А Ни́на?", "answer": "Ни́на моло́же, чем И́ра.", "distractors": ["Ни́на молода́я, чем И́ра.", "Ни́на бо́лее моло́же, чем И́ра.", "Ни́на моло́же, чем И́ры."]},
+       {"cue": "Э́тот шарф дешёвый. А тот?", "answer": "Тот деше́вле, чем э́тот.", "distractors": ["Тот бо́лее деше́вле, чем э́тот.", "Тот дешёвый, чем э́тот.", "Тот деше́вле, чем э́того."]},
+       {"cue": "Па́вел ста́рый. А Макси́м?", "answer": "Макси́м ста́рше, чем Па́вел.", "distractors": ["Макси́м ста́рый, чем Па́вел.", "Макси́м ста́рше, чем Па́вла.", "Макси́м бо́лее ста́рше, чем Па́вел."]},
+       {"cue": "Руба́шка дорога́я. А пальто́?", "answer": "Пальто́ доро́же, чем руба́шка.", "distractors": ["Пальто́ дорого́е, чем руба́шка.", "Пальто́ доро́же, чем руба́шку.", "Пальто́ бо́лее доро́же, чем руба́шка."]},
+       {"cue": "Ко́мната све́тлая. А ку́хня?", "answer": "Ку́хня светле́е, чем ко́мната.", "distractors": ["Ку́хня светле́е, чем ко́мнату.", "Ку́хня све́тлая, чем ко́мната.", "Ку́хня бо́лее светле́е, чем ко́мната."]},
+       {"cue": "Фильм интере́сный. А кни́га?", "answer": "Кни́га интере́снее, чем фильм.", "distractors": ["Кни́га интере́сная, чем фильм.", "Кни́га интере́снее, чем фи́льма.", "Кни́га бо́лее интере́снее, чем фильм."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u08i", "title": "An old photograph", "setting": "Two colleagues wait for a guest at the station. They only have his photo.",
+    "lines": [
+      {"speaker": "А", "ru": "Ты ви́дишь на́шего го́стя?", "en": "Do you see our guest?"},
+      {"speaker": "Б", "ru": "Пока́ нет. Как он вы́глядит?", "en": "Not yet. What does he look like?"},
+      {"speaker": "А", "ru": "Он высо́кий, с бородо́й и в очка́х.", "en": "He is tall, with a beard and glasses."},
+      {"speaker": "Б", "ru": "Вон стои́т высо́кий мужчи́на в пальто́.", "en": "There is a tall man in a coat over there."},
+      {"speaker": "А", "ru": "Но он лы́сый и без бороды́.", "en": "But he is bald and has no beard."},
+      {"speaker": "Б", "ru": "Смотри́, у него́ в руке́ на́ша кни́га.", "en": "Look, he has our book in his hand."},
+      {"speaker": "А", "ru": "Зна́чит, э́то он. А фотогра́фия?", "en": "So it is him. And the photo?"},
+      {"speaker": "Б", "ru": "Фотогра́фия ста́рше на́шей фи́рмы.", "en": "The photo is older than our company."}
+    ],
+    "questions": [
+      {"q": "What does the guest look like in the photo?", "choices": ["Short, with a moustache", "Thin, with curly hair", "Tall, with a beard and glasses"], "answer": 2},
+      {"q": "Why are they unsure about the man in the coat?", "choices": ["He is bald and has no beard", "He is much too young", "He is wearing sunglasses"], "answer": 0},
+      {"q": "How do they recognise him?", "choices": ["By his voice", "By the book in his hand", "By his scarf"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s2u08o", "title": "A table for two", "setting": "Riverside café, noon.",
+    "brief": "You have never met your contact. You know this much: a tall woman, a little older than you, curly hair, glasses, red scarf. Ask the waitress, and do not explain too much.",
+    "npc": {"name": "Зо́я", "role": "Waitress"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Вы кого́-то и́щете?", "en": "Hello! Are you looking for someone?",
+       "replies": [
+         {"ru": "Да, я ищу́ же́нщина.", "en": "Yes, I am looking for a woman. (wrong case)", "quality": "bad", "feedback": "Иска́ть needs the accusative: я ищу́ же́нщину.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Да, я ищу́ же́нщину в кра́сном ша́рфе.", "en": "Hello! Yes, I am looking for a woman in a red scarf.", "quality": "good", "feedback": "Right case, and the most visible detail comes first.", "next": "n2"},
+         {"ru": "Да, знако́мую.", "en": "Yes, a woman I know.", "quality": "ok", "feedback": "The case is right, but it gives her nothing to look for.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "А как она́ вы́глядит?", "en": "And what does she look like?",
+       "replies": [
+         {"ru": "Она́ высо́кая, у неё кудря́вые во́лосы.", "en": "She is tall and has curly hair.", "quality": "good", "feedback": "Two facts anyone can check from across a room.", "next": "n4"},
+         {"ru": "Она́ краси́вая.", "en": "She is beautiful.", "quality": "ok", "feedback": "Kind, but it is an opinion. A description needs height, hair or clothes.", "next": "n4"},
+         {"ru": "Я не зна́ю, мы никогда́ не встреча́лись.", "en": "I do not know, we have never met.", "quality": "bad", "feedback": "True, but you were given a description. Now you look odd.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Стра́нно. Вы и́щете незнако́мого челове́ка?", "en": "Strange. You are looking for someone you do not know?",
+       "replies": [
+         {"ru": "Да.", "en": "Yes.", "quality": "ok", "feedback": "Honest, but it leaves the strange part strange.", "next": "n4"},
+         {"ru": "Да, я люблю́ иска́ть незнако́мых люде́й.", "en": "Yes, I like looking for strangers.", "quality": "bad", "feedback": "The animate plural is perfect and the sentence is alarming.", "next": "n4"},
+         {"ru": "Мы обща́лись то́лько по телефо́ну.", "en": "We have only talked on the phone.", "quality": "good", "feedback": "A simple, everyday explanation. She relaxes.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Сего́дня здесь мно́го люде́й. Ско́лько ей лет?", "en": "There are a lot of people here today. How old is she?",
+       "replies": [
+         {"ru": "Она́ немно́го ста́рше меня́.", "en": "She is a little older than me.", "quality": "good", "feedback": "A comparative with the genitive: short, precise and polite.", "next": "n5"},
+         {"ru": "Она́ бо́лее ста́рше меня́.", "en": "She is more older than me.", "quality": "bad", "feedback": "Ста́рше already means 'more old'. Drop бо́лее.", "next": "n5"},
+         {"ru": "Она́ не о́чень ста́рая.", "en": "She is not very old.", "quality": "ok", "feedback": "Clear but blunt. Comparing with yourself sounds kinder.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Поня́тно. А она́ но́сит очки́?", "en": "I see. And does she wear glasses?",
+       "replies": [
+         {"ru": "Да.", "en": "Yes.", "quality": "ok", "feedback": "Correct. Mention the red scarf too and you help her remember.", "next": "n6"},
+         {"ru": "Да, она́ в очки́.", "en": "Yes, she is in glasses. (wrong case)", "quality": "bad", "feedback": "What someone is wearing takes в plus the prepositional: она́ в очка́х.", "next": "n6"},
+         {"ru": "Да, и сего́дня она́ в кра́сном ша́рфе.", "en": "Yes, and today she is in a red scarf.", "quality": "good", "feedback": "Но́сит for habit, в for what she has on today. Exactly right.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Да, я её заме́тила! Она́ сиде́ла у окна́.", "en": "Yes, I noticed her! She was sitting by the window.",
+       "replies": [
+         {"ru": "А почему́ вы на неё смотре́ли?", "en": "And why were you looking at her?", "quality": "bad", "feedback": "She is helping you. Do not interrogate her for it.", "next": "n7"},
+         {"ru": "Спаси́бо! А когда́ она́ ушла́?", "en": "Thank you! And when did she leave?", "quality": "good", "feedback": "Thanks first, then the one question that matters.", "next": "n7"},
+         {"ru": "Хорошо́.", "en": "Good.", "quality": "ok", "feedback": "Understandable, but this is the moment to say thank you.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "Она́ ушла́ пять мину́т наза́д. Она́ иска́ла челове́ка в се́рой ша́пке. Э́то вы?", "en": "She left five minutes ago. She was looking for someone in a grey hat. Is that you?",
+       "replies": [
+         {"ru": "Мо́жет быть.", "en": "Maybe.", "quality": "ok", "feedback": "Careful, but strange: people usually know their own hat.", "next": "END"},
+         {"ru": "Нет, я никого́ не ищу́.", "en": "No, I am not looking for anyone.", "quality": "bad", "feedback": "You have been asking her about a woman for five minutes.", "next": "END"},
+         {"ru": "Да, э́то я. Ша́пка у меня́ в су́мке.", "en": "Yes, that is me. The hat is in my bag.", "quality": "good", "feedback": "Calm and complete. Now go and find that red scarf.", "next": "END"}
+       ]}
+    ]
+  }
+}

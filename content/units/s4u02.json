@@ -1,0 +1,142 @@
+{
+  "id": "s4u02", "stage": 4, "order": 2,
+  "title": "The sealed room", "titleRu": "Опеча́танная ко́мната",
+  "goal": "Report results and states with passive participles, and say who did it, or tactfully not say.",
+  "briefing": {
+    "title": "What was done, and by nobody in particular",
+    "blocks": [
+      {"kind": "text", "text": "A passive participle describes a thing by what was done to it. The long form sits next to a noun and agrees with it fully, case included. The short form is the news of the sentence: the door is sealed, the window was broken."},
+      {"kind": "table", "rows": [["verb", "long form", "он", "она́", "они́"], ["закры́ть", "закры́тый", "закры́т", "закры́та", "закры́ты"], ["спря́тать", "спря́танный", "спря́тан", "спря́тана", "спря́таны"], ["купи́ть", "ку́пленный", "ку́плен", "ку́плена", "ку́плены"], ["повреди́ть", "повреждённый", "повреждён", "повреждена́", "повреждены́"]]},
+      {"kind": "text", "text": "Add был, была́, бы́ло or бы́ли for the past and бу́дет or бу́дут for the future. The person responsible goes in the instrumental with no preposition."},
+      {"kind": "example", "ru": "Дверь была́ закры́та охра́нником.", "en": "The door was closed by the security guard."},
+      {"kind": "example", "ru": "Под столо́м лежи́т письмо́, спря́танное хозя́ином.", "en": "Under the table lies a letter hidden by the owner."},
+      {"kind": "tip", "text": "Long forms in -нный have нн, their short forms a single н. If the masculine short form ends in ён, the stress jumps to the ending everywhere else: повреждён, but повреждена́."},
+      {"kind": "tip", "text": "Leaving out the instrumental is a diplomatic tool. Ва́за разби́та states a fact and accuses no one."}
+    ]
+  },
+  "words": [
+    {"id": "s4u02w01", "ru": "опеча́тать", "en": "to seal officially (a door, a room)", "pos": "verb", "gender": null, "pair": "опеча́тывать", "hint": "From печа́ть, a seal or stamp."},
+    {"id": "s4u02w02", "ru": "взлома́ть", "en": "to break into, to hack", "pos": "verb", "gender": null, "pair": "взла́мывать", "hint": "Лома́ть is to break. Used for locks and for accounts."},
+    {"id": "s4u02w03", "ru": "вскрыть", "en": "to open up something sealed", "pos": "verb", "gender": null, "pair": "вскрыва́ть", "hint": "For envelopes, safes and secrets, not for ordinary windows."},
+    {"id": "s4u02w04", "ru": "обнару́жить", "en": "to discover, to detect", "pos": "verb", "gender": null, "pair": "обнару́живать", "hint": "Linked to нару́жу, outwards: to bring into the open."},
+    {"id": "s4u02w05", "ru": "повреди́ть", "en": "to damage", "pos": "verb", "gender": null, "pair": "поврежда́ть", "hint": "Contains вред, harm."},
+    {"id": "s4u02w06", "ru": "опроки́нуть", "en": "to knock over", "pos": "verb", "gender": null, "pair": "опроки́дывать", "hint": "What an elbow does to a glass."},
+    {"id": "s4u02w07", "ru": "подмени́ть", "en": "to swap secretly, to substitute", "pos": "verb", "gender": null, "pair": "подменя́ть", "hint": "Меня́ть with под, a prefix that often hints at something underhand."},
+    {"id": "s4u02w08", "ru": "замаскирова́ть", "en": "to disguise, to camouflage", "pos": "verb", "gender": null, "pair": "маскирова́ть", "hint": "There is a mask inside. The disguise goes in the instrumental."},
+    {"id": "s4u02w09", "ru": "све́рить", "en": "to check against something", "pos": "verb", "gender": null, "pair": "сверя́ть", "hint": "Све́рить A с B: compare a copy with its source."},
+    {"id": "s4u02w10", "ru": "отсу́тствовать", "en": "to be absent, to be missing", "pos": "verb", "gender": null, "pair": null, "hint": "Formal. The opposite is прису́тствовать."},
+    {"id": "s4u02w11", "ru": "тайни́к", "en": "hiding place, cache", "pos": "noun", "gender": "m", "pair": null, "hint": "From та́йна, a secret."},
+    {"id": "s4u02w12", "ru": "сейф", "en": "safe", "pos": "noun", "gender": "m", "pair": null, "hint": "Borrowed from English."},
+    {"id": "s4u02w13", "ru": "замо́чная сква́жина", "en": "keyhole", "pos": "phrase", "gender": null, "pair": null, "hint": "Замо́чная comes from замо́к, a lock."},
+    {"id": "s4u02w14", "ru": "щель", "en": "narrow gap, crack", "pos": "noun", "gender": "f", "pair": null, "hint": "Soft sign, feminine: у́зкая щель."},
+    {"id": "s4u02w15", "ru": "отпеча́ток", "en": "print, imprint", "pos": "noun", "gender": "m", "pair": null, "hint": "Отпеча́тки па́льцев are fingerprints."},
+    {"id": "s4u02w16", "ru": "пло́мба", "en": "security seal; also a tooth filling", "pos": "noun", "gender": "f", "pair": null, "hint": "Originally a lead seal, like Latin plumbum, lead."},
+    {"id": "s4u02w17", "ru": "содержи́мое", "en": "contents", "pos": "noun", "gender": "n", "pair": null, "hint": "Declines like an adjective. For bags and boxes; a book has содержа́ние."},
+    {"id": "s4u02w18", "ru": "о́пись", "en": "inventory, itemised list", "pos": "noun", "gender": "f", "pair": null, "hint": "Same root as писа́ть."},
+    {"id": "s4u02w19", "ru": "ули́ка", "en": "piece of evidence, clue", "pos": "noun", "gender": "f", "pair": null, "hint": null},
+    {"id": "s4u02w20", "ru": "стелла́ж", "en": "shelving unit, rack", "pos": "noun", "gender": "m", "pair": null, "hint": "The stress stays on the ending: за стеллажо́м."},
+    {"id": "s4u02w21", "ru": "по́длинник", "en": "original (document or painting)", "pos": "noun", "gender": "m", "pair": null, "hint": "Related to по́длинный, genuine. The opposite is ко́пия."},
+    {"id": "s4u02w22", "ru": "нетро́нутый", "en": "untouched", "pos": "adj", "gender": null, "pair": null, "hint": "Не plus the participle of тро́нуть, to touch."},
+    {"id": "s4u02w23", "ru": "снару́жи", "en": "on the outside, from outside", "pos": "adv", "gender": null, "pair": null, "hint": null},
+    {"id": "s4u02w24", "ru": "изнутри́", "en": "from the inside", "pos": "adv", "gender": null, "pair": null, "hint": "A door locked изнутри́ raises interesting questions."}
+  ],
+  "sentences": [
+    {"id": "s4u02s01", "ru": "Когда́ мы пришли́, дверь кабине́та была́ опеча́тана изнутри́.", "en": "When we arrived, the study door had been sealed from the inside.", "focus": "опеча́тана", "distractors": ["опеча́тан", "опеча́тано", "опеча́таны"]},
+    {"id": "s4u02s02", "ru": "Сейф вскрыт, но все по́длинники лежа́т на свои́х места́х.", "en": "The safe has been opened, but all the originals are in their places.", "focus": "вскрыт", "distractors": ["вскры́та", "вскры́то", "вскры́ты"]},
+    {"id": "s4u02s03", "ru": "За стеллажо́м был обнару́жен тайни́к с чужи́ми паспорта́ми.", "en": "A hiding place with other people's passports was discovered behind the shelving.", "focus": "обнару́жен", "distractors": ["обнару́жена", "обнару́жено", "обнару́женным"]},
+    {"id": "s4u02s04", "ru": "Всё содержи́мое чемода́на подменено́, хотя́ пло́мба вы́глядит нетро́нутой.", "en": "The entire contents of the suitcase have been swapped, although the seal looks untouched.", "focus": "подменено́", "distractors": ["подменён", "подменена́", "подменены́"]},
+    {"id": "s4u02s05", "ru": "Во́зле замо́чной сква́жины видны́ отпеча́тки, оста́вленные неизве́стным го́стем.", "en": "Near the keyhole you can see prints left by an unknown guest.", "focus": "неизве́стным го́стем", "distractors": ["неизве́стного го́стя", "неизве́стному го́стю", "неизве́стный гость"]},
+    {"id": "s4u02s06", "ru": "В о́писи отсу́тствуют докуме́нты, на́йденные вчера́ под опроки́нутым сто́ликом.", "en": "The documents found yesterday under the overturned table are missing from the inventory.", "focus": "на́йденные", "distractors": ["на́йдены", "на́йденных", "на́йденным"]},
+    {"id": "s4u02s07", "ru": "Замо́к не взло́ман, зна́чит, дверь откры́ли обы́чным ключо́м.", "en": "The lock has not been forced, so the door was opened with an ordinary key.", "focus": "взло́ман", "distractors": ["взло́мана", "взло́мано", "взло́маны"]},
+    {"id": "s4u02s08", "ru": "Све́рьте, пожа́луйста, спи́сок с о́писью, соста́вленной ещё в про́шлом году́.", "en": "Please check the list against the inventory drawn up last year.", "focus": "соста́вленной", "distractors": ["соста́вленная", "соста́вленную", "соста́влена"]},
+    {"id": "s4u02s09", "ru": "Вход в подва́л хорошо́ замаскиро́ван ста́рым кни́жным шка́фом.", "en": "The entrance to the basement is well disguised by an old bookcase.", "focus": "замаскиро́ван", "distractors": ["замаскиро́вана", "замаскиро́вано", "замаскиро́ваны"]},
+    {"id": "s4u02s10", "ru": "Все ули́ки бы́ли со́браны до прие́зда хозя́йки кварти́ры.", "en": "All the evidence had been collected before the owner of the flat arrived.", "focus": "со́браны", "distractors": ["со́бран", "со́брано", "со́бранных"]},
+    {"id": "s4u02s11", "ru": "Сквозь щель ви́дно, что ра́ма карти́ны си́льно повреждена́.", "en": "Through the gap you can see that the picture frame is badly damaged.", "focus": "повреждена́", "distractors": ["повреждён", "повреждено́", "повреждены́"]},
+    {"id": "s4u02s12", "ru": "Снару́жи дом каза́лся забро́шенным, но о́кна бы́ли неда́вно вы́мыты.", "en": "From the outside the house seemed abandoned, but the windows had been washed recently.", "focus": "вы́мыты", "distractors": ["вы́мыт", "вы́мыта", "вы́мыто"]}
+  ],
+  "drills": [
+    {"id": "s4u02d1", "kind": "transformation", "instruction": "Report the result. Use a short passive participle and name no one.",
+     "model": {"cue": "Кто-то откры́л окно́.", "answer": "Окно́ откры́то."},
+     "items": [
+       {"cue": "Кто-то взлома́л сейф.", "answer": "Сейф взло́ман.", "distractors": ["Сейф взло́мана.", "Сейф взла́мывается.", "Сейф взло́маны."]},
+       {"cue": "Кто-то разби́л стекло́.", "answer": "Стекло́ разби́то.", "distractors": ["Стекло́ разби́т.", "Стекло́ разби́та.", "Стекло́ разбива́ется."]},
+       {"cue": "Кто-то спря́тал ключи́.", "answer": "Ключи́ спря́таны.", "distractors": ["Ключи́ спря́тан.", "Ключи́ спря́тано.", "Ключе́й спря́таны."]},
+       {"cue": "Кто-то повреди́л замо́к.", "answer": "Замо́к повреждён.", "distractors": ["Замо́к повреждена́.", "Замка́ повреждён.", "Замо́к повреждены́."]},
+       {"cue": "Кто-то подмени́л карти́ну.", "answer": "Карти́на подменена́.", "distractors": ["Карти́ну подменена́.", "Карти́на подменён.", "Карти́на подменя́ется."]},
+       {"cue": "Кто-то соста́вил о́пись.", "answer": "О́пись соста́влена.", "distractors": ["О́пись соста́влен.", "О́пись составля́ется.", "О́пись соста́влено."]}
+     ]},
+    {"id": "s4u02d2", "kind": "response", "instruction": "This time name the person. Put them in the instrumental.",
+     "model": {"cue": "Кто подписа́л письмо́? (дире́ктор)", "answer": "Письмо́ подпи́сано дире́ктором."},
+     "items": [
+       {"cue": "Кто опеча́тал дверь? (охра́нник)", "answer": "Дверь опеча́тана охра́нником.", "distractors": ["Дверь опеча́тан охра́нником.", "Дверь опеча́тана охра́нника.", "Дверь опеча́тана охра́ннику."]},
+       {"cue": "Кто нашёл тайни́к? (сосе́дка)", "answer": "Тайни́к на́йден сосе́дкой.", "distractors": ["Тайни́к на́йдена сосе́дкой.", "Тайни́к на́йден сосе́дка.", "Тайни́к на́йден сосе́дке."]},
+       {"cue": "Кто прове́рил сейф? (ма́стер)", "answer": "Сейф прове́рен ма́стером.", "distractors": ["Сейф прове́рен ма́стера.", "Сейф прове́рено ма́стером.", "Сейф прове́рен от ма́стера."]},
+       {"cue": "Кто напеча́тал о́пись? (секрета́рь)", "answer": "О́пись напеча́тана секретарём.", "distractors": ["О́пись напеча́тан секретарём.", "О́пись напеча́тана секретаря́.", "О́пись напеча́тана секрета́рь."]},
+       {"cue": "Кто закры́л окно́? (хозя́йка)", "answer": "Окно́ закры́то хозя́йкой.", "distractors": ["Окно́ закры́та хозя́йкой.", "Окно́ закры́то хозя́йка.", "Окно́ закры́то хозя́йку."]},
+       {"cue": "Кто забы́л перча́тки? (гость)", "answer": "Перча́тки забы́ты го́стем.", "distractors": ["Перча́тки забы́то го́стем.", "Перча́тки забы́ты го́стя.", "Перча́тки забы́ты го́стю."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u02i", "title": "The wrong colour", "setting": "Two colleagues stand outside the storeroom of an antique shop.",
+    "lines": [
+      {"speaker": "А", "ru": "Ты ви́дел? Дверь кладово́й опеча́тана, но пло́мба чужа́я.", "en": "Did you see? The storeroom door is sealed, but the seal isn't ours."},
+      {"speaker": "Б", "ru": "Да. На́ша была́ си́няя, а э́та зелёная.", "en": "Yes. Ours was blue, and this one is green."},
+      {"speaker": "А", "ru": "Зна́чит, ко́мнату уже́ вскрыва́ли?", "en": "So the room has already been opened?"},
+      {"speaker": "Б", "ru": "Похо́же на то. Замо́к не повреждён, у них был ключ.", "en": "Looks like it. The lock isn't damaged, so they had a key."},
+      {"speaker": "А", "ru": "А содержи́мое? Что-то укра́дено?", "en": "And the contents? Has anything been stolen?"},
+      {"speaker": "Б", "ru": "Ничего́. В о́писи два́дцать коро́бок, и все два́дцать на ме́сте.", "en": "Nothing. There are twenty boxes on the inventory, and all twenty are here."},
+      {"speaker": "А", "ru": "Стра́нно. Что же здесь тогда́ иска́ли?", "en": "Strange. Then what were they looking for here?"},
+      {"speaker": "Б", "ru": "Посмотри́ на стелла́ж. На ни́жней по́лке стёрта пыль.", "en": "Look at the shelving. The dust on the bottom shelf has been wiped off."},
+      {"speaker": "А", "ru": "Тайни́к! Бою́сь, что по́длинник уже́ подменён.", "en": "The hiding place! I'm afraid the original has already been swapped."}
+    ],
+    "questions": [
+      {"q": "How do they know that someone replaced the seal?", "choices": ["It is broken", "It is a different colour", "It has the wrong number"], "answer": 1},
+      {"q": "What is missing according to the inventory?", "choices": ["Two boxes", "The key", "Nothing at all"], "answer": 2},
+      {"q": "What points to the hiding place?", "choices": ["Dust wiped off a shelf", "A scratched lock", "An overturned box"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s4u02o", "title": "Mistakes were made", "setting": "An archive corridor, late evening.",
+    "brief": "You were in the archive storeroom ten minutes ago, and the caretaker has noticed the seal. Describe the state of everything and avoid saying who caused it.",
+    "npc": {"name": "Семён Ильи́ч", "role": "Night caretaker"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый ве́чер. Почему́ пло́мба на две́ри со́рвана?", "en": "Good evening. Why has the seal on the door been torn off?",
+       "replies": [
+         {"ru": "Потому́ что мне бы́ло о́чень любопы́тно.", "en": "Because I was very curious.", "quality": "bad", "feedback": "The passive was right there to protect you, and you walked past it.", "next": "n2"},
+         {"ru": "До́брый ве́чер. Она́ уже́ была́ повреждена́, я как раз хочу́ об э́том сообщи́ть.", "en": "Good evening. It was already damaged, I was just about to report it.", "quality": "good", "feedback": "Была́ повреждена́ names the damage and no culprit. Offering to report it helps too.", "next": "n3"},
+         {"ru": "Не зна́ю, пло́мба не моя́.", "en": "I don't know, it isn't my seal.", "quality": "ok", "feedback": "Not a confession, but it sounds defensive.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Любопы́тно? Ко́мната закры́та для посторо́нних. Покажи́те про́пуск.", "en": "Curious? The room is closed to outsiders. Show me your pass.",
+       "replies": [
+         {"ru": "Вот, пожа́луйста. Про́пуск подпи́сан дире́ктором.", "en": "Here you are. The pass is signed by the director.", "quality": "good", "feedback": "Short form plus instrumental, and a signature that ends the argument.", "next": "n3"},
+         {"ru": "Сейча́с, он где-то в су́мке.", "en": "One moment, it's somewhere in my bag.", "quality": "ok", "feedback": "Natural enough, though rummaging does not look official.", "next": "n3"},
+         {"ru": "Вот, пожа́луйста. Про́пуск подпи́сана дире́ктор.", "en": "Here you are. The pass is signed by the director.", "quality": "bad", "feedback": "Про́пуск is masculine, so подпи́сан, and the signer needs the instrumental: дире́ктором.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Ла́дно. А внутри́ всё на ме́сте?", "en": "All right. And is everything in its place inside?",
+       "replies": [
+         {"ru": "Вро́де всё.", "en": "Everything, I suppose.", "quality": "ok", "feedback": "Вро́де is fine in speech, but it invites him to go and check.", "next": "n4"},
+         {"ru": "Да, содержи́мое не тро́нуто, коро́бки закры́ты.", "en": "Yes, the contents are untouched and the boxes are closed.", "quality": "good", "feedback": "Two short participles, two calm facts.", "next": "n4"},
+         {"ru": "Да, кро́ме того́, что я уношу́ с собо́й.", "en": "Yes, apart from what I'm taking with me.", "quality": "bad", "feedback": "The grammar is excellent. That is no consolation.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "А почему́ о́пись лежи́т на столе́? Она́ должна́ быть в се́йфе.", "en": "And why is the inventory lying on the table? It should be in the safe.",
+       "replies": [
+         {"ru": "Она́ была́ оста́влена там ещё днём, я то́лько сверя́ю номера́.", "en": "It was left there during the day, I'm only checking the numbers.", "quality": "good", "feedback": "The agentless passive again: left there, by no one in particular.", "next": "n5"},
+         {"ru": "О́пись отсу́тствует.", "en": "The inventory is absent.", "quality": "bad", "feedback": "Отсу́тствует means it is not there. He is looking straight at it.", "next": "n5"},
+         {"ru": "Я её сейча́с уберу́.", "en": "I'll put it away right now.", "quality": "ok", "feedback": "Cooperative, but you did not answer the question.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Сейф то́же откры́т. Э́то кто сде́лал?", "en": "The safe is open too. Who did that?",
+       "replies": [
+         {"ru": "Он не взло́ман, про́сто не за́перт. Замо́к давно́ сло́ман.", "en": "It hasn't been broken into, it just isn't locked. The lock has been broken for ages.", "quality": "good", "feedback": "He asked who, you answered with what. Three short forms and no person.", "next": "n6"},
+         {"ru": "Поня́тия не име́ю.", "en": "I have no idea.", "quality": "ok", "feedback": "Idiomatic, but a flat denial keeps the question alive.", "next": "n6"},
+         {"ru": "Сейф вскрыт мной, но о́чень аккура́тно.", "en": "The safe was opened by me, but very neatly.", "quality": "bad", "feedback": "Мной is the correct instrumental, which makes this a very clear confession.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Тогда́ подожди́те. Дверь бу́дет опеча́тана за́ново в ва́шем прису́тствии.", "en": "Then wait here. The door will be sealed again in your presence.",
+       "replies": [
+         {"ru": "А э́то надо́лго?", "en": "Will it take long?", "quality": "ok", "feedback": "A normal question, though it shows you are in a hurry to leave.", "next": "END"},
+         {"ru": "Хорошо́, то́лько не проверя́йте стелла́ж.", "en": "Fine, just don't check the shelving.", "quality": "bad", "feedback": "He had no plans to check the shelving. He does now.", "next": "END"},
+         {"ru": "Коне́чно. Пусть всё бу́дет офо́рмлено как поло́жено.", "en": "Of course. Let everything be done by the book.", "quality": "good", "feedback": "Как поло́жено, as it should be done, is music to a caretaker's ears.", "next": "END"}
+       ]}
+    ]
+  }
+}

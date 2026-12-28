@@ -1,0 +1,145 @@
+{
+  "id": "s3u07", "stage": 3, "order": 7,
+  "title": "Window number six", "titleRu": "Окно́ но́мер шесть",
+  "goal": "Handle forms, stamps and officials, and say what you want other people to do.",
+  "briefing": {
+    "title": "What you want someone else to do",
+    "blocks": [
+      {"kind": "text", "text": "Что́бы has two jobs. When both halves of the sentence share one person, use что́бы plus an infinitive: 'in order to'. When a new person has to act, use что́бы plus a past-tense form, even though you are talking about the future."},
+      {"kind": "table", "rows": [
+        ["", "same person", "new person"],
+        ["form", "что́бы + infinitive", "что́бы + past form"],
+        ["example", "Я здесь, что́бы пода́ть докуме́нты.", "Я хочу́, что́бы вы подписа́ли докуме́нты."],
+        ["meaning", "I am here to submit papers.", "I want you to sign the papers."]
+      ]},
+      {"kind": "example", "ru": "Она́ про́сит, что́бы мы подожда́ли.", "en": "She is asking us to wait."},
+      {"kind": "text", "text": "English 'I want you to sign' cannot be copied word for word. After хоте́ть and тре́бовать with a new person, go through что́бы. Попроси́ть gives you a choice: попроси́ть его́ подписа́ть or попроси́ть, что́бы он подписа́л."},
+      {"kind": "tip", "text": "At any window, try opening with У меня́ к вам про́сьба, 'I have a request for you'. It turns a demand into a favour, and favours tend to get done before lunch."}
+    ]
+  },
+  "words": [
+    {"id": "s3u07w01", "ru": "заявле́ние", "en": "application, formal statement", "pos": "noun", "hint": "Пода́ть заявле́ние is to submit one. Also what you write to leave a job.", "gender": "n", "pair": null},
+    {"id": "s3u07w02", "ru": "спра́вка", "en": "certificate, official note", "pos": "noun", "hint": "A paper that proves one fact: where you live, where you work, that you were ill.", "gender": "f", "pair": null},
+    {"id": "s3u07w03", "ru": "анке́та", "en": "form, questionnaire", "pos": "noun", "hint": "Related to French 'enquête', an inquiry.", "gender": "f", "pair": null},
+    {"id": "s3u07w04", "ru": "бланк", "en": "blank form, official template", "pos": "noun", "hint": "Cognate of 'blank'. The бланк is the empty sheet, the анке́та is the set of questions.", "gender": "m", "pair": null},
+    {"id": "s3u07w05", "ru": "печа́ть", "en": "stamp, seal", "pos": "noun", "hint": "You 'put' a stamp: поста́вить печа́ть. The same word also means 'print' and 'the press'.", "gender": "f", "pair": null},
+    {"id": "s3u07w06", "ru": "о́чередь", "en": "queue, turn", "pos": "noun", "hint": "Кто после́дний? is the classic question on joining one.", "gender": "f", "pair": null},
+    {"id": "s3u07w07", "ru": "тало́н", "en": "queue ticket, voucher", "pos": "noun", "hint": "The slip with your number from the machine at the door.", "gender": "m", "pair": null},
+    {"id": "s3u07w08", "ru": "ко́пия", "en": "copy", "pos": "noun", "hint": "Cognate. Сде́лать ко́пию is to make one.", "gender": "f", "pair": null},
+    {"id": "s3u07w09", "ru": "жа́лоба", "en": "complaint", "pos": "noun", "hint": "The noun behind жа́ловаться, to complain. Пода́ть жа́лобу is to file one.", "gender": "f", "pair": null},
+    {"id": "s3u07w10", "ru": "приём", "en": "reception, office hours", "pos": "noun", "hint": "Часы́ приёма on a door tells you when visitors are seen.", "gender": "m", "pair": null},
+    {"id": "s3u07w11", "ru": "чино́вник", "en": "official, civil servant", "pos": "noun", "hint": "From чин, rank. Fine about someone, less polite to their face.", "gender": "m", "pair": null},
+    {"id": "s3u07w12", "ru": "удостовере́ние", "en": "identity card, official ID", "pos": "noun", "hint": "Contains the root of ве́ра, faith: a paper that makes people believe you.", "gender": "n", "pair": null},
+    {"id": "s3u07w13", "ru": "разреше́ние", "en": "permit, permission", "pos": "noun", "hint": "From разреши́ть, to allow. Разреше́ние на рабо́ту is a work permit.", "gender": "n", "pair": null},
+    {"id": "s3u07w14", "ru": "отка́з", "en": "refusal", "pos": "noun", "hint": "The noun behind отказа́ть, to refuse.", "gender": "m", "pair": null},
+    {"id": "s3u07w15", "ru": "про́сьба", "en": "request", "pos": "noun", "hint": "The noun behind проси́ть. The с is voiced: it sounds like 'proz-ba'.", "gender": "f", "pair": null},
+    {"id": "s3u07w16", "ru": "тре́бовать", "en": "to demand, to require", "pos": "verb", "hint": "Much stronger than проси́ть. Save it for lawyers and rules.", "gender": null, "pair": "потре́бовать"},
+    {"id": "s3u07w17", "ru": "заполня́ть", "en": "to fill in", "pos": "verb", "hint": "Contains по́лный, full.", "gender": null, "pair": "запо́лнить"},
+    {"id": "s3u07w18", "ru": "подпи́сывать", "en": "to sign", "pos": "verb", "hint": null, "gender": null, "pair": "подписа́ть"},
+    {"id": "s3u07w19", "ru": "подава́ть", "en": "to submit, to hand in", "pos": "verb", "hint": "Дава́ть with под-. In a restaurant it means 'to serve'.", "gender": null, "pair": "пода́ть"},
+    {"id": "s3u07w20", "ru": "выдава́ть", "en": "to issue, to give out", "pos": "verb", "hint": "Вы- (out) plus дава́ть. It can also mean 'to give someone away', so mind your legend.", "gender": null, "pair": "вы́дать"},
+    {"id": "s3u07w21", "ru": "продлева́ть", "en": "to extend (in time)", "pos": "verb", "hint": "Related to дли́нный, long: you make the visa longer.", "gender": null, "pair": "продли́ть"},
+    {"id": "s3u07w22", "ru": "действи́тельный", "en": "valid", "pos": "adj", "hint": "On documents you meet the short form: действи́телен до, 'valid until'.", "gender": null, "pair": null},
+    {"id": "s3u07w23", "ru": "ли́чный", "en": "personal", "pos": "adj", "hint": "Related to лицо́, which means both 'face' and 'person'.", "gender": null, "pair": null},
+    {"id": "s3u07w24", "ru": "что́бы", "en": "in order to, so that", "pos": "conj", "hint": "Never followed by a present or future form.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u07s01", "ru": "Она́ пришла́ в часы́ приёма, что́бы пода́ть жа́лобу.", "en": "She came during office hours to file a complaint.", "focus": "пода́ть", "distractors": ["подала́", "подаёт", "пода́ст"]},
+    {"id": "s3u07s02", "ru": "Чино́вник хо́чет, что́бы вы запо́лнили анке́ту.", "en": "The official wants you to fill in the form.", "focus": "запо́лнили", "distractors": ["запо́лните", "запо́лнить", "заполня́ете"]},
+    {"id": "s3u07s03", "ru": "Попроси́те её, что́бы она́ сде́лала ко́пию па́спорта.", "en": "Ask her to make a copy of the passport.", "focus": "сде́лала", "distractors": ["сде́лает", "сде́лать", "де́лает"]},
+    {"id": "s3u07s04", "ru": "Мне ну́жно, что́бы спра́вку вы́дали до пя́тницы.", "en": "I need the certificate to be issued by Friday.", "focus": "вы́дали", "distractors": ["вы́дадут", "вы́дать", "выдаю́т"]},
+    {"id": "s3u07s05", "ru": "Без печа́ти и по́дписи э́та спра́вка недействи́тельна.", "en": "Without a stamp and a signature this certificate is not valid.", "focus": "печа́ти", "distractors": ["печа́ть", "печа́тью", "печа́тям"]},
+    {"id": "s3u07s06", "ru": "Возьми́те тало́н и подожди́те, пожа́луйста, в о́череди.", "en": "Take a ticket and wait in the queue, please.", "focus": "подожди́те", "distractors": ["подождёте", "подожда́ть", "подожди́"]},
+    {"id": "s3u07s07", "ru": "Срок ва́шей регистра́ции зака́нчивается в конце́ ме́сяца.", "en": "Your registration period runs out at the end of the month.", "focus": "ва́шей регистра́ции", "distractors": ["ва́ша регистра́ция", "ва́шу регистра́цию", "ва́шими регистра́циями"]},
+    {"id": "s3u07s08", "ru": "Она́ попроси́ла нас подписа́ть заявле́ние на второ́й страни́це.", "en": "She asked us to sign the application on the second page.", "focus": "подписа́ть", "distractors": ["подпи́шем", "подписа́ли", "подпи́шете"]},
+    {"id": "s3u07s09", "ru": "Нача́льник тре́бует, что́бы все докуме́нты бы́ли гото́вы сего́дня.", "en": "The boss demands that all the documents be ready today.", "focus": "бы́ли", "distractors": ["бу́дут", "быть", "есть"]},
+    {"id": "s3u07s10", "ru": "Я звоню́, что́бы узна́ть, гото́во ли моё разреше́ние.", "en": "I am calling to find out whether my permit is ready.", "focus": "узна́ть", "distractors": ["узна́ю", "узна́л", "узна́ла"]},
+    {"id": "s3u07s11", "ru": "Что́бы продли́ть ви́зу, нужны́ ва́ши ли́чные докуме́нты.", "en": "To extend the visa, your personal documents are needed.", "focus": "продли́ть", "distractors": ["продлю́", "продли́т", "продлева́ет"]},
+    {"id": "s3u07s12", "ru": "Мы получи́ли отка́з, потому́ что не хвата́ло одно́й ко́пии.", "en": "We got a refusal because one copy was missing.", "focus": "одно́й ко́пии", "distractors": ["одна́ ко́пия", "одну́ ко́пию", "одно́й ко́пией"]}
+  ],
+  "drills": [
+    {"id": "s3u07d1", "kind": "transformation", "instruction": "Turn the order into 'I want you to ...'.",
+     "model": {"cue": "Подпиши́те спра́вку.", "answer": "Я хочу́, что́бы вы подписа́ли спра́вку."},
+     "items": [
+       {"cue": "Запо́лните анке́ту.", "answer": "Я хочу́, что́бы вы запо́лнили анке́ту.", "distractors": ["Я хочу́, что́бы вы запо́лните анке́ту.", "Я хочу́, что́бы вы запо́лнить анке́ту.", "Я хочу́ вас запо́лнить анке́ту."]},
+       {"cue": "Позвони́те за́втра.", "answer": "Я хочу́, что́бы вы позвони́ли за́втра.", "distractors": ["Я хочу́, что́бы вы позвони́те за́втра.", "Я хочу́, что́бы вы позвони́ть за́втра.", "Я хочу́, что вы позвони́ли за́втра."]},
+       {"cue": "Сде́лайте ко́пию.", "answer": "Я хочу́, что́бы вы сде́лали ко́пию.", "distractors": ["Я хочу́, что́бы вы сде́лаете ко́пию.", "Я хочу́, что́бы вы сде́лать ко́пию.", "Я хочу́ вас сде́лать ко́пию."]},
+       {"cue": "Вы́дайте разреше́ние.", "answer": "Я хочу́, что́бы вы вы́дали разреше́ние.", "distractors": ["Я хочу́, что́бы вы вы́дадите разреше́ние.", "Я хочу́, что́бы вы вы́дать разреше́ние.", "Я хочу́, что вы вы́дали разреше́ние."]},
+       {"cue": "Принеси́те ли́чные докуме́нты.", "answer": "Я хочу́, что́бы вы принесли́ ли́чные докуме́нты.", "distractors": ["Я хочу́, что́бы вы принесёте ли́чные докуме́нты.", "Я хочу́, что́бы вы принести́ ли́чные докуме́нты.", "Я хочу́, что́бы вы принёс ли́чные докуме́нты."]},
+       {"cue": "Поста́вьте печа́ть.", "answer": "Я хочу́, что́бы вы поста́вили печа́ть.", "distractors": ["Я хочу́, что́бы вы поста́вите печа́ть.", "Я хочу́, что́бы вы поста́вить печа́ть.", "Я хочу́, что́бы вы поста́вил печа́ть."]}
+     ]},
+    {"id": "s3u07d2", "kind": "response", "instruction": "Explain the purpose with что́бы. Same person: infinitive. New person: past form.",
+     "model": {"cue": "Заче́м вам анке́та? (получи́ть ви́зу)", "answer": "Что́бы получи́ть ви́зу."},
+     "items": [
+       {"cue": "Заче́м вам спра́вка? (пода́ть заявле́ние)", "answer": "Что́бы пода́ть заявле́ние.", "distractors": ["Что́бы пода́м заявле́ние.", "Что пода́ть заявле́ние.", "Что́бы пода́ть заявле́нию."]},
+       {"cue": "Заче́м ему́ па́спорт? (получи́ть ключ)", "answer": "Что́бы получи́ть ключ.", "distractors": ["Что́бы полу́чит ключ.", "Что́бы он получи́ть ключ.", "Что́бы получи́ть ключо́м."]},
+       {"cue": "Заче́м вы ему́ звони́те? (он, принести́ ко́пию)", "answer": "Что́бы он принёс ко́пию.", "distractors": ["Что́бы он принесёт ко́пию.", "Что́бы он принести́ ко́пию.", "Что́бы его́ принёс ко́пию."]},
+       {"cue": "Заче́м ей тало́н? (не пропусти́ть о́чередь)", "answer": "Что́бы не пропусти́ть о́чередь.", "distractors": ["Что́бы не пропу́стит о́чередь.", "Что́бы она́ не пропусти́ть о́чередь.", "Что́бы не пропусти́ть о́чередью."]},
+       {"cue": "Заче́м вы пи́шете нача́льнику? (он, подписа́ть разреше́ние)", "answer": "Что́бы он подписа́л разреше́ние.", "distractors": ["Что́бы он подпи́шет разреше́ние.", "Что́бы он подписа́ть разреше́ние.", "Что́бы он подписа́л разреше́нием."]},
+       {"cue": "Заче́м им регистра́ция? (жить здесь зако́нно)", "answer": "Что́бы жить здесь зако́нно.", "distractors": ["Что́бы живу́т здесь зако́нно.", "Что́бы они́ жить здесь зако́нно.", "Что́бы жить здесь зако́нный."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u07i", "title": "The wrong window", "setting": "A crowded hall in a public service centre. Lena is not sure where to stand.",
+    "lines": [
+      {"speaker": "Ле́на", "ru": "Извини́те, вы в шесто́е окно́?", "en": "Excuse me, are you waiting for window six?"},
+      {"speaker": "Оле́г", "ru": "Да, но снача́ла возьми́те тало́н.", "en": "Yes, but take a ticket first."},
+      {"speaker": "Ле́на", "ru": "Тало́н у меня́ есть. Я хочу́ продли́ть регистра́цию.", "en": "I have a ticket. I want to extend my registration."},
+      {"speaker": "Оле́г", "ru": "Тогда́ вам в тре́тье окно́. Здесь то́лько выдаю́т спра́вки.", "en": "Then you need window three. Here they only issue certificates."},
+      {"speaker": "Ле́на", "ru": "Но мне сказа́ли, что́бы я подошла́ сюда́!", "en": "But I was told to come here!"},
+      {"speaker": "Оле́г", "ru": "Здесь всем так говоря́т. Анке́ту вы запо́лнили?", "en": "They tell everyone that here. Have you filled in the form?"},
+      {"speaker": "Ле́на", "ru": "Да, и ко́пию па́спорта сде́лала.", "en": "Yes, and I made a copy of my passport."},
+      {"speaker": "Оле́г", "ru": "А по́дпись где? Без по́дписи заявле́ние не при́мут.", "en": "And where is the signature? They will not accept the application without a signature."},
+      {"speaker": "Ле́на", "ru": "Ой! Да́йте, пожа́луйста, ру́чку.", "en": "Oh! Could you give me a pen, please?"}
+    ],
+    "questions": [
+      {"q": "What does Lena want to do?", "choices": ["Get a new passport", "Complain about the queue", "Extend her registration"], "answer": 2},
+      {"q": "What do they do at window six?", "choices": ["Issue certificates", "Make copies", "Accept applications"], "answer": 0},
+      {"q": "What has Lena forgotten?", "choices": ["The form", "Her signature", "The copy of her passport"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s3u07o", "title": "One stamp short", "setting": "Window number six, twenty minutes before closing.",
+    "brief": "Your cover: a translator who rents a flat nearby. You need a registration certificate today. Be precise, patient and pleasant.",
+    "npc": {"name": "Мари́на Ви́кторовна", "role": "Clerk at window six"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Сле́дующий! Что у вас?", "en": "Next! What have you got?",
+       "replies": [
+         {"ru": "Мне спра́вку.", "en": "A certificate for me.", "quality": "ok", "feedback": "Window shorthand that locals really use, but a greeting would warm up the next five minutes.", "next": "n3"},
+         {"ru": "До́брый день! Мне нужна́ спра́вка о регистра́ции.", "en": "Good afternoon! I need a registration certificate.", "quality": "good", "feedback": "A greeting, then нужна́ agreeing with спра́вка, then the exact paper. A clerk's dream.", "next": "n3"},
+         {"ru": "Я хочу́, что́бы вы рабо́тали быстре́е.", "en": "I want you to work faster.", "quality": "bad", "feedback": "A flawless что́бы clause and a terrible idea. Now she will read every line twice.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Быстре́е? А почему́ тогда́ у вас анке́та пуста́я?", "en": "Faster? Then why is your form empty?",
+       "replies": [
+         {"ru": "Извини́те, пожа́луйста. Я сейча́с всё запо́лню.", "en": "I am sorry. I will fill everything in right now.", "quality": "good", "feedback": "An apology plus a perfective promise: the form will be complete. The mood improves.", "next": "n3"},
+         {"ru": "Потому́ что она́ сли́шком дли́нная.", "en": "Because it is too long.", "quality": "bad", "feedback": "Good Russian, but it is your second complaint in one minute.", "next": "n3"},
+         {"ru": "Извини́те. А её на́до запо́лнить?", "en": "Sorry. Does it have to be filled in?", "quality": "ok", "feedback": "The apology helps. The question shows that you did not read the sign.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Для спра́вки нужны́ анке́та и ко́пия па́спорта. Всё есть?", "en": "For the certificate I need the form and a copy of your passport. Do you have everything?",
+       "replies": [
+         {"ru": "Да, вот анке́та, а вот ко́пию.", "en": "Yes, here is the form, and here is the copy.", "quality": "bad", "feedback": "When you hand something over, вот takes the nominative: вот ко́пия.", "next": "n4"},
+         {"ru": "Да, вот анке́та, а вот ко́пия.", "en": "Yes, here is the form, and here is the copy.", "quality": "good", "feedback": "You name each paper as you hand it over. Nothing left to ask.", "next": "n4"},
+         {"ru": "Ка́жется, да.", "en": "I think so.", "quality": "ok", "feedback": "Natural, but 'I think so' invites her to check the whole pile.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Здесь нет по́дписи. И заче́м вам э́та спра́вка?", "en": "There is no signature here. And what do you need this certificate for?",
+       "replies": [
+         {"ru": "На́до.", "en": "I just need it.", "quality": "ok", "feedback": "People do say it, but it is short enough to sound secretive.", "next": "n5"},
+         {"ru": "Что́бы хозя́ин кварти́ры спит споко́йно.", "en": "So that my landlord sleeps soundly.", "quality": "bad", "feedback": "Nice joke, wrong form. A new person after что́бы needs the past form: что́бы хозя́ин спал.", "next": "n5"},
+         {"ru": "Сейча́с подпишу́. Она́ нужна́, что́бы продли́ть аре́нду.", "en": "I will sign now. It is needed to extend my lease.", "quality": "good", "feedback": "You fix the problem first, then give a purpose with что́бы plus infinitive. Perfectly dull, as it should be.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Хорошо́. Спра́вка бу́дет гото́ва че́рез неде́лю.", "en": "All right. The certificate will be ready in a week.",
+       "replies": [
+         {"ru": "У меня́ к вам больша́я про́сьба: мо́жно получи́ть её сего́дня?", "en": "I have a big favour to ask: could I get it today?", "quality": "good", "feedback": "The polite formula does its work. You made it a favour, so she can be generous.", "next": "n6"},
+         {"ru": "А мо́жно сего́дня?", "en": "Could it be today?", "quality": "ok", "feedback": "Fine and natural. A little more softness gives her a reason to say yes.", "next": "n6"},
+         {"ru": "Я тре́бую, что́бы вы вы́дали её сего́дня!", "en": "I demand that you issue it today!", "quality": "bad", "feedback": "The grammar is excellent. Тре́бовать belongs in a formal complaint, not in a request for a favour.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ну ла́дно, сде́лаю сейча́с. Печа́ть вам поста́вят в окне́ но́мер во́семь.", "en": "Oh, all right, I will do it now. They will stamp it for you at window eight.",
+       "replies": [
+         {"ru": "Спаси́бо, но печа́ть мне не нужна́.", "en": "Thank you, but I do not need a stamp.", "quality": "bad", "feedback": "Correct Russian, but without печа́ть the certificate is just a sheet of paper.", "next": "END"},
+         {"ru": "Опя́ть друго́е окно́? Ну ла́дно.", "en": "Another window again? Oh well.", "quality": "ok", "feedback": "Every local has thought it. The professionals keep it to themselves.", "next": "END"},
+         {"ru": "Спаси́бо огро́мное! Вы мне о́чень помогли́.", "en": "Thank you so much! You have helped me a lot.", "quality": "good", "feedback": "Помо́чь with the dative мне, and warm thanks. Window six will remember you kindly.", "next": "END"}
+       ]}
+    ]
+  }
+}

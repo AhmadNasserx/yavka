@@ -1,0 +1,1616 @@
+{
+ "names": [
+  {
+   "gender": "m",
+   "first": "Алексе́й",
+   "patronymic": "Дми́триевич",
+   "surname": "Соколо́в"
+  },
+  {
+   "gender": "m",
+   "first": "Андре́й",
+   "patronymic": "Петро́вич",
+   "surname": "Ряби́нин"
+  },
+  {
+   "gender": "m",
+   "first": "Ники́та",
+   "patronymic": "Оле́гович",
+   "surname": "Заха́ров"
+  },
+  {
+   "gender": "m",
+   "first": "Па́вел",
+   "patronymic": "Андре́евич",
+   "surname": "Белозёров"
+  },
+  {
+   "gender": "m",
+   "first": "Рома́н",
+   "patronymic": "И́горевич",
+   "surname": "Тума́нов"
+  },
+  {
+   "gender": "m",
+   "first": "Макси́м",
+   "patronymic": "Ви́кторович",
+   "surname": "Дени́сов"
+  },
+  {
+   "gender": "f",
+   "first": "А́нна",
+   "patronymic": "Ви́кторовна",
+   "surname": "Снегирёва"
+  },
+  {
+   "gender": "f",
+   "first": "Мари́я",
+   "patronymic": "Андре́евна",
+   "surname": "Оре́хова"
+  },
+  {
+   "gender": "f",
+   "first": "Еле́на",
+   "patronymic": "Миха́йловна",
+   "surname": "Сини́цына"
+  },
+  {
+   "gender": "f",
+   "first": "О́льга",
+   "patronymic": "Дми́триевна",
+   "surname": "Берёзкина"
+  },
+  {
+   "gender": "f",
+   "first": "Татья́на",
+   "patronymic": "И́горевна",
+   "surname": "Кругло́ва"
+  },
+  {
+   "gender": "f",
+   "first": "Екатери́на",
+   "patronymic": "Оле́говна",
+   "surname": "Фили́ппова"
+  }
+ ],
+ "towns": [
+  {
+   "ru": "Каза́нь",
+   "prep": "в Каза́ни",
+   "gen": "из Каза́ни",
+   "en": "Kazan"
+  },
+  {
+   "ru": "Екатеринбу́рг",
+   "prep": "в Екатеринбу́рге",
+   "gen": "из Екатеринбу́рга",
+   "en": "Yekaterinburg"
+  },
+  {
+   "ru": "Новосиби́рск",
+   "prep": "в Новосиби́рске",
+   "gen": "из Новосиби́рска",
+   "en": "Novosibirsk"
+  },
+  {
+   "ru": "Ту́ла",
+   "prep": "в Ту́ле",
+   "gen": "из Ту́лы",
+   "en": "Tula"
+  },
+  {
+   "ru": "Яросла́вль",
+   "prep": "в Яросла́вле",
+   "gen": "из Яросла́вля",
+   "en": "Yaroslavl"
+  },
+  {
+   "ru": "Во́логда",
+   "prep": "в Во́логде",
+   "gen": "из Во́логды",
+   "en": "Vologda"
+  },
+  {
+   "ru": "Ирку́тск",
+   "prep": "в Ирку́тске",
+   "gen": "из Ирку́тска",
+   "en": "Irkutsk"
+  },
+  {
+   "ru": "Пермь",
+   "prep": "в Перми́",
+   "gen": "из Пе́рми",
+   "en": "Perm"
+  },
+  {
+   "ru": "Псков",
+   "prep": "в Пско́ве",
+   "gen": "из Пско́ва",
+   "en": "Pskov"
+  },
+  {
+   "ru": "Сама́ра",
+   "prep": "в Сама́ре",
+   "gen": "из Сама́ры",
+   "en": "Samara"
+  },
+  {
+   "ru": "Калинингра́д",
+   "prep": "в Калинингра́де",
+   "gen": "из Калинингра́да",
+   "en": "Kaliningrad"
+  },
+  {
+   "ru": "Петрозаво́дск",
+   "prep": "в Петрозаво́дске",
+   "gen": "из Петрозаво́дска",
+   "en": "Petrozavodsk"
+  }
+ ],
+ "jobs": [
+  {
+   "ru": "перево́дчик",
+   "en": "translator",
+   "instr": "перево́дчиком"
+  },
+  {
+   "ru": "врач",
+   "en": "doctor",
+   "instr": "врачо́м"
+  },
+  {
+   "ru": "инжене́р",
+   "en": "engineer",
+   "instr": "инжене́ром"
+  },
+  {
+   "ru": "архите́ктор",
+   "en": "architect",
+   "instr": "архите́ктором"
+  },
+  {
+   "ru": "фото́граф",
+   "en": "photographer",
+   "instr": "фото́графом"
+  },
+  {
+   "ru": "экономи́ст",
+   "en": "economist",
+   "instr": "экономи́стом"
+  },
+  {
+   "ru": "юри́ст",
+   "en": "lawyer",
+   "instr": "юри́стом"
+  },
+  {
+   "ru": "диза́йнер",
+   "en": "designer",
+   "instr": "диза́йнером"
+  },
+  {
+   "ru": "программи́ст",
+   "en": "programmer",
+   "instr": "программи́стом"
+  },
+  {
+   "ru": "реда́ктор",
+   "en": "editor",
+   "instr": "реда́ктором"
+  },
+  {
+   "ru": "био́лог",
+   "en": "biologist",
+   "instr": "био́логом"
+  },
+  {
+   "ru": "бухга́лтер",
+   "en": "accountant",
+   "instr": "бухга́лтером"
+  }
+ ],
+ "islands": [
+  {
+   "id": "i1",
+   "cefr": "A1",
+   "title": "Who I am",
+   "titleRu": "Кто я",
+   "when": "When someone new asks who you are.",
+   "lines": [
+    {
+     "ru": "Здра́вствуйте! Меня́ зову́т {first}.",
+     "en": "Hello! My name is {first}."
+    },
+    {
+     "ru": "Моя́ фами́лия {surname}.",
+     "en": "My surname is {surname}."
+    },
+    {
+     "ru": "Я {townGen}.",
+     "en": "I am from {town}."
+    },
+    {
+     "ru": "Сейча́с я живу́ в Москве́.",
+     "en": "Now I live in Moscow."
+    },
+    {
+     "ru": "Я рабо́таю {jobInstr}.",
+     "en": "My line of work: {job}."
+    },
+    {
+     "ru": "Я говорю́ {languages}.",
+     "en": "I speak {languages}."
+    },
+    {
+     "ru": "О́чень прия́тно!",
+     "en": "Very nice to meet you!"
+    }
+   ],
+   "slots": [
+    {
+     "key": "languages",
+     "label": "Your languages",
+     "options": [
+      {
+       "ru": "по-ру́сски и по-англи́йски",
+       "en": "Russian and English"
+      },
+      {
+       "ru": "по-ру́сски и по-неме́цки",
+       "en": "Russian and German"
+      },
+      {
+       "ru": "по-ру́сски и по-францу́зски",
+       "en": "Russian and French"
+      },
+      {
+       "ru": "по-ру́сски и по-испа́нски",
+       "en": "Russian and Spanish"
+      },
+      {
+       "ru": "по-ру́сски и по-ара́бски",
+       "en": "Russian and Arabic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i2",
+   "cefr": "A1",
+   "title": "My usual order",
+   "titleRu": "Мой обы́чный зака́з",
+   "when": "When the waiter arrives before you are ready.",
+   "lines": [
+    {
+     "ru": "До́брый день! Мо́жно меню́?",
+     "en": "Good afternoon! Could I have the menu?"
+    },
+    {
+     "ru": "Мне, пожа́луйста, {drink}.",
+     "en": "For me, {drink}, please."
+    },
+    {
+     "ru": "И ещё {food}.",
+     "en": "And also {food}."
+    },
+    {
+     "ru": "Я ча́сто пью {drink}.",
+     "en": "I often drink {drink}."
+    },
+    {
+     "ru": "Спаси́бо, э́то всё.",
+     "en": "Thank you, that is all."
+    },
+    {
+     "ru": "Ско́лько с меня́?",
+     "en": "How much do I owe you?"
+    }
+   ],
+   "slots": [
+    {
+     "key": "drink",
+     "label": "Your usual drink",
+     "options": [
+      {
+       "ru": "чай без са́хара",
+       "en": "tea without sugar"
+      },
+      {
+       "ru": "чёрный ко́фе",
+       "en": "black coffee"
+      },
+      {
+       "ru": "зелёный чай",
+       "en": "green tea"
+      },
+      {
+       "ru": "апельси́новый сок",
+       "en": "orange juice"
+      },
+      {
+       "ru": "ко́фе с молоко́м",
+       "en": "coffee with milk"
+      }
+     ]
+    },
+    {
+     "key": "food",
+     "label": "Something to eat",
+     "options": [
+      {
+       "ru": "бутербро́д с сы́ром",
+       "en": "a cheese sandwich"
+      },
+      {
+       "ru": "борщ со смета́ной",
+       "en": "borscht with sour cream"
+      },
+      {
+       "ru": "омле́т с гриба́ми",
+       "en": "a mushroom omelette"
+      },
+      {
+       "ru": "сала́т с ку́рицей",
+       "en": "a chicken salad"
+      },
+      {
+       "ru": "я́блочный пиро́г",
+       "en": "apple pie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i3",
+   "cefr": "A1",
+   "title": "My day",
+   "titleRu": "Мой день",
+   "when": "When someone wonders what you do all day.",
+   "lines": [
+    {
+     "ru": "Обы́чно я встаю́ {wakeUp}.",
+     "en": "I usually get up {wakeUp}."
+    },
+    {
+     "ru": "Я за́втракаю до́ма и пью {morningDrink}.",
+     "en": "I have breakfast at home and drink {morningDrink}."
+    },
+    {
+     "ru": "Пото́м я е́ду на рабо́ту {transport}.",
+     "en": "Then I go to work {transport}."
+    },
+    {
+     "ru": "Днём я мно́го рабо́таю.",
+     "en": "During the day I work a lot."
+    },
+    {
+     "ru": "Ве́чером я {evening}.",
+     "en": "In the evening I {evening}."
+    },
+    {
+     "ru": "Я ложу́сь спать в оди́ннадцать часо́в.",
+     "en": "I go to bed at eleven o'clock."
+    }
+   ],
+   "slots": [
+    {
+     "key": "wakeUp",
+     "label": "When you get up",
+     "options": [
+      {
+       "ru": "в шесть часо́в",
+       "en": "at six o'clock"
+      },
+      {
+       "ru": "в семь часо́в",
+       "en": "at seven o'clock"
+      },
+      {
+       "ru": "в во́семь часо́в",
+       "en": "at eight o'clock"
+      },
+      {
+       "ru": "о́чень ра́но",
+       "en": "very early"
+      }
+     ]
+    },
+    {
+     "key": "morningDrink",
+     "label": "Your morning drink",
+     "options": [
+      {
+       "ru": "чай",
+       "en": "tea"
+      },
+      {
+       "ru": "ко́фе",
+       "en": "coffee"
+      },
+      {
+       "ru": "чай с лимо́ном",
+       "en": "tea with lemon"
+      },
+      {
+       "ru": "ко́фе с молоко́м",
+       "en": "coffee with milk"
+      }
+     ]
+    },
+    {
+     "key": "transport",
+     "label": "How you get to work",
+     "options": [
+      {
+       "ru": "на метро́",
+       "en": "by metro"
+      },
+      {
+       "ru": "на авто́бусе",
+       "en": "by bus"
+      },
+      {
+       "ru": "на трамва́е",
+       "en": "by tram"
+      },
+      {
+       "ru": "на маши́не",
+       "en": "by car"
+      },
+      {
+       "ru": "на такси́",
+       "en": "by taxi"
+      }
+     ]
+    },
+    {
+     "key": "evening",
+     "label": "Your evenings",
+     "options": [
+      {
+       "ru": "чита́ю",
+       "en": "read"
+      },
+      {
+       "ru": "гото́влю у́жин",
+       "en": "cook dinner"
+      },
+      {
+       "ru": "смотрю́ фи́льмы",
+       "en": "watch films"
+      },
+      {
+       "ru": "гуля́ю в па́рке",
+       "en": "walk in the park"
+      },
+      {
+       "ru": "слу́шаю му́зыку",
+       "en": "listen to music"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i4",
+   "cefr": "A1",
+   "title": "The family photo",
+   "titleRu": "Моя́ семья́",
+   "when": "When a photo on your phone starts a conversation.",
+   "lines": [
+    {
+     "ru": "У меня́ {family} семья́.",
+     "en": "I have {family} family."
+    },
+    {
+     "ru": "Э́то моя́ ма́ма, а э́то мой па́па.",
+     "en": "This is my mum, and this is my dad."
+    },
+    {
+     "ru": "Мои́ роди́тели живу́т {townPrep}.",
+     "en": "My parents live in {town}."
+    },
+    {
+     "ru": "У меня́ есть {sibling}.",
+     "en": "I have {sibling}."
+    },
+    {
+     "ru": "Ещё у нас есть {pet}.",
+     "en": "We also have {pet}."
+    },
+    {
+     "ru": "Мы ча́сто говори́м по телефо́ну.",
+     "en": "We often talk on the phone."
+    }
+   ],
+   "slots": [
+    {
+     "key": "family",
+     "label": "What your family is like",
+     "options": [
+      {
+       "ru": "больша́я",
+       "en": "a big"
+      },
+      {
+       "ru": "ма́ленькая",
+       "en": "a small"
+      },
+      {
+       "ru": "дру́жная",
+       "en": "a close"
+      },
+      {
+       "ru": "обы́чная",
+       "en": "an ordinary"
+      }
+     ]
+    },
+    {
+     "key": "sibling",
+     "label": "Brothers and sisters",
+     "options": [
+      {
+       "ru": "брат",
+       "en": "a brother"
+      },
+      {
+       "ru": "сестра́",
+       "en": "a sister"
+      },
+      {
+       "ru": "брат и сестра́",
+       "en": "a brother and a sister"
+      },
+      {
+       "ru": "два бра́та",
+       "en": "two brothers"
+      },
+      {
+       "ru": "две сестры́",
+       "en": "two sisters"
+      }
+     ]
+    },
+    {
+     "key": "pet",
+     "label": "The family pet",
+     "options": [
+      {
+       "ru": "кот",
+       "en": "a cat"
+      },
+      {
+       "ru": "соба́ка",
+       "en": "a dog"
+      },
+      {
+       "ru": "попуга́й",
+       "en": "a parrot"
+      },
+      {
+       "ru": "хомя́к",
+       "en": "a hamster"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i5",
+   "cefr": "A2",
+   "title": "Why Russian",
+   "titleRu": "Почему́ я учу́ ру́сский",
+   "when": "When someone hears your accent and gets curious.",
+   "lines": [
+    {
+     "ru": "Я учу́ ру́сский уже́ {duration}.",
+     "en": "I have been learning Russian for {duration} now."
+    },
+    {
+     "ru": "Я учу́ его́, потому́ что {reason}.",
+     "en": "I am learning it because {reason}."
+    },
+    {
+     "ru": "Мне пока́ тру́дно запомина́ть {hard}.",
+     "en": "I still find it hard to remember {hard}."
+    },
+    {
+     "ru": "Мне нужна́ пра́ктика, поэ́тому я мно́го говорю́.",
+     "en": "I need practice, so I talk a lot."
+    },
+    {
+     "ru": "Е́сли я де́лаю оши́бку, поправля́йте меня́, пожа́луйста.",
+     "en": "If I make a mistake, please correct me."
+    },
+    {
+     "ru": "И говори́те, пожа́луйста, не о́чень бы́стро.",
+     "en": "And please do not speak too fast."
+    }
+   ],
+   "slots": [
+    {
+     "key": "duration",
+     "label": "How long you have studied",
+     "options": [
+      {
+       "ru": "три ме́сяца",
+       "en": "three months"
+      },
+      {
+       "ru": "полго́да",
+       "en": "half a year"
+      },
+      {
+       "ru": "почти́ год",
+       "en": "almost a year"
+      },
+      {
+       "ru": "год",
+       "en": "a year"
+      },
+      {
+       "ru": "два го́да",
+       "en": "two years"
+      }
+     ]
+    },
+    {
+     "key": "reason",
+     "label": "Your reason",
+     "options": [
+      {
+       "ru": "мне нра́вится, как он звучи́т",
+       "en": "I like the way it sounds"
+      },
+      {
+       "ru": "я хочу́ чита́ть ру́сские кни́ги",
+       "en": "I want to read Russian books"
+      },
+      {
+       "ru": "он ну́жен мне для рабо́ты",
+       "en": "I need it for work"
+      },
+      {
+       "ru": "у меня́ есть друзья́ в Росси́и",
+       "en": "I have friends in Russia"
+      }
+     ]
+    },
+    {
+     "key": "hard",
+     "label": "The hard part",
+     "options": [
+      {
+       "ru": "падежи́",
+       "en": "the cases"
+      },
+      {
+       "ru": "ударе́ния",
+       "en": "the stresses"
+      },
+      {
+       "ru": "глаго́лы движе́ния",
+       "en": "verbs of motion"
+      },
+      {
+       "ru": "дли́нные слова́",
+       "en": "long words"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i6",
+   "cefr": "A2",
+   "title": "My weekend",
+   "titleRu": "Мои́ выходны́е",
+   "when": "When Friday small talk begins.",
+   "lines": [
+    {
+     "ru": "По суббо́там я люблю́ поспа́ть подо́льше.",
+     "en": "On Saturdays I like to sleep in."
+    },
+    {
+     "ru": "Пото́м я обы́чно иду́ {place}.",
+     "en": "Then I usually go {place}."
+    },
+    {
+     "ru": "Днём я встреча́юсь {company}.",
+     "en": "In the afternoon I meet up with {company}."
+    },
+    {
+     "ru": "Мы пьём ко́фе и до́лго разгова́риваем.",
+     "en": "We drink coffee and talk for a long time."
+    },
+    {
+     "ru": "В воскресе́нье я отдыха́ю до́ма и {homeTime}.",
+     "en": "On Sunday I rest at home and {homeTime}."
+    },
+    {
+     "ru": "Ве́чером я гото́влюсь к рабо́чей неде́ле.",
+     "en": "In the evening I get ready for the working week."
+    },
+    {
+     "ru": "А вы как отдыха́ете?",
+     "en": "And how do you relax?"
+    }
+   ],
+   "slots": [
+    {
+     "key": "place",
+     "label": "Where you go",
+     "options": [
+      {
+       "ru": "на ры́нок",
+       "en": "to the market"
+      },
+      {
+       "ru": "в парк",
+       "en": "to the park"
+      },
+      {
+       "ru": "в бассе́йн",
+       "en": "to the swimming pool"
+      },
+      {
+       "ru": "в спортза́л",
+       "en": "to the gym"
+      },
+      {
+       "ru": "в библиоте́ку",
+       "en": "to the library"
+      }
+     ]
+    },
+    {
+     "key": "company",
+     "label": "Who you meet",
+     "options": [
+      {
+       "ru": "с друзья́ми",
+       "en": "friends"
+      },
+      {
+       "ru": "с колле́гами",
+       "en": "colleagues"
+      },
+      {
+       "ru": "с бра́том",
+       "en": "my brother"
+      },
+      {
+       "ru": "с сестро́й",
+       "en": "my sister"
+      },
+      {
+       "ru": "с сосе́дями",
+       "en": "the neighbours"
+      }
+     ]
+    },
+    {
+     "key": "homeTime",
+     "label": "Your quiet Sunday",
+     "options": [
+      {
+       "ru": "чита́ю детекти́в",
+       "en": "read a detective novel"
+      },
+      {
+       "ru": "пеку́ пироги́",
+       "en": "bake pies"
+      },
+      {
+       "ru": "смотрю́ сериа́л",
+       "en": "watch a series"
+      },
+      {
+       "ru": "слу́шаю подка́сты",
+       "en": "listen to podcasts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i7",
+   "cefr": "A2",
+   "title": "My neighbourhood",
+   "titleRu": "Мой райо́н",
+   "when": "When someone asks where exactly you live.",
+   "lines": [
+    {
+     "ru": "Я живу́ в Москве́, {district}.",
+     "en": "I live in Moscow, {district}."
+    },
+    {
+     "ru": "Я снима́ю кварти́ру на {floor} этаже́.",
+     "en": "I rent a flat on the {floor} floor."
+    },
+    {
+     "ru": "Из окна́ ви́дно {view}.",
+     "en": "From the window you can see {view}."
+    },
+    {
+     "ru": "Ря́дом есть магази́н, апте́ка и остано́вка авто́буса.",
+     "en": "There is a shop, a pharmacy and a bus stop nearby."
+    },
+    {
+     "ru": "До це́нтра мо́жно дое́хать {travelTime}.",
+     "en": "You can get to the centre {travelTime}."
+    },
+    {
+     "ru": "Сосе́ди у меня́ споко́йные и ве́жливые.",
+     "en": "My neighbours are quiet and polite."
+    }
+   ],
+   "slots": [
+    {
+     "key": "district",
+     "label": "Your part of town",
+     "options": [
+      {
+       "ru": "в ти́хом райо́не",
+       "en": "in a quiet area"
+      },
+      {
+       "ru": "на окра́ине го́рода",
+       "en": "on the edge of the city"
+      },
+      {
+       "ru": "недалеко́ от вокза́ла",
+       "en": "not far from the station"
+      },
+      {
+       "ru": "ря́дом с университе́том",
+       "en": "next to the university"
+      }
+     ]
+    },
+    {
+     "key": "floor",
+     "label": "Your floor",
+     "options": [
+      {
+       "ru": "тре́тьем",
+       "en": "third"
+      },
+      {
+       "ru": "пя́том",
+       "en": "fifth"
+      },
+      {
+       "ru": "седьмо́м",
+       "en": "seventh"
+      },
+      {
+       "ru": "девя́том",
+       "en": "ninth"
+      }
+     ]
+    },
+    {
+     "key": "view",
+     "label": "The view",
+     "options": [
+      {
+       "ru": "ста́рый двор",
+       "en": "an old courtyard"
+      },
+      {
+       "ru": "весь го́род",
+       "en": "the whole city"
+      },
+      {
+       "ru": "небольшо́й парк",
+       "en": "a small park"
+      },
+      {
+       "ru": "широ́кий мост",
+       "en": "a wide bridge"
+      }
+     ]
+    },
+    {
+     "key": "travelTime",
+     "label": "Time to the centre",
+     "options": [
+      {
+       "ru": "за два́дцать мину́т",
+       "en": "in twenty minutes"
+      },
+      {
+       "ru": "за со́рок мину́т",
+       "en": "in forty minutes"
+      },
+      {
+       "ru": "за полчаса́",
+       "en": "in half an hour"
+      },
+      {
+       "ru": "за час",
+       "en": "in an hour"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i8",
+   "cefr": "B1",
+   "title": "My story so far",
+   "titleRu": "Моя́ исто́рия",
+   "when": "When a new acquaintance wants the longer version.",
+   "lines": [
+    {
+     "ru": "Я {g:роди́лся|родила́сь} {townPrep}, там прошло́ моё де́тство.",
+     "en": "I was born in {town} and spent my childhood there."
+    },
+    {
+     "ru": "По́сле шко́лы я {g:поступи́л|поступи́ла} в университе́т и {g:перее́хал|перее́хала} в друго́й го́род.",
+     "en": "After school I got into university and moved to another city."
+    },
+    {
+     "ru": "По профе́ссии я {job}, и э́та рабо́та мне до сих пор нра́вится.",
+     "en": "By profession: {job}, and I still like the work."
+    },
+    {
+     "ru": "В нача́ле бы́ло непро́сто, но мне помогли́ {helpers}.",
+     "en": "It was not easy at first, but {helpers} helped me."
+    },
+    {
+     "ru": "Бо́льше всего́ в рабо́те я ценю́ {value}.",
+     "en": "What I value most at work is {value}."
+    },
+    {
+     "ru": "Сейча́с я живу́ в Москве́ и привыка́ю к но́вому ри́тму.",
+     "en": "Now I live in Moscow and am getting used to a new rhythm."
+    },
+    {
+     "ru": "А что бу́дет да́льше, посмо́трим.",
+     "en": "And as for what comes next, we shall see."
+    }
+   ],
+   "slots": [
+    {
+     "key": "helpers",
+     "label": "Who helped you",
+     "options": [
+      {
+       "ru": "колле́ги",
+       "en": "my colleagues"
+      },
+      {
+       "ru": "друзья́",
+       "en": "my friends"
+      },
+      {
+       "ru": "роди́тели",
+       "en": "my parents"
+      },
+      {
+       "ru": "преподава́тели",
+       "en": "my teachers"
+      }
+     ]
+    },
+    {
+     "key": "value",
+     "label": "What you value at work",
+     "options": [
+      {
+       "ru": "свобо́ду",
+       "en": "freedom"
+      },
+      {
+       "ru": "хоро́шую кома́нду",
+       "en": "a good team"
+      },
+      {
+       "ru": "поря́док и я́сные пра́вила",
+       "en": "order and clear rules"
+      },
+      {
+       "ru": "возмо́жность учи́ться но́вому",
+       "en": "the chance to learn new things"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i9",
+   "cefr": "B1",
+   "title": "The wrong train",
+   "titleRu": "Не тот по́езд",
+   "when": "When the table is waiting for a story.",
+   "lines": [
+    {
+     "ru": "Одна́жды мы с друзья́ми пое́хали {destination}.",
+     "en": "Once my friends and I set off {destination}."
+    },
+    {
+     "ru": "На вокза́л мы прие́хали за пять мину́т до отправле́ния.",
+     "en": "We got to the station five minutes before departure."
+    },
+    {
+     "ru": "Оказа́лось, что наш по́езд стои́т у друго́й платфо́рмы.",
+     "en": "It turned out that our train was at a different platform."
+    },
+    {
+     "ru": "Мы побежа́ли, и по доро́ге я {g:потеря́л|потеря́ла} {lostItem}.",
+     "en": "We ran, and on the way I lost {lostItem}."
+    },
+    {
+     "ru": "В ваго́н мы вошли́ в после́днюю секу́нду.",
+     "en": "We got into the carriage at the last second."
+    },
+    {
+     "ru": "И то́лько пото́м заме́тили, что по́езд идёт в обра́тную сто́рону.",
+     "en": "And only then did we notice that the train was going the opposite way."
+    },
+    {
+     "ru": "С тех пор я всегда́ проверя́ю табло́ два ра́за.",
+     "en": "Since then I always check the departures board twice."
+    }
+   ],
+   "slots": [
+    {
+     "key": "destination",
+     "label": "Where you were going",
+     "options": [
+      {
+       "ru": "на да́чу",
+       "en": "to the dacha"
+      },
+      {
+       "ru": "на мо́ре",
+       "en": "to the seaside"
+      },
+      {
+       "ru": "в го́ры",
+       "en": "to the mountains"
+      },
+      {
+       "ru": "на о́зеро",
+       "en": "to the lake"
+      }
+     ]
+    },
+    {
+     "key": "lostItem",
+     "label": "What you lost",
+     "options": [
+      {
+       "ru": "зонт",
+       "en": "my umbrella"
+      },
+      {
+       "ru": "ша́пку",
+       "en": "my hat"
+      },
+      {
+       "ru": "перча́тку",
+       "en": "a glove"
+      },
+      {
+       "ru": "паке́т с бутербро́дами",
+       "en": "the bag of sandwiches"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "cefr": "B1",
+   "title": "City or countryside",
+   "titleRu": "Го́род и́ли дере́вня",
+   "when": "When someone asks for your opinion and expects more than one sentence.",
+   "lines": [
+    {
+     "ru": "Меня́ ча́сто спра́шивают, где лу́чше жить: в го́роде и́ли в дере́вне.",
+     "en": "People often ask me where it is better to live: in the city or in the countryside."
+    },
+    {
+     "ru": "С одно́й стороны́, в го́роде всегда́ ря́дом {cityLife}.",
+     "en": "On the one hand, in the city you always have {cityLife} close by."
+    },
+    {
+     "ru": "С друго́й стороны́, там шу́мно, и все куда́-то спеша́т.",
+     "en": "On the other hand, it is noisy there and everyone is rushing somewhere."
+    },
+    {
+     "ru": "В дере́вне мне бы не хвата́ло {missing}.",
+     "en": "In the countryside I would miss {missing}."
+    },
+    {
+     "ru": "Зато́ там мо́жно {villageJoy}.",
+     "en": "But then you can {villageJoy} there."
+    },
+    {
+     "ru": "Поэ́тому я бы {g:вы́брал|вы́брала} ма́ленький го́род недалеко́ от большо́го.",
+     "en": "So I would choose a small town not far from a big one."
+    },
+    {
+     "ru": "А вам где бо́льше нра́вится?",
+     "en": "And where do you like it better?"
+    }
+   ],
+   "slots": [
+    {
+     "key": "cityLife",
+     "label": "What the city gives you",
+     "options": [
+      {
+       "ru": "теа́тры, рабо́та и друзья́",
+       "en": "theatres, work and friends"
+      },
+      {
+       "ru": "музе́и, кафе́ и магази́ны",
+       "en": "museums, cafés and shops"
+      },
+      {
+       "ru": "врачи́, шко́лы и тра́нспорт",
+       "en": "doctors, schools and transport"
+      },
+      {
+       "ru": "конце́рты, вы́ставки и библиоте́ки",
+       "en": "concerts, exhibitions and libraries"
+      }
+     ]
+    },
+    {
+     "key": "missing",
+     "label": "What you would miss",
+     "options": [
+      {
+       "ru": "бы́строго интерне́та",
+       "en": "fast internet"
+      },
+      {
+       "ru": "хоро́шего ко́фе",
+       "en": "good coffee"
+      },
+      {
+       "ru": "кни́жных магази́нов",
+       "en": "bookshops"
+      },
+      {
+       "ru": "ночны́х авто́бусов",
+       "en": "night buses"
+      }
+     ]
+    },
+    {
+     "key": "villageJoy",
+     "label": "The joy of the countryside",
+     "options": [
+      {
+       "ru": "ходи́ть в лес за гриба́ми",
+       "en": "go mushroom picking in the forest"
+      },
+      {
+       "ru": "купа́ться в реке́",
+       "en": "swim in the river"
+      },
+      {
+       "ru": "спать с откры́тым окно́м",
+       "en": "sleep with the window open"
+      },
+      {
+       "ru": "выра́щивать помидо́ры",
+       "en": "grow tomatoes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i11",
+   "cefr": "B2",
+   "title": "Shop talk",
+   "titleRu": "О рабо́те без секре́тов",
+   "when": "When a professional asks you a professional question.",
+   "lines": [
+    {
+     "ru": "Я уже́ не́сколько лет рабо́таю {jobInstr}, и мне до сих пор интере́сно.",
+     "en": "I have been in this line of work for several years ({job}), and it still interests me."
+    },
+    {
+     "ru": "Со стороны́ ка́жется, что всё про́сто, но э́то впечатле́ние обма́нчиво.",
+     "en": "From the outside it all looks simple, but that impression is deceptive."
+    },
+    {
+     "ru": "На са́мом де́ле бо́льшую часть вре́мени занима́ет {timeEater}.",
+     "en": "In fact, most of the time goes on {timeEater}."
+    },
+    {
+     "ru": "Трудне́е всего́ {hardest}.",
+     "en": "The hardest thing is {hardest}."
+    },
+    {
+     "ru": "Несмотря́ на уста́лость, я ре́дко жале́ю о вы́боре профе́ссии.",
+     "en": "Despite being tired, I rarely regret my choice of profession."
+    },
+    {
+     "ru": "Е́сли бы мне предложи́ли нача́ть всё снача́ла, я бы {g:согласи́лся|согласи́лась}, хотя́ и не сра́зу.",
+     "en": "If I were offered the chance to start all over again, I would agree, though not at once."
+    },
+    {
+     "ru": "А о подро́бностях расскажу́ в друго́й раз: {excuse}.",
+     "en": "As for the details, I will tell you another time: {excuse}."
+    }
+   ],
+   "slots": [
+    {
+     "key": "timeEater",
+     "label": "Where the time goes",
+     "options": [
+      {
+       "ru": "перепи́ска",
+       "en": "correspondence"
+      },
+      {
+       "ru": "подгото́вка докуме́нтов",
+       "en": "preparing documents"
+      },
+      {
+       "ru": "обще́ние с клие́нтами",
+       "en": "dealing with clients"
+      },
+      {
+       "ru": "прове́рка дета́лей",
+       "en": "checking details"
+      }
+     ]
+    },
+    {
+     "key": "hardest",
+     "label": "The hardest part",
+     "options": [
+      {
+       "ru": "объясня́ть сло́жные ве́щи просты́ми слова́ми",
+       "en": "explaining complicated things in simple words"
+      },
+      {
+       "ru": "укла́дываться в сро́ки",
+       "en": "meeting deadlines"
+      },
+      {
+       "ru": "ве́жливо отка́зывать",
+       "en": "saying no politely"
+      },
+      {
+       "ru": "признава́ть со́бственные оши́бки",
+       "en": "admitting your own mistakes"
+      }
+     ]
+    },
+    {
+     "key": "excuse",
+     "label": "Your polite exit",
+     "options": [
+      {
+       "ru": "меня́ уже́ ждут",
+       "en": "people are waiting for me"
+      },
+      {
+       "ru": "мне пора́ бежа́ть",
+       "en": "I have to run"
+      },
+      {
+       "ru": "э́то до́лгая исто́рия",
+       "en": "it is a long story"
+      },
+      {
+       "ru": "сего́дня хо́чется говори́ть не о рабо́те",
+       "en": "today I would rather not talk about work"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i12",
+   "cefr": "B2",
+   "title": "Life without notifications",
+   "titleRu": "Жизнь без уведомле́ний",
+   "when": "When the conversation turns to phones and attention.",
+   "lines": [
+    {
+     "ru": "Год наза́д я {g:отключи́л|отключи́ла} почти́ все уведомле́ния в телефо́не.",
+     "en": "A year ago I turned off almost all the notifications on my phone."
+    },
+    {
+     "ru": "Толчко́м ста́ло то, что я {g:пропусти́л|пропусти́ла} {missedThing} из-за бесконе́чной перепи́ски.",
+     "en": "What pushed me was that I missed {missedThing} because of endless messaging."
+    },
+    {
+     "ru": "Пе́рвые дни рука́ сама́ тяну́лась к экра́ну, бу́дто там происходи́ло что-то ва́жное.",
+     "en": "For the first few days my hand kept reaching for the screen, as if something important were happening there."
+    },
+    {
+     "ru": "Че́рез неде́лю вы́яснилось, что по-настоя́щему сро́чных сообще́ний почти́ не быва́ет.",
+     "en": "A week later it became clear that there are almost no truly urgent messages."
+    },
+    {
+     "ru": "Освободи́вшееся вре́мя я тра́чу {newHabit}.",
+     "en": "I spend the time I have gained {newHabit}."
+    },
+    {
+     "ru": "Я не призыва́ю всех сле́довать моему́ приме́ру, но попро́бовать сове́тую.",
+     "en": "I am not urging everyone to follow my example, but I do recommend trying it."
+    },
+    {
+     "ru": "В кра́йнем слу́чае всё мо́жно включи́ть обра́тно.",
+     "en": "If the worst comes to the worst, you can switch it all back on."
+    }
+   ],
+   "slots": [
+    {
+     "key": "missedThing",
+     "label": "What you missed",
+     "options": [
+      {
+       "ru": "свою́ остано́вку",
+       "en": "my stop"
+      },
+      {
+       "ru": "нача́ло спекта́кля",
+       "en": "the start of a play"
+      },
+      {
+       "ru": "поса́дку на самолёт",
+       "en": "boarding for my flight"
+      },
+      {
+       "ru": "са́мый краси́вый зака́т ле́та",
+       "en": "the most beautiful sunset of the summer"
+      }
+     ]
+    },
+    {
+     "key": "newHabit",
+     "label": "Where the time goes now",
+     "options": [
+      {
+       "ru": "на чте́ние",
+       "en": "on reading"
+      },
+      {
+       "ru": "на дли́нные прогу́лки",
+       "en": "on long walks"
+      },
+      {
+       "ru": "на разгово́ры с друзья́ми",
+       "en": "on talking with friends"
+      },
+      {
+       "ru": "на ру́сские глаго́лы",
+       "en": "on Russian verbs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "cefr": "C1",
+   "title": "At home in a strange city",
+   "titleRu": "Свой в чужо́м го́роде",
+   "when": "When someone asks whether you feel at home here.",
+   "lines": [
+    {
+     "ru": "Говоря́т, что го́род стано́вится свои́м, когда́ перестаёшь смотре́ть на ка́рту.",
+     "en": "They say a city becomes your own when you stop looking at the map."
+    },
+    {
+     "ru": "По мои́м наблюде́ниям, э́то происхо́дит ра́ньше: когда́ тебя́ впервы́е {recognition}.",
+     "en": "In my observation it happens earlier: the first time people {recognition}."
+    },
+    {
+     "ru": "Мне повезло́: в Москве́ э́то случи́лось почти́ сра́зу, хотя́ акце́нт никуда́ не де́лся.",
+     "en": "I was lucky: in Moscow it happened almost at once, although my accent has not gone anywhere."
+    },
+    {
+     "ru": "Коне́чно, быва́ют дни, когда́ осо́бенно не хвата́ет {homesick}.",
+     "en": "Of course, there are days when I especially miss {homesick}."
+    },
+    {
+     "ru": "Но и́менно расстоя́ние позволя́ет уви́деть дом таки́м, како́й он есть, без прикра́с.",
+     "en": "But it is distance that lets you see home as it is, without embellishment."
+    },
+    {
+     "ru": "Жить ме́жду двумя́ культу́рами непро́сто, зато́ всегда́ есть с чем сра́внивать.",
+     "en": "Living between two cultures is not easy, but you always have something to compare with."
+    },
+    {
+     "ru": "Поэ́тому на вопро́с, отку́да я, обы́чно отвеча́ю ко́ротко, а е́сли собесе́дник никуда́ не торо́пится, {longAnswer}.",
+     "en": "So when asked where I am from, I usually answer briefly, and if the other person is in no hurry, I {longAnswer}."
+    }
+   ],
+   "slots": [
+    {
+     "key": "recognition",
+     "label": "The moment you belong",
+     "options": [
+      {
+       "ru": "спра́шивают, как пройти́ к метро́",
+       "en": "ask you the way to the metro"
+      },
+      {
+       "ru": "узнаю́т в бу́лочной",
+       "en": "recognise you at the bakery"
+      },
+      {
+       "ru": "принима́ют за своего́",
+       "en": "take you for one of their own"
+      },
+      {
+       "ru": "называ́ют по и́мени в кафе́",
+       "en": "call you by name in a café"
+      }
+     ]
+    },
+    {
+     "key": "homesick",
+     "label": "What you miss",
+     "options": [
+      {
+       "ru": "родно́й ре́чи",
+       "en": "my native language"
+      },
+      {
+       "ru": "ма́миной ку́хни",
+       "en": "my mum's cooking"
+      },
+      {
+       "ru": "ста́рых друзе́й",
+       "en": "my old friends"
+      },
+      {
+       "ru": "привы́чного шу́ма за окно́м",
+       "en": "the familiar noise outside the window"
+      }
+     ]
+    },
+    {
+     "key": "longAnswer",
+     "label": "What you do with a patient listener",
+     "options": [
+      {
+       "ru": "начина́ю издалека́",
+       "en": "start from the very beginning"
+      },
+      {
+       "ru": "расска́зываю всё по поря́дку",
+       "en": "tell everything in order"
+      },
+      {
+       "ru": "предлага́ю снача́ла вы́пить ча́ю",
+       "en": "suggest having some tea first"
+      },
+      {
+       "ru": "задаю́ встре́чный вопро́с",
+       "en": "ask a question in return"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i14",
+   "cefr": "C1",
+   "title": "The toast",
+   "titleRu": "Тост",
+   "when": "When the table goes quiet and everyone looks at you.",
+   "lines": [
+    {
+     "ru": "Друзья́, позво́льте сказа́ть не́сколько слов, пока́ не осты́ло горя́чее.",
+     "en": "Friends, allow me to say a few words before the main course gets cold."
+    },
+    {
+     "ru": "Призна́ться, я до́лго {g:ду́мал|ду́мала}, с чего́ нача́ть, и {g:реши́л|реши́ла} нача́ть с гла́вного.",
+     "en": "I confess I thought for a long time about where to begin, and decided to begin with what matters most."
+    },
+    {
+     "ru": "Мы собрали́сь здесь {occasion}.",
+     "en": "We have gathered here {occasion}."
+    },
+    {
+     "ru": "Впро́чем, по́вод не так ва́жен, как лю́ди, кото́рые сидя́т за э́тим столо́м.",
+     "en": "Then again, the occasion matters less than the people sitting at this table."
+    },
+    {
+     "ru": "За го́ды на́шего знако́мства я {g:по́нял|поняла́} одну́ просту́ю вещь: {truth}.",
+     "en": "Over the years we have known each other I have understood one simple thing: {truth}."
+    },
+    {
+     "ru": "Ни расстоя́ния, ни го́ды, ни дурно́й хара́ктер не спосо́бны э́того измени́ть.",
+     "en": "Neither distance, nor years, nor a bad temper can change that."
+    },
+    {
+     "ru": "Жела́ю всем нам {wish}.",
+     "en": "I wish us all {wish}."
+    },
+    {
+     "ru": "Дава́йте подни́мем бока́лы за тех, кто ря́дом, и за тех, кого́ нам сего́дня не хвата́ет!",
+     "en": "Let us raise our glasses to those who are here and to those we miss tonight!"
+    }
+   ],
+   "slots": [
+    {
+     "key": "occasion",
+     "label": "The occasion",
+     "options": [
+      {
+       "ru": "по слу́чаю новосе́лья",
+       "en": "for a housewarming"
+      },
+      {
+       "ru": "по слу́чаю юбиле́я",
+       "en": "for an anniversary"
+      },
+      {
+       "ru": "в честь на́ших хозя́ев",
+       "en": "in honour of our hosts"
+      },
+      {
+       "ru": "без вся́кого по́вода",
+       "en": "for no reason at all"
+      }
+     ]
+    },
+    {
+     "key": "truth",
+     "label": "Your one simple truth",
+     "options": [
+      {
+       "ru": "настоя́щие друзья́ не счита́ют услу́г",
+       "en": "real friends do not keep count of favours"
+      },
+      {
+       "ru": "хоро́шего челове́ка узнаю́т по мелоча́м",
+       "en": "you know a good person by the little things"
+      },
+      {
+       "ru": "вме́сте молча́ть не ме́нее ва́жно, чем говори́ть",
+       "en": "being silent together matters no less than talking"
+      },
+      {
+       "ru": "лу́чшие разгово́ры начина́ются на ку́хне",
+       "en": "the best conversations start in the kitchen"
+      }
+     ]
+    },
+    {
+     "key": "wish",
+     "label": "Your wish",
+     "options": [
+      {
+       "ru": "здоро́вья и душе́вного поко́я",
+       "en": "health and peace of mind"
+      },
+      {
+       "ru": "побо́льше таки́х вечеро́в",
+       "en": "many more evenings like this"
+      },
+      {
+       "ru": "лёгкой доро́ги и ве́рных друзе́й",
+       "en": "an easy road and loyal friends"
+      },
+      {
+       "ru": "чу́вства ю́мора на любо́й слу́чай",
+       "en": "a sense of humour for every occasion"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

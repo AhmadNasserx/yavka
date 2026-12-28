@@ -1,0 +1,140 @@
+{
+  "id": "s4u05", "stage": 4, "order": 5,
+  "title": "Follow the money", "titleRu": "По сле́ду де́нег",
+  "goal": "Talk about growth, losses and shares, and say by how much and how many times something changed.",
+  "briefing": {
+    "title": "By ten percent is not ten times",
+    "blocks": [
+      {"kind": "text", "text": "Numbers in Russian change meaning with one small preposition. The difference goes with на, the multiple goes with в, and the route from one figure to another goes with с and до."},
+      {"kind": "table", "rows": [["question", "pattern", "example"], ["by how much?", "на + accusative", "вы́расти на пять проце́нтов"], ["how many times?", "в + number + раз", "вы́расти в три ра́за"], ["from what?", "с + genitive", "с десяти́ ты́сяч"], ["to what?", "до + genitive", "до двадцати́ ты́сяч"], ["how much is it?", "соста́вить + accusative", "соста́вить два миллио́на"]]},
+      {"kind": "example", "ru": "Це́ны вы́росли на два проце́нта.", "en": "Prices rose by two percent."},
+      {"kind": "example", "ru": "Це́ны вы́росли в два ра́за.", "en": "Prices doubled."},
+      {"kind": "text", "text": "The noun follows the number as usual: оди́н проце́нт, два проце́нта, пять проце́нтов. After полтора́ and after decimals use the genitive singular: полтора́ проце́нта."},
+      {"kind": "tip", "text": "Learn вдво́е, втро́е and вче́тверо as quick answers to 'how many times?'. They need no preposition and no noun: Цена́ вы́росла вдво́е."}
+    ]
+  },
+  "words": [
+    {"id": "s4u05w01", "ru": "вы́ручка", "en": "revenue, takings", "pos": "noun", "gender": "f", "pair": null, "hint": "All the money that came in, before anything is subtracted."},
+    {"id": "s4u05w02", "ru": "при́быль", "en": "profit", "pos": "noun", "gender": "f", "pair": null, "hint": "Feminine with a soft sign. Related to прибы́ть, to arrive or increase."},
+    {"id": "s4u05w03", "ru": "убы́ток", "en": "loss (financial)", "pos": "noun", "gender": "m", "pair": null, "hint": "Рабо́тать в убы́ток: to run at a loss."},
+    {"id": "s4u05w04", "ru": "изде́ржки", "en": "costs, expenses", "pos": "noun", "gender": "pl", "pair": null, "hint": "The business word for costs. At home people say расхо́ды."},
+    {"id": "s4u05w05", "ru": "нало́г", "en": "tax", "pos": "noun", "gender": "m", "pair": null, "hint": "Нало́г на при́быль: на plus the accusative for what is taxed."},
+    {"id": "s4u05w06", "ru": "поставщи́к", "en": "supplier", "pos": "noun", "gender": "m", "pair": null, "hint": "From поста́вить: the one who delivers. The stress moves: поставщика́."},
+    {"id": "s4u05w07", "ru": "спрос", "en": "demand (for goods)", "pos": "noun", "gender": "m", "pair": null, "hint": "Same root as спроси́ть. Спрос на plus the accusative."},
+    {"id": "s4u05w08", "ru": "а́кция", "en": "share, stock", "pos": "noun", "gender": "f", "pair": null, "hint": "In a supermarket the same word means a special offer."},
+    {"id": "s4u05w09", "ru": "вклад", "en": "deposit; contribution", "pos": "noun", "gender": "m", "pair": null, "hint": "Money you put in, from the same root as класть. Вклад в нау́ку: a contribution to science."},
+    {"id": "s4u05w10", "ru": "до́ля", "en": "share, portion", "pos": "noun", "gender": "f", "pair": null, "hint": "Your slice of a market or a company. In poetry it also means fate."},
+    {"id": "s4u05w11", "ru": "проце́нт", "en": "percent; interest (usually plural)", "pos": "noun", "gender": "m", "pair": null, "hint": "Cognate. Проце́нты по вкла́ду: interest on a deposit."},
+    {"id": "s4u05w12", "ru": "банкро́тство", "en": "bankruptcy", "pos": "noun", "gender": "n", "pair": null, "hint": "Cognate. The bankrupt person or company is банкро́т."},
+    {"id": "s4u05w13", "ru": "накладна́я", "en": "delivery note, waybill", "pos": "noun", "gender": "f", "pair": null, "hint": "Declines like an adjective: по накладно́й. Paper trails start here."},
+    {"id": "s4u05w14", "ru": "подставна́я фи́рма", "en": "shell company, front", "pos": "phrase", "gender": null, "pair": null, "hint": "Подставно́й describes someone or something put in place as a front."},
+    {"id": "s4u05w15", "ru": "бухгалте́рия", "en": "accounting; accounts department", "pos": "noun", "gender": "f", "pair": null, "hint": "From German Buchhalter, bookkeeper."},
+    {"id": "s4u05w16", "ru": "вы́расти", "en": "to grow, to rise", "pos": "verb", "gender": null, "pair": "расти́", "hint": "Past: вы́рос, вы́росла. The а of расти́ becomes о."},
+    {"id": "s4u05w17", "ru": "сни́зиться", "en": "to go down, to decrease", "pos": "verb", "gender": null, "pair": "снижа́ться", "hint": "Contains низ, the bottom. Neutral word for prices, rates and planes."},
+    {"id": "s4u05w18", "ru": "сократи́ться", "en": "to shrink, to be cut back", "pos": "verb", "gender": null, "pair": "сокраща́ться", "hint": "Related to коро́ткий and кра́ткий: to get shorter."},
+    {"id": "s4u05w19", "ru": "удво́иться", "en": "to double", "pos": "verb", "gender": null, "pair": "удва́иваться", "hint": "Дво́е is inside. Утро́иться is to triple."},
+    {"id": "s4u05w20", "ru": "подорожа́ть", "en": "to become more expensive", "pos": "verb", "gender": null, "pair": "дорожа́ть", "hint": "From дорого́й. The opposite is подешеве́ть."},
+    {"id": "s4u05w21", "ru": "вложи́ть", "en": "to invest, to put in", "pos": "verb", "gender": null, "pair": "вкла́дывать", "hint": "Вложи́ть де́ньги в plus the accusative."},
+    {"id": "s4u05w22", "ru": "соста́вить", "en": "to amount to (a figure)", "pos": "verb", "gender": null, "pair": "составля́ть", "hint": "The reporter's equals sign: При́быль соста́вила миллио́н."},
+    {"id": "s4u05w23", "ru": "колеба́ться", "en": "to fluctuate; to hesitate", "pos": "verb", "gender": null, "pair": null, "hint": "Prices and people both do it: курс коле́блется, я коле́блюсь."},
+    {"id": "s4u05w24", "ru": "вдво́е", "en": "twofold, by half", "pos": "adv", "gender": null, "pair": null, "hint": "Вдво́е бо́льше is twice as much, вдво́е ме́ньше is half as much."}
+  ],
+  "sentences": [
+    {"id": "s4u05s01", "ru": "За год вы́ручка компа́нии вы́росла на два́дцать проце́нтов.", "en": "Over the year the company's revenue grew by twenty percent.", "focus": "на", "distractors": ["в", "до", "с"]},
+    {"id": "s4u05s02", "ru": "А́кции поставщика́ подорожа́ли в три ра́за, а пото́м ре́зко упа́ли.", "en": "The supplier's shares tripled in price and then fell sharply.", "focus": "ра́за", "distractors": ["раз", "разы́", "ра́зу"]},
+    {"id": "s4u05s03", "ru": "Для ма́лого би́знеса нало́г сни́зился с двадцати́ проце́нтов до пятна́дцати.", "en": "For small businesses the tax went down from twenty percent to fifteen.", "focus": "двадцати́", "distractors": ["два́дцать", "двадцатью́", "двадца́тый"]},
+    {"id": "s4u05s04", "ru": "При́быль соста́вила полтора́ миллио́на, хотя́ изде́ржки то́же вы́росли.", "en": "Profit came to one and a half million, although costs rose too.", "focus": "миллио́на", "distractors": ["миллио́н", "миллио́нов", "миллио́ну"]},
+    {"id": "s4u05s05", "ru": "По́сле банкро́тства конкуре́нта на́ша до́ля ры́нка увели́чилась вдво́е.", "en": "After our competitor's bankruptcy our market share doubled.", "focus": "вдво́е", "distractors": ["дво́е", "вдвоём", "второ́й"]},
+    {"id": "s4u05s06", "ru": "Подставна́я фи́рма вложи́ла в рекла́му со́рок ты́сяч рубле́й.", "en": "The shell company put forty thousand roubles into advertising.", "focus": "рекла́му", "distractors": ["рекла́ме", "рекла́мы", "рекла́мой"]},
+    {"id": "s4u05s07", "ru": "Спрос на зонты́ ре́зко упа́л, и магази́н рабо́тает в убы́ток.", "en": "Demand for umbrellas has fallen sharply, and the shop is running at a loss.", "focus": "убы́ток", "distractors": ["убы́тке", "убы́тком", "убы́тка"]},
+    {"id": "s4u05s08", "ru": "Су́дя по накладны́м, поста́вки за ме́сяц сократи́лись на че́тверть.", "en": "Judging by the delivery notes, supplies shrank by a quarter over the month.", "focus": "че́тверть", "distractors": ["че́тверти", "че́твертью", "четвёртый"]},
+    {"id": "s4u05s09", "ru": "Курс весь день колеба́лся ме́жду девяно́ста и ста рубля́ми.", "en": "All day the rate fluctuated between ninety and a hundred roubles.", "focus": "рубля́ми", "distractors": ["рубле́й", "рубля́м", "рубля́х"]},
+    {"id": "s4u05s10", "ru": "Проце́нты по вкла́ду соста́вили ро́вно две ты́сячи рубле́й.", "en": "The interest on the deposit came to exactly two thousand roubles.", "focus": "рубле́й", "distractors": ["рубля́", "рубли́", "рубля́м"]},
+    {"id": "s4u05s11", "ru": "В бухгалте́рии заме́тили, что расхо́ды на такси́ удво́ились за неде́лю.", "en": "The accounts department noticed that spending on taxis had doubled in a week.", "focus": "удво́ились", "distractors": ["удво́ился", "удво́илась", "удво́илось"]},
+    {"id": "s4u05s12", "ru": "Из ка́ждых десяти́ рубле́й при́были два рубля́ ухо́дят на нало́ги.", "en": "Out of every ten roubles of profit, two roubles go on taxes.", "focus": "нало́ги", "distractors": ["нало́гах", "нало́гов", "нало́гам"]}
+  ],
+  "drills": [
+    {"id": "s4u05d1", "kind": "response", "instruction": "Compare the two figures and report the change: на for the difference, в for the multiple.",
+     "model": {"cue": "Цена́: бы́ло сто рубле́й, ста́ло сто де́сять.", "answer": "Цена́ вы́росла на де́сять рубле́й."},
+     "items": [
+       {"cue": "Цена́: бы́ло две́сти рубле́й, ста́ло сто девяно́сто.", "answer": "Цена́ упа́ла на де́сять рубле́й.", "distractors": ["Цена́ вы́росла на де́сять рубле́й.", "Цена́ упа́ла в де́сять рубле́й.", "Цена́ упа́ла до десяти́ рубле́й."]},
+       {"cue": "Биле́т: бы́ло пятьдеся́т рубле́й, ста́ло пятьдеся́т пять.", "answer": "Биле́т подорожа́л на пять рубле́й.", "distractors": ["Биле́т подешеве́л на пять рубле́й.", "Биле́т подорожа́л в пять раз.", "Биле́т подорожа́л на пять рубля́."]},
+       {"cue": "Нало́г: бы́ло де́сять проце́нтов, ста́ло двена́дцать.", "answer": "Нало́г вы́рос на два проце́нта.", "distractors": ["Нало́г вы́рос на два проце́нтов.", "Нало́г вы́рос в два ра́за.", "Нало́г вы́рос до двух проце́нтов."]},
+       {"cue": "Вы́ручка: бы́ло сто ты́сяч, ста́ло две́сти.", "answer": "Вы́ручка вы́росла в два ра́за.", "distractors": ["Вы́ручка вы́росла на два ра́за.", "Вы́ручка вы́росла в два раз.", "Вы́ручка вы́росла на два проце́нта."]},
+       {"cue": "При́быль: бы́ло три́дцать ты́сяч, ста́ло де́сять.", "answer": "При́быль сократи́лась в три ра́за.", "distractors": ["При́быль сократи́лась на три ра́за.", "При́быль сократи́лся в три ра́за.", "При́быль сократи́лась в три раз."]},
+       {"cue": "Спрос: бы́ло сто зака́зов, ста́ло девяно́сто.", "answer": "Спрос сни́зился на де́сять проце́нтов.", "distractors": ["Спрос сни́зился на де́сять проце́нта.", "Спрос сни́зился в де́сять раз.", "Спрос сни́зилась на де́сять проце́нтов."]}
+     ]},
+    {"id": "s4u05d2", "kind": "transformation", "instruction": "Turn two figures into one route: с plus genitive, до plus genitive.",
+     "model": {"cue": "Ски́дка была́ пять проце́нтов, тепе́рь де́сять.", "answer": "Ски́дка вы́росла с пяти́ до десяти́ проце́нтов."},
+     "items": [
+       {"cue": "Нало́г был два́дцать проце́нтов, тепе́рь пятна́дцать.", "answer": "Нало́г сни́зился с двадцати́ до пятна́дцати проце́нтов.", "distractors": ["Нало́г сни́зился с два́дцать до пятна́дцать проце́нтов.", "Нало́г вы́рос с двадцати́ до пятна́дцати проце́нтов.", "Нало́г сни́зился с двадцати́ на пятна́дцать проце́нтов."]},
+       {"cue": "До́ля была́ три проце́нта, тепе́рь семь.", "answer": "До́ля вы́росла с трёх до семи́ проце́нтов.", "distractors": ["До́ля вы́росла с три до семь проце́нтов.", "До́ля вы́росла с трём до семи́ проце́нтов.", "До́ля вы́росла с трёх до семь проце́нтов."]},
+       {"cue": "Цена́ была́ со́рок рубле́й, тепе́рь сто.", "answer": "Цена́ вы́росла с сорока́ до ста рубле́й.", "distractors": ["Цена́ вы́росла с со́рок до сто рубле́й.", "Цена́ вы́росла с сорока́ до сто рубле́й.", "Цена́ вы́росла с сорока́ до ста рубля́."]},
+       {"cue": "Вклад был две ты́сячи, тепе́рь пять ты́сяч.", "answer": "Вклад вы́рос с двух до пяти́ ты́сяч.", "distractors": ["Вклад вы́рос с двух до пять ты́сяч.", "Вклад вы́рос с два до пяти́ ты́сяч.", "Вклад вы́рос с двух до пяти́ ты́сячи."]},
+       {"cue": "Штраф был девяно́сто рубле́й, тепе́рь пятьдеся́т.", "answer": "Штраф сни́зился с девяно́ста до пяти́десяти рубле́й.", "distractors": ["Штраф сни́зился с девяно́сто до пятьдеся́т рубле́й.", "Штраф сни́зился с девяно́ста до пятьдеся́т рубле́й.", "Штраф сни́зилась с девяно́ста до пяти́десяти рубле́й."]},
+       {"cue": "Наце́нка была́ во́семь проце́нтов, тепе́рь два.", "answer": "Наце́нка упа́ла с восьми́ до двух проце́нтов.", "distractors": ["Наце́нка упа́ла с во́семь до два проце́нта.", "Наце́нка упа́ла с восьми́ до двум проце́нтам.", "Наце́нка вы́росла с восьми́ до двух проце́нтов."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u05i", "title": "Fewer umbrellas, more money", "setting": "Two auditors go through the books of an umbrella shop.",
+    "lines": [
+      {"speaker": "А", "ru": "Стра́нный кварта́л. Вы́ручка удво́илась, а покупа́телей ста́ло ме́ньше.", "en": "A strange quarter. Revenue has doubled, yet there are fewer customers."},
+      {"speaker": "Б", "ru": "Мо́жет быть, зонты́ подорожа́ли?", "en": "Maybe the umbrellas got more expensive?"},
+      {"speaker": "А", "ru": "Всего́ на пять проце́нтов. Э́того ма́ло для ро́ста в два ра́за.", "en": "By only five percent. That's not enough for revenue to double."},
+      {"speaker": "Б", "ru": "А кто у них гла́вный поставщи́к?", "en": "And who is their main supplier?"},
+      {"speaker": "А", "ru": "Не́кая фи́рма «Ти́хий дождь». От неё за год пришла́ всего́ одна́ накладна́я.", "en": "Some company called Quiet Rain. Only one delivery note came from it all year."},
+      {"speaker": "Б", "ru": "Одна́ накладна́я на три миллио́на? Похо́же на подставну́ю фи́рму.", "en": "One delivery note for three million? Looks like a shell company."},
+      {"speaker": "А", "ru": "Вот и́менно. Вме́сто о́фиса у неё почто́вый я́щик на вокза́ле.", "en": "Exactly. Instead of an office it has a post box at the station."},
+      {"speaker": "Б", "ru": "Тогда́ посмо́трим, куда́ ушла́ при́быль.", "en": "Then let's see where the profit went."}
+    ],
+    "questions": [
+      {"q": "How much have umbrella prices risen?", "choices": ["They have doubled", "By five percent", "Five times over"], "answer": 1},
+      {"q": "What is odd about the supplier's paperwork?", "choices": ["There is only one delivery note for the year", "The delivery notes are not signed", "All the delivery notes are missing"], "answer": 0},
+      {"q": "What will the auditors do next?", "choices": ["Visit the station", "Interview the customers", "Trace the profit"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s4u05o", "title": "An investor among the roses", "setting": "The back office of a flower shop. The owner has made tea.",
+    "brief": "You are playing an investor. Ask about the figures like someone who has seen many, and do not show that you are after one particular supplier.",
+    "npc": {"name": "Жа́нна Эдуа́рдовна", "role": "Shop owner"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Вы, ка́жется, хоти́те вложи́ть де́ньги в наш магази́н?", "en": "Hello! I believe you'd like to invest in our shop?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Да, но снача́ла хочу́ посмотре́ть на ци́фры.", "en": "Hello! Yes, but first I'd like to look at the figures.", "quality": "good", "feedback": "Exactly what an investor would say, and it opens the books for you.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Нет, я ищу́ одного́ поставщика́.", "en": "Hello! No, I'm looking for a certain supplier.", "quality": "bad", "feedback": "The accusative is right: одного́ поставщика́. The cover story is on the floor.", "next": "n3"},
+         {"ru": "Мо́жет быть.", "en": "Maybe.", "quality": "ok", "feedback": "Plays hard to get, but skipping the greeting is cold after she made tea.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Пожа́луйста. За год вы́ручка вы́росла на со́рок проце́нтов.", "en": "By all means. Over the year revenue has grown by forty percent.",
+       "replies": [
+         {"ru": "Поздравля́ю! Рост в со́рок раз!", "en": "Congratulations! Forty times more!", "quality": "bad", "feedback": "На со́рок проце́нтов is by forty percent; в со́рок раз is forty times. An investor hears the difference.", "next": "n4"},
+         {"ru": "Впечатля́ет. А за счёт чего́ тако́й рост?", "en": "Impressive. And what is behind such growth?", "quality": "good", "feedback": "За счёт чего́ asks for the source of the growth. A very professional question.", "next": "n4"},
+         {"ru": "Непло́хо.", "en": "Not bad.", "quality": "ok", "feedback": "Fine as a reaction, but it does not get you any information.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Поставщика́? Стра́нно. А мне сказа́ли, что вы инве́стор.", "en": "A supplier? Strange. I was told you were an investor.",
+       "replies": [
+         {"ru": "Да-да, инве́стор.", "en": "Yes, yes, an investor.", "quality": "ok", "feedback": "The right role again, but you left the supplier unexplained.", "next": "n4"},
+         {"ru": "Коне́чно, инве́стор. Про́сто хоро́ший поставщи́к сокраща́ет изде́ржки.", "en": "Of course I'm an investor. It's just that a good supplier cuts costs.", "quality": "good", "feedback": "You turned the slip into a business argument. Nicely saved.", "next": "n4"},
+         {"ru": "Вам непра́вильно сказа́ли.", "en": "You were told wrong.", "quality": "bad", "feedback": "If you are not the investor, she will wonder why you are in her office.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Ну что ж, секре́т на́шего ро́ста просто́й: ро́зы подорожа́ли вдво́е.", "en": "Well, the secret of our growth is simple: roses have doubled in price.",
+       "replies": [
+         {"ru": "А спрос при э́том не упа́л?", "en": "And demand didn't fall as a result?", "quality": "good", "feedback": "Price up, so what about demand? You sound as if you do this every week.", "next": "n5"},
+         {"ru": "Да, сейча́с всё дорожа́ет.", "en": "Yes, everything is getting more expensive now.", "quality": "ok", "feedback": "Perfect small talk, but an investor would dig deeper.", "next": "n5"},
+         {"ru": "Зна́чит, ро́зы ста́ли в два ра́за деше́вле.", "en": "So roses have become half the price.", "quality": "bad", "feedback": "Подорожа́ли вдво́е means they cost twice as much: в два ра́за доро́же.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Спрос колеба́лся, но к весне́ восстанови́лся. Хоти́те взгляну́ть на накладны́е?", "en": "Demand fluctuated, but it recovered by spring. Would you like to glance at the delivery notes?",
+       "replies": [
+         {"ru": "Дава́йте.", "en": "Sure, let's.", "quality": "ok", "feedback": "Natural and easy, though a reason would make the interest look routine.", "next": "n6"},
+         {"ru": "Да, осо́бенно на ту, кото́рую вы пря́чете.", "en": "Yes, especially at the one you're hiding.", "quality": "bad", "feedback": "Accuse her and that delivery note will be gone by tomorrow.", "next": "n6"},
+         {"ru": "С удово́льствием. Меня́ интересу́ют изде́ржки за после́дние полго́да.", "en": "With pleasure. I'm interested in the costs for the last six months.", "quality": "good", "feedback": "You asked for a wide range, so nobody can tell which page you want.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Вот они́. А каку́ю су́мму вы гото́вы вложи́ть?", "en": "Here they are. And what sum are you prepared to invest?",
+       "replies": [
+         {"ru": "О́коло миллио́на, е́сли моя́ до́ля соста́вит два́дцать проце́нтов.", "en": "About a million, if my share comes to twenty percent.", "quality": "good", "feedback": "A sum, a condition and the verb соста́вить. The role holds to the end.", "next": "END"},
+         {"ru": "Де́нег у меня́ нет, зато́ есть вопро́сы.", "en": "I have no money, but I do have questions.", "quality": "bad", "feedback": "Honest and rather charming, but investors usually bring money.", "next": "END"},
+         {"ru": "Мне на́до поду́мать.", "en": "I need to think about it.", "quality": "ok", "feedback": "A believable delay. A rough figure would have been more convincing.", "next": "END"}
+       ]}
+    ]
+  }
+}

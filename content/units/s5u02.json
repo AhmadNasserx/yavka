@@ -1,0 +1,151 @@
+{
+  "id": "s5u02", "stage": 5, "order": 2,
+  "title": "Winged words", "titleRu": "Крыла́тые слова́",
+  "goal": "Catch proverbs and allusions from half a line, use them in the right place and bend them for a laugh.",
+  "briefing": {
+    "title": "The half that nobody says",
+    "blocks": [
+      {"kind": "text", "text": "A Russian speaker rarely quotes a proverb whole. The first half is enough, and everyone in the room finishes it silently. If you wait for the ending, you have already given yourself away."},
+      {"kind": "table", "rows": [
+        ["what you hear", "what is left out", "what is meant"],
+        ["Дарёному коню́", "в зу́бы не смо́трят", "don't criticise a gift"],
+        ["С кем поведёшься", "от того́ и наберёшься", "you grow like your company"],
+        ["Сло́во не воробе́й", "вы́летит, не пойма́ешь", "you can't unsay it"]
+      ]},
+      {"kind": "text", "text": "Many set phrases are small fossils. Спустя́ рукава́ keeps an old gerund, сизи́фов труд keeps a possessive adjective (genitive сизи́фова труда́), and попа́сть впроса́к keeps a word that lives nowhere else. Do not repair them: the odd form is the point."},
+      {"kind": "example", "ru": "Я ему́ сто раз говори́л, а Ва́ська слу́шает да ест.", "en": "I have told him a hundred times, but Vaska listens and goes on eating. (Krylov's cat, who ignores every lecture)"},
+      {"kind": "example", "ru": "Ти́ше е́дешь, да́льше бу́дешь от того́ ме́ста, куда́ е́дешь.", "en": "Go slower and you'll get further from where you are going. (an old proverb with a mischievous tail)"},
+      {"kind": "tip", "text": "To bend a proverb, keep the rhythm and the first half untouched and change only the end. If the opening is not recognisable at once, it sounds like a mistake, not a joke."}
+    ]
+  },
+  "words": [
+    {"id": "s5u02w01", "ru": "крыла́тое выраже́ние", "en": "winged phrase, well-known quotation", "pos": "phrase", "hint": "Крыло́ is a wing: the phrase has flown away from its author.", "gender": null, "pair": null},
+    {"id": "s5u02w02", "ru": "изрече́ние", "en": "dictum, saying", "pos": "noun", "hint": "Related to речь. Has a slight marble-plaque solemnity.", "gender": "n", "pair": null},
+    {"id": "s5u02w03", "ru": "иносказа́ние", "en": "allegory, veiled speech", "pos": "noun", "hint": "Ино́й (other) plus сказа́ть: saying it another way.", "gender": "n", "pair": null},
+    {"id": "s5u02w04", "ru": "подоплёка", "en": "hidden reason, what lies behind something", "pos": "noun", "hint": "Once the lining of a peasant shirt: the side you don't see.", "gender": "f", "pair": null},
+    {"id": "s5u02w05", "ru": "расхо́жий", "en": "hackneyed, in common circulation", "pos": "adj", "hint": "Расхо́жее мне́ние is what everybody repeats.", "gender": null, "pair": null},
+    {"id": "s5u02w06", "ru": "назида́тельный", "en": "edifying, preachy", "pos": "adj", "hint": "The tone that comes with a raised finger.", "gender": null, "pair": null},
+    {"id": "s5u02w07", "ru": "переина́чить", "en": "to twist, to put differently", "pos": "verb", "hint": "Contains ина́че, otherwise.", "gender": null, "pair": "переина́чивать"},
+    {"id": "s5u02w08", "ru": "наби́ть оско́мину", "en": "to become tiresome through repetition", "pos": "phrase", "hint": "Оско́мина is the dry feeling in the mouth after sour fruit.", "gender": null, "pair": null},
+    {"id": "s5u02w09", "ru": "к ме́сту", "en": "aptly, appropriately", "pos": "phrase", "hint": "Its opposite is не к ме́сту: right words, wrong moment.", "gender": null, "pair": null},
+    {"id": "s5u02w10", "ru": "медве́жья услу́га", "en": "well-meant help that does harm", "pos": "phrase", "hint": "Krylov's bear swats a fly on his friend's forehead with a stone. Not simply bad service.", "gender": null, "pair": null},
+    {"id": "s5u02w11", "ru": "сизи́фов труд", "en": "Sisyphean labour, endless pointless work", "pos": "phrase", "hint": "Сизи́фов is a possessive adjective, like ма́мин.", "gender": null, "pair": null},
+    {"id": "s5u02w12", "ru": "ахилле́сова пята́", "en": "Achilles heel", "pos": "phrase", "hint": "Пята́ is the old word for heel. Modern Russian says пя́тка.", "gender": null, "pair": null},
+    {"id": "s5u02w13", "ru": "я́блоко раздо́ра", "en": "apple of discord, bone of contention", "pos": "phrase", "hint": "The golden apple that started a quarrel among three goddesses.", "gender": null, "pair": null},
+    {"id": "s5u02w14", "ru": "дамо́клов меч", "en": "sword of Damocles, looming threat", "pos": "phrase", "hint": "It always виси́т, hangs, над someone.", "gender": null, "pair": null},
+    {"id": "s5u02w15", "ru": "ни ры́ба ни мя́со", "en": "neither fish nor fowl, nothing in particular", "pos": "phrase", "hint": "No comma inside a set phrase with ни... ни.", "gender": null, "pair": null},
+    {"id": "s5u02w16", "ru": "подлива́ть ма́сла в ого́нь", "en": "to add fuel to the fire", "pos": "phrase", "hint": "Russian pours oil, in the partitive genitive: ма́сла, not ма́сло.", "gender": null, "pair": "подли́ть ма́сла в ого́нь"},
+    {"id": "s5u02w17", "ru": "завари́ть ка́шу", "en": "to stir up trouble, to start a mess", "pos": "phrase", "hint": "You cook the porridge, and others may have to eat it.", "gender": null, "pair": "зава́ривать ка́шу"},
+    {"id": "s5u02w18", "ru": "расхлёбывать", "en": "to deal with the consequences", "pos": "verb", "hint": "From хлеба́ть, to eat with a spoon. The natural sequel to завари́ть ка́шу.", "gender": null, "pair": "расхлеба́ть"},
+    {"id": "s5u02w19", "ru": "вы́вести на чи́стую во́ду", "en": "to expose someone, to show them up", "pos": "phrase", "hint": "Out of the murk into clear water. Accusative person: вы́вести его́.", "gender": null, "pair": "выводи́ть на чи́стую во́ду"},
+    {"id": "s5u02w20", "ru": "попа́сть впроса́к", "en": "to put one's foot in it", "pos": "phrase", "hint": "Впроса́к is written as one word and appears only with попа́сть and its partner.", "gender": null, "pair": "попада́ть впроса́к"},
+    {"id": "s5u02w21", "ru": "втира́ть очки́", "en": "to pull the wool over someone's eyes", "pos": "phrase", "hint": "Comes from card sharps: очки́ here are the pips on a card, not glasses. Dative victim.", "gender": null, "pair": "втере́ть очки́"},
+    {"id": "s5u02w22", "ru": "заруби́ть на носу́", "en": "to remember once and for all", "pos": "phrase", "hint": "Often explained by a tally stick that people carried, not by the face. Usually an order.", "gender": null, "pair": null},
+    {"id": "s5u02w23", "ru": "оста́ться у разби́того коры́та", "en": "to end up with nothing", "pos": "phrase", "hint": "Pushkin's tale: the greedy old woman is back beside her broken washtub.", "gender": null, "pair": "остава́ться у разби́того коры́та"},
+    {"id": "s5u02w24", "ru": "три́шкин кафта́н", "en": "a fix that opens a new hole", "pos": "phrase", "hint": "Krylov's Trishka mends his elbows with cloth cut from the cuffs.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s5u02s01", "ru": "Он хоте́л помо́чь, а в ито́ге оказа́л нам настоя́щую медве́жью услу́гу.", "en": "He meant to help and ended up doing us a real disservice.", "focus": "медве́жью", "distractors": ["медве́жую", "медве́жья", "медве́жьей"]},
+    {"id": "s5u02s02", "ru": "Кто завари́л э́ту ка́шу, тот пусть её тепе́рь и расхлёбывает.", "en": "Whoever made this mess can now deal with it.", "focus": "расхлёбывает", "distractors": ["расхлёбывать", "расхлёбывают", "расхлёбывал"]},
+    {"id": "s5u02s03", "ru": "Ста́рую посло́вицу он переина́чил так ло́вко, что никто́ сра́зу не заме́тил подме́ны.", "en": "He twisted the old proverb so deftly that nobody noticed the switch at first.", "focus": "подме́ны", "distractors": ["подме́на", "подме́не", "подме́ной"]},
+    {"id": "s5u02s04", "ru": "Отчёт написа́ли спустя́ рукава́, и тепе́рь над на́ми виси́т дамо́клов меч прове́рки.", "en": "The report was written carelessly, and now the sword of an audit hangs over us.", "focus": "спустя́", "distractors": ["опусти́в", "спусти́в", "спуска́я"]},
+    {"id": "s5u02s05", "ru": "Начина́ющий перево́дчик попа́л впроса́к, приня́в иносказа́ние за чи́стую моне́ту.", "en": "The novice translator put his foot in it by taking an allegory at face value.", "focus": "приня́в", "distractors": ["приня́ть", "при́нятый", "приня́вшего"]},
+    {"id": "s5u02s06", "ru": "Без я́сной це́ли э́та рабо́та превраща́ется в сизи́фов труд, от кото́рого опуска́ются ру́ки.", "en": "Without a clear goal this work turns into Sisyphean labour that makes you want to give up.", "focus": "сизи́фов", "distractors": ["сизи́фова", "сизи́фову", "сизи́фовым"]},
+    {"id": "s5u02s07", "ru": "Не ска́жешь, что вы́ступил он пло́хо: так, ни ры́ба ни мя́со.", "en": "You can't say he spoke badly: it was just neither fish nor fowl.", "focus": "ни ры́ба ни мя́со", "distractors": ["ни ры́бы ни мя́са", "и ры́ба и мя́со", "ни ры́бу ни мя́со"]},
+    {"id": "s5u02s08", "ru": "Ра́но и́ли по́здно его́ вы́ведут на чи́стую во́ду, как бы он ни выкру́чивался.", "en": "Sooner or later he will be exposed, however much he wriggles.", "focus": "ни", "distractors": ["не", "и", "же"]},
+    {"id": "s5u02s09", "ru": "Заруби́те себе́ на носу́: да́же са́мая краси́вая цита́та не заменя́ет аргуме́нта.", "en": "Get this into your head: even the finest quotation is no substitute for an argument.", "focus": "на носу́", "distractors": ["на нос", "на но́се", "в носу́"]},
+    {"id": "s5u02s10", "ru": "Е́сли ка́ждый раз лата́ть одну́ дыру́ за счёт друго́й, полу́чится три́шкин кафта́н.", "en": "If you patch one hole with cloth from another every time, you get Trishka's coat.", "focus": "лата́ть", "distractors": ["залата́ть", "лата́я", "лата́ет"]},
+    {"id": "s5u02s11", "ru": "Погна́вшись за лёгкой вы́годой, компа́ния в конце́ концо́в оста́лась у разби́того коры́та.", "en": "Having chased easy profit, the company ended up with nothing in the end.", "focus": "у разби́того коры́та", "distractors": ["с разби́тым коры́том", "в разби́том коры́те", "под разби́тым коры́том"]},
+    {"id": "s5u02s12", "ru": "Назида́тельный тон и расхо́жие изрече́ния наби́ли слу́шателям оско́мину за пе́рвые полчаса́.", "en": "The preachy tone and hackneyed sayings had worn the listeners out within the first half hour.", "focus": "слу́шателям", "distractors": ["слу́шателей", "слу́шателями", "слу́шатели"]}
+  ],
+  "drills": [
+    {"id": "s5u02d1", "kind": "transformation", "instruction": "Swap the plain statement for the set phrase.",
+     "model": {"cue": "Он рабо́тал небре́жно.", "answer": "Он рабо́тал спустя́ рукава́."},
+     "items": [
+       {"cue": "Он нас разоблачи́л.", "answer": "Он вы́вел нас на чи́стую во́ду.", "distractors": ["Он вы́вел нас на чи́стой воде́.", "Он вы́вел нам чи́стую во́ду.", "Он привёл нас к чи́стой воде́."]},
+       {"cue": "Она́ оказа́лась в нело́вком положе́нии.", "answer": "Она́ попа́ла впроса́к.", "distractors": ["Она́ вы́пала впроса́к.", "Она́ попа́ла спустя́ рукава́.", "Она́ попа́ла в разби́тое коры́то."]},
+       {"cue": "Он нас обма́нывает.", "answer": "Он втира́ет нам очки́.", "distractors": ["Он втира́ет нас очка́ми.", "Он протира́ет нам очки́.", "Он втира́ет нам в очки́."]},
+       {"cue": "Запо́мни э́то хороше́нько.", "answer": "Заруби́ э́то себе́ на носу́.", "distractors": ["Заруби́ э́то себе́ на нос.", "Заруби́ э́то себе́ под но́сом.", "Отруби́ э́то себе́ на носу́."]},
+       {"cue": "Она́ в ито́ге всё потеря́ла.", "answer": "Она́ оста́лась у разби́того коры́та.", "distractors": ["Она́ оста́лась на разби́том коры́те.", "Она́ оста́лась у но́вого коры́та.", "Она́ оста́вила разби́тое коры́то."]},
+       {"cue": "Вы со́здали э́ту пробле́му.", "answer": "Вы завари́ли э́ту ка́шу.", "distractors": ["Вы завари́ли э́той ка́шей.", "Вы завари́ли э́тот чай.", "Вы пересоли́ли э́ту ка́шу."]}
+     ]},
+    {"id": "s5u02d2", "kind": "response", "instruction": "You hear the first half. Finish the proverb.",
+     "model": {"cue": "Без труда́", "answer": "не вы́тащишь и ры́бку из пруда́."},
+     "items": [
+       {"cue": "Не всё то зо́лото,", "answer": "что блести́т.", "distractors": ["что блестя́т.", "где блести́т.", "что звени́т."]},
+       {"cue": "Сло́во не воробе́й:", "answer": "вы́летит, не пойма́ешь.", "distractors": ["вы́летит, не ло́вишь.", "вы́летишь, не пойма́ешь.", "прилети́т, не пойма́ешь."]},
+       {"cue": "Ти́ше е́дешь,", "answer": "да́льше бу́дешь.", "distractors": ["ра́ньше бу́дешь.", "да́льше бу́дет.", "да́льше не бу́дешь."]},
+       {"cue": "В чужо́й монасты́рь", "answer": "со свои́м уста́вом не хо́дят.", "distractors": ["со свой уста́в не хо́дят.", "со свои́м уста́вом не иду́т.", "без своего́ уста́ва не хо́дят."]},
+       {"cue": "Что напи́сано перо́м,", "answer": "того́ не вы́рубишь топоро́м.", "distractors": ["того́ не вы́рубишь топо́р.", "того́ не выруба́ешь топоро́м.", "того́ не напи́шешь топоро́м."]},
+       {"cue": "Не рой друго́му я́му:", "answer": "сам в неё попадёшь.", "distractors": ["сам в ней попадёшь.", "сам в неё попадёт.", "сам из неё вы́йдешь."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u02i", "title": "A proverb at the wrong table", "setting": "Two colleagues go over last night's office dinner, where Lyova made a speech.",
+    "lines": [
+      {"speaker": "А", "ru": "Ну как тебе́ вчера́шняя речь Лёвы?", "en": "So what did you make of Lyova's speech yesterday?"},
+      {"speaker": "Б", "ru": "Ни ры́ба ни мя́со. Одни́ расхо́жие изрече́ния, да ещё и не к ме́сту.", "en": "Neither fish nor fowl. Nothing but worn-out sayings, and out of place too."},
+      {"speaker": "А", "ru": "Заче́м он сказа́л нача́льнику «ти́ше е́дешь, да́льше бу́дешь»? Прое́кт и так заде́рживается на полго́да.", "en": "Why did he tell the boss 'more haste, less speed'? The project is six months late as it is."},
+      {"speaker": "Б", "ru": "Зато́ шеф не растеря́лся и доба́вил: «От того́ ме́ста, куда́ е́дешь».", "en": "But the boss didn't miss a beat and added: 'From the place you're heading for.'"},
+      {"speaker": "А", "ru": "Да, весь стол смея́лся. Бе́дный Лёва опя́ть попа́л впроса́к.", "en": "Yes, the whole table laughed. Poor Lyova put his foot in it again."},
+      {"speaker": "Б", "ru": "Он про́сто не знал подоплёки: сро́ки-то перенёс сам шеф.", "en": "He just didn't know the story behind it: it was the boss himself who moved the deadlines."},
+      {"speaker": "А", "ru": "Так вот кто завари́л э́ту ка́шу! А расхлёбывать, коне́чно, нам.", "en": "So that's who made this mess! And of course we are the ones to clean it up."},
+      {"speaker": "Б", "ru": "Тогда́ посло́вица была́ как раз к ме́сту. То́лько говори́ть её на́до бы́ло шёпотом.", "en": "Then the proverb was right on target. It just should have been said in a whisper."}
+    ],
+    "questions": [
+      {"q": "Why was the proverb awkward?", "choices": ["Lyova forgot the ending", "The project was already badly late", "The boss dislikes proverbs"], "answer": 1},
+      {"q": "How did the boss react?", "choices": ["He left the table", "He asked Lyova to explain", "He added a mocking ending"], "answer": 2},
+      {"q": "What did Lyova not know?", "choices": ["The boss himself had moved the deadlines", "The dinner was in the boss's honour", "The project had been cancelled"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s5u02o", "title": "The collector of sayings", "setting": "A birthday dinner in an old flat. You arrive an hour late.",
+    "brief": "The host, a retired editor, collects proverbs and watches who catches them. Recognise the allusions, bend one lightly and never explain a joke.",
+    "npc": {"name": "Арка́дий Бори́сович", "role": "Host, retired editor"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Наконе́ц-то! Ещё немно́го, и всё съе́ли бы без вас. Что ска́жете в своё оправда́ние?", "en": "At last! A little longer and we'd have eaten without you. What do you have to say in your defence?",
+       "replies": [
+         {"ru": "Лу́чше по́здно, чем никогда́. Хотя́ сала́ту, наве́рное, видне́е.", "en": "Better late than never. Though the salad would know best.", "quality": "good", "feedback": "A familiar proverb with a small twist at the end. He has found a partner for the evening.", "next": "n2"},
+         {"ru": "Кто ра́но встаёт, тому́ Бог подаёт.", "en": "The early bird catches the worm.", "quality": "bad", "feedback": "A real proverb, but it praises people who come early. You have just prosecuted yourself.", "next": "n2"},
+         {"ru": "Извини́те, бы́ли стра́шные про́бки.", "en": "Sorry, the traffic was dreadful.", "quality": "ok", "feedback": "Perfectly polite. But he offered a game and got a traffic report.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Сала́т, кста́ти, де́лал наш сосе́д. По-мо́ему, спустя́ рукава́. Как вам?", "en": "Our neighbour made the salad, by the way. Rather carelessly, I think. What do you say?",
+       "replies": [
+         {"ru": "По-мо́ему, о́чень вку́сно.", "en": "I think it's very tasty.", "quality": "ok", "feedback": "Kind to the neighbour and correct, but the idiom fell on the floor unnoticed.", "next": "n3"},
+         {"ru": "Е́сли э́то спустя́ рукава́, стра́шно предста́вить, что бу́дет, когда́ он их засу́чит.", "en": "If that is with his sleeves down, imagine what happens when he rolls them up.", "quality": "good", "feedback": "You turned спустя́ рукава́ into its opposite, засучи́в рукава́. The host is delighted, and so is the neighbour.", "next": "n3"},
+         {"ru": "А почему́ рукава́? В сала́те нет рукаво́в.", "en": "Why sleeves? There are no sleeves in the salad.", "quality": "bad", "feedback": "You took the idiom word for word. Nothing marks an outsider faster.", "next": "n2b"}
+       ]},
+      {"id": "n2b", "ru": "Э́то же выраже́ние тако́е: рабо́тать небре́жно. Вы его́ пра́вда не слы́шали?", "en": "It's an expression: to work carelessly. Have you really never heard it?",
+       "replies": [
+         {"ru": "Тепе́рь бу́ду знать, спаси́бо.", "en": "Now I'll know, thank you.", "quality": "ok", "feedback": "Gracious, but it confirms the gap. For a supposed local that is an odd thing not to know.", "next": "n3"},
+         {"ru": "В на́шей шко́ле тако́го не проходи́ли.", "en": "We didn't do that at our school.", "quality": "bad", "feedback": "Nobody learns this at school, they hear it at home. Your legend just lost a childhood.", "next": "n3"},
+         {"ru": "Слы́шать приходи́лось. Про́сто шу́тка вы́шла неуда́чная.", "en": "I've heard it, all right. The joke just didn't come off.", "quality": "good", "feedback": "A failed joke is always more forgivable than a missing idiom. Well saved.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "А я вот де́сять лет пишу́ кни́гу о посло́вицах. Сизи́фов труд, пра́вда?", "en": "And I have been writing a book about proverbs for ten years. Sisyphean labour, isn't it?",
+       "replies": [
+         {"ru": "Да, пусто́е де́ло. Заче́м вам э́то?", "en": "Yes, a waste of time. Why bother?", "quality": "bad", "feedback": "His пра́вда? was fishing for a polite no. Agreeing with someone's modesty is an insult.", "next": "n4"},
+         {"ru": "Не скажи́те: у Сизи́фа ка́мень ска́тывался, а у вас гла́вы остаю́тся.", "en": "I wouldn't say so: Sisyphus lost his stone every time, but your chapters stay.", "quality": "good", "feedback": "You accepted the myth and used it to contradict him kindly. Не скажи́те is a fine soft no.", "next": "n4"},
+         {"ru": "Ну что вы, э́то о́чень поле́зная рабо́та.", "en": "Oh, come now, it's very useful work.", "quality": "ok", "feedback": "The polite objection he wanted, in the plainest wrapping.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Оди́н прия́тель взя́лся помо́чь и потеря́л ру́копись. Представля́ете?", "en": "A friend offered to help and lost the manuscript. Can you imagine?",
+       "replies": [
+         {"ru": "Вот уж действи́тельно медве́жья услу́га! Но ко́пия, наде́юсь, сохрани́лась?", "en": "Now that is a bear's favour if ever there was one! But a copy survived, I hope?", "quality": "good", "feedback": "Exactly the idiom's meaning: he meant well and did harm. The question shows you care.", "next": "n5"},
+         {"ru": "Дарёному коню́ в зу́бы не смо́трят.", "en": "Don't look a gift horse in the mouth.", "quality": "bad", "feedback": "That one is about gifts. A lost manuscript is not a gift, unless he has very honest critics.", "next": "n5"},
+         {"ru": "Како́й у́жас. Я вам сочу́вствую.", "en": "How awful. I feel for you.", "quality": "ok", "feedback": "Warm and correct. He would have enjoyed an image more than sympathy.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Ко́пия нашла́сь. Жена́ сра́зу сказа́ла: что напи́сано перо́м, того́ не вы́рубишь топоро́м.", "en": "A copy turned up. My wife said at once: what is written with a pen cannot be cut out with an axe.",
+       "replies": [
+         {"ru": "Топо́р? Заче́м ва́шей жене́ топо́р?", "en": "An axe? What does your wife need an axe for?", "quality": "bad", "feedback": "Literal again. The table goes quiet and your host's wife looks up.", "next": "n6"},
+         {"ru": "Да, есть така́я посло́вица.", "en": "Yes, there is such a proverb.", "quality": "ok", "feedback": "True. He knows. He owns ten years of notes on it.", "next": "n6"},
+         {"ru": "А что набра́но на компью́тере, исчеза́ет без вся́кого топора́.", "en": "And what is typed on a computer vanishes without any axe.", "quality": "good", "feedback": "The frame stays, the tool changes. This is how proverbs are bent.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ну хорошо́, посло́вицы подожду́т. Тепе́рь ваш тост.", "en": "All right, the proverbs can wait. Now your toast.",
+       "replies": [
+         {"ru": "За хозя́ина, у кото́рого да́же ста́рые посло́вицы звуча́т как но́вые!", "en": "To our host, in whose mouth even old proverbs sound new!", "quality": "good", "feedback": "Short, personal and built from the evening's theme. Glasses up.", "next": "END"},
+         {"ru": "Ну, вы́пьем, и де́ло с концо́м.", "en": "Well, let's drink and be done with it.", "quality": "bad", "feedback": "И де́ло с концо́м means and that's that. It makes his birthday sound like a chore.", "next": "END"},
+         {"ru": "За ва́ше здоро́вье!", "en": "To your health!", "quality": "ok", "feedback": "Always safe and always welcome, but tonight he hoped for one more line for his book.", "next": "END"}
+       ]}
+    ]
+  }
+}

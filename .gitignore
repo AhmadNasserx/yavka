@@ -1,0 +1,19 @@
+# Local machine settings and secrets
+local.properties
+*.jks
+*.keystore
+
+# Build and tooling caches
+.gradle-build-lock
+build/
+.gradle/
+.kotlin/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+out/
+
+# IDE
+.idea/
+.DS_Store

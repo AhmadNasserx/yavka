@@ -1,0 +1,147 @@
+{
+  "id": "s2u09", "stage": 2, "order": 9,
+  "title": "Night train", "titleRu": "Ночно́й по́езд",
+  "goal": "Book a berth and a hotel room, give dates and say from when until when.",
+  "briefing": {
+    "title": "What date it is and on what date",
+    "blocks": [
+      {"kind": "text", "text": "Dates use ordinals: first, second, third. To name the date, use the neuter form, because число́ is understood. To say when something happens, put it in the genitive, with no preposition. The month is in the genitive both times."},
+      {"kind": "table", "rows": [["", "What is the date?", "When?"], ["1 May", "пе́рвое ма́я", "пе́рвого ма́я"], ["3 June", "тре́тье ию́ня", "тре́тьего ию́ня"], ["10 August", "деся́тое а́вгуста", "деся́того а́вгуста"], ["22 October", "два́дцать второ́е октября́", "два́дцать второ́го октября́"]]},
+      {"kind": "text", "text": "In a long number only the last word is an ordinal and only the last word changes: два́дцать второ́е, два́дцать второ́го."},
+      {"kind": "example", "ru": "Я бу́ду там с пя́того до девя́того ма́рта.", "en": "I will be there from the fifth to the ninth of March."},
+      {"kind": "example", "ru": "Ка́сса рабо́тает с девяти́ до шести́.", "en": "The ticket office is open from nine to six."},
+      {"kind": "table", "rows": [["Months after a date", ""], ["января́, февраля́", "ию́ля, а́вгуста"], ["ма́рта, апре́ля", "сентября́, октября́"], ["ма́я, ию́ня", "ноября́, декабря́"]]},
+      {"kind": "tip", "text": "Russian writes the day first: 05.03 on a ticket is пя́тое ма́рта, not the third of May. Read it the wrong way round and you will reach the platform two months late."}
+    ]
+  },
+  "words": [
+    {"id": "s2u09w01", "ru": "ваго́н", "en": "carriage, train car", "pos": "noun", "hint": "Sounds like 'wagon'. Long trains have many, so check the number.", "gender": "m", "pair": null},
+    {"id": "s2u09w02", "ru": "купе́", "en": "sleeping compartment", "pos": "noun", "hint": "Usually four berths and a door that closes. The word never changes.", "gender": "n", "pair": null},
+    {"id": "s2u09w03", "ru": "плацка́рт", "en": "open sleeping carriage", "pos": "noun", "hint": "No doors, many neighbours, excellent listening practice.", "gender": "m", "pair": null},
+    {"id": "s2u09w04", "ru": "по́лка", "en": "berth; shelf", "pos": "noun", "hint": "On a train you sleep on a shelf. The books at home have one too.", "gender": "f", "pair": null},
+    {"id": "s2u09w05", "ru": "ве́рхний", "en": "upper", "pos": "adj", "hint": "From верх, the top. Soft endings: ве́рхняя по́лка.", "gender": null, "pair": null},
+    {"id": "s2u09w06", "ru": "ни́жний", "en": "lower", "pos": "adj", "hint": "From низ, the bottom. You know it from Ни́жний Но́вгород.", "gender": null, "pair": null},
+    {"id": "s2u09w07", "ru": "проводни́к", "en": "carriage attendant", "pos": "noun", "hint": "Checks tickets, brings tea and wakes you up. A woman is проводни́ца.", "gender": "m", "pair": null},
+    {"id": "s2u09w08", "ru": "платфо́рма", "en": "platform", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s2u09w09", "ru": "расписа́ние", "en": "timetable, schedule", "pos": "noun", "hint": "Contains писа́ть, to write: everything written out.", "gender": "n", "pair": null},
+    {"id": "s2u09w10", "ru": "отправле́ние", "en": "departure", "pos": "noun", "hint": "The word on the station board and on your ticket.", "gender": "n", "pair": null},
+    {"id": "s2u09w11", "ru": "прибы́тие", "en": "arrival (of a train or plane)", "pos": "noun", "hint": "The other column on the station board.", "gender": "n", "pair": null},
+    {"id": "s2u09w12", "ru": "переса́дка", "en": "change, connection", "pos": "noun", "hint": "Пере- means across: you sit across into another train.", "gender": "f", "pair": null},
+    {"id": "s2u09w13", "ru": "чемода́н", "en": "suitcase", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s2u09w14", "ru": "бага́ж", "en": "luggage", "pos": "noun", "hint": "Cognate of 'baggage'. Singular only, stress on the end.", "gender": "m", "pair": null},
+    {"id": "s2u09w15", "ru": "бельё", "en": "bed linen; underwear", "pos": "noun", "hint": "Related to бе́лый, white. On a train it means sheets.", "gender": "n", "pair": null},
+    {"id": "s2u09w16", "ru": "но́мер", "en": "hotel room; number", "pos": "noun", "hint": "A room at home is ко́мната, a room in a hotel is но́мер.", "gender": "m", "pair": null},
+    {"id": "s2u09w17", "ru": "одноме́стный", "en": "single (room)", "pos": "adj", "hint": "Одно́ ме́сто, one place, made into an adjective.", "gender": null, "pair": null},
+    {"id": "s2u09w18", "ru": "брони́ровать", "en": "to book, reserve", "pos": "verb", "hint": null, "gender": null, "pair": "заброни́ровать"},
+    {"id": "s2u09w19", "ru": "регистра́ция", "en": "check-in, registration", "pos": "noun", "hint": "In hotels and at airports.", "gender": "f", "pair": null},
+    {"id": "s2u09w20", "ru": "число́", "en": "date, day of the month; number", "pos": "noun", "hint": "Neuter, and that is why dates end in -ое: пе́рвое, второ́е.", "gender": "n", "pair": null},
+    {"id": "s2u09w21", "ru": "ме́сяц", "en": "month", "pos": "noun", "hint": "Also the crescent moon, the oldest calendar there is.", "gender": "m", "pair": null},
+    {"id": "s2u09w22", "ru": "второ́й", "en": "second", "pos": "adj", "hint": "Built on a different root from два, just as in English.", "gender": null, "pair": null},
+    {"id": "s2u09w23", "ru": "тре́тий", "en": "third", "pos": "adj", "hint": "The odd one out: every other form has ь, as in тре́тья, тре́тье, тре́тьего.", "gender": null, "pair": null},
+    {"id": "s2u09w24", "ru": "до", "en": "until, up to; before", "pos": "prep", "hint": "Takes the genitive and pairs with с: с пяти́ до семи́.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u09s01", "ru": "Наш по́езд отправля́ется пя́того ма́я.", "en": "Our train leaves on the fifth of May.", "focus": "пя́того", "distractors": ["пя́тое", "пя́тый", "пять"]},
+    {"id": "s2u09s02", "ru": "Сего́дня два́дцать второ́е октября́.", "en": "Today is the twenty-second of October.", "focus": "второ́е", "distractors": ["второ́го", "второ́й", "два"]},
+    {"id": "s2u09s03", "ru": "Но́мер свобо́ден с тре́тьего до седьмо́го.", "en": "The room is free from the third to the seventh.", "focus": "тре́тьего", "distractors": ["тре́тье", "тре́тий", "три"]},
+    {"id": "s2u09s04", "ru": "На́ше купе́ в шесто́м ваго́не.", "en": "Our compartment is in carriage six.", "focus": "шесто́м", "distractors": ["шесто́й", "шесто́го", "шесть"]},
+    {"id": "s2u09s05", "ru": "Моё ме́сто на ве́рхней по́лке.", "en": "My place is on the upper berth.", "focus": "ве́рхней", "distractors": ["ве́рхняя", "ве́рхнюю", "ве́рхнем"]},
+    {"id": "s2u09s06", "ru": "Регистра́ция рабо́тает с двух до десяти́.", "en": "Check-in is open from two to ten.", "focus": "десяти́", "distractors": ["де́сять", "деся́тый", "десятью́"]},
+    {"id": "s2u09s07", "ru": "Мы бу́дем в гости́нице до восьмо́го ма́рта.", "en": "We will be at the hotel until the eighth of March.", "focus": "восьмо́го", "distractors": ["восьмо́е", "восьмо́й", "во́семь"]},
+    {"id": "s2u09s08", "ru": "Вы не зна́ете, како́е сего́дня число́?", "en": "Do you happen to know what the date is today?", "focus": "число́", "distractors": ["числа́", "числу́", "число́м"]},
+    {"id": "s2u09s09", "ru": "Како́го числа́ вы приезжа́ете в Москву́?", "en": "What date are you arriving in Moscow?", "focus": "числа́", "distractors": ["число́", "числу́", "числе́"]},
+    {"id": "s2u09s10", "ru": "По́езд стои́т на тре́тьей платфо́рме.", "en": "The train is standing at platform three.", "focus": "тре́тьей", "distractors": ["тре́тья", "тре́тью", "тре́тьем"]},
+    {"id": "s2u09s11", "ru": "Я хочу́ заброни́ровать одноме́стный но́мер.", "en": "I would like to book a single room.", "focus": "одноме́стный", "distractors": ["одноме́стного", "одноме́стная", "одноме́стном"]},
+    {"id": "s2u09s12", "ru": "Мы приезжа́ем два́дцать пе́рвого января́.", "en": "We arrive on the twenty-first of January.", "focus": "января́", "distractors": ["янва́рь", "январе́", "январём"]}
+  ],
+  "drills": [
+    {"id": "s2u09d1", "kind": "response", "instruction": "When are you arriving? Answer with the date.",
+     "model": {"cue": "1 ма́я", "answer": "Мы приезжа́ем пе́рвого ма́я."},
+     "items": [
+       {"cue": "2 ию́ня", "answer": "Мы приезжа́ем второ́го ию́ня.", "distractors": ["Мы приезжа́ем второ́е ию́ня.", "Мы приезжа́ем второ́й ию́нь.", "Мы приезжа́ем два ию́ня."]},
+       {"cue": "3 а́вгуста", "answer": "Мы приезжа́ем тре́тьего а́вгуста.", "distractors": ["Мы приезжа́ем три а́вгуста.", "Мы приезжа́ем тре́тье а́вгуста.", "Мы приезжа́ем тре́тьего а́вгуст."]},
+       {"cue": "7 ма́рта", "answer": "Мы приезжа́ем седьмо́го ма́рта.", "distractors": ["Мы приезжа́ем седьмо́е ма́рта.", "Мы приезжа́ем семь ма́рта.", "Мы приезжа́ем седьмо́го март."]},
+       {"cue": "10 апре́ля", "answer": "Мы приезжа́ем деся́того апре́ля.", "distractors": ["Мы приезжа́ем де́сять апре́ля.", "Мы приезжа́ем деся́того апре́ль.", "Мы приезжа́ем деся́тое апре́ля."]},
+       {"cue": "21 декабря́", "answer": "Мы приезжа́ем два́дцать пе́рвого декабря́.", "distractors": ["Мы приезжа́ем двадца́того пе́рвого декабря́.", "Мы приезжа́ем два́дцать пе́рвое декабря́.", "Мы приезжа́ем два́дцать оди́н декабря́."]},
+       {"cue": "30 ию́ля", "answer": "Мы приезжа́ем тридца́того ию́ля.", "distractors": ["Мы приезжа́ем тридца́тое ию́ля.", "Мы приезжа́ем три́дцать ию́ля.", "Мы приезжа́ем тридца́того ию́ль."]}
+     ]},
+    {"id": "s2u09d2", "kind": "response", "instruction": "Give the opening hours with с and до.",
+     "model": {"cue": "банк, 9:00, 8:00", "answer": "Банк рабо́тает с девяти́ до восьми́."},
+     "items": [
+       {"cue": "буфе́т, 8:00, 10:00", "answer": "Буфе́т рабо́тает с восьми́ до десяти́.", "distractors": ["Буфе́т рабо́тает с во́семь до де́сять.", "Буфе́т рабо́тает с восьми́ до де́сять.", "Буфе́т рабо́тает с восьми́ в десяти́."]},
+       {"cue": "апте́ка, 9:00, 5:00", "answer": "Апте́ка рабо́тает с девяти́ до пяти́.", "distractors": ["Апте́ка рабо́тает с девяти́ до пять.", "Апте́ка рабо́тает с де́вять до пять.", "Апте́ка рабо́тает в девяти́ до пяти́."]},
+       {"cue": "музе́й, 10:00, 6:00", "answer": "Музе́й рабо́тает с десяти́ до шести́.", "distractors": ["Музе́й рабо́тает с де́сять до шесть.", "Музе́й рабо́тает с десяти́ до шесть.", "Музе́й рабо́тает с десяти́ на шести́."]},
+       {"cue": "регистра́ция, 2:00, 11:00", "answer": "Регистра́ция рабо́тает с двух до оди́ннадцати.", "distractors": ["Регистра́ция рабо́тает с два до оди́ннадцать.", "Регистра́ция рабо́тает с двух до оди́ннадцать.", "Регистра́ция рабо́тает с два до оди́ннадцати."]},
+       {"cue": "ка́сса, 7:00, 3:00", "answer": "Ка́сса рабо́тает с семи́ до трёх.", "distractors": ["Ка́сса рабо́тает с семь до три.", "Ка́сса рабо́тает с семи́ до три.", "Ка́сса рабо́тает с семь до трёх."]},
+       {"cue": "рестора́н, 12:00, 4:00", "answer": "Рестора́н рабо́тает с двена́дцати до четырёх.", "distractors": ["Рестора́н рабо́тает с двена́дцать до четы́ре.", "Рестора́н рабо́тает с двена́дцати до четы́ре.", "Рестора́н рабо́тает с двена́дцать до четырёх."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u09i", "title": "Berth eleven", "setting": "A sleeping carriage, ten minutes before departure.",
+    "lines": [
+      {"speaker": "А", "ru": "Извини́те, оди́ннадцатое ме́сто моё.", "en": "Excuse me, place eleven is mine."},
+      {"speaker": "Б", "ru": "Стра́нно. У меня́ то́же оди́ннадцатое, ни́жняя по́лка.", "en": "Strange. I have eleven too, the lower berth."},
+      {"speaker": "А", "ru": "А како́й у вас ваго́н?", "en": "And which carriage do you have?"},
+      {"speaker": "Б", "ru": "Восьмо́й. А у вас?", "en": "The eighth. And you?"},
+      {"speaker": "А", "ru": "То́же восьмо́й. На како́е число́ ваш биле́т?", "en": "The eighth too. What date is your ticket for?"},
+      {"speaker": "Б", "ru": "На деся́тое ию́ня.", "en": "For the tenth of June."},
+      {"speaker": "А", "ru": "Но сего́дня то́лько девя́тое!", "en": "But today is only the ninth!"},
+      {"speaker": "Б", "ru": "Поня́тно. Мне ну́жен но́мер в гости́нице.", "en": "I see. I need a hotel room."}
+    ],
+    "questions": [
+      {"q": "What is the same on both tickets?", "choices": ["The name of the passenger", "The date", "The carriage and the place"], "answer": 2},
+      {"q": "What is wrong with the second passenger's ticket?", "choices": ["It is for the next day", "It is for the upper berth", "It is for another train"], "answer": 0},
+      {"q": "What does the second passenger decide to do?", "choices": ["Sleep in the next carriage", "Find a hotel", "Buy a new ticket"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s2u09o", "title": "Too early to check in", "setting": "Hotel reception, 3 March, 6:40 a.m.",
+    "brief": "You came on the night train. You booked a single room from the third to the seventh. Check in, find out about breakfast and do not mention why you are in town.",
+    "npc": {"name": "Реги́на Льво́вна", "role": "Receptionist"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брое у́тро! Вы брони́ровали но́мер?", "en": "Good morning! Did you book a room?",
+       "replies": [
+         {"ru": "До́брое у́тро! Да, одноме́стный, с тре́тьего до седьмо́го.", "en": "Good morning! Yes, a single, from the third to the seventh.", "quality": "good", "feedback": "Everything she needs in one line, both dates in the genitive.", "next": "n2"},
+         {"ru": "Да, брони́ровали.", "en": "Yes, we booked one.", "quality": "ok", "feedback": "You echoed her plural verb, so it sounds as if there are several of you. Add the type of room and the dates.", "next": "n2"},
+         {"ru": "Да, с три до семь.", "en": "Yes, from three to seven. (no endings)", "quality": "bad", "feedback": "Dates need ordinals in the genitive: с тре́тьего до седьмо́го.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Сейча́с посмотрю́. Како́го числа́ вы уезжа́ете?", "en": "Let me have a look. What date are you leaving?",
+       "replies": [
+         {"ru": "Че́рез четы́ре дня.", "en": "In four days.", "quality": "ok", "feedback": "The maths is right, but she asked for a date.", "next": "n3"},
+         {"ru": "Седьмо́е ма́рта.", "en": "The seventh of March. (names the date)", "quality": "bad", "feedback": "This names the date. To say when, use the genitive: седьмо́го ма́рта.", "next": "n3"},
+         {"ru": "Седьмо́го ма́рта, ве́чером.", "en": "On the seventh of March, in the evening.", "quality": "good", "feedback": "Her question was in the genitive and so is your answer.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Всё пра́вильно. Но регистра́ция начина́ется в два часа́.", "en": "That is all correct. But check-in starts at two o'clock.",
+       "replies": [
+         {"ru": "Мне ну́жен но́мер сейча́с! У меня́ ва́жная встре́ча.", "en": "I need the room now! I have an important meeting.", "quality": "bad", "feedback": "Rude, and you just mentioned a meeting nobody had asked about.", "next": "n5"},
+         {"ru": "Понима́ю. А мо́жно оста́вить здесь чемода́н?", "en": "I understand. May I leave my suitcase here?", "quality": "good", "feedback": "Patience plus a small request. That usually opens doors.", "next": "n4"},
+         {"ru": "А ра́ньше мо́жно?", "en": "Is earlier possible?", "quality": "ok", "feedback": "Fair and natural, but add a пожа́луйста at this hour.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Попро́буем. Ста́вьте чемода́н сюда́. Вы с по́езда?", "en": "We will try. Put your suitcase here. Have you come straight from the train?",
+       "replies": [
+         {"ru": "Да.", "en": "Yes.", "quality": "ok", "feedback": "Enough, but a word about the journey costs nothing.", "next": "n6"},
+         {"ru": "Да, я сейча́с на по́езде.", "en": "Yes, I am on the train now.", "quality": "bad", "feedback": "You are standing at her desk. Coming off a train is с по́езда.", "next": "n6"},
+         {"ru": "Да, с ночно́го. У меня́ была́ ве́рхняя по́лка.", "en": "Yes, the night train. I had the upper berth.", "quality": "good", "feedback": "Anyone who has slept up there will feel for you. Sympathy is useful.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "В семь утра́? А с кем у вас встре́ча?", "en": "At seven in the morning? And who are you meeting?",
+       "replies": [
+         {"ru": "С за́втраком. Я о́чень хочу́ есть.", "en": "Breakfast. I am very hungry.", "quality": "good", "feedback": "A joke in the right case. She smiles and forgets the meeting.", "next": "n6"},
+         {"ru": "Э́то ли́чное де́ло.", "en": "It is a private matter.", "quality": "ok", "feedback": "Your right, but it makes the story more interesting, not less.", "next": "n6"},
+         {"ru": "Э́то та́йная встре́ча.", "en": "It is a secret meeting.", "quality": "bad", "feedback": "The one adjective you should never use about a meeting.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "За́втрак у нас с семи́ до десяти́, на второ́м этаже́.", "en": "Breakfast is from seven to ten, on the second floor.",
+       "replies": [
+         {"ru": "Спаси́бо. Я приду́ в оди́ннадцать.", "en": "Thank you. I will come at eleven.", "quality": "bad", "feedback": "До десяти́ means until ten. At eleven you will find only clean tables.", "next": "n7"},
+         {"ru": "Отли́чно, зна́чит, че́рез два́дцать мину́т. Спаси́бо!", "en": "Great, so in twenty minutes. Thank you!", "quality": "good", "feedback": "It is 6:40 and you caught с семи́ at once.", "next": "n7"},
+         {"ru": "Хорошо́.", "en": "All right.", "quality": "ok", "feedback": "Fine. Repeating the time would show that you caught it.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "Ваш но́мер три́ста пя́тый, на тре́тьем этаже́. Он бу́дет гото́в в во́семь.", "en": "Your room is three hundred and five, on the third floor. It will be ready at eight.",
+       "replies": [
+         {"ru": "Спаси́бо. Второ́й эта́ж, да?", "en": "Thank you. The second floor, right?", "quality": "bad", "feedback": "Breakfast is on the second. Your room is на тре́тьем этаже́.", "next": "END"},
+         {"ru": "Ла́дно, приду́.", "en": "Okay, I will come.", "quality": "ok", "feedback": "Clear, but ла́дно is casual with a receptionist who has just done you a favour.", "next": "END"},
+         {"ru": "Три́ста пя́тый, тре́тий эта́ж. Большо́е спаси́бо!", "en": "Three hundred and five, third floor. Thank you very much!", "quality": "good", "feedback": "Repeating numbers back is polite, and it is good tradecraft.", "next": "END"}
+       ]}
+    ]
+  }
+}

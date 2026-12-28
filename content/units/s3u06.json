@@ -1,0 +1,154 @@
+{
+  "id": "s3u06", "stage": 3, "order": 6,
+  "title": "The archive", "titleRu": "Архи́в",
+  "goal": "Talk about history and family past, name years and centuries, and say how things were built, kept and lost.",
+  "briefing": {
+    "title": "Years, centuries and things that get done",
+    "blocks": [
+      {"kind": "text", "text": "A Russian year is an ordinal number: 1932 is literally 'the one thousand nine hundred thirty-second year'. Only the last word of the number changes. Everything before it stays frozen."},
+      {"kind": "table", "rows": [
+        ["meaning", "form", "example"],
+        ["in 1932", "в + prepositional", "в ты́сяча девятьсо́т три́дцать второ́м году́"],
+        ["in the 19th century", "в + prepositional", "в девятна́дцатом ве́ке"],
+        ["the end of the 19th century", "genitive", "коне́ц девятна́дцатого ве́ка"],
+        ["in the twenties", "в + accusative", "в двадца́тые го́ды"]
+      ]},
+      {"kind": "text", "text": "Add -ся to many imperfective verbs and the object becomes the subject: nobody builds the fortress, it is simply being built. You never have to say who did it, which suits archives and people with something to hide."},
+      {"kind": "example", "ru": "Кре́пость стро́илась два́дцать лет.", "en": "The fortress was under construction for twenty years."},
+      {"kind": "example", "ru": "Здесь храня́тся ста́рые ка́рты.", "en": "Old maps are kept here."},
+      {"kind": "text", "text": "For one finished act, everyday Russian prefers a plural verb with no subject: Го́род основа́ли давно́, 'they founded the city long ago', meaning it was founded."},
+      {"kind": "tip", "text": "Listen for the last number. For twentieth-century dates people often drop the thousands and hundreds, so в три́дцать второ́м is enough for a local."}
+    ]
+  },
+  "words": [
+    {"id": "s3u06w01", "ru": "век", "en": "century", "pos": "noun", "hint": "Plural века́. Also 'age', as in the Middle Ages.", "gender": "m", "pair": null},
+    {"id": "s3u06w02", "ru": "столе́тие", "en": "hundred years, centenary", "pos": "noun", "hint": "Сто (hundred) plus the root of лет (years). More formal than век.", "gender": "n", "pair": null},
+    {"id": "s3u06w03", "ru": "собы́тие", "en": "event", "pos": "noun", "hint": "Contains the root of быть: something that came to be.", "gender": "n", "pair": null},
+    {"id": "s3u06w04", "ru": "эпо́ха", "en": "era", "pos": "noun", "hint": "Cognate of 'epoch'.", "gender": "f", "pair": null},
+    {"id": "s3u06w05", "ru": "архи́в", "en": "archive", "pos": "noun", "hint": "Cognate, but the х is a soft scrape and the stress is at the end.", "gender": "m", "pair": null},
+    {"id": "s3u06w06", "ru": "ру́копись", "en": "manuscript", "pos": "noun", "hint": "Рука́ (hand) plus the root of писа́ть (write), exactly like 'manuscript'.", "gender": "f", "pair": null},
+    {"id": "s3u06w07", "ru": "дневни́к", "en": "diary", "pos": "noun", "hint": "From день, day. At school it is also the book where marks are recorded.", "gender": "m", "pair": null},
+    {"id": "s3u06w08", "ru": "биогра́фия", "en": "biography", "pos": "noun", "hint": "Every legend needs one.", "gender": "f", "pair": null},
+    {"id": "s3u06w09", "ru": "де́тство", "en": "childhood", "pos": "noun", "hint": "From де́ти. In childhood is в де́тстве.", "gender": "n", "pair": null},
+    {"id": "s3u06w10", "ru": "мо́лодость", "en": "youth, young years", "pos": "noun", "hint": "Молодо́й plus -ость, the ending that turns adjectives into qualities.", "gender": "f", "pair": null},
+    {"id": "s3u06w11", "ru": "пре́док", "en": "ancestor", "pos": "noun", "hint": "The first part, пред-, means 'before'. Plural пре́дки.", "gender": "m", "pair": null},
+    {"id": "s3u06w12", "ru": "пото́мок", "en": "descendant", "pos": "noun", "hint": "Think of пото́м, 'later': the ones who come later.", "gender": "m", "pair": null},
+    {"id": "s3u06w13", "ru": "поколе́ние", "en": "generation", "pos": "noun", "hint": "Из поколе́ния в поколе́ние means 'from generation to generation'.", "gender": "n", "pair": null},
+    {"id": "s3u06w14", "ru": "импе́рия", "en": "empire", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s3u06w15", "ru": "кре́пость", "en": "fortress", "pos": "noun", "hint": "From кре́пкий, strong. The same word also means the strength of coffee.", "gender": "f", "pair": null},
+    {"id": "s3u06w16", "ru": "дре́вний", "en": "ancient", "pos": "adj", "hint": "Soft ending: дре́вняя ру́копись, дре́внее ме́сто.", "gender": null, "pair": null},
+    {"id": "s3u06w17", "ru": "совреме́нный", "en": "modern, contemporary", "pos": "adj", "hint": "Contains вре́мя, time: in step with the times.", "gender": null, "pair": null},
+    {"id": "s3u06w18", "ru": "основа́ть", "en": "to found, to establish", "pos": "verb", "hint": "Осно́ва is a base or foundation.", "gender": null, "pair": "осно́вывать"},
+    {"id": "s3u06w19", "ru": "стро́иться", "en": "to be under construction", "pos": "verb", "hint": "Стро́ить plus -ся. Of people it can also mean 'to line up'.", "gender": null, "pair": null},
+    {"id": "s3u06w20", "ru": "храни́ться", "en": "to be kept, to be stored", "pos": "verb", "hint": null, "gender": null, "pair": null},
+    {"id": "s3u06w21", "ru": "происходи́ть", "en": "to happen, to take place", "pos": "verb", "hint": "The perfective past goes like идти́: произошёл, произошла́, произошло́.", "gender": null, "pair": "произойти́"},
+    {"id": "s3u06w22", "ru": "появля́ться", "en": "to appear, to turn up", "pos": "verb", "hint": null, "gender": null, "pair": "появи́ться"},
+    {"id": "s3u06w23", "ru": "исчеза́ть", "en": "to disappear", "pos": "verb", "hint": "The past of the perfective loses -ну-: он исче́з, она́ исче́зла.", "gender": null, "pair": "исче́знуть"},
+    {"id": "s3u06w24", "ru": "счита́ться", "en": "to be considered", "pos": "verb", "hint": "Takes the instrumental: счита́ется дре́вним.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u06s01", "ru": "Э́та кре́пость стро́илась почти́ два́дцать лет.", "en": "This fortress was under construction for almost twenty years.", "focus": "стро́илась", "distractors": ["стро́ила", "стро́ился", "стро́или"]},
+    {"id": "s3u06s02", "ru": "Наш го́род основа́ли в нача́ле семна́дцатого ве́ка.", "en": "Our city was founded at the beginning of the seventeenth century.", "focus": "семна́дцатого", "distractors": ["семна́дцатом", "семна́дцатый", "семна́дцатым"]},
+    {"id": "s3u06s03", "ru": "Мой дед роди́лся в ты́сяча девятьсо́т три́дцать второ́м году́.", "en": "My grandfather was born in 1932.", "focus": "второ́м", "distractors": ["второ́й", "второ́го", "второ́му"]},
+    {"id": "s3u06s04", "ru": "Ста́рые ру́кописи храня́тся в подва́ле архи́ва.", "en": "Old manuscripts are kept in the basement of the archive.", "focus": "храня́тся", "distractors": ["храни́тся", "храни́ться", "храни́лась"]},
+    {"id": "s3u06s05", "ru": "В э́том дневнике́ опи́сывается де́тство изве́стного худо́жника.", "en": "This diary describes the childhood of a famous artist.", "focus": "опи́сывается", "distractors": ["опи́сываются", "опи́сывался", "опи́сываться"]},
+    {"id": "s3u06s06", "ru": "Э́то собы́тие произошло́ в середи́не девятна́дцатого ве́ка.", "en": "This event took place in the middle of the nineteenth century.", "focus": "произошло́", "distractors": ["произошёл", "произошла́", "произошли́"]},
+    {"id": "s3u06s07", "ru": "В како́м году́ появи́лась пе́рвая ка́рта го́рода?", "en": "In what year did the first map of the city appear?", "focus": "году́", "distractors": ["го́де", "год", "го́да"]},
+    {"id": "s3u06s08", "ru": "Э́та семья́ исче́зла из го́рода в двадца́тые го́ды.", "en": "This family disappeared from the city in the twenties.", "focus": "исче́зла", "distractors": ["исче́з", "исче́зло", "исче́зли"]},
+    {"id": "s3u06s09", "ru": "Э́та кни́га счита́ется са́мой ста́рой в на́шем архи́ве.", "en": "This book is considered the oldest in our archive.", "focus": "са́мой ста́рой", "distractors": ["са́мая ста́рая", "са́мую ста́рую", "са́мом ста́ром"]},
+    {"id": "s3u06s10", "ru": "Мои́ пре́дки жи́ли здесь ещё в восемна́дцатом ве́ке.", "en": "My ancestors were already living here in the eighteenth century.", "focus": "восемна́дцатом", "distractors": ["восемна́дцатого", "восемна́дцатый", "восемна́дцатому"]},
+    {"id": "s3u06s11", "ru": "Исто́рия семьи́ передаётся из поколе́ния в поколе́ние.", "en": "The family's story is passed down from generation to generation.", "focus": "передаётся", "distractors": ["передаёт", "передаю́тся", "передава́лся"]},
+    {"id": "s3u06s12", "ru": "Совреме́нные дома́ стро́ятся быстре́е, чем дре́вние кре́пости.", "en": "Modern houses are built faster than ancient fortresses.", "focus": "стро́ятся", "distractors": ["стро́ится", "стро́иться", "стро́ился"]}
+  ],
+  "drills": [
+    {"id": "s3u06d1", "kind": "substitution", "instruction": "Say in which year it happened.",
+     "model": {"cue": "1905", "answer": "В ты́сяча девятьсо́т пя́том году́."},
+     "items": [
+       {"cue": "1812", "answer": "В ты́сяча восемьсо́т двена́дцатом году́.", "distractors": ["В ты́сяча восемьсо́т двена́дцать году́.", "В ты́сяча восемьсо́т двена́дцатого го́да.", "В ты́сяча восемьсо́т двена́дцатый год."]},
+       {"cue": "1703", "answer": "В ты́сяча семьсо́т тре́тьем году́.", "distractors": ["В ты́сяча семьсо́т три году́.", "В ты́сяча семьсо́т тре́тьего го́да.", "В ты́сячном семисо́том тре́тьем году́."]},
+       {"cue": "1961", "answer": "В ты́сяча девятьсо́т шестьдеся́т пе́рвом году́.", "distractors": ["В ты́сяча девятьсо́т шестьдеся́т оди́н году́.", "В ты́сяча девятьсо́т шестьдеся́т пе́рвый год.", "В ты́сяча девятьсо́т шестьдеся́т пе́рвом го́де."]},
+       {"cue": "1980", "answer": "В ты́сяча девятьсо́т восьмидеся́том году́.", "distractors": ["В ты́сяча девятьсо́т во́семьдесят году́.", "В ты́сяча девятьсо́т восьмидеся́тый год.", "В ты́сяча девятьсо́т восьмидеся́том го́де."]},
+       {"cue": "2000", "answer": "В двухты́сячном году́.", "distractors": ["В две ты́сячи году́.", "В двухты́сячный год.", "В двухты́сячного го́да."]},
+       {"cue": "2024", "answer": "В две ты́сячи два́дцать четвёртом году́.", "distractors": ["В две ты́сячи два́дцать четы́ре году́.", "В двухты́сячном двадца́том четвёртом году́.", "В две ты́сячи два́дцать четвёртого го́да."]}
+     ]},
+    {"id": "s3u06d2", "kind": "transformation", "instruction": "Hide the people: use the verb with -ся and keep the tense.",
+     "model": {"cue": "Здесь храня́т ка́рты.", "answer": "Здесь храня́тся ка́рты."},
+     "items": [
+       {"cue": "Здесь стро́ят музе́й.", "answer": "Здесь стро́ится музе́й.", "distractors": ["Здесь стро́ятся музе́й.", "Здесь стро́ит музе́й.", "Здесь стро́иться музе́й."]},
+       {"cue": "Здесь изуча́ют дневники́.", "answer": "Здесь изуча́ются дневники́.", "distractors": ["Здесь изуча́ется дневники́.", "Здесь изуча́ются дневнико́в.", "Здесь изуча́ться дневники́."]},
+       {"cue": "Здесь продава́ли ста́рые кни́ги.", "answer": "Здесь продава́лись ста́рые кни́ги.", "distractors": ["Здесь продава́лась ста́рые кни́ги.", "Здесь продава́лись ста́рых книг.", "Здесь продаю́тся ста́рые кни́ги."]},
+       {"cue": "Э́ту кре́пость стро́или сто лет.", "answer": "Э́та кре́пость стро́илась сто лет.", "distractors": ["Э́ту кре́пость стро́илась сто лет.", "Э́та кре́пость стро́ила сто лет.", "Э́та кре́пость стро́ился сто лет."]},
+       {"cue": "Архи́в закрыва́ют в шесть.", "answer": "Архи́в закрыва́ется в шесть.", "distractors": ["Архи́в закрыва́ет в шесть.", "Архи́в закрыва́ются в шесть.", "Архи́ва закрыва́ется в шесть."]},
+       {"cue": "Э́то собы́тие обсужда́ют до сих пор.", "answer": "Э́то собы́тие обсужда́ется до сих пор.", "distractors": ["Э́то собы́тие обсужда́ет до сих пор.", "Э́то собы́тие обсужда́ются до сих пор.", "Э́того собы́тия обсужда́ется до сих пор."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u06i", "title": "Box eleven", "setting": "Maxim is at the enquiry desk of a city archive. Olga works there.",
+    "lines": [
+      {"speaker": "О́льга", "ru": "До́брый день! Каки́е докуме́нты вы и́щете?", "en": "Good afternoon! What documents are you looking for?"},
+      {"speaker": "Макси́м", "ru": "Я собира́ю материа́лы для биогра́фии своего́ пра́деда.", "en": "I am gathering material for a biography of my great-grandfather."},
+      {"speaker": "О́льга", "ru": "Хорошо́. В како́м году́ он роди́лся?", "en": "All right. In what year was he born?"},
+      {"speaker": "Макси́м", "ru": "В ты́сяча восемьсо́т девяно́сто девя́том, в конце́ девятна́дцатого ве́ка.", "en": "In 1899, at the end of the nineteenth century."},
+      {"speaker": "О́льга", "ru": "Вам повезло́. Докуме́нты э́той эпо́хи храня́тся у нас, на второ́м этаже́.", "en": "You are in luck. Documents from that era are kept here, on the second floor."},
+      {"speaker": "Макси́м", "ru": "А его́ дневни́к? У нас в семье́ счита́ется, что он исче́з.", "en": "And his diary? In our family it is thought to have disappeared."},
+      {"speaker": "О́льга", "ru": "Нет, не исче́з. Он лежи́т в коро́бке но́мер оди́ннадцать.", "en": "No, it did not disappear. It is in box number eleven."},
+      {"speaker": "Макси́м", "ru": "Стра́нно. Кто же его́ сюда́ принёс?", "en": "Strange. Who brought it here?"},
+      {"speaker": "О́льга", "ru": "Ва́ша ба́бушка, в ты́сяча девятьсо́т шестьдеся́т восьмо́м году́.", "en": "Your grandmother, in 1968."}
+    ],
+    "questions": [
+      {"q": "When was the great-grandfather born?", "choices": ["In 1889", "In 1899", "In 1909"], "answer": 1},
+      {"q": "Where are the documents from his time kept?", "choices": ["On the second floor", "In the basement", "In another city"], "answer": 0},
+      {"q": "What really happened to the diary?", "choices": ["It was sold", "It was lost in a move", "His grandmother gave it to the archive"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s3u06o", "title": "The reading room", "setting": "City archive, 3 p.m. The room smells of paper and tea.",
+    "brief": "Your cover: you write about local history. Get the old plans of the fortress onto your desk without giving the archivist a name she can look up.",
+    "npc": {"name": "Ве́ра Никола́евна", "role": "Archivist"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Чита́льный зал закрыва́ется в пять. Что вы хоте́ли посмотре́ть?", "en": "Hello! The reading room closes at five. What did you want to look at?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Меня́ интересу́ет исто́рия ста́рой кре́пости.", "en": "Hello! I am interested in the history of the old fortress.", "quality": "good", "feedback": "Меня́ интересу́ет plus a nominative is how a researcher opens. Calm and precise.", "next": "n3"},
+         {"ru": "Я хочу́ докуме́нты про кре́пость.", "en": "I want documents about the fortress.", "quality": "ok", "feedback": "Clear, but хочу́ with a bare noun sounds blunt. Меня́ интересу́ет is smoother.", "next": "n3"},
+         {"ru": "Мне ну́жен гла́вный секре́т ва́шего архи́ва.", "en": "I need the main secret of your archive.", "quality": "bad", "feedback": "The grammar is fine. The word секре́т is the last thing to say to an archivist on a quiet Tuesday.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Како́й ещё секре́т? Вы, случа́йно, не журнали́ст?", "en": "What secret? You are not a journalist, by any chance?",
+       "replies": [
+         {"ru": "Нет, не журнали́ст.", "en": "No, not a journalist.", "quality": "ok", "feedback": "It fits your cover, but it is so short that she still wonders what you are.", "next": "n3"},
+         {"ru": "Э́то вас не каса́ется.", "en": "That is none of your business.", "quality": "bad", "feedback": "Correct Russian and a sure way to be remembered all week.", "next": "n3"},
+         {"ru": "Нет, что вы! Я изуча́ю исто́рию го́рода.", "en": "No, of course not! I study the history of the city.", "quality": "good", "feedback": "Нет, что вы! waves the idea away lightly, and the reason matches your cover.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Поня́тно. А како́й пери́од вас интересу́ет?", "en": "I see. And which period interests you?",
+       "replies": [
+         {"ru": "В восемна́дцатом году́.", "en": "In the year eighteen.", "quality": "bad", "feedback": "You mixed up год and век. This means 'in 1918' or 'in 2018'. You wanted восемна́дцатый век.", "next": "n4"},
+         {"ru": "Коне́ц восемна́дцатого ве́ка.", "en": "The end of the eighteenth century.", "quality": "good", "feedback": "Genitive after коне́ц, and exact enough to sound like real research.", "next": "n4"},
+         {"ru": "Восемна́дцатый век, наве́рное.", "en": "The eighteenth century, probably.", "quality": "ok", "feedback": "The grammar works, but наве́рное makes a researcher sound unsure of the subject.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Пла́ны кре́пости восемна́дцатого ве́ка храня́тся в подва́ле. А заче́м они́ вам?", "en": "The eighteenth-century plans of the fortress are kept in the basement. What do you need them for?",
+       "replies": [
+         {"ru": "Про́сто интере́сно.", "en": "I am just curious.", "quality": "ok", "feedback": "Harmless but vague. People who ask for old plans usually have a reason ready.", "next": "n5"},
+         {"ru": "Я пишу́ статью́ о том, как она́ стро́илась.", "en": "I am writing an article about how it was built.", "quality": "good", "feedback": "Стро́илась with -ся: the fortress was being built. It also explains the plans.", "next": "n5"},
+         {"ru": "Я пишу́ статью́ о том, как она́ стро́ила.", "en": "I am writing an article about how it was building.", "quality": "bad", "feedback": "Without -ся the fortress itself is building something. You need стро́илась.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Интере́сно. А ва́ши пре́дки то́же из на́шего го́рода?", "en": "Interesting. Are your ancestors from our city too?",
+       "replies": [
+         {"ru": "Да, мои́ пото́мки жи́ли здесь сто лет наза́д.", "en": "Yes, my descendants lived here a hundred years ago.", "quality": "bad", "feedback": "Пото́мки are descendants, and yours cannot have lived a century ago. The word is пре́дки.", "next": "n7"},
+         {"ru": "Да, ка́жется, мой пра́дед жил здесь.", "en": "Yes, I think my great-grandfather lived here.", "quality": "ok", "feedback": "Good Russian, risky story. An invented relative is something she can look up.", "next": "n6"},
+         {"ru": "Нет, я здесь то́лько по рабо́те.", "en": "No, I am only here for work.", "quality": "good", "feedback": "Friendly and complete, and it leaves no family name to check.", "next": "n7"}
+       ]},
+      {"id": "n6", "ru": "Пра́дед? А как его́ фами́лия? Сейча́с посмо́трим в кни́ге.", "en": "Your great-grandfather? What was his surname? Let us look in the register.",
+       "replies": [
+         {"ru": "Спаси́бо, но дава́йте снача́ла посмо́трим пла́ны. Вре́мени ма́ло.", "en": "Thank you, but let us look at the plans first. There is not much time.", "quality": "good", "feedback": "You steer her back to the task, and the closing hour gives you the excuse.", "next": "n7"},
+         {"ru": "У него́ нет фами́лии.", "en": "He has no surname.", "quality": "bad", "feedback": "Correct genitive, absurd answer. Everyone in that register has a surname.", "next": "n7"},
+         {"ru": "Я то́чно не по́мню.", "en": "I do not remember exactly.", "quality": "ok", "feedback": "Believable, though a little odd for someone who loves history.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "Хорошо́. Вот план ты́сяча семьсо́т девяно́сто пя́того го́да. Осторо́жно, он о́чень ста́рый.", "en": "Very well. Here is a plan from 1795. Careful, it is very old.",
+       "replies": [
+         {"ru": "Спаси́бо, я зна́ю.", "en": "Thank you, I know.", "quality": "ok", "feedback": "Polite on paper, but я зна́ю can sound a little sharp after a friendly warning.", "next": "END"},
+         {"ru": "Мо́жно взять его́ домо́й?", "en": "May I take it home?", "quality": "bad", "feedback": "Originals never leave the reading room. The question tells her you have never worked in an archive.", "next": "END"},
+         {"ru": "Спаси́бо большо́е! Он прекра́сно сохрани́лся.", "en": "Thank you very much! It has survived beautifully.", "quality": "good", "feedback": "Сохрани́ться is exactly the word for old paper in good condition. She is charmed.", "next": "END"}
+       ]}
+    ]
+  }
+}

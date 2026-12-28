@@ -1,0 +1,146 @@
+{
+  "id": "s2u07", "stage": 2, "order": 7,
+  "title": "Back and forth", "titleRu": "Туда́ и обра́тно",
+  "goal": "Talk about regular trips and tell them apart from the trip you are on right now.",
+  "briefing": {
+    "title": "One trip or a pattern?",
+    "blocks": [
+      {"kind": "text", "text": "Russian has two verbs for each kind of movement. One is for a single trip in one direction, usually happening now. The other is for habits, round trips and the ability to move at all."},
+      {"kind": "table", "rows": [["", "one way, now", "often, there and back"], ["on foot", "идти́: я иду́", "ходи́ть: я хожу́"], ["by transport", "е́хать: я е́ду", "е́здить: я е́зжу"], ["by air", "лете́ть: я лечу́", "лета́ть: я лета́ю"], ["running", "бежа́ть: я бегу́", "бе́гать: я бе́гаю"]]},
+      {"kind": "example", "ru": "Я е́ду на рабо́ту.", "en": "I am on my way to work. (now)"},
+      {"kind": "example", "ru": "Я е́зжу на рабо́ту на метро́.", "en": "I go to work by metro. (every day)"},
+      {"kind": "text", "text": "In the past the second verb often means a finished round trip: Вчера́ мы ходи́ли в музе́й. We went to the museum yesterday, and we are back."},
+      {"kind": "tip", "text": "Buses and trains move on foot in Russian. A service that runs is хо́дит, and the bus you see coming is идёт. Say Авто́бус идёт! at a stop and nobody will look at you twice."}
+    ]
+  },
+  "words": [
+    {"id": "s2u07w01", "ru": "ходи́ть", "en": "to go on foot (regularly, there and back)", "pos": "verb", "hint": "The habit partner of идти́. Stress shifts: хожу́, хо́дишь, хо́дят.", "gender": null, "pair": null},
+    {"id": "s2u07w02", "ru": "е́здить", "en": "to go by transport (regularly, there and back)", "pos": "verb", "hint": "The habit partner of е́хать. Learn the odd one: я е́зжу.", "gender": null, "pair": null},
+    {"id": "s2u07w03", "ru": "лета́ть", "en": "to fly (regularly, there and back)", "pos": "verb", "hint": "Same root as самолёт, plane.", "gender": null, "pair": null},
+    {"id": "s2u07w04", "ru": "бе́гать", "en": "to run, go jogging", "pos": "verb", "hint": "For exercise or in all directions. One run in one direction is бежа́ть.", "gender": null, "pair": null},
+    {"id": "s2u07w05", "ru": "води́ть", "en": "to drive (know how to)", "pos": "verb", "hint": "Usually with маши́ну. Я вожу́, ты во́дишь.", "gender": null, "pair": null},
+    {"id": "s2u07w06", "ru": "возвраща́ться", "en": "to come back, return", "pos": "verb", "hint": null, "gender": null, "pair": "верну́ться"},
+    {"id": "s2u07w07", "ru": "опа́здывать", "en": "to be late", "pos": "verb", "hint": "Hidden inside is по́здно, late.", "gender": null, "pair": "опозда́ть"},
+    {"id": "s2u07w08", "ru": "пое́здка", "en": "trip", "pos": "noun", "hint": "Related to е́здить. Only for trips by transport.", "gender": "f", "pair": null},
+    {"id": "s2u07w09", "ru": "командиро́вка", "en": "business trip", "pos": "noun", "hint": "Think of a command to travel. A classic cover reason: я в командиро́вке.", "gender": "f", "pair": null},
+    {"id": "s2u07w10", "ru": "экску́рсия", "en": "guided tour", "pos": "noun", "hint": "Cognate of 'excursion', but it usually has a guide.", "gender": "f", "pair": null},
+    {"id": "s2u07w11", "ru": "электри́чка", "en": "commuter train", "pos": "noun", "hint": "Everyday name for the electric train between a city and its suburbs.", "gender": "f", "pair": null},
+    {"id": "s2u07w12", "ru": "маршру́тка", "en": "shared minibus", "pos": "noun", "hint": "Short for маршру́тное такси́, a taxi with a fixed route.", "gender": "f", "pair": null},
+    {"id": "s2u07w13", "ru": "самока́т", "en": "scooter (kick or electric)", "pos": "noun", "hint": "From сам, self, and the root of 'to roll': it rolls by itself.", "gender": "m", "pair": null},
+    {"id": "s2u07w14", "ru": "про́бка", "en": "traffic jam", "pos": "noun", "hint": "Also a cork. Picture a road with a cork in it.", "gender": "f", "pair": null},
+    {"id": "s2u07w15", "ru": "маршру́т", "en": "route", "pos": "noun", "hint": "Think of 'march' plus 'route'.", "gender": "m", "pair": null},
+    {"id": "s2u07w16", "ru": "проездно́й", "en": "travel pass", "pos": "noun", "hint": "Short for проездно́й биле́т, so it declines like an adjective.", "gender": "m", "pair": null},
+    {"id": "s2u07w17", "ru": "води́тель", "en": "driver", "pos": "noun", "hint": "From води́ть plus -тель, the ending of учи́тель.", "gender": "m", "pair": null},
+    {"id": "s2u07w18", "ru": "пассажи́р", "en": "passenger", "pos": "noun", "hint": "Cognate. The stress is on the last syllable.", "gender": "m", "pair": null},
+    {"id": "s2u07w19", "ru": "бассе́йн", "en": "swimming pool", "pos": "noun", "hint": "Think of a very large basin.", "gender": "m", "pair": null},
+    {"id": "s2u07w20", "ru": "спортза́л", "en": "gym", "pos": "noun", "hint": "Спорт plus зал, a hall.", "gender": "m", "pair": null},
+    {"id": "s2u07w21", "ru": "ре́дко", "en": "rarely", "pos": "adv", "hint": "The opposite of ча́сто.", "gender": null, "pair": null},
+    {"id": "s2u07w22", "ru": "обра́тно", "en": "back (in the return direction)", "pos": "adv", "hint": "Туда́ и обра́тно is 'there and back', also what you say for a return ticket.", "gender": null, "pair": null},
+    {"id": "s2u07w23", "ru": "раз в неде́лю", "en": "once a week", "pos": "phrase", "hint": "Swap the last word: раз в год, раз в ме́сяц.", "gender": null, "pair": null},
+    {"id": "s2u07w24", "ru": "за грани́цу", "en": "abroad (going there)", "pos": "phrase", "hint": "Literally 'beyond the border'. Being there is за грани́цей.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u07s01", "ru": "Я хожу́ в спортза́л раз в неде́лю.", "en": "I go to the gym once a week.", "focus": "хожу́", "distractors": ["иду́", "е́ду", "хо́дит"]},
+    {"id": "s2u07s02", "ru": "Я ча́сто е́зжу в командиро́вки.", "en": "I often go on business trips.", "focus": "е́зжу", "distractors": ["е́ду", "иду́", "е́здит"]},
+    {"id": "s2u07s03", "ru": "Смотри́, вон идёт наш авто́бус!", "en": "Look, here comes our bus!", "focus": "идёт", "distractors": ["хо́дит", "е́здит", "иду́т"]},
+    {"id": "s2u07s04", "ru": "Э́та электри́чка хо́дит раз в час.", "en": "This commuter train runs once an hour.", "focus": "хо́дит", "distractors": ["идёт", "ходи́ть", "хо́дят"]},
+    {"id": "s2u07s05", "ru": "Ребёнку то́лько год, но он уже́ хо́дит.", "en": "The child is only one, but he can already walk.", "focus": "хо́дит", "distractors": ["идёт", "е́дет", "ходи́ть"]},
+    {"id": "s2u07s06", "ru": "Приве́т! Куда́ ты так бы́стро идёшь?", "en": "Hi! Where are you walking to so fast?", "focus": "идёшь", "distractors": ["хо́дишь", "е́здишь", "идёт"]},
+    {"id": "s2u07s07", "ru": "В про́шлом году́ мы лета́ли за грани́цу.", "en": "Last year we flew abroad.", "focus": "лета́ли", "distractors": ["лета́ем", "лети́м", "лета́ть"]},
+    {"id": "s2u07s08", "ru": "Мы уже́ е́дем обра́тно, жди́те нас.", "en": "We are already on our way back, wait for us.", "focus": "е́дем", "distractors": ["е́здим", "е́здили", "е́дет"]},
+    {"id": "s2u07s09", "ru": "Моя́ сестра́ не уме́ет води́ть маши́ну.", "en": "My sister cannot drive a car.", "focus": "води́ть", "distractors": ["во́дит", "ведёт", "води́ла"]},
+    {"id": "s2u07s10", "ru": "Он е́здил в Каза́нь и вчера́ верну́лся.", "en": "He went to Kazan and came back yesterday.", "focus": "е́здил", "distractors": ["е́дет", "е́здит", "е́хал"]},
+    {"id": "s2u07s11", "ru": "О́льга ре́дко бе́гает в па́рке.", "en": "Olga rarely goes running in the park.", "focus": "бе́гает", "distractors": ["бежи́т", "бе́гают", "бе́гать"]},
+    {"id": "s2u07s12", "ru": "Ле́том она́ е́здит на рабо́ту на самока́те.", "en": "In summer she goes to work by scooter.", "focus": "е́здит", "distractors": ["хо́дит", "идёт", "е́здить"]}
+  ],
+  "drills": [
+    {"id": "s2u07d1", "kind": "transformation", "instruction": "Turn this one trip into a habit with ча́сто.",
+     "model": {"cue": "Я иду́ в бассе́йн.", "answer": "Я ча́сто хожу́ в бассе́йн."},
+     "items": [
+       {"cue": "Он е́дет в центр.", "answer": "Он ча́сто е́здит в центр.", "distractors": ["Он ча́сто е́дет в центр.", "Он ча́сто е́здят в центр.", "Он ча́сто е́здить в центр."]},
+       {"cue": "Мы идём в теа́тр.", "answer": "Мы ча́сто хо́дим в теа́тр.", "distractors": ["Мы ча́сто идём в теа́тр.", "Мы ча́сто хо́дят в теа́тр.", "Мы ча́сто ходи́ть в теа́тр."]},
+       {"cue": "Она́ лети́т в Каза́нь.", "answer": "Она́ ча́сто лета́ет в Каза́нь.", "distractors": ["Она́ ча́сто лети́т в Каза́нь.", "Она́ ча́сто лета́ют в Каза́нь.", "Она́ ча́сто лете́ть в Каза́нь."]},
+       {"cue": "Они́ е́дут за грани́цу.", "answer": "Они́ ча́сто е́здят за грани́цу.", "distractors": ["Они́ ча́сто е́дут за грани́цу.", "Они́ ча́сто е́здит за грани́цу.", "Они́ ча́сто е́здить за грани́цу."]},
+       {"cue": "Ты идёшь в спортза́л?", "answer": "Ты ча́сто хо́дишь в спортза́л?", "distractors": ["Ты ча́сто идёшь в спортза́л?", "Ты ча́сто хо́дит в спортза́л?", "Ты ча́сто хо́дишь в спортза́ле?"]},
+       {"cue": "Я е́ду в о́фис.", "answer": "Я ча́сто е́зжу в о́фис.", "distractors": ["Я ча́сто е́ду в о́фис.", "Я ча́сто е́здит в о́фис.", "Я ча́сто е́здить в о́фис."]}
+     ]},
+    {"id": "s2u07d2", "kind": "response", "instruction": "Confirm the round trip: you went and came back.",
+     "model": {"cue": "Вы бы́ли в музе́е?", "answer": "Да, мы ходи́ли в музе́й."},
+     "items": [
+       {"cue": "Вы бы́ли в теа́тре?", "answer": "Да, мы ходи́ли в теа́тр.", "distractors": ["Да, мы ходи́ли в теа́тре.", "Да, мы идём в теа́тр.", "Да, мы хо́дим в теа́тре."]},
+       {"cue": "Вы бы́ли в командиро́вке?", "answer": "Да, мы е́здили в командиро́вку.", "distractors": ["Да, мы е́здили в командиро́вке.", "Да, мы е́дем в командиро́вку.", "Да, мы е́здили на командиро́вку."]},
+       {"cue": "Вы бы́ли за грани́цей?", "answer": "Да, мы е́здили за грани́цу.", "distractors": ["Да, мы е́здили за грани́ца.", "Да, мы е́дем за грани́цу.", "Да, мы е́здили в грани́цу."]},
+       {"cue": "Вы бы́ли в бассе́йне?", "answer": "Да, мы ходи́ли в бассе́йн.", "distractors": ["Да, мы идём в бассе́йн.", "Да, мы ходи́ли в бассе́йне.", "Да, мы хо́дим в бассе́йне."]},
+       {"cue": "Вы бы́ли на экску́рсии?", "answer": "Да, мы ходи́ли на экску́рсию.", "distractors": ["Да, мы ходи́ли в экску́рсию.", "Да, мы идём на экску́рсию.", "Да, мы ходи́ли на экску́рсией."]},
+       {"cue": "Вы бы́ли в Твери́?", "answer": "Да, мы е́здили в Тверь.", "distractors": ["Да, мы е́здили в Твери́.", "Да, мы е́дем в Тверь.", "Да, мы е́здили на Тверь."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u07i", "title": "The Wednesday passenger", "setting": "Two minibus drivers talk at the last stop.",
+    "lines": [
+      {"speaker": "А", "ru": "Ви́дишь пассажи́ра у окна́?", "en": "Do you see the passenger by the window?"},
+      {"speaker": "Б", "ru": "Да. Он е́здит с на́ми ка́ждую сре́ду.", "en": "Yes. He rides with us every Wednesday."},
+      {"speaker": "А", "ru": "А куда́ он е́здит?", "en": "And where does he go?"},
+      {"speaker": "Б", "ru": "Туда́ и обра́тно. Он нигде́ не выхо́дит.", "en": "There and back. He never gets off anywhere."},
+      {"speaker": "А", "ru": "Стра́нно. Почему́?", "en": "Strange. Why?"},
+      {"speaker": "Б", "ru": "До́ма шу́мно, а в маршру́тке он чита́ет.", "en": "It is noisy at home, and in the minibus he reads."},
+      {"speaker": "А", "ru": "А сего́дня он куда́ е́дет?", "en": "And where is he going today?"},
+      {"speaker": "Б", "ru": "В библиоте́ку. Он всё прочита́л.", "en": "To the library. He has read everything."}
+    ],
+    "questions": [
+      {"q": "How often does the man ride with them?", "choices": ["Every morning", "Every Wednesday", "Once a month"], "answer": 1},
+      {"q": "Why does he ride there and back?", "choices": ["He likes the driver", "He always misses his stop", "He can read in peace"], "answer": 2},
+      {"q": "Where is he going today?", "choices": ["To the library", "Home", "To the swimming pool"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s2u07o", "title": "A reason for every trip", "setting": "Commuter train, Thursday, 8 a.m.",
+    "brief": "Every Thursday you take this train to see a contact. Your cover reason is the swimming pool. A friendly fellow passenger wants to talk.",
+    "npc": {"name": "Лев Семёнович", "role": "Retired teacher"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брое у́тро! Вы ча́сто е́здите на э́той электри́чке?", "en": "Good morning! Do you often take this train?",
+       "replies": [
+         {"ru": "До́брое у́тро! Да, я е́зжу раз в неде́лю.", "en": "Good morning! Yes, I go once a week.", "quality": "good", "feedback": "A habit, so е́зжу. Friendly and exact.", "next": "n2"},
+         {"ru": "Да, я е́ду раз в неде́лю.", "en": "Yes, I am going once a week.", "quality": "bad", "feedback": "Е́ду is this trip, now. For a weekly habit you need е́зжу.", "next": "n2"},
+         {"ru": "Да, ча́сто.", "en": "Yes, often.", "quality": "ok", "feedback": "Correct, but a little dry. Return the greeting first.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "И я то́же! А куда́ вы е́здите?", "en": "Me too! And where do you go?",
+       "replies": [
+         {"ru": "Э́то секре́т. Меня́ там ждут.", "en": "It is a secret. Someone is waiting for me there.", "quality": "bad", "feedback": "Now he has a mystery for the whole journey.", "next": "n3"},
+         {"ru": "Туда́ и обра́тно.", "en": "There and back.", "quality": "ok", "feedback": "Witty, but he will notice that you did not answer.", "next": "n3"},
+         {"ru": "В бассе́йн. Он ря́дом со ста́нцией.", "en": "To the swimming pool. It is right by the station.", "quality": "good", "feedback": "Your cover reason, with one ordinary detail. Enough.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Как интере́сно! Вы, наве́рное, шпио́н?", "en": "How interesting! You must be a spy?",
+       "replies": [
+         {"ru": "Нет, что вы!", "en": "No, of course not!", "quality": "ok", "feedback": "A natural denial, but his question about the trip is still open.", "next": "n4"},
+         {"ru": "Нет, я про́сто хожу́ в бассе́йн.", "en": "No, I just go to the swimming pool.", "quality": "good", "feedback": "Про́сто, just, makes everything smaller. The cover is back in place.", "next": "n4"},
+         {"ru": "Да, но сего́дня я не рабо́таю.", "en": "Yes, but I am not working today.", "quality": "bad", "feedback": "A nice joke, and the whole carriage will hear it by the next station.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "А я е́зжу к вну́ку. От ста́нции вы хо́дите пешко́м?", "en": "I go to see my grandson. Do you walk from the station?",
+       "replies": [
+         {"ru": "Да, пешко́м.", "en": "Yes, on foot.", "quality": "ok", "feedback": "Fine. A detail such as the time would keep the chat easy.", "next": "n5"},
+         {"ru": "Да, я хожу́ пешко́м. Э́то пять мину́т.", "en": "Yes, I walk. It takes five minutes.", "quality": "good", "feedback": "Хожу́ for a regular walk, and a detail that anyone could confirm.", "next": "n5"},
+         {"ru": "Да, я е́зжу пешко́м.", "en": "Yes, I ride on foot.", "quality": "bad", "feedback": "Е́здить needs wheels. Your own feet need ходи́ть.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Сего́дня вы без су́мки. Куда́ вы сейча́с е́дете?", "en": "You have no bag today. Where are you going now?",
+       "replies": [
+         {"ru": "Сего́дня я е́ду в магази́н. Мне нужна́ но́вая су́мка.", "en": "Today I am going to the shop. I need a new bag.", "quality": "good", "feedback": "Е́ду for this trip, and the missing bag explains itself.", "next": "n6"},
+         {"ru": "В го́род.", "en": "Into town.", "quality": "ok", "feedback": "True of everyone in the carriage, so it says nothing. He noticed the bag.", "next": "n6"},
+         {"ru": "Сейча́с я е́зжу в магази́н.", "en": "These days I go to the shop.", "quality": "bad", "feedback": "He asked about this trip. With 'right now' you need е́ду.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Поня́тно. А когда́ вы е́дете обра́тно?", "en": "I see. And when are you going back?",
+       "replies": [
+         {"ru": "Я никогда́ не возвраща́юсь.", "en": "I never come back.", "quality": "bad", "feedback": "Good grammar, terrible drama. You told him you travel every week.", "next": "n7"},
+         {"ru": "В шесть. На электри́чке нет про́бок.", "en": "At six. There are no traffic jams on the train.", "quality": "good", "feedback": "A time and a complaint about traffic. You sound completely local.", "next": "n7"},
+         {"ru": "Ве́чером.", "en": "In the evening.", "quality": "ok", "feedback": "Correct and safely vague, but a little closed.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "В шесть я бу́ду на ста́нции. До ве́чера!", "en": "At six I will be at the station. See you this evening!",
+       "replies": [
+         {"ru": "Нет, тогда́ я е́ду в семь.", "en": "No, then I am going at seven.", "quality": "bad", "feedback": "Naming a different time the moment he says he will be there looks like running away.", "next": "END"},
+         {"ru": "До свида́ния.", "en": "Goodbye.", "quality": "ok", "feedback": "Polite, but he expects to see you again today. До ве́чера fits better.", "next": "END"},
+         {"ru": "Прекра́сно. До ве́чера!", "en": "Wonderful. See you this evening!", "quality": "good", "feedback": "You mirror his words and leave as an ordinary regular.", "next": "END"}
+       ]}
+    ]
+  }
+}

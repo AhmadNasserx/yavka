@@ -1,0 +1,146 @@
+{
+  "id": "s3u04", "stage": 3, "order": 4,
+  "title": "If I were you", "titleRu": "На твоём ме́сте",
+  "goal": "Give advice and talk about unreal situations with the particle бы.",
+  "briefing": {
+    "title": "Бы: the switch to unreal",
+    "blocks": [
+      {"kind": "text", "text": "Take the past tense, add бы, and you have left reality. The same form covers 'would do' and 'would have done', so context decides. The verb still agrees with its subject: он бы сказа́л, она́ бы сказа́ла, они́ бы сказа́ли."},
+      {"kind": "table", "rows": [
+        ["type", "Russian", "English"],
+        ["real", "Е́сли он придёт, мы поговори́м.", "If he comes, we will talk."],
+        ["unreal", "Е́сли бы он пришёл, мы бы поговори́ли.", "If he came, we would talk. Or: if he had come, we would have talked."],
+        ["advice", "Я бы подожда́л.", "I would wait. (a man speaking)"],
+        ["wish", "Я бы вы́пила ча́ю.", "I would love some tea. (a woman speaking)"]
+      ]},
+      {"kind": "text", "text": "In a full unreal sentence both halves need бы: е́сли бы in one, бы in the other. It is never stressed and likes to stand second or right after the verb."},
+      {"kind": "example", "ru": "На твоём ме́сте я бы не спеши́л.", "en": "In your place I would not hurry."},
+      {"kind": "example", "ru": "Е́сли бы у нас бы́ло вре́мя, мы бы зашли́ в кафе́.", "en": "If we had time, we would stop by a café."},
+      {"kind": "tip", "text": "To give advice without a past tense that shows your gender, use хорошо́ бы or лу́чше бы with an infinitive: хорошо́ бы подожда́ть, 'it would be good to wait'. It also sounds gentler than an order."}
+    ]
+  },
+  "words": [
+    {"id": "s3u04w01", "ru": "на твоём ме́сте", "en": "in your place, if I were you", "pos": "phrase", "hint": "To someone you call вы: на ва́шем ме́сте.", "gender": null, "pair": null},
+    {"id": "s3u04w02", "ru": "е́сли бы", "en": "if (unreal), if only", "pos": "conj", "hint": "Goes with a past form, never with a future.", "gender": null, "pair": null},
+    {"id": "s3u04w03", "ru": "ина́че", "en": "otherwise, or else", "pos": "adv", "hint": "Related to ино́й, 'other, different'.", "gender": null, "pair": null},
+    {"id": "s3u04w04", "ru": "положе́ние", "en": "situation, position", "pos": "noun", "hint": "Вы́ход из положе́ния is 'a way out of a situation'.", "gender": "n", "pair": null},
+    {"id": "s3u04w05", "ru": "рискова́ть", "en": "to risk, to take risks", "pos": "verb", "hint": "What you put at risk stands in the instrumental: рискова́ть рабо́той.", "gender": null, "pair": "рискну́ть"},
+    {"id": "s3u04w06", "ru": "ошиба́ться", "en": "to make a mistake, to be wrong", "pos": "verb", "hint": "Past perfective is short: он оши́бся, она́ оши́блась.", "gender": null, "pair": "ошиби́ться"},
+    {"id": "s3u04w07", "ru": "сомнева́ться", "en": "to doubt", "pos": "verb", "hint": "Shares a root with мне́ние, 'opinion'. Takes в plus the prepositional.", "gender": null, "pair": null},
+    {"id": "s3u04w08", "ru": "реша́ться", "en": "to dare, to bring oneself (to do)", "pos": "verb", "hint": "Реши́ть is to decide. Реши́ться is to find the courage. Takes на plus the accusative.", "gender": null, "pair": "реши́ться"},
+    {"id": "s3u04w09", "ru": "избега́ть", "en": "to avoid", "pos": "verb", "hint": "Contains бе́гать, 'to run'. Takes the genitive.", "gender": null, "pair": "избежа́ть"},
+    {"id": "s3u04w10", "ru": "предупрежда́ть", "en": "to warn, to let know in advance", "pos": "verb", "hint": "Пред- means 'before'.", "gender": null, "pair": "предупреди́ть"},
+    {"id": "s3u04w11", "ru": "отка́зываться", "en": "to refuse, to decline", "pos": "verb", "hint": "Takes от plus the genitive, or an infinitive.", "gender": null, "pair": "отказа́ться"},
+    {"id": "s3u04w12", "ru": "соглаша́ться", "en": "to agree", "pos": "verb", "hint": "Agree to a plan: на план. Agree with a person: с дру́гом.", "gender": null, "pair": "согласи́ться"},
+    {"id": "s3u04w13", "ru": "жале́ть", "en": "to regret; to feel sorry for", "pos": "verb", "hint": "Regret something: жале́ть о чём-то. Pity someone: accusative.", "gender": null, "pair": "пожале́ть"},
+    {"id": "s3u04w14", "ru": "притворя́ться", "en": "to pretend (to be)", "pos": "verb", "hint": "Takes the instrumental: притворя́ться больны́м.", "gender": null, "pair": "притвори́ться"},
+    {"id": "s3u04w15", "ru": "признава́ться", "en": "to admit, to confess", "pos": "verb", "hint": "Contains знать, 'to know'. Takes в plus the prepositional.", "gender": null, "pair": "призна́ться"},
+    {"id": "s3u04w16", "ru": "случа́йность", "en": "coincidence, chance", "pos": "noun", "hint": "From слу́чай, 'case, occasion'.", "gender": "f", "pair": null},
+    {"id": "s3u04w17", "ru": "возмо́жность", "en": "opportunity, possibility", "pos": "noun", "hint": "From возмо́жно, 'possible'. Contains the root of мочь, 'can'.", "gender": "f", "pair": null},
+    {"id": "s3u04w18", "ru": "после́дствие", "en": "consequence", "pos": "noun", "hint": "Mostly plural: после́дствия. Contains след, 'a trace'.", "gender": "n", "pair": null},
+    {"id": "s3u04w19", "ru": "подозре́ние", "en": "suspicion", "pos": "noun", "hint": "Под 'under' plus an old root for seeing, as in зре́ние, 'eyesight'.", "gender": "n", "pair": null},
+    {"id": "s3u04w20", "ru": "запасно́й", "en": "spare, backup", "pos": "adj", "hint": "Запасно́й вы́ход is the sign over an emergency exit.", "gender": null, "pair": null},
+    {"id": "s3u04w21", "ru": "разу́мный", "en": "sensible, reasonable", "pos": "adj", "hint": "Contains ум, 'mind'.", "gender": null, "pair": null},
+    {"id": "s3u04w22", "ru": "выду́мывать", "en": "to make up, to invent", "pos": "verb", "hint": "Contains ду́мать: to think something out of nothing.", "gender": null, "pair": "вы́думать"},
+    {"id": "s3u04w23", "ru": "на вся́кий слу́чай", "en": "just in case", "pos": "phrase", "hint": "Literally 'for any case'.", "gender": null, "pair": null},
+    {"id": "s3u04w24", "ru": "вряд ли", "en": "hardly, unlikely", "pos": "part", "hint": "Works alone as an answer: Вряд ли. 'I doubt it.'", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u04s01", "ru": "На твоём ме́сте я бы его́ предупреди́л.", "en": "In your place I would warn him.", "focus": "предупреди́л", "distractors": ["предупрежу́", "предупреди́ть", "предупрежда́ю"]},
+    {"id": "s3u04s02", "ru": "Е́сли бы я тогда́ реши́лся, всё бы́ло бы ина́че.", "en": "If I had dared back then, everything would be different.", "focus": "реши́лся", "distractors": ["решу́сь", "реши́ться", "реша́юсь"]},
+    {"id": "s3u04s03", "ru": "Е́сли бы у меня́ бы́ло вре́мя, я бы помо́г.", "en": "If I had time, I would help.", "focus": "бы́ло", "distractors": ["есть", "бу́дет", "был"]},
+    {"id": "s3u04s04", "ru": "В тако́м положе́нии любо́й челове́к мог бы ошиби́ться.", "en": "In a situation like that, anyone could make a mistake.", "focus": "ошиби́ться", "distractors": ["ошибётся", "оши́бся", "ошиба́ется"]},
+    {"id": "s3u04s05", "ru": "Предупреди́ меня́ зара́нее, ина́че я уйду́ домо́й.", "en": "Let me know in advance, otherwise I will go home.", "focus": "ина́че", "distractors": ["поэ́тому", "что́бы", "хотя́"]},
+    {"id": "s3u04s06", "ru": "Вряд ли э́та встре́ча была́ просто́й случа́йностью.", "en": "That meeting was hardly a simple coincidence.", "focus": "случа́йностью", "distractors": ["случа́йность", "случа́йности", "случа́йностей"]},
+    {"id": "s3u04s07", "ru": "Я сомнева́юсь в том, что он притворя́ется.", "en": "I doubt that he is pretending.", "focus": "том", "distractors": ["то", "тем", "того́"]},
+    {"id": "s3u04s08", "ru": "Не сто́ит отка́зываться от тако́й возмо́жности.", "en": "It is not worth turning down such an opportunity.", "focus": "возмо́жности", "distractors": ["возмо́жность", "возмо́жностью", "возмо́жностей"]},
+    {"id": "s3u04s09", "ru": "Возьми́ запасно́й ключ, про́сто на вся́кий слу́чай.", "en": "Take the spare key, just in case.", "focus": "запасно́й", "distractors": ["запасну́ю", "запасно́го", "запасны́е"]},
+    {"id": "s3u04s10", "ru": "Е́сли бы он не притвори́лся больны́м, его́ бы узна́ли.", "en": "If he had not pretended to be ill, he would have been recognised.", "focus": "больны́м", "distractors": ["больно́й", "больно́го", "больну́ю"]},
+    {"id": "s3u04s11", "ru": "Я бы избежа́л оши́бки, е́сли бы послу́шал тебя́.", "en": "I would have avoided the mistake if I had listened to you.", "focus": "оши́бки", "distractors": ["оши́бку", "оши́бке", "оши́бкой"]},
+    {"id": "s3u04s12", "ru": "Он пожале́л о том, что вы́думал э́ту исто́рию.", "en": "He regretted having made up that story.", "focus": "вы́думал", "distractors": ["вы́думает", "вы́думать", "выду́мывать"]}
+  ],
+  "drills": [
+    {"id": "s3u04d1", "kind": "transformation", "instruction": "Make it unreal. Both halves change.",
+     "model": {"cue": "Е́сли он позвони́т, она́ отве́тит.", "answer": "Е́сли бы он позвони́л, она́ бы отве́тила."},
+     "items": [
+       {"cue": "Е́сли он спро́сит, мы отве́тим.", "answer": "Е́сли бы он спроси́л, мы бы отве́тили.", "distractors": ["Е́сли бы он спро́сит, мы бы отве́тили.", "Е́сли бы он спроси́л, мы отве́тим.", "Е́сли бы он спроси́л, мы бы отве́тить."]},
+       {"cue": "Е́сли они́ соглася́тся, мы пое́дем.", "answer": "Е́сли бы они́ согласи́лись, мы бы пое́хали.", "distractors": ["Е́сли бы они́ согласи́лись, мы пое́дем.", "Е́сли бы они́ соглася́тся, мы бы пое́хали.", "Е́сли бы они́ согласи́лись, мы бы пое́дем."]},
+       {"cue": "Е́сли она́ предупреди́т, он не придёт.", "answer": "Е́сли бы она́ предупреди́ла, он бы не пришёл.", "distractors": ["Е́сли бы она́ предупреди́т, он бы не пришёл.", "Е́сли бы она́ предупреди́л, он бы не пришёл.", "Е́сли бы она́ предупреди́ла, он не придёт."]},
+       {"cue": "Е́сли бу́дет дождь, мы оста́немся.", "answer": "Е́сли бы был дождь, мы бы оста́лись.", "distractors": ["Е́сли бы бы́ло дождь, мы бы оста́лись.", "Е́сли бы был дождь, мы оста́немся.", "Е́сли бы бу́дет дождь, мы бы оста́лись."]},
+       {"cue": "Е́сли они́ отка́жутся, он рискнёт.", "answer": "Е́сли бы они́ отказа́лись, он бы рискну́л.", "distractors": ["Е́сли бы они́ отказа́лся, он бы рискну́л.", "Е́сли бы они́ отка́жутся, он бы рискну́л.", "Е́сли бы они́ отказа́лись, он рискнёт."]},
+       {"cue": "Е́сли она́ призна́ется, мы помо́жем.", "answer": "Е́сли бы она́ призна́лась, мы бы помогли́.", "distractors": ["Е́сли бы она́ призна́лась, мы помо́жем.", "Е́сли бы она́ призна́лась, мы бы помо́жем.", "Е́сли бы она́ призна́ется, мы бы помогли́."]}
+     ]},
+    {"id": "s3u04d2", "kind": "substitution", "instruction": "You speak for two: in that person's place, we would do this.",
+     "model": {"cue": "ты / подожда́ть", "answer": "На твоём ме́сте мы бы подожда́ли."},
+     "items": [
+       {"cue": "вы / согласи́ться", "answer": "На ва́шем ме́сте мы бы согласи́лись.", "distractors": ["На вас ме́сте мы бы согласи́лись.", "На ва́шем ме́сте мы бы согласи́ться.", "На ва́ше ме́сто мы бы согласи́лись."]},
+       {"cue": "он / отказа́ться", "answer": "На его́ ме́сте мы бы отказа́лись.", "distractors": ["На его́ ме́сто мы бы отказа́лись.", "На нём ме́сте мы бы отказа́лись.", "На его́ ме́сте мы бы отка́жемся."]},
+       {"cue": "она́ / призна́ться", "answer": "На её ме́сте мы бы призна́лись.", "distractors": ["На её ме́сте мы бы призна́ться.", "На её ме́сто мы бы призна́лись.", "На ней ме́сте мы бы призна́лись."]},
+       {"cue": "они́ / предупреди́ть всех", "answer": "На их ме́сте мы бы всех предупреди́ли.", "distractors": ["На них ме́сте мы бы всех предупреди́ли.", "На их ме́сте мы бы всех предупреди́м.", "На их ме́сто мы бы всех предупреди́ли."]},
+       {"cue": "ты / вы́йти ра́ньше", "answer": "На твоём ме́сте мы бы вы́шли ра́ньше.", "distractors": ["На твоём ме́сте мы бы вы́йдем ра́ньше.", "На тебе́ ме́сте мы бы вы́шли ра́ньше.", "На твоё ме́сто мы бы вы́шли ра́ньше."]},
+       {"cue": "Ма́ша / промолча́ть", "answer": "На ме́сте Ма́ши мы бы промолча́ли.", "distractors": ["На ме́сте Ма́ша мы бы промолча́ли.", "На ме́сто Ма́ши мы бы промолча́ли.", "На ме́сте Ма́ши мы бы промолчи́м."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u04i", "title": "A curious colleague", "setting": "Two friends on a park bench. Someone at work keeps asking questions.",
+    "lines": [
+      {"speaker": "А", "ru": "Он опя́ть спра́шивал, где я учи́лся.", "en": "He was asking again where I studied."},
+      {"speaker": "Б", "ru": "Э́то случа́йность и́ли подозре́ние?", "en": "Is that chance or suspicion?"},
+      {"speaker": "А", "ru": "Вряд ли случа́йность. Что бы ты сде́лал на моём ме́сте?", "en": "Hardly chance. What would you do in my place?"},
+      {"speaker": "Б", "ru": "Я бы не выду́мывал но́вую исто́рию.", "en": "I would not make up a new story."},
+      {"speaker": "А", "ru": "А е́сли он спро́сит ещё раз?", "en": "And if he asks again?"},
+      {"speaker": "Б", "ru": "Отве́ть ко́ротко и сра́зу спроси́, где учи́лся он.", "en": "Answer briefly and ask at once where he studied."},
+      {"speaker": "А", "ru": "Е́сли бы ты предупреди́л меня́ ра́ньше, я бы не волнова́лся.", "en": "If you had warned me earlier, I would not have worried."},
+      {"speaker": "Б", "ru": "Е́сли бы я предупреди́л тебя́ ра́ньше, ты бы и волнова́лся ра́ньше.", "en": "If I had warned you earlier, you would have worried earlier too."}
+    ],
+    "questions": [
+      {"q": "What does the colleague keep asking about?", "choices": ["Where the first speaker studied", "Where he lives", "How much he earns"], "answer": 0},
+      {"q": "Does the first speaker think it is a coincidence?", "choices": ["He is sure it is", "He doubts it", "He has not thought about it"], "answer": 1},
+      {"q": "What is the friend's advice?", "choices": ["Make up a better story", "Avoid the colleague", "Answer briefly and return the question"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s3u04o", "title": "Ill at the theatre", "setting": "Your kitchen, late evening.",
+    "brief": "Your friend Gleb called in sick and then met his boss at the theatre. Give him calm, sensible advice. Do not show how much you know about keeping a cover story alive.",
+    "npc": {"name": "Глеб", "role": "Old friend"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Беда́! Я притвори́лся больны́м, а нача́льник уви́дел меня́ в теа́тре.", "en": "Trouble! I pretended to be ill, and my boss saw me at the theatre.",
+       "replies": [
+         {"ru": "Е́сли бы ты отдыха́л до́ма, он тебя́ не уви́дит.", "en": "If you were resting at home, he will not see you. (mixed forms)", "quality": "bad", "feedback": "Both halves of an unreal sentence need бы and a past form: он бы тебя́ не уви́дел.", "next": "n2"},
+         {"ru": "Неприя́тно. А он то́чно тебя́ узна́л?", "en": "Unpleasant. Did he definitely recognise you?", "quality": "good", "feedback": "Sympathy first, then the question that matters.", "next": "n2"},
+         {"ru": "Ну и что?", "en": "So what?", "quality": "ok", "feedback": "Fine between friends, but Gleb wants more sympathy than that.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Он сиде́л ря́дом и да́же поздоро́вался! Что мне тепе́рь де́лать?", "en": "He was sitting next to me and even said hello! What do I do now?",
+       "replies": [
+         {"ru": "Разу́мнее всего́ бы́ло бы че́стно призна́ться.", "en": "The most sensible thing would be to admit it honestly.", "quality": "good", "feedback": "Бы́ло бы makes it advice, not an order. And it is good advice.", "next": "n4"},
+         {"ru": "Не зна́ю. Мо́жет, подожда́ть?", "en": "I do not know. Maybe wait?", "quality": "ok", "feedback": "Natural, but waiting rarely improves a story like this.", "next": "n4"},
+         {"ru": "Скажи́, что в теа́тре был твой брат-близне́ц.", "en": "Say that it was your twin brother at the theatre.", "quality": "bad", "feedback": "An invented twin needs a name, a job and birthday presents for ever.", "next": "n5"}
+       ]},
+      {"id": "n3", "ru": "Как «ну и что»? Е́сли бы э́то был твой нача́льник, тебе́ бы́ло бы смешно́?", "en": "What do you mean, 'so what'? If it were your boss, would you find it funny?",
+       "replies": [
+         {"ru": "Наве́рное, нет.", "en": "Probably not.", "quality": "ok", "feedback": "Honest, but he is still waiting for help.", "next": "n2"},
+         {"ru": "Да, о́чень смешно́.", "en": "Yes, very funny.", "quality": "bad", "feedback": "He asked an unreal question and got a very real insult.", "next": "n2"},
+         {"ru": "Нет, коне́чно. Прости́. Дава́й поду́маем вме́сте.", "en": "No, of course not. Sorry. Let us think about it together.", "quality": "good", "feedback": "A quick apology, and Дава́й puts you on his side.", "next": "n2"}
+       ]},
+      {"id": "n4", "ru": "А е́сли он рассе́рдится? Мо́жет, вы́думать другу́ю боле́знь?", "en": "And if he gets angry? Maybe I should make up another illness?",
+       "replies": [
+         {"ru": "Не на́до, э́то риск.", "en": "Do not, it is a risk.", "quality": "ok", "feedback": "Right, but a reason would calm him down more.", "next": "n6"},
+         {"ru": "Да, вы́думай сра́зу две, так надёжнее.", "en": "Yes, make up two at once, it is safer that way.", "quality": "bad", "feedback": "Every new detail is one more thing to remember. You of all people know that.", "next": "n5"},
+         {"ru": "Не сто́ит. Е́сли бы он серди́лся, он бы уже́ позвони́л.", "en": "It is not worth it. If he were angry, he would have called already.", "quality": "good", "feedback": "A perfect unreal condition and a calming argument.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Подожди́. А е́сли он попро́сит доказа́тельства?", "en": "Wait. And if he asks for proof?",
+       "replies": [
+         {"ru": "Вот и́менно. Без вы́думок бы́ло бы про́ще.", "en": "Exactly. It would be simpler without inventions.", "quality": "good", "feedback": "He found the weak point himself and you turned him back to the truth.", "next": "n6"},
+         {"ru": "У меня́ есть ну́жные бума́ги, на вся́кий слу́чай.", "en": "I have the right papers, just in case.", "quality": "bad", "feedback": "Ordinary people do not keep other people's papers in the kitchen.", "next": "n6"},
+         {"ru": "Тогда́ бу́дут после́дствия.", "en": "Then there will be consequences.", "quality": "ok", "feedback": "True, but it sounds like a threat rather than advice.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ла́дно, за́втра всё расскажу́. А отку́да ты всё э́то зна́ешь?", "en": "All right, I will tell him everything tomorrow. How do you know all this, by the way?",
+       "replies": [
+         {"ru": "Е́сли бы ты знал, кем я рабо́таю!", "en": "If only you knew what I do for a living!", "quality": "bad", "feedback": "Flawless use of е́сли бы. Terrible use of a secret.", "next": "END"},
+         {"ru": "Про́сто я люблю́ детекти́вы.", "en": "I just like detective stories.", "quality": "good", "feedback": "Modest, plausible, and it closes the subject.", "next": "END"},
+         {"ru": "Жи́зненный о́пыт.", "en": "Life experience.", "quality": "ok", "feedback": "A common answer, but it invites the question 'what experience?'", "next": "END"}
+       ]}
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "s1u03", "stage": 1, "order": 3,
+  "title": "The city block", "titleRu": "Наш кварта́л",
+  "goal": "Ask where places are and say where you are.",
+  "briefing": {
+    "title": "Location changes the end of the word",
+    "blocks": [
+      {"kind": "text", "text": "To say where something is, use в (in, at) or на (on, at) and change the noun's ending. For most nouns the new ending is -е."},
+      {"kind": "table", "rows": [["", "what?", "where?"], ["consonant: add -е", "магази́н", "в магази́не"], ["-а becomes -е", "апте́ка", "в апте́ке"], ["-й becomes -е", "музе́й", "в музе́е"], ["feminine -ь becomes -и", "пло́щадь", "на пло́щади"]]},
+      {"kind": "text", "text": "Use в for places you go inside: a bank, a park, a city. Use на for open spaces and a short list of others: на у́лице, на пло́щади, на вокза́ле, на по́чте."},
+      {"kind": "example", "ru": "Где банк? Он на пло́щади.", "en": "Where is the bank? It is on the square."},
+      {"kind": "text", "text": "Things are also 'he' and 'she'. A masculine noun is он, a feminine one is она́, a neuter one is оно́."},
+      {"kind": "example", "ru": "Где апте́ка? Вот она́.", "en": "Where is the pharmacy? Here it is."},
+      {"kind": "tip", "text": "Locals ask Где здесь апте́ка? The small word здесь, 'around here', makes the question sound natural."}
+    ]
+  },
+  "words": [
+    {"id": "s1u03w01", "ru": "где", "en": "where", "pos": "adv", "hint": "For location only, not for direction.", "gender": null, "pair": null},
+    {"id": "s1u03w02", "ru": "в", "en": "in, at (inside)", "pos": "prep", "hint": "Glue it to the next word: в па́рке sounds like one word.", "gender": null, "pair": null},
+    {"id": "s1u03w03", "ru": "на", "en": "on, at (open places)", "pos": "prep", "hint": "Learn the на places as a list: street, square, station, post office.", "gender": null, "pair": null},
+    {"id": "s1u03w04", "ru": "здесь", "en": "here", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u03w05", "ru": "там", "en": "there", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u03w06", "ru": "вот", "en": "here is, here it is", "pos": "part", "hint": "Say it while pointing or handing something over.", "gender": null, "pair": null},
+    {"id": "s1u03w07", "ru": "сле́ва", "en": "on the left", "pos": "adv", "hint": "From ле́вый, 'left'.", "gender": null, "pair": null},
+    {"id": "s1u03w08", "ru": "спра́ва", "en": "on the right", "pos": "adv", "hint": "From пра́вый, 'right'.", "gender": null, "pair": null},
+    {"id": "s1u03w09", "ru": "далеко́", "en": "far away", "pos": "adv", "hint": "Add не in front and you get недалеко́, 'not far'.", "gender": null, "pair": null},
+    {"id": "s1u03w10", "ru": "го́род", "en": "city, town", "pos": "noun", "hint": "The -град in old city names is the same root.", "gender": "m", "pair": null},
+    {"id": "s1u03w11", "ru": "у́лица", "en": "street", "pos": "noun", "hint": "На у́лице also means 'outdoors'.", "gender": "f", "pair": null},
+    {"id": "s1u03w12", "ru": "пло́щадь", "en": "square", "pos": "noun", "hint": "Feminine. Where? На пло́щади.", "gender": "f", "pair": null},
+    {"id": "s1u03w13", "ru": "дом", "en": "house, building", "pos": "noun", "hint": "A block of flats is also a дом.", "gender": "m", "pair": null},
+    {"id": "s1u03w14", "ru": "магази́н", "en": "shop", "pos": "noun", "hint": "Cognate with French 'magasin'. Nothing to read here.", "gender": "m", "pair": null},
+    {"id": "s1u03w15", "ru": "банк", "en": "bank", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s1u03w16", "ru": "апте́ка", "en": "pharmacy", "pos": "noun", "hint": "Related to the old English word 'apothecary'.", "gender": "f", "pair": null},
+    {"id": "s1u03w17", "ru": "гости́ница", "en": "hotel", "pos": "noun", "hint": "From гость, 'guest'.", "gender": "f", "pair": null},
+    {"id": "s1u03w18", "ru": "парк", "en": "park", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s1u03w19", "ru": "музе́й", "en": "museum", "pos": "noun", "hint": "Where? В музе́е.", "gender": "m", "pair": null},
+    {"id": "s1u03w20", "ru": "теа́тр", "en": "theatre", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s1u03w21", "ru": "вокза́л", "en": "railway station (main)", "pos": "noun", "hint": "Goes back to London's Vauxhall. Uses на: на вокза́ле.", "gender": "m", "pair": null},
+    {"id": "s1u03w22", "ru": "по́чта", "en": "post office, mail", "pos": "noun", "hint": "Uses на: на по́чте.", "gender": "f", "pair": null},
+    {"id": "s1u03w23", "ru": "шко́ла", "en": "school", "pos": "noun", "hint": "For children and teenagers. Students go to the университе́т.", "gender": "f", "pair": null},
+    {"id": "s1u03w24", "ru": "университе́т", "en": "university", "pos": "noun", "hint": null, "gender": "m", "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u03s01", "ru": "Где апте́ка? Вот она́.", "en": "Where is the pharmacy? Here it is.", "focus": "она́", "distractors": ["он", "оно́", "они́"]},
+    {"id": "s1u03s02", "ru": "Я здесь, в магази́не.", "en": "I am here, in the shop.", "focus": "магази́не", "distractors": ["магази́н", "магази́на", "магази́ну"]},
+    {"id": "s1u03s03", "ru": "Банк на пло́щади.", "en": "The bank is on the square.", "focus": "на", "distractors": ["в", "из", "а"]},
+    {"id": "s1u03s04", "ru": "Он не здесь, он в го́роде.", "en": "He is not here, he is in the city.", "focus": "в", "distractors": ["на", "и", "а"]},
+    {"id": "s1u03s05", "ru": "Музе́й здесь, на у́лице Пу́шкина.", "en": "The museum is here, on Pushkin Street.", "focus": "у́лице", "distractors": ["у́лица", "у́лицу", "у́лицы"]},
+    {"id": "s1u03s06", "ru": "А́нна на по́чте, а И́ра в ба́нке.", "en": "Anna is at the post office, and Ira is at the bank.", "focus": "ба́нке", "distractors": ["ба́нка", "ба́нком", "ба́нков"]},
+    {"id": "s1u03s07", "ru": "Где вы? Мы на вокза́ле.", "en": "Where are you? We are at the station.", "focus": "вокза́ле", "distractors": ["вокза́ла", "вокза́лу", "вокза́лом"]},
+    {"id": "s1u03s08", "ru": "Теа́тр недалеко́, в па́рке.", "en": "The theatre is not far, in the park.", "focus": "па́рке", "distractors": ["парк", "па́рка", "па́рком"]},
+    {"id": "s1u03s09", "ru": "Где университе́т? Он сле́ва.", "en": "Where is the university? It is on the left.", "focus": "Он", "distractors": ["Она́", "Оно́", "Они́"]},
+    {"id": "s1u03s10", "ru": "Где гости́ница? Там, спра́ва.", "en": "Where is the hotel? There, on the right.", "focus": "Где", "distractors": ["Кто", "Что", "Как"]},
+    {"id": "s1u03s11", "ru": "Мой учи́тель там, в шко́ле.", "en": "My teacher is there, at the school.", "focus": "шко́ле", "distractors": ["шко́ла", "шко́лы", "шко́лой"]},
+    {"id": "s1u03s12", "ru": "Вокза́л далеко́, а наш дом на пло́щади.", "en": "The station is far away, but our building is on the square.", "focus": "пло́щади", "distractors": ["пло́щадь", "пло́щаде", "пло́щадью"]}
+  ],
+  "drills": [
+    {"id": "s1u03d1", "kind": "substitution", "instruction": "Report your position. Choose в or на and the right ending.",
+     "model": {"cue": "магази́н", "answer": "Я в магази́не."},
+     "items": [
+       {"cue": "апте́ка", "answer": "Я в апте́ке.", "distractors": ["Я в апте́ка.", "Я на апте́ке.", "Я в апте́кой."]},
+       {"cue": "го́род", "answer": "Я в го́роде.", "distractors": ["Я на го́роде.", "Я в го́рода.", "Я в го́роду."]},
+       {"cue": "пло́щадь", "answer": "Я на пло́щади.", "distractors": ["Я в пло́щади.", "Я на пло́щаде.", "Я на пло́щадью."]},
+       {"cue": "музе́й", "answer": "Я в музе́е.", "distractors": ["Я на музе́е.", "Я в музе́я.", "Я в музе́ю."]},
+       {"cue": "вокза́л", "answer": "Я на вокза́ле.", "distractors": ["Я на вокза́ла.", "Я на вокза́лу.", "Я на вокза́лом."]},
+       {"cue": "по́чта", "answer": "Я на по́чте.", "distractors": ["Я в по́чте.", "Я на по́чта.", "Я на по́чтой."]}
+     ]},
+    {"id": "s1u03d2", "kind": "response", "instruction": "Answer with он or она́ and the place in brackets.",
+     "model": {"cue": "Где магази́н? (вокза́л)", "answer": "Он на вокза́ле."},
+     "items": [
+       {"cue": "Где апте́ка? (у́лица Пу́шкина)", "answer": "Она́ на у́лице Пу́шкина.", "distractors": ["Он на у́лице Пу́шкина.", "Она́ на у́лица Пу́шкина.", "Она́ на у́лицы Пу́шкина."]},
+       {"cue": "Где музе́й? (парк)", "answer": "Он в па́рке.", "distractors": ["Она́ в па́рке.", "Он на па́рка.", "Он в па́рком."]},
+       {"cue": "Где по́чта? (пло́щадь)", "answer": "Она́ на пло́щади.", "distractors": ["Он на пло́щади.", "Она́ в пло́щади.", "Она́ на пло́щаде."]},
+       {"cue": "Где Макси́м? (гости́ница)", "answer": "Он в гости́нице.", "distractors": ["Она́ в гости́нице.", "Он в гости́ница.", "Он на гости́нице."]},
+       {"cue": "Где ви́за? (па́спорт)", "answer": "Она́ в па́спорте.", "distractors": ["Он в па́спорте.", "Она́ в па́спорта.", "Она́ в па́спорту."]},
+       {"cue": "Где И́ра? (теа́тр)", "answer": "Она́ в теа́тре.", "distractors": ["Он в теа́тре.", "Она́ в теа́тра.", "Её в теа́тре."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u03i", "title": "The lost visitor", "setting": "A street corner. A visitor stops a local and asks for directions.",
+    "lines": [
+      {"speaker": "А", "ru": "Извини́те, где здесь апте́ка?", "en": "Excuse me, where is there a pharmacy around here?"},
+      {"speaker": "Б", "ru": "Апте́ка там, на пло́щади.", "en": "The pharmacy is there, on the square."},
+      {"speaker": "А", "ru": "Спаси́бо. А гости́ница далеко́?", "en": "Thank you. And is the hotel far?"},
+      {"speaker": "Б", "ru": "Нет, недалеко́. Она́ на у́лице Пу́шкина.", "en": "No, not far. It is on Pushkin Street."},
+      {"speaker": "А", "ru": "А что э́то спра́ва? Банк?", "en": "And what is that on the right? A bank?"},
+      {"speaker": "Б", "ru": "Нет, э́то музе́й. Банк на вокза́ле.", "en": "No, that is a museum. The bank is at the station."},
+      {"speaker": "А", "ru": "Хорошо́. Спаси́бо, до свида́ния!", "en": "Good. Thank you, goodbye!"}
+    ],
+    "questions": [
+      {"q": "Where is the pharmacy?", "choices": ["At the station", "On Pushkin Street", "On the square"], "answer": 2},
+      {"q": "What is the building on the right?", "choices": ["A museum", "A bank", "A hotel"], "answer": 0},
+      {"q": "Where is the bank?", "choices": ["On the square", "At the station", "In the museum"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s1u03o", "title": "The meeting point", "setting": "You are standing on a busy square. Your phone rings: it is Lena, your contact.",
+    "brief": "Tell Lena exactly where you are. The line is open, so do not give the address of your hotel.",
+    "npc": {"name": "Ле́на", "role": "Your contact, on the phone"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Приве́т, Са́ша! Ты где?", "en": "Hi, Sasha! Where are you?",
+       "replies": [
+         {"ru": "Приве́т! Я здесь.", "en": "Hi! I am here.", "quality": "ok", "feedback": "Correct, but useless on the phone. Here is where?", "next": "n2"},
+         {"ru": "Приве́т! Я на пло́щади.", "en": "Hi! I am on the square.", "quality": "good", "feedback": "На for a square, and the ending -и. She knows where to look.", "next": "n3"},
+         {"ru": "Приве́т! Я в пло́щадь.", "en": "(wrong form) Hi! I am in square.", "quality": "bad", "feedback": "A square takes на, and the ending has to change: на пло́щади.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Здесь? А где э́то? На вокза́ле?", "en": "Here? And where is that? At the station?",
+       "replies": [
+         {"ru": "Нет, я на пло́щади.", "en": "No, I am on the square.", "quality": "good", "feedback": "Short, exact and with the right ending.", "next": "n3"},
+         {"ru": "Да, я на вокза́ле.", "en": "Yes, I am at the station.", "quality": "bad", "feedback": "Good grammar, wrong place. You are on the square, and now she may look elsewhere.", "next": "n3"},
+         {"ru": "Нет, не на вокза́ле.", "en": "No, not at the station.", "quality": "ok", "feedback": "True, but she still has to guess where you are.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Так. А что там сле́ва?", "en": "Right. And what is there on the left?",
+       "replies": [
+         {"ru": "Сле́ва апте́ке.", "en": "(wrong form) On the left is a pharmacy.", "quality": "bad", "feedback": "Апте́ке needs в in front of it. Here you just name the thing: апте́ка.", "next": "n4"},
+         {"ru": "Апте́ка.", "en": "A pharmacy.", "quality": "ok", "feedback": "Correct. One more landmark would help her.", "next": "n4"},
+         {"ru": "Сле́ва апте́ка и магази́н.", "en": "On the left there is a pharmacy and a shop.", "quality": "good", "feedback": "Two landmarks in one breath, both in the basic form.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Хорошо́. А где музе́й?", "en": "Good. And where is the museum?",
+       "replies": [
+         {"ru": "Он спра́ва, недалеко́.", "en": "It is on the right, not far.", "quality": "good", "feedback": "Музе́й is masculine, so он is right.", "next": "n5"},
+         {"ru": "Она́ спра́ва, недалеко́.", "en": "She is on the right, not far.", "quality": "bad", "feedback": "Музе́й ends in -й, so it is masculine: он.", "next": "n5"},
+         {"ru": "Музе́й? Там.", "en": "The museum? There.", "quality": "ok", "feedback": "Fine if she could see your hand. On the phone, say left or right.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "А твоя́ гости́ница? Она́ далеко́?", "en": "And your hotel? Is it far?",
+       "replies": [
+         {"ru": "Нет.", "en": "No.", "quality": "ok", "feedback": "Safe, but a flat no makes people curious.", "next": "n6"},
+         {"ru": "Нет, она́ на у́лице Пу́шкина, спра́ва.", "en": "No, it is on Pushkin Street, on the right.", "quality": "bad", "feedback": "Excellent Russian and a security leak. The brief said no address.", "next": "n6"},
+         {"ru": "Нет, недалеко́. А ты где?", "en": "No, not far. And where are you?", "quality": "good", "feedback": "Friendly, vague, and the question goes back to her.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Хорошо́. Я уже́ в музе́е!", "en": "All right. I am already in the museum!",
+       "replies": [
+         {"ru": "Хорошо́! Пока́!", "en": "Good! Bye!", "quality": "good", "feedback": "Пока́ fits, because you are on ты with her. You know where to find her.", "next": "END"},
+         {"ru": "Спаси́бо, до свида́ния.", "en": "Thank you, goodbye.", "quality": "ok", "feedback": "Polite, but a little stiff for someone you call ты.", "next": "END"},
+         {"ru": "Хорошо́! А где ты?", "en": "Good! And where are you?", "quality": "bad", "feedback": "She has just told you: в музе́е, in the museum.", "next": "END"}
+       ]}
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "s2u10", "stage": 2, "order": 10,
+  "title": "Come over", "titleRu": "Приходи́те в го́сти",
+  "goal": "Invite people, suggest plans, say what is not allowed and congratulate someone properly.",
+  "briefing": {
+    "title": "Asking, suggesting, forbidding",
+    "blocks": [
+      {"kind": "text", "text": "To build an imperative, take the они́ form and cut the ending. After a vowel add -й, after a consonant usually add -и. For вы, add -те. With пожа́луйста it is a normal polite request, not an order."},
+      {"kind": "table", "rows": [["they do it", "to a friend (ты)", "polite or plural (вы)"], ["чита́ют", "чита́й", "чита́йте"], ["прихо́дят", "приходи́", "приходи́те"], ["принесу́т", "принеси́", "принеси́те"], ["садя́тся", "сади́сь", "сади́тесь"]]},
+      {"kind": "text", "text": "For 'let's', use дава́й or, to вы, дава́йте. Add the мы form for one finished action: Дава́й ку́пим торт. Add an imperfective infinitive for a process: Дава́й танцева́ть."},
+      {"kind": "example", "ru": "Здесь нельзя́ кури́ть.", "en": "Smoking is not allowed here."},
+      {"kind": "example", "ru": "Не приноси́те пода́рки!", "en": "Do not bring presents!"},
+      {"kind": "tip", "text": "For a happy occasion give an odd number of flowers, because even numbers are for funerals. Also, do not shake hands or pass a gift across the doorstep. Step inside first."}
+    ]
+  },
+  "words": [
+    {"id": "s2u10w01", "ru": "приглаша́ть", "en": "to invite", "pos": "verb", "hint": "Same root as го́лос, voice, in its older form: you call someone over.", "gender": null, "pair": "пригласи́ть"},
+    {"id": "s2u10w02", "ru": "гость", "en": "guest", "pos": "noun", "hint": "A distant relative of 'guest'. To go visiting is идти́ в го́сти.", "gender": "m", "pair": null},
+    {"id": "s2u10w03", "ru": "пра́здник", "en": "holiday, celebration", "pos": "noun", "hint": "The д is silent. С пра́здником! works on almost any festive day.", "gender": "m", "pair": null},
+    {"id": "s2u10w04", "ru": "пода́рок", "en": "present, gift", "pos": "noun", "hint": "The last о drops out: пода́рки.", "gender": "m", "pair": null},
+    {"id": "s2u10w05", "ru": "дари́ть", "en": "to give (as a present)", "pos": "verb", "hint": "Same root as пода́рок. For ordinary giving use дава́ть.", "gender": null, "pair": "подари́ть"},
+    {"id": "s2u10w06", "ru": "поздравля́ть", "en": "to congratulate, wish someone a happy ...", "pos": "verb", "hint": "С + instrumental. The verb itself is often left out: С Но́вым го́дом!", "gender": null, "pair": "поздра́вить"},
+    {"id": "s2u10w07", "ru": "жела́ть", "en": "to wish", "pos": "verb", "hint": "What you wish goes in the genitive: жела́ю сча́стья.", "gender": null, "pair": "пожела́ть"},
+    {"id": "s2u10w08", "ru": "Но́вый год", "en": "New Year", "pos": "phrase", "hint": "The biggest family celebration of the year.", "gender": null, "pair": null},
+    {"id": "s2u10w09", "ru": "Рождество́", "en": "Christmas", "pos": "noun", "hint": "Related to рожде́ние, birth. In Russia most people mark it on 7 January.", "gender": "n", "pair": null},
+    {"id": "s2u10w10", "ru": "новосе́лье", "en": "housewarming", "pos": "noun", "hint": "Нов- is new, and the second half is about settling in.", "gender": "n", "pair": null},
+    {"id": "s2u10w11", "ru": "сва́дьба", "en": "wedding", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s2u10w12", "ru": "тост", "en": "toast (speech with a glass)", "pos": "noun", "hint": "Usually longer than 'cheers', so prepare one sentence.", "gender": "m", "pair": null},
+    {"id": "s2u10w13", "ru": "свеча́", "en": "candle", "pos": "noun", "hint": "Related to свет, light. Plural: све́чи.", "gender": "f", "pair": null},
+    {"id": "s2u10w14", "ru": "ёлка", "en": "New Year tree, fir tree", "pos": "noun", "hint": "The tree belongs to New Year here, not only to Christmas.", "gender": "f", "pair": null},
+    {"id": "s2u10w15", "ru": "буке́т", "en": "bouquet", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s2u10w16", "ru": "откры́тка", "en": "greeting card, postcard", "pos": "noun", "hint": "Related to откры́ть, to open: a letter without an envelope.", "gender": "f", "pair": null},
+    {"id": "s2u10w17", "ru": "та́почки", "en": "slippers", "pos": "noun", "hint": "Hosts keep spare pairs for guests. Outdoor shoes stay at the door.", "gender": "pl", "pair": null},
+    {"id": "s2u10w18", "ru": "дава́й", "en": "let's, come on", "pos": "part", "hint": "On its own at the end of a call it simply means 'okay, bye'.", "gender": null, "pair": null},
+    {"id": "s2u10w19", "ru": "нельзя́", "en": "not allowed, one must not", "pos": "adv", "hint": "The opposite of мо́жно. Add an imperfective infinitive.", "gender": null, "pair": null},
+    {"id": "s2u10w20", "ru": "заходи́ть", "en": "to drop in, come in", "pos": "verb", "hint": "Заходи́! is what you hear when the door opens.", "gender": null, "pair": "зайти́"},
+    {"id": "s2u10w21", "ru": "сади́ться", "en": "to sit down", "pos": "verb", "hint": "The movement. Already sitting is сиде́ть.", "gender": null, "pair": "сесть"},
+    {"id": "s2u10w22", "ru": "угоща́ть", "en": "to treat (to food or drink)", "pos": "verb", "hint": "It has гость inside. Я угоща́ю means 'it is on me'.", "gender": null, "pair": "угости́ть"},
+    {"id": "s2u10w23", "ru": "приноси́ть", "en": "to bring (on foot)", "pos": "verb", "hint": null, "gender": null, "pair": "принести́"},
+    {"id": "s2u10w24", "ru": "шампа́нское", "en": "champagne, sparkling wine", "pos": "noun", "hint": "Cognate. It declines like an adjective: бока́л шампа́нского.", "gender": "n", "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u10s01", "ru": "Приходи́те к нам в суббо́ту!", "en": "Come and see us on Saturday!", "focus": "Приходи́те", "distractors": ["Приходи́ть", "Прихо́дим", "Прихожу́"]},
+    {"id": "s2u10s02", "ru": "Дава́й ку́пим ей краси́вый буке́т.", "en": "Let's buy her a beautiful bouquet.", "focus": "ку́пим", "distractors": ["купи́ть", "купи́ли", "ку́пят"]},
+    {"id": "s2u10s03", "ru": "На сва́дьбу нельзя́ опа́здывать.", "en": "You must not be late for a wedding.", "focus": "опа́здывать", "distractors": ["опа́здывай", "опа́здывает", "опа́здываю"]},
+    {"id": "s2u10s04", "ru": "Сади́тесь, пожа́луйста, я угощу́ вас ча́ем.", "en": "Please sit down, I will treat you to some tea.", "focus": "Сади́тесь", "distractors": ["Сади́ться", "Садя́тся", "Сади́мся"]},
+    {"id": "s2u10s05", "ru": "Принеси́, пожа́луйста, све́чи для то́рта.", "en": "Please bring the candles for the cake.", "focus": "Принеси́", "distractors": ["Принести́", "Принесёт", "Принёс"]},
+    {"id": "s2u10s06", "ru": "Не приноси́те мне дороги́е пода́рки.", "en": "Do not bring me expensive presents.", "focus": "приноси́те", "distractors": ["прино́сит", "принести́", "приношу́"]},
+    {"id": "s2u10s07", "ru": "Поздравля́ю вас с Но́вым го́дом!", "en": "I wish you a happy New Year!", "focus": "Но́вым го́дом", "distractors": ["Но́вый год", "Но́вого го́да", "Но́вому го́ду"]},
+    {"id": "s2u10s08", "ru": "Дава́йте встреча́ть Но́вый год вме́сте.", "en": "Let's see in the New Year together.", "focus": "встреча́ть", "distractors": ["встреча́ем", "встреча́ют", "встре́тить"]},
+    {"id": "s2u10s09", "ru": "Жела́ю тебе́ сча́стья и здоро́вья!", "en": "I wish you happiness and good health!", "focus": "сча́стья", "distractors": ["сча́стье", "сча́стью", "сча́стьем"]},
+    {"id": "s2u10s10", "ru": "Обяза́тельно заходи́ к нам на новосе́лье.", "en": "Be sure to drop in for our housewarming.", "focus": "заходи́", "distractors": ["заходи́ть", "захожу́", "захо́дим"]},
+    {"id": "s2u10s11", "ru": "Здесь нельзя́ гро́мко петь по́сле оди́ннадцати.", "en": "You are not allowed to sing loudly here after eleven.", "focus": "петь", "distractors": ["пой", "поёт", "пел"]},
+    {"id": "s2u10s12", "ru": "Дава́й поздра́вим сосе́дей с Рождество́м.", "en": "Let's wish the neighbours a merry Christmas.", "focus": "поздра́вим", "distractors": ["поздра́вить", "поздра́вили", "поздра́вят"]}
+  ],
+  "drills": [
+    {"id": "s2u10d1", "kind": "transformation", "instruction": "Make it a polite request to someone you call вы.",
+     "model": {"cue": "подожда́ть мину́ту", "answer": "Подожди́те мину́ту, пожа́луйста."},
+     "items": [
+       {"cue": "принести́ та́почки", "answer": "Принеси́те та́почки, пожа́луйста.", "distractors": ["Принести́ та́почки, пожа́луйста.", "Принеси́ та́почки, пожа́луйста.", "Принесу́т та́почки, пожа́луйста."]},
+       {"cue": "закры́ть дверь", "answer": "Закро́йте дверь, пожа́луйста.", "distractors": ["Закро́й дверь, пожа́луйста.", "Закры́ть дверь, пожа́луйста.", "Закро́ют дверь, пожа́луйста."]},
+       {"cue": "купи́ть цветы́", "answer": "Купи́те цветы́, пожа́луйста.", "distractors": ["Купи́ть цветы́, пожа́луйста.", "Ку́пят цветы́, пожа́луйста.", "Купи́ цветы́, пожа́луйста."]},
+       {"cue": "сади́ться сюда́", "answer": "Сади́тесь сюда́, пожа́луйста.", "distractors": ["Сади́ться сюда́, пожа́луйста.", "Сади́сь сюда́, пожа́луйста.", "Садя́тся сюда́, пожа́луйста."]},
+       {"cue": "написа́ть а́дрес", "answer": "Напиши́те а́дрес, пожа́луйста.", "distractors": ["Напиши́ а́дрес, пожа́луйста.", "Напи́шут а́дрес, пожа́луйста.", "Написа́ть а́дрес, пожа́луйста."]},
+       {"cue": "чита́ть гро́мче", "answer": "Чита́йте гро́мче, пожа́луйста.", "distractors": ["Чита́ете гро́мче, пожа́луйста.", "Чита́ть гро́мче, пожа́луйста.", "Чита́й гро́мче, пожа́луйста."]}
+     ]},
+    {"id": "s2u10d2", "kind": "transformation", "instruction": "Suggest doing it together with дава́й and the мы form.",
+     "model": {"cue": "купи́ть торт", "answer": "Дава́й ку́пим торт."},
+     "items": [
+       {"cue": "пригласи́ть сосе́дей", "answer": "Дава́й пригласи́м сосе́дей.", "distractors": ["Дава́й пригласи́ть сосе́дей.", "Дава́й приглася́т сосе́дей.", "Дава́й пригласи́ли сосе́дей."]},
+       {"cue": "подари́ть буке́т", "answer": "Дава́й пода́рим буке́т.", "distractors": ["Дава́й подари́ли буке́т.", "Дава́й подари́ть буке́т.", "Дава́й пода́рят буке́т."]},
+       {"cue": "посмотре́ть фильм", "answer": "Дава́й посмо́трим фильм.", "distractors": ["Дава́й посмотре́ть фильм.", "Дава́й посмотре́ли фильм.", "Дава́й посмо́трят фильм."]},
+       {"cue": "встре́титься за́втра", "answer": "Дава́й встре́тимся за́втра.", "distractors": ["Дава́й встре́тятся за́втра.", "Дава́й встре́титься за́втра.", "Дава́й встре́тились за́втра."]},
+       {"cue": "спеть пе́сню", "answer": "Дава́й споём пе́сню.", "distractors": ["Дава́й спеть пе́сню.", "Дава́й спою́т пе́сню.", "Дава́й спе́ли пе́сню."]},
+       {"cue": "написа́ть откры́тку", "answer": "Дава́й напи́шем откры́тку.", "distractors": ["Дава́й написа́ли откры́тку.", "Дава́й напи́шут откры́тку.", "Дава́й написа́ть откры́тку."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u10i", "title": "Twelve roses", "setting": "Two friends in a flower shop, half an hour before a party.",
+    "lines": [
+      {"speaker": "А", "ru": "Дава́й ку́пим Мари́не двена́дцать роз.", "en": "Let's buy Marina twelve roses."},
+      {"speaker": "Б", "ru": "Двена́дцать нельзя́! Чётное число́ не да́рят.", "en": "Not twelve! You do not give an even number."},
+      {"speaker": "А", "ru": "Хорошо́, тогда́ оди́ннадцать. Что ещё?", "en": "All right, eleven then. What else?"},
+      {"speaker": "Б", "ru": "Возьми́ откры́тку. И купи́ та́почки.", "en": "Take a card. And buy some slippers."},
+      {"speaker": "А", "ru": "Та́почки? На сва́дьбу?", "en": "Slippers? For a wedding?"},
+      {"speaker": "Б", "ru": "Кака́я сва́дьба? Мы идём на новосе́лье!", "en": "What wedding? We are going to a housewarming!"},
+      {"speaker": "А", "ru": "Ой. А у меня́ тост про любо́вь.", "en": "Oh. And my toast is about love."},
+      {"speaker": "Б", "ru": "Ничего́. Про любо́вь всегда́ мо́жно.", "en": "Never mind. Love is always allowed."}
+    ],
+    "questions": [
+      {"q": "Why do they not buy twelve roses?", "choices": ["Twelve is too expensive", "An even number is not given as a present", "Marina does not like roses"], "answer": 1},
+      {"q": "Where are they going?", "choices": ["To a housewarming", "To a wedding", "To a New Year party"], "answer": 0},
+      {"q": "What has the first speaker already prepared?", "choices": ["A cake with candles", "A greeting card", "A toast about love"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s2u10o", "title": "The perfect guest", "setting": "Flat 40, 31 December, 9 p.m.",
+    "brief": "Your neighbours have invited you to see in the New Year. Be a warm, well-mannered guest, say a toast and stay out of the photographs.",
+    "npc": {"name": "Вале́рия", "role": "Neighbour and hostess"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "С наступа́ющим! Заходи́те, раздева́йтесь!", "en": "Happy almost New Year! Come in, take off your coat!",
+       "replies": [
+         {"ru": "С наступа́ющим! Сади́тесь, пожа́луйста!", "en": "Happy almost New Year! Please sit down!", "quality": "bad", "feedback": "It is her flat. The host tells guests to sit down, not the other way round.", "next": "n2"},
+         {"ru": "С наступа́ющим! Э́тот буке́т для вас.", "en": "Happy almost New Year! This bouquet is for you.", "quality": "good", "feedback": "You returned the greeting and did not come with empty hands.", "next": "n2"},
+         {"ru": "Спаси́бо.", "en": "Thank you.", "quality": "ok", "feedback": "Polite, but before midnight people answer С наступа́ющим!", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Вот та́почки, надева́йте. Не сто́йте в дверя́х!", "en": "Here are some slippers, put them on. Do not stand in the doorway!",
+       "replies": [
+         {"ru": "Спаси́бо! Каки́е тёплые та́почки!", "en": "Thank you! What warm slippers!", "quality": "good", "feedback": "You accept the slippers, and with them the rules of the house.", "next": "n3"},
+         {"ru": "Не на́до, я люблю́ ходи́ть в сапога́х.", "en": "No need, I like walking around in boots.", "quality": "bad", "feedback": "Outdoor shoes on someone's carpet. This will be remembered until spring.", "next": "n3"},
+         {"ru": "Хорошо́, сейча́с.", "en": "All right, just a moment.", "quality": "ok", "feedback": "Fine, but a thank you would be warmer.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Сади́тесь за стол! Вам сала́т и́ли пиро́г?", "en": "Sit down at the table! Would you like salad or pie?",
+       "replies": [
+         {"ru": "Сала́т.", "en": "Salad.", "quality": "ok", "feedback": "She understands. One пожа́луйста makes you a guest, not a customer.", "next": "n4"},
+         {"ru": "Принеси́ мне пиро́г!", "en": "Bring me pie!", "quality": "bad", "feedback": "She calls you вы, and you answered with a bare command to ты.", "next": "n4"},
+         {"ru": "Да́йте, пожа́луйста, сала́т. Всё так вку́сно вы́глядит!", "en": "Some salad, please. Everything looks so tasty!", "quality": "good", "feedback": "Polite imperative plus a compliment. The hostess is won.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "А тепе́рь дава́йте сде́лаем фо́то, все вме́сте!", "en": "And now let's take a photo, all together!",
+       "replies": [
+         {"ru": "Дава́йте я вас сфотографи́рую!", "en": "Let me take a picture of you!", "quality": "good", "feedback": "The person behind the camera is never in the picture. Elegant.", "next": "n6"},
+         {"ru": "Нет! Меня́ нельзя́ фотографи́ровать!", "en": "No! I must not be photographed!", "quality": "bad", "feedback": "Correct use of нельзя́, and now everyone is looking at you.", "next": "n5"},
+         {"ru": "Дава́йте по́сле то́ста.", "en": "Let's do it after the toast.", "quality": "ok", "feedback": "It buys you time, but only a little.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Почему́ не сейча́с? Вы что, от кого́-то пря́четесь?", "en": "Why not now? Are you hiding from someone?",
+       "replies": [
+         {"ru": "А кто вам э́то сказа́л?", "en": "And who told you that?", "quality": "bad", "feedback": "She was joking. You just answered like someone who is hiding.", "next": "n6"},
+         {"ru": "Нет, я про́сто пло́хо выхожу́ на фо́то.", "en": "No, I just never look good in photos.", "quality": "good", "feedback": "The most common excuse in the world, and very natural Russian.", "next": "n6"},
+         {"ru": "Не сейча́с, пожа́луйста.", "en": "Not now, please.", "quality": "ok", "feedback": "Polite, but her question is still in the air.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ой, ско́ро двена́дцать! Скажи́те тост!", "en": "Oh, it is almost twelve! Say a toast!",
+       "replies": [
+         {"ru": "С Но́вым го́дом!", "en": "Happy New Year!", "quality": "ok", "feedback": "Correct and always welcome, but a toast needs a wish: жела́ю вам сча́стья.", "next": "n7"},
+         {"ru": "Дава́йте вы́пьем за хоро́ших сосе́дей! Жела́ю вам сча́стья!", "en": "Let's drink to good neighbours! I wish you happiness!", "quality": "good", "feedback": "Дава́йте вы́пьем за is the classic opening, and the wish is in the genitive.", "next": "n7"},
+         {"ru": "С Но́вый год!", "en": "Happy New Year! (wrong case)", "quality": "bad", "feedback": "The most famous instrumental in Russian: С Но́вым го́дом!", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "Прекра́сно! Приходи́те к нам и на Рождество́!", "en": "Wonderful! Come to us for Christmas too!",
+       "replies": [
+         {"ru": "Мо́жет быть.", "en": "Maybe.", "quality": "ok", "feedback": "Acceptable, but thank her for the invitation first.", "next": "END"},
+         {"ru": "Спаси́бо, обяза́тельно приду́!", "en": "Thank you, I will definitely come!", "quality": "good", "feedback": "Обяза́тельно is exactly the word she hopes to hear.", "next": "END"},
+         {"ru": "Нет, мне у вас ску́чно.", "en": "No, I am bored at your place.", "quality": "bad", "feedback": "Perfect grammar and the end of a friendship.", "next": "END"}
+       ]}
+    ]
+  }
+}

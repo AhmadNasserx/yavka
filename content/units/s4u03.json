@@ -1,0 +1,140 @@
+{
+  "id": "s4u03", "stage": 4, "order": 3,
+  "title": "Without looking up", "titleRu": "Не поднима́я глаз",
+  "goal": "Describe two actions by the same person at once, or one after another, with verbal adverbs.",
+  "briefing": {
+    "title": "Doing one thing while doing another",
+    "blocks": [
+      {"kind": "text", "text": "A verbal adverb folds a second action into the sentence: 'reading the paper, he waited'. It never changes for gender, number or case, and commas set it off."},
+      {"kind": "table", "rows": [["verb", "verbal adverb", "meaning"], ["чита́ть", "чита́я", "while reading"], ["улыба́ться", "улыба́ясь", "while smiling"], ["прочита́ть", "прочита́в", "having read"], ["верну́ться", "верну́вшись", "having returned"], ["вы́йти", "вы́йдя", "having gone out"]]},
+      {"kind": "text", "text": "Imperfective verbs give я or а: same time. Perfective verbs give в or вшись: first this, then that. Relatives of идти́ take я instead: вы́йдя, придя́. With не the meaning is usually 'without doing'."},
+      {"kind": "example", "ru": "Он отве́тил, не поднима́я глаз.", "en": "He answered without looking up."},
+      {"kind": "example", "ru": "Закры́в дверь, она́ сняла́ пальто́.", "en": "Having closed the door, she took off her coat."},
+      {"kind": "tip", "text": "Both actions must belong to the subject of the sentence. If the doers differ, use когда́: Когда́ я чита́л, зазвони́л телефо́н."}
+    ]
+  },
+  "words": [
+    {"id": "s4u03w01", "ru": "подслу́шать", "en": "to eavesdrop, to overhear", "pos": "verb", "gender": null, "pair": "подслу́шивать", "hint": "Слу́шать plus под: listening from underneath, so to speak."},
+    {"id": "s4u03w02", "ru": "притвори́ться", "en": "to pretend to be", "pos": "verb", "gender": null, "pair": "притворя́ться", "hint": "Takes the instrumental: притвори́ться тури́стом."},
+    {"id": "s4u03w03", "ru": "огляну́ться", "en": "to look back", "pos": "verb", "gender": null, "pair": "огля́дываться", "hint": "Same root as взгляд, a glance."},
+    {"id": "s4u03w04", "ru": "прошепта́ть", "en": "to whisper", "pos": "verb", "gender": null, "pair": "шепта́ть", "hint": "Шёпот is a whisper, and шёпотом means in a whisper."},
+    {"id": "s4u03w05", "ru": "кивну́ть", "en": "to nod", "pos": "verb", "gender": null, "pair": "кива́ть", "hint": "Кивну́ть голово́й or just кивну́ть, plus the dative for the person."},
+    {"id": "s4u03w06", "ru": "моргну́ть", "en": "to blink", "pos": "verb", "gender": null, "pair": "морга́ть", "hint": "Не моргну́в и гла́зом: without batting an eyelid."},
+    {"id": "s4u03w07", "ru": "отвле́чь", "en": "to distract", "pos": "verb", "gender": null, "pair": "отвлека́ть", "hint": "Отвле́чь внима́ние от: to draw attention away from."},
+    {"id": "s4u03w08", "ru": "перели́стывать", "en": "to leaf through", "pos": "verb", "gender": null, "pair": "перелиста́ть", "hint": "From лист, a sheet or leaf. English has the same image."},
+    {"id": "s4u03w09", "ru": "насви́стывать", "en": "to whistle softly (a tune)", "pos": "verb", "gender": null, "pair": null, "hint": "Do it outdoors: whistling inside is said to drive your money away."},
+    {"id": "s4u03w10", "ru": "споткну́ться", "en": "to stumble, to trip", "pos": "verb", "gender": null, "pair": "спотыка́ться", "hint": "Споткну́ться о ка́мень: о plus the accusative for the thing you trip over."},
+    {"id": "s4u03w11", "ru": "облокоти́ться", "en": "to lean on one's elbows", "pos": "verb", "gender": null, "pair": "облока́чиваться", "hint": "Ло́коть, elbow, is inside. Use на plus the accusative."},
+    {"id": "s4u03w12", "ru": "пробормота́ть", "en": "to mutter, to mumble", "pos": "verb", "gender": null, "pair": "бормота́ть", "hint": "Say бормота́ть quickly and you are already doing it."},
+    {"id": "s4u03w13", "ru": "сде́рживать", "en": "to hold back, to restrain", "pos": "verb", "gender": null, "pair": "сдержа́ть", "hint": "From держа́ть, to hold. Used for laughter and tears. With a promise it means to keep it: сдержа́ть обеща́ние."},
+    {"id": "s4u03w14", "ru": "вы́дать", "en": "to give away, to betray", "pos": "verb", "gender": null, "pair": "выдава́ть", "hint": "Вы́дать себя́: to give yourself away. It also means to issue a document."},
+    {"id": "s4u03w15", "ru": "прищу́риться", "en": "to narrow one's eyes, to squint", "pos": "verb", "gender": null, "pair": "прищу́риваться", "hint": null},
+    {"id": "s4u03w16", "ru": "укра́дкой", "en": "furtively, on the sly", "pos": "adv", "gender": null, "pair": null, "hint": "Same root as красть, to steal: a stolen glance."},
+    {"id": "s4u03w17", "ru": "машина́льно", "en": "mechanically, without thinking", "pos": "adv", "gender": null, "pair": null, "hint": "Think of the body running like a machine while the mind is elsewhere."},
+    {"id": "s4u03w18", "ru": "невозмути́мо", "en": "imperturbably, coolly", "pos": "adv", "gender": null, "pair": null, "hint": "Не plus the root of возмути́ться, to be outraged."},
+    {"id": "s4u03w19", "ru": "одновреме́нно", "en": "simultaneously", "pos": "adv", "gender": null, "pair": null, "hint": "One plus time: оди́н and вре́мя."},
+    {"id": "s4u03w20", "ru": "мимохо́дом", "en": "in passing", "pos": "adv", "gender": null, "pair": null, "hint": "Ми́мо, past, plus ход, a walk."},
+    {"id": "s4u03w21", "ru": "кра́ем гла́за", "en": "out of the corner of one's eye", "pos": "phrase", "gender": null, "pair": null, "hint": "Literally 'with the edge of the eye'."},
+    {"id": "s4u03w22", "ru": "витри́на", "en": "shop window, display case", "pos": "noun", "gender": "f", "pair": null, "hint": "Compare French vitrine. Every trainee's favourite mirror."},
+    {"id": "s4u03w23", "ru": "отраже́ние", "en": "reflection", "pos": "noun", "gender": "n", "pair": null, "hint": "In a mirror, in water or in a shop window."},
+    {"id": "s4u03w24", "ru": "хладнокро́вие", "en": "composure, cool head", "pos": "noun", "gender": "n", "pair": null, "hint": "Literally cold blood, but in Russian it is a compliment."}
+  ],
+  "sentences": [
+    {"id": "s4u03s01", "ru": "Не поднима́я глаз от газе́ты, он ти́хо сказа́л мне, кото́рый час.", "en": "Without lifting his eyes from the newspaper, he quietly told me what time it was.", "focus": "поднима́я", "distractors": ["поднима́ет", "поднима́л", "поднима́ть"]},
+    {"id": "s4u03s02", "ru": "Перели́стывая журна́л, она́ кра́ем гла́за следи́ла за вхо́дом.", "en": "Leafing through a magazine, she watched the entrance out of the corner of her eye.", "focus": "Перели́стывая", "distractors": ["Перели́стывает", "Перели́стывала", "Перели́стывать"]},
+    {"id": "s4u03s03", "ru": "Споткну́вшись на ле́стнице, гость невозмути́мо улыбну́лся и пошёл да́льше.", "en": "Having stumbled on the stairs, the guest smiled coolly and walked on.", "focus": "Споткну́вшись", "distractors": ["Споткну́лся", "Споткну́ться", "Споткнётся"]},
+    {"id": "s4u03s04", "ru": "Прочита́в запи́ску, курье́р сра́зу же порва́л её на ме́лкие кусо́чки.", "en": "Having read the note, the courier immediately tore it into tiny pieces.", "focus": "Прочита́в", "distractors": ["Прочита́л", "Прочита́ть", "Прочита́ет"]},
+    {"id": "s4u03s05", "ru": "Облокоти́вшись на сто́йку, незнако́мка прошепта́ла что-то официа́нту и ушла́.", "en": "Leaning her elbows on the bar, the stranger whispered something to the waiter and left.", "focus": "Облокоти́вшись", "distractors": ["Облокоти́лась", "Облокоти́ться", "Облокоти́тся"]},
+    {"id": "s4u03s06", "ru": "Он смотре́л на отраже́ние в витри́не, притворя́ясь обы́чным покупа́телем.", "en": "He was looking at the reflection in the shop window, pretending to be an ordinary customer.", "focus": "обы́чным покупа́телем", "distractors": ["обы́чный покупа́тель", "обы́чного покупа́теля", "обы́чному покупа́телю"]},
+    {"id": "s4u03s07", "ru": "Насви́стывая ста́рую мело́дию, сосе́д мимохо́дом пе́редал мне конве́рт.", "en": "Whistling an old tune, the neighbour handed me an envelope in passing.", "focus": "Насви́стывая", "distractors": ["Насви́стывает", "Насви́стывал", "Насви́стывать"]},
+    {"id": "s4u03s08", "ru": "Уходя́, не огля́дывайся, ина́че ты вы́дашь себя́ пе́рвым же взгля́дом.", "en": "As you leave, don't look back, or you will give yourself away with the very first glance.", "focus": "Уходя́", "distractors": ["Ухо́дит", "Уходи́л", "Уходи́ть"]},
+    {"id": "s4u03s09", "ru": "Тру́дно подслу́шивать чужо́й разгово́р, не выдава́я себя́ ни же́стом, ни взгля́дом.", "en": "It is hard to eavesdrop on someone else's conversation without giving yourself away by a gesture or a glance.", "focus": "выдава́я", "distractors": ["выдаёт", "выдаю́т", "выдава́л"]},
+    {"id": "s4u03s10", "ru": "Когда́ зазвони́л телефо́н, она́, не моргну́в и гла́зом, продолжа́ла бормота́ть свой текст.", "en": "When the phone rang, she went on muttering her lines without batting an eyelid.", "focus": "моргну́в", "distractors": ["моргну́ла", "моргну́ть", "моргнёт"]},
+    {"id": "s4u03s11", "ru": "Сде́рживая смех, они́ одновреме́нно кивну́ли и разошли́сь в ра́зные сто́роны.", "en": "Holding back their laughter, they nodded at the same time and went their separate ways.", "focus": "Сде́рживая", "distractors": ["Сде́рживают", "Сде́рживали", "Сде́рживать"]},
+    {"id": "s4u03s12", "ru": "Прищу́рившись, стари́к укра́дкой перечи́тывал а́дрес на конве́рте, машина́льно поправля́я очки́.", "en": "Narrowing his eyes, the old man furtively reread the address on the envelope, absent-mindedly adjusting his glasses.", "focus": "поправля́я", "distractors": ["поправля́ют", "поправля́ть", "поправля́ем"]}
+  ],
+  "drills": [
+    {"id": "s4u03d1", "kind": "transformation", "instruction": "Shorten the first clause to a verbal adverb. 'Когда́' here means at the same time; 'по́сле того́ как' means earlier.",
+     "model": {"cue": "Когда́ она́ слу́шала, она́ кива́ла.", "answer": "Слу́шая, она́ кива́ла."},
+     "items": [
+       {"cue": "Когда́ он шёл домо́й, он насви́стывал.", "answer": "Идя́ домо́й, он насви́стывал.", "distractors": ["Придя́ домо́й, он насви́стывал.", "Шёл домо́й, он насви́стывал.", "Идти́ домо́й, он насви́стывал."]},
+       {"cue": "Когда́ она́ отвлека́ла охра́нника, она́ улыба́лась.", "answer": "Отвлека́я охра́нника, она́ улыба́лась.", "distractors": ["Отвлека́ясь охра́нника, она́ улыба́лась.", "Отвлека́ла охра́нника, она́ улыба́лась.", "Отвлека́ть охра́нника, она́ улыба́лась."]},
+       {"cue": "По́сле того́ как он прочита́л письмо́, он кивну́л.", "answer": "Прочита́в письмо́, он кивну́л.", "distractors": ["Чита́я письмо́, он кивну́л.", "Прочита́вшись письмо́, он кивну́л.", "Прочита́л письмо́, он кивну́л."]},
+       {"cue": "По́сле того́ как она́ верну́лась, она́ позвони́ла.", "answer": "Верну́вшись, она́ позвони́ла.", "distractors": ["Возвраща́ясь, она́ позвони́ла.", "Верну́в, она́ позвони́ла.", "Верну́лась, она́ позвони́ла."]},
+       {"cue": "Когда́ мы сиде́ли в за́ле, мы молча́ли.", "answer": "Си́дя в за́ле, мы молча́ли.", "distractors": ["Сев в за́ле, мы молча́ли.", "Сиде́ли в за́ле, мы молча́ли.", "Сиде́ть в за́ле, мы молча́ли."]},
+       {"cue": "По́сле того́ как он закры́л дверь, он огляну́лся.", "answer": "Закры́в дверь, он огляну́лся.", "distractors": ["Закрыва́я дверь, он огляну́лся.", "Закры́вшись дверь, он огляну́лся.", "Закры́л дверь, он огляну́лся."]}
+     ]},
+    {"id": "s4u03d2", "kind": "transformation", "instruction": "Say 'without doing it': turn the negative verb into не plus a verbal adverb.",
+     "model": {"cue": "Он ушёл и не попроща́лся.", "answer": "Он ушёл, не попроща́вшись."},
+     "items": [
+       {"cue": "Она́ прошла́ ми́мо и не огляну́лась.", "answer": "Она́ прошла́ ми́мо, не огляну́вшись.", "distractors": ["Она́ прошла́ ми́мо, не огляну́в.", "Она́ прошла́ ми́мо, без огляну́вшись.", "Она́ прошла́ ми́мо, не огляну́ться."]},
+       {"cue": "Он отве́тил и не поду́мал.", "answer": "Он отве́тил, не поду́мав.", "distractors": ["Он отве́тил, не поду́мавшись.", "Он отве́тил, без поду́мав.", "Он отве́тил, не поду́мать."]},
+       {"cue": "Мы сиди́м и не разгова́риваем.", "answer": "Мы сиди́м, не разгова́ривая.", "distractors": ["Мы сиди́м, не разгова́риваясь.", "Мы сиди́м, без разгова́ривая.", "Мы сиди́м, не разгова́ривать."]},
+       {"cue": "Она́ взяла́ ключ и не спроси́ла.", "answer": "Она́ взяла́ ключ, не спроси́в.", "distractors": ["Она́ взяла́ ключ, не спроси́ть.", "Она́ взяла́ ключ, без спроси́в.", "Она́ взяла́ ключ, не спро́сит."]},
+       {"cue": "Он слу́шает и не перебива́ет.", "answer": "Он слу́шает, не перебива́я.", "distractors": ["Он слу́шает, не перебива́ясь.", "Он слу́шает, без перебива́я.", "Он слу́шает, не перебива́ть."]},
+       {"cue": "Они́ вы́шли и не закры́ли дверь.", "answer": "Они́ вы́шли, не закры́в дверь.", "distractors": ["Они́ вы́шли, не закры́вшись дверь.", "Они́ вы́шли, без закры́в дверь.", "Они́ вы́шли, не закры́ть дверь."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u03i", "title": "The menu nobody reads", "setting": "Two trainees sit in a café. One of them has a view of the table behind.",
+    "lines": [
+      {"speaker": "А", "ru": "Не пока́зывая па́льцем, скажи́, кто сиди́т за мной.", "en": "Without pointing, tell me who is sitting behind me."},
+      {"speaker": "Б", "ru": "Же́нщина в се́ром пальто́. Де́ржит меню́, притворя́ясь, что чита́ет.", "en": "A woman in a grey coat. She's holding a menu, pretending to read it."},
+      {"speaker": "А", "ru": "А вдруг она́ действи́тельно чита́ет?", "en": "What if she really is reading?"},
+      {"speaker": "Б", "ru": "Чита́я, лю́ди перевора́чивают страни́цы. А она́ за де́сять мину́т ни одно́й не переверну́ла.", "en": "When people read, they turn pages. She hasn't turned a single one in ten minutes."},
+      {"speaker": "А", "ru": "И что де́лать? Уйти́, не допи́в ко́фе?", "en": "So what do we do? Leave without finishing our coffee?"},
+      {"speaker": "Б", "ru": "Нет, так мы себя́ вы́дадим. Сохраня́й хладнокро́вие и говори́ о пого́де.", "en": "No, that would give us away. Keep a cool head and talk about the weather."},
+      {"speaker": "А", "ru": "Хорошо́. Ка́жется, к ве́черу пойдёт дождь.", "en": "All right. It looks as if it will rain by evening."},
+      {"speaker": "Б", "ru": "Отли́чно. Она́ зевну́ла и попроси́ла счёт.", "en": "Excellent. She has yawned and asked for the bill."}
+    ],
+    "questions": [
+      {"q": "What makes the woman suspicious?", "choices": ["She keeps looking back", "She never turns a page", "She has not ordered anything"], "answer": 1},
+      {"q": "Why don't they leave at once?", "choices": ["It is raining outside", "The bill has not come", "It would look suspicious"], "answer": 2},
+      {"q": "How does the woman react to the talk about the weather?", "choices": ["She gets bored and asks to pay", "She joins the conversation", "She moves closer to listen"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s4u03o", "title": "Two people, one bench", "setting": "A park bench by a fountain. Your contact is behind a newspaper.",
+    "brief": "Talk to your contact without looking at him and without drawing attention. Stay relaxed, follow his lead and take what he gives you.",
+    "npc": {"name": "Вади́м", "role": "Your contact"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Говори́те, не повора́чиваясь ко мне. За ва́ми никто́ не идёт?", "en": "Speak without turning towards me. Is anyone following you?",
+       "replies": [
+         {"ru": "Нет. По доро́ге я всегда́ смотрю́ на отраже́ния в витри́нах.", "en": "No. On the way I always look at the reflections in shop windows.", "quality": "good", "feedback": "A clear answer plus the reason he can trust it.", "next": "n2"},
+         {"ru": "Нет! Посмотри́те са́ми, вон там никого́ нет!", "en": "No! Look for yourself, there's nobody over there!", "quality": "bad", "feedback": "He asked for quiet. You shouted and pointed.", "next": "n3"},
+         {"ru": "Ка́жется, нет.", "en": "I don't think so.", "quality": "ok", "feedback": "Honest, but Ка́жется will not calm a nervous contact.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Хорошо́. Тогда́ не спеша́ доста́ньте кни́гу и перели́стывайте её.", "en": "Good. Then take out your book, no hurry, and leaf through it.",
+       "replies": [
+         {"ru": "У меня́ с собо́й то́лько телефо́н.", "en": "I only have my phone with me.", "quality": "ok", "feedback": "A phone will do, but you were supposed to come prepared.", "next": "n4"},
+         {"ru": "Уже́ перели́стываю, не поднима́я глаз.", "en": "I'm already leafing through it, without looking up.", "quality": "good", "feedback": "One person, two actions at once: exactly what the verbal adverb is for.", "next": "n4"},
+         {"ru": "Чита́я кни́гу, мне ста́ло ску́чно.", "en": "Reading the book, I got bored.", "quality": "bad", "feedback": "Мне ста́ло ску́чно has no subject to do the reading. Say Когда́ я чита́ю, мне ску́чно.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Ти́ше, не маши́те рука́ми. Лу́чше поговори́м о пого́де.", "en": "Quieter, don't wave your arms. Let's talk about the weather instead.",
+       "replies": [
+         {"ru": "Вы пра́вы. Говоря́т, к ве́черу похолода́ет.", "en": "You're right. They say it will get colder by evening.", "quality": "good", "feedback": "You took the hint and sounded like anyone else on a bench.", "next": "n4"},
+         {"ru": "Извини́те, я о́чень волну́юсь.", "en": "Sorry, I'm very nervous.", "quality": "ok", "feedback": "Human and polite, but composure is what he needs from you.", "next": "n4"},
+         {"ru": "Кака́я пого́да? Дава́йте сра́зу докуме́нты!", "en": "What weather? Just give me the documents!", "quality": "bad", "feedback": "The pigeons heard it too. Never name the goods out loud.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Ви́дите мужчи́ну у фонта́на? Он уже́ полчаса́ стои́т там, погля́дывая на часы́.", "en": "Do you see the man by the fountain? He's been standing there for half an hour, glancing at his watch.",
+       "replies": [
+         {"ru": "Где? Сейча́с подойду́ и спрошу́, кого́ он ждёт.", "en": "Where? I'll go over and ask who he's waiting for.", "quality": "bad", "feedback": "A watcher would be delighted to meet you. Stay on the bench.", "next": "n5"},
+         {"ru": "Ви́жу кра́ем гла́за. Похо́же, он про́сто ждёт де́вушку.", "en": "I can see him out of the corner of my eye. Looks like he's just waiting for his girlfriend.", "quality": "good", "feedback": "You looked without turning your head and gave the simplest explanation.", "next": "n5"},
+         {"ru": "Да, подозри́тельный тип.", "en": "Yes, a suspicious character.", "quality": "ok", "feedback": "Natural Russian, but a label is not an observation.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Е́сли он подойдёт к нам, что вы ска́жете?", "en": "If he comes up to us, what will you say?",
+       "replies": [
+         {"ru": "Невозмути́мо спрошу́, кото́рый час, и попроща́юсь.", "en": "I'll coolly ask what time it is and say goodbye.", "quality": "good", "feedback": "He has a watch, so the question is natural, and you leave without a fuss.", "next": "n6"},
+         {"ru": "Ничего́ не скажу́, про́сто уйду́.", "en": "I won't say anything, I'll just leave.", "quality": "ok", "feedback": "Possible, but leaving in silence looks like running away.", "next": "n6"},
+         {"ru": "Скажу́, что мы не знако́мы и ничего́ не пря́чем.", "en": "I'll say that we don't know each other and aren't hiding anything.", "quality": "bad", "feedback": "Denying what nobody asked about is how people give themselves away.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Отли́чно. Уходя́, возьми́те мою́ газе́ту, как бы машина́льно.", "en": "Excellent. As you leave, take my newspaper, as if without thinking.",
+       "replies": [
+         {"ru": "Спаси́бо! А что спря́тано внутри́?", "en": "Thank you! And what's hidden inside?", "quality": "bad", "feedback": "Спря́тано is the one word you should not say on a park bench.", "next": "END"},
+         {"ru": "Хорошо́, возьму́.", "en": "All right, I'll take it.", "quality": "ok", "feedback": "Clear enough. A little more would show you understood the method.", "next": "END"},
+         {"ru": "Поня́тно. Возьму́ её мимохо́дом, не огля́дываясь.", "en": "Understood. I'll take it in passing, without looking back.", "quality": "good", "feedback": "Мимохо́дом and не огля́дываясь: he can tell you have done your homework.", "next": "END"}
+       ]}
+    ]
+  }
+}

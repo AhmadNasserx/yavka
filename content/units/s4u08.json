@@ -1,0 +1,146 @@
+{
+  "id": "s4u08", "stage": 4, "order": 8,
+  "title": "Shades of a verb", "titleRu": "Отте́нки глаго́ла",
+  "goal": "Say exactly how an action went: redone, finished, missed, overdone or undone, using five prefixes.",
+  "briefing": {
+    "title": "Five prefixes, five stories about one action",
+    "blocks": [
+      {"kind": "text", "text": "Where English adds a phrase, Russian changes the front of the verb. Чита́ть is just reading. Add a prefix and the listener learns whether you read again, finished, skimmed or forgot the time."},
+      {"kind": "table", "rows": [
+        ["the prefix adds", "example", "meaning"],
+        ["again, or too much", "перечита́ть", "to read again"],
+        ["right to the end", "дочита́ть", "to finish reading"],
+        ["all the way through, or past", "просмотре́ть", "to look through; to overlook"],
+        ["starting, or getting lost in it", "зачита́ться", "to get lost in a book"],
+        ["apart, undone, solved", "расшифрова́ть", "to decipher"]
+      ]},
+      {"kind": "example", "ru": "Она́ дочита́ла письмо́ и переду́мала.", "en": "She read the letter to the end and changed her mind."},
+      {"kind": "text", "text": "Adding -ся often brings effort or excess. До- with -ся means you got there after trying (дожда́ться). За- with -ся means you were carried away (зачита́ться). Про- with -ся can mean a slip (проговори́ться)."},
+      {"kind": "tip", "text": "Раз- turns into рас- before a voiceless consonant, because that is how it sounds: разобра́ть but расшифрова́ть. And when somebody says они́ просмотре́ли оши́бку, ask politely whether they saw it or missed it."}
+    ]
+  },
+  "words": [
+    {"id": "s4u08w01", "ru": "перечита́ть", "en": "to read again", "pos": "verb", "hint": "Пере- as English re-: do the whole thing once more.", "gender": null, "pair": "перечи́тывать"},
+    {"id": "s4u08w02", "ru": "переписа́ть", "en": "to rewrite, copy out", "pos": "verb", "hint": "Either improve the text or copy it by hand. Context decides.", "gender": null, "pair": "перепи́сывать"},
+    {"id": "s4u08w03", "ru": "переду́мать", "en": "to change one's mind", "pos": "verb", "hint": "Think again and end up somewhere else. No object needed.", "gender": null, "pair": "переду́мывать"},
+    {"id": "s4u08w04", "ru": "пересчита́ть", "en": "to count again", "pos": "verb", "hint": "What you do when the change looks wrong.", "gender": null, "pair": "пересчи́тывать"},
+    {"id": "s4u08w05", "ru": "перестара́ться", "en": "to overdo it, try too hard", "pos": "verb", "hint": "Here пере- means too much: стара́ться past the sensible limit.", "gender": null, "pair": null},
+    {"id": "s4u08w06", "ru": "переспроси́ть", "en": "to ask someone to repeat", "pos": "verb", "hint": "You asked, you did not catch the answer, you ask again.", "gender": null, "pair": "переспра́шивать"},
+    {"id": "s4u08w07", "ru": "договори́ть", "en": "to finish speaking", "pos": "verb", "hint": "Without -ся. Договори́ться is another verb: to reach an agreement.", "gender": null, "pair": "догова́ривать"},
+    {"id": "s4u08w08", "ru": "дочита́ть", "en": "to read to the end", "pos": "verb", "hint": "До- marks the finish line, like до in до конца́.", "gender": null, "pair": "дочи́тывать"},
+    {"id": "s4u08w09", "ru": "дожда́ться", "en": "to wait until something finally comes", "pos": "verb", "hint": "Takes the genitive: дожда́ться отве́та. The wait succeeded.", "gender": null, "pair": "дожида́ться"},
+    {"id": "s4u08w10", "ru": "доду́маться", "en": "to hit on an idea", "pos": "verb", "hint": "You thought until you got there. Often ironic: на́до же доду́маться!", "gender": null, "pair": "доду́мываться"},
+    {"id": "s4u08w11", "ru": "догада́ться", "en": "to guess, work out", "pos": "verb", "hint": "Guessing by reasoning, not by luck. By luck is угада́ть.", "gender": null, "pair": "дога́дываться"},
+    {"id": "s4u08w12", "ru": "проговори́ться", "en": "to let a secret slip", "pos": "verb", "hint": "The professional's nightmare. The secret follows о: проговори́ться о встре́че.", "gender": null, "pair": "прогова́риваться"},
+    {"id": "s4u08w13", "ru": "просмотре́ть", "en": "to look through; to overlook", "pos": "verb", "hint": "Two nearly opposite meanings in one verb: skim it or miss it.", "gender": null, "pair": "просма́тривать"},
+    {"id": "s4u08w14", "ru": "прозева́ть", "en": "to miss through inattention", "pos": "verb", "hint": "Colloquial. From зева́ть, to yawn: you yawned and it was gone.", "gender": null, "pair": null},
+    {"id": "s4u08w15", "ru": "проду́мать", "en": "to think through", "pos": "verb", "hint": "Every step, in order: проду́мать план.", "gender": null, "pair": "проду́мывать"},
+    {"id": "s4u08w16", "ru": "зачита́ться", "en": "to get lost in a book", "pos": "verb", "hint": "Takes the instrumental: зачита́ться рома́ном.", "gender": null, "pair": "зачи́тываться"},
+    {"id": "s4u08w17", "ru": "зашифрова́ть", "en": "to encrypt", "pos": "verb", "hint": "From шифр, a cipher. За- closes it up.", "gender": null, "pair": "зашифро́вывать"},
+    {"id": "s4u08w18", "ru": "заговори́ть", "en": "to start speaking", "pos": "verb", "hint": "За- as a starting pistol, as in засмея́ться, to burst out laughing.", "gender": null, "pair": null},
+    {"id": "s4u08w19", "ru": "загляде́ться", "en": "to gaze and forget oneself", "pos": "verb", "hint": "Takes на plus accusative: загляде́ться на вид из окна́. Same за- as in зачита́ться.", "gender": null, "pair": "загля́дываться"},
+    {"id": "s4u08w20", "ru": "разобра́ть", "en": "to take apart; to make sense of", "pos": "verb", "hint": "An engine, a pile of papers, somebody's handwriting.", "gender": null, "pair": "разбира́ть"},
+    {"id": "s4u08w21", "ru": "расшифрова́ть", "en": "to decipher", "pos": "verb", "hint": "The key that opens what зашифрова́ть locked.", "gender": null, "pair": "расшифро́вывать"},
+    {"id": "s4u08w22", "ru": "разговори́ться", "en": "to get talking", "pos": "verb", "hint": "Strangers on a train do it. At first silence, then life stories.", "gender": null, "pair": null},
+    {"id": "s4u08w23", "ru": "распу́тать", "en": "to untangle", "pos": "verb", "hint": "Opposite of запу́тать, to tangle. Works for wires and for stories.", "gender": null, "pair": "распу́тывать"},
+    {"id": "s4u08w24", "ru": "разоблачи́ть", "en": "to expose, unmask", "pos": "verb", "hint": "What you are here to avoid.", "gender": null, "pair": "разоблача́ть"}
+  ],
+  "sentences": [
+    {"id": "s4u08s01", "ru": "Он так зачита́лся, что прое́хал свою́ остано́вку и не заме́тил э́того.", "en": "He got so lost in his book that he missed his stop and did not notice.", "focus": "зачита́лся", "distractors": ["перечита́л", "прочита́л", "дочита́л"]},
+    {"id": "s4u08s02", "ru": "Подожди́, я ещё не договори́ла: са́мое ва́жное бу́дет в конце́.", "en": "Wait, I have not finished speaking: the most important part comes at the end.", "focus": "договори́ла", "distractors": ["уговори́ла", "проговори́ла", "разговори́ла"]},
+    {"id": "s4u08s03", "ru": "Мы пересчита́ли биле́ты два́жды, но одного́ всё равно́ не хвата́ло.", "en": "We recounted the tickets twice, but one was still missing.", "focus": "пересчита́ли", "distractors": ["рассчита́ли", "засчита́ли", "просчита́лись"]},
+    {"id": "s4u08s04", "ru": "Она́ расшифрова́ла письмо́ и наконе́ц узна́ла, где назна́чена встре́ча.", "en": "She deciphered the letter and finally found out where the meeting was to be held.", "focus": "расшифрова́ла", "distractors": ["зашифрова́ла", "шифрова́ла", "перешифрова́ла"]},
+    {"id": "s4u08s05", "ru": "Я весь ве́чер не мог дожда́ться, когда́ го́сти наконе́ц уйду́т.", "en": "All evening I could not wait for the guests to leave at last.", "focus": "дожда́ться", "distractors": ["подожда́ть", "пережда́ть", "ожида́ть"]},
+    {"id": "s4u08s06", "ru": "Он случа́йно проговори́лся, и тепе́рь о сюрпри́зе зна́ет весь отде́л.", "en": "He accidentally let it slip, and now the whole department knows about the surprise.", "focus": "проговори́лся", "distractors": ["договори́лся", "уговори́л", "отговори́лся"]},
+    {"id": "s4u08s07", "ru": "Она́ назвала́ и́мя так ти́хо, что мне пришло́сь переспроси́ть.", "en": "She said the name so quietly that I had to ask her to repeat it.", "focus": "переспроси́ть", "distractors": ["расспроси́ть", "допроси́ть", "запроси́ть"]},
+    {"id": "s4u08s08", "ru": "Снача́ла он отказа́лся, но к ве́черу переду́мал и пришёл вме́сте с бра́том.", "en": "At first he refused, but by evening he changed his mind and came with his brother.", "focus": "переду́мал", "distractors": ["проду́мал", "доду́мал", "заду́мал"]},
+    {"id": "s4u08s09", "ru": "В тума́не мы с трудо́м разгляде́ли но́мер до́ма на углу́.", "en": "In the fog we could barely make out the number of the house on the corner.", "focus": "разгляде́ли", "distractors": ["загляну́ли", "вы́глядели", "прогляде́ли"]},
+    {"id": "s4u08s10", "ru": "Пассажи́ры разговори́лись в по́езде и вы́яснили, что учи́лись в одно́й шко́ле.", "en": "The passengers got talking on the train and found out they had gone to the same school.", "focus": "разговори́лись", "distractors": ["уговори́ли", "отговори́лись", "наговори́ли"]},
+    {"id": "s4u08s11", "ru": "Никто́ не догада́лся, что а́втор письма́ сиде́л за сосе́дним столо́м.", "en": "Nobody guessed that the author of the letter was sitting at the next table.", "focus": "догада́лся", "distractors": ["загада́л", "прогада́л", "погада́л"]},
+    {"id": "s4u08s12", "ru": "Прове́рь ещё раз: мы, ка́жется, просмотре́ли оши́бку в конце́ страни́цы.", "en": "Check again: it looks as if we overlooked a mistake at the bottom of the page.", "focus": "просмотре́ли", "distractors": ["осмотре́ли", "досмотре́ли", "пересмотре́ли"]}
+  ],
+  "drills": [
+    {"id": "s4u08d1", "kind": "response", "instruction": "It was done badly the first time. Say you will do it again, with пере-.",
+     "model": {"cue": "Письмо́ напи́сано пло́хо.", "answer": "Я перепишу́ письмо́."},
+     "items": [
+       {"cue": "Де́ньги посчита́ли непра́вильно.", "answer": "Я пересчита́ю де́ньги.", "distractors": ["Я засчита́ю де́ньги.", "Я досчита́ю де́ньги.", "Я просчита́ю де́ньги."]},
+       {"cue": "Сте́ну покра́сили пло́хо.", "answer": "Я перекра́шу сте́ну.", "distractors": ["Я докра́шу сте́ну.", "Я разукра́шу сте́ну.", "Я покра́сил сте́ну."]},
+       {"cue": "Инстру́кцию прочита́ли невнима́тельно.", "answer": "Я перечита́ю инстру́кцию.", "distractors": ["Я дочита́ю инстру́кцию.", "Я зачита́юсь инстру́кцией.", "Я перечита́л инстру́кцию."]},
+       {"cue": "Докла́д сде́лали пло́хо.", "answer": "Я переде́лаю докла́д.", "distractors": ["Я доде́лаю докла́д.", "Я заде́лаю докла́д.", "Я разде́лаю докла́д."]},
+       {"cue": "Пальто́ сши́ли пло́хо.", "answer": "Я перешью́ пальто́.", "distractors": ["Я зашью́ пальто́.", "Я дошью́ пальто́.", "Я пришью́ пальто́."]},
+       {"cue": "Коро́бку упакова́ли пло́хо.", "answer": "Я перепаку́ю коро́бку.", "distractors": ["Я распаку́ю коро́бку.", "Я перепакова́л коро́бку.", "Я запаку́ю коро́бку."]}
+     ]},
+    {"id": "s4u08d2", "kind": "response", "instruction": "Still at it? Say no, you have done it to the very end, with до-.",
+     "model": {"cue": "Вы ещё чита́ете рома́н?", "answer": "Нет, уже́ дочита́ли."},
+     "items": [
+       {"cue": "Вы ещё пи́шете отчёт?", "answer": "Нет, уже́ дописа́ли.", "distractors": ["Нет, уже́ допи́сывали.", "Нет, уже́ расписа́ли.", "Нет, уже́ допи́шете."]},
+       {"cue": "Вы ещё смо́трите фильм?", "answer": "Нет, уже́ досмотре́ли.", "distractors": ["Нет, уже́ досма́тривали.", "Нет, уже́ рассмотре́ли.", "Нет, уже́ досмо́трите."]},
+       {"cue": "Вы ещё еди́те суп?", "answer": "Нет, уже́ дое́ли.", "distractors": ["Нет, уже́ доеда́ли.", "Нет, уже́ перее́ли.", "Нет, уже́ доеди́те."]},
+       {"cue": "Вы ещё стро́ите да́чу?", "answer": "Нет, уже́ достро́или.", "distractors": ["Нет, уже́ достра́ивали.", "Нет, уже́ расстро́или.", "Нет, уже́ достро́ите."]},
+       {"cue": "Вы ещё кра́сите забо́р?", "answer": "Нет, уже́ докра́сили.", "distractors": ["Нет, уже́ докра́шивали.", "Нет, уже́ раскра́сили.", "Нет, уже́ докра́сите."]},
+       {"cue": "Вы ещё игра́ете па́ртию?", "answer": "Нет, уже́ доигра́ли.", "distractors": ["Нет, уже́ дои́грывали.", "Нет, уже́ разыгра́ли.", "Нет, уже́ доигра́ете."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u08i", "title": "Page thirty-eight", "setting": "An empty office after hours. Two colleagues are looking at the same report.",
+    "lines": [
+      {"speaker": "А́лла", "ru": "Ми́тя, ты дочита́л отчёт?", "en": "Mitya, have you read the report to the end?"},
+      {"speaker": "Ми́тя", "ru": "Просмотре́л. Там со́рок страни́ц.", "en": "I looked through it. It is forty pages long."},
+      {"speaker": "А́лла", "ru": "Просмотре́л в смы́сле прочита́л и́ли в смы́сле пропусти́л?", "en": "Looked through as in read, or overlooked as in missed?"},
+      {"speaker": "Ми́тя", "ru": "Снача́ла пе́рвое, пото́м второ́е. А что случи́лось?", "en": "First the one, then the other. What has happened?"},
+      {"speaker": "А́лла", "ru": "На три́дцать восьмо́й страни́це кто-то испра́вил да́ту от руки́.", "en": "On page thirty-eight someone has corrected the date by hand."},
+      {"speaker": "Ми́тя", "ru": "Наве́рное, там была́ опеча́тка. Не на́до иска́ть та́йну.", "en": "There was probably a misprint. No need to look for a mystery."},
+      {"speaker": "А́лла", "ru": "Тогда́ почему́ она́ испра́влена твои́м по́черком?", "en": "Then why is it corrected in your handwriting?"},
+      {"speaker": "Ми́тя", "ru": "Ну вот. Всё проду́мал, а про по́черк забы́л.", "en": "There we are. I thought everything through and forgot about the handwriting."}
+    ],
+    "questions": [
+      {"q": "How carefully does Mitya say he read the report?", "choices": ["He skimmed it and missed things", "He read it twice", "He never opened it"], "answer": 0},
+      {"q": "What did Alla find on page thirty-eight?", "choices": ["A coffee stain", "A torn corner", "A date changed by hand"], "answer": 2},
+      {"q": "What gives Mitya away?", "choices": ["His signature", "His handwriting", "His pencil"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s4u08o", "title": "The man who never finishes", "setting": "The back table of a café. Your contact has already folded and unfolded his napkin nine times.",
+    "brief": "Pavel starts sentences and abandons them. Help him finish one, and do not reveal how much you already know.",
+    "npc": {"name": "Па́вел", "role": "Nervous contact"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Я хоте́л вам сказа́ть... Нет, нева́жно. Я переду́мал.", "en": "I wanted to tell you... No, never mind. I have changed my mind.",
+       "replies": [
+         {"ru": "Договори́тесь неме́дленно!", "en": "Come to an agreement immediately!", "quality": "bad", "feedback": "Договори́ться is to reach an agreement. To finish a sentence you need договори́ть, and a softer tone.", "next": "n2"},
+         {"ru": "Не спеши́те. Договори́те, когда́ бу́дете гото́вы.", "en": "Take your time. Finish what you were saying when you are ready.", "quality": "good", "feedback": "Договори́ть is exactly the verb, and there is no pressure in it.", "next": "n2"},
+         {"ru": "Жаль. А о чём?", "en": "Pity. What about?", "quality": "ok", "feedback": "It works, but a direct question makes a nervous man reach for the napkin again.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Ну хорошо́. Вчера́ я разбира́л ста́рые бума́ги и нашёл стра́нный спи́сок.", "en": "All right then. Yesterday I was sorting through old papers and found a strange list.",
+       "replies": [
+         {"ru": "И что в нём?", "en": "And what is in it?", "quality": "ok", "feedback": "Natural and short. A little hungry, perhaps.", "next": "n4"},
+         {"ru": "Зна́ю, там двена́дцать имён.", "en": "I know, there are twelve names on it.", "quality": "bad", "feedback": "He never said names and he never said twelve. That is what проговори́ться means.", "next": "n3"},
+         {"ru": "Вы его́ дочита́ли и́ли то́лько просмотре́ли?", "en": "Did you read it to the end or only look through it?", "quality": "good", "feedback": "Two prefixes, one gentle question, and he has to be precise.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Погоди́те. Отку́да вы зна́ете? Я что, проговори́лся?", "en": "Hang on. How do you know? Did I let something slip?",
+       "replies": [
+         {"ru": "Нет, я про́сто дога́дываюсь: в спи́сках обы́чно имена́.", "en": "No, I am only guessing: lists usually contain names.", "quality": "good", "feedback": "Дога́дываться turns knowledge into reasoning. He wants to believe it, so he does.", "next": "n4"},
+         {"ru": "Забу́дьте, э́то шу́тка.", "en": "Forget it, it was a joke.", "quality": "ok", "feedback": "Possible, but nobody jokes with a number that exact.", "next": "n4"},
+         {"ru": "Да, вы всё мне рассказа́ли во сне.", "en": "Yes, you told me everything in your sleep.", "quality": "bad", "feedback": "Witty, and he will not sleep at all now.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Там пятна́дцать строк, но полови́на зашифро́вана. Я так и не разобра́л.", "en": "There are fifteen lines, but half of it is encrypted. I never did make sense of it.",
+       "replies": [
+         {"ru": "Тру́дное де́ло.", "en": "A tough job.", "quality": "ok", "feedback": "Sympathetic, but it leaves him alone with the problem.", "next": "n5"},
+         {"ru": "Дава́йте попро́буем расшифрова́ть его́ вме́сте.", "en": "Let us try to decipher it together.", "quality": "good", "feedback": "Рас- opens the lock, and вме́сте is the word he was waiting for.", "next": "n5"},
+         {"ru": "Дава́йте зашифру́ем его́ вме́сте.", "en": "Let us encrypt it together.", "quality": "bad", "feedback": "Wrong prefix: за- locks, рас- unlocks. Half of it is quite encrypted enough.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Вот, смотри́те. Э́та бу́ква повторя́ется в ка́ждой стро́чке.", "en": "Here, look. This letter is repeated in every line.",
+       "replies": [
+         {"ru": "Вы пра́вы. Сейча́с всё перепишу́ и проду́маю ка́ждый знак.", "en": "You are right. I will copy it all out now and think through every symbol.", "quality": "good", "feedback": "Переписа́ть for the copy, проду́мать for the thinking. He keeps his paper and his dignity.", "next": "n6"},
+         {"ru": "Отда́йте спи́сок мне. Вам он бо́льше не ну́жен.", "en": "Give me the list. You no longer need it.", "quality": "bad", "feedback": "Perfect grammar, and you have just lost his trust along with the list.", "next": "n6"},
+         {"ru": "Где? Покажи́те ещё раз.", "en": "Where? Show me again.", "quality": "ok", "feedback": "Fine, although he may start to wonder which of you is the expert.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Мне пора́. Вы ведь никому́ не проговори́тесь?", "en": "I have to go. You will not let it slip to anyone, will you?",
+       "replies": [
+         {"ru": "Постара́юсь.", "en": "I will try.", "quality": "ok", "feedback": "Modest, and not at all what a nervous man hopes to hear.", "next": "END"},
+         {"ru": "Коне́чно, проговорю́сь!", "en": "Of course I will let it slip!", "quality": "bad", "feedback": "One missing не and the promise becomes a threat. You needed не проговорю́сь.", "next": "END"},
+         {"ru": "Никому́. Дожди́тесь моего́ звонка́, и мы всё распу́таем.", "en": "To no one. Wait for my call and we will untangle everything.", "quality": "good", "feedback": "Дожда́ться with the genitive: wait until it really comes. He finishes his coffee, which is a first.", "next": "END"}
+       ]}
+    ]
+  }
+}

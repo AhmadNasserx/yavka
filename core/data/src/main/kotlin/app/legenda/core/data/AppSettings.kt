@@ -1,0 +1,50 @@
+package app.legenda.core.data
+
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class LegendProfile(
+    val first: String,
+    val patronymic: String,
+    val surname: String,
+    val gender: String,
+    val townRu: String,
+    val jobRu: String,
+    /** Keys are "islandId.key", values are the chosen option in Russian. */
+    val slots: Map<String, String>,
+)
+
+data class AppSettings(
+    val onboarded: Boolean,
+    /** One of 20, 40, 70, 110. */
+    val dailyGoalXp: Int,
+    val reminderHour: Int,
+    val remindersOn: Boolean,
+    val speaking: Boolean,
+    val sounds: Boolean,
+    val haptics: Boolean,
+    val stressMarks: Boolean,
+    /** Russian labels in the UI. */
+    val immersion: Boolean,
+    val speechRate: Float,
+    /** One of system, light, dark. */
+    val theme: String,
+    val legend: LegendProfile?,
+) {
+    companion object {
+        val Defaults = AppSettings(
+            onboarded = false,
+            dailyGoalXp = 40,
+            reminderHour = 19,
+            remindersOn = false,
+            speaking = true,
+            sounds = true,
+            haptics = true,
+            stressMarks = true,
+            immersion = false,
+            speechRate = 1f,
+            theme = "system",
+            legend = null,
+        )
+    }
+}

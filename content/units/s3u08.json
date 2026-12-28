@@ -1,0 +1,149 @@
+{
+  "id": "s3u08", "stage": 3, "order": 8,
+  "title": "Under the surface", "titleRu": "Под пове́рхностью",
+  "goal": "Talk about feelings and relationships, and give each feeling verb the case it demands.",
+  "briefing": {
+    "title": "Every feeling has its case",
+    "blocks": [
+      {"kind": "text", "text": "In Russian many feelings are verbs with a fixed case after them. English gives you no clue which one, so learn the verb and its case as one item, the way you would learn a contact's face together with the name."},
+      {"kind": "table", "rows": [
+        ["verb", "takes", "example"],
+        ["боя́ться, стесня́ться", "genitive", "бои́тся высоты́"],
+        ["доверя́ть, зави́довать, сочу́вствовать", "dative", "доверя́ет сестре́"],
+        ["горди́ться", "instrumental", "горди́тся до́чкой"],
+        ["обижа́ться, наде́яться", "на + accusative", "наде́ется на дру́га"],
+        ["влюбля́ться", "в + accusative", "влюби́лся в А́нну"],
+        ["скуча́ть", "по + dative", "скуча́ет по до́му"]
+      ]},
+      {"kind": "text", "text": "Other feelings have no subject at all. The person who feels stands in the dative and the feeling simply happens to them. Add бы́ло for the past and бу́дет for the future."},
+      {"kind": "example", "ru": "Мне сты́дно.", "en": "I am ashamed."},
+      {"kind": "example", "ru": "Ей бы́ло одино́ко.", "en": "She felt lonely."},
+      {"kind": "tip", "text": "Watch out for Я стра́шный. It means 'I am scary' or 'I am ugly'. When you are the frightened one, say Мне стра́шно."}
+    ]
+  },
+  "words": [
+    {"id": "s3u08w01", "ru": "чу́вство", "en": "feeling", "pos": "noun", "hint": "The first в is silent: 'chustva'. Чу́вство ю́мора is a sense of humour.", "gender": "n", "pair": null},
+    {"id": "s3u08w02", "ru": "отноше́ния", "en": "relationship, relations", "pos": "noun", "hint": "Plural in this meaning: у них хоро́шие отноше́ния.", "gender": "pl", "pair": null},
+    {"id": "s3u08w03", "ru": "дове́рие", "en": "trust", "pos": "noun", "hint": "Contains the root of ве́рить, to believe.", "gender": "n", "pair": null},
+    {"id": "s3u08w04", "ru": "ре́вность", "en": "jealousy (in love)", "pos": "noun", "hint": "Only for rivals and attention. For someone's new car you need за́висть.", "gender": "f", "pair": null},
+    {"id": "s3u08w05", "ru": "за́висть", "en": "envy", "pos": "noun", "hint": "Бе́лая за́висть, 'white envy', is the friendly kind.", "gender": "f", "pair": null},
+    {"id": "s3u08w06", "ru": "оби́да", "en": "hurt feelings, resentment", "pos": "noun", "hint": "The slow burn after someone treats you unfairly.", "gender": "f", "pair": null},
+    {"id": "s3u08w07", "ru": "одино́чество", "en": "loneliness, solitude", "pos": "noun", "hint": "Built on оди́н, one, alone.", "gender": "n", "pair": null},
+    {"id": "s3u08w08", "ru": "го́рдость", "en": "pride", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s3u08w09", "ru": "доверя́ть", "en": "to trust", "pos": "verb", "hint": "Dative: я доверя́ю тебе́.", "gender": null, "pair": "дове́рить"},
+    {"id": "s3u08w10", "ru": "боя́ться", "en": "to be afraid of", "pos": "verb", "hint": "Genitive: бою́сь темноты́. The stress stays on the ending: бои́шься, бои́тся.", "gender": null, "pair": null},
+    {"id": "s3u08w11", "ru": "горди́ться", "en": "to be proud of", "pos": "verb", "hint": "Instrumental with no preposition: горжу́сь тобо́й.", "gender": null, "pair": null},
+    {"id": "s3u08w12", "ru": "зави́довать", "en": "to envy", "pos": "verb", "hint": "Dative: зави́дую сосе́ду. The stress differs from the noun за́висть.", "gender": null, "pair": "позави́довать"},
+    {"id": "s3u08w13", "ru": "скуча́ть", "en": "to miss, to be bored", "pos": "verb", "hint": "По plus dative for the person you miss: скуча́ю по ма́ме.", "gender": null, "pair": null},
+    {"id": "s3u08w14", "ru": "ссо́риться", "en": "to quarrel", "pos": "verb", "hint": "С plus instrumental for the other side: ссо́риться с бра́том.", "gender": null, "pair": "поссо́риться"},
+    {"id": "s3u08w15", "ru": "мири́ться", "en": "to make up, to make peace", "pos": "verb", "hint": "From мир, peace.", "gender": null, "pair": "помири́ться"},
+    {"id": "s3u08w16", "ru": "обижа́ться", "en": "to take offence", "pos": "verb", "hint": "На plus accusative: не обижа́йся на меня́.", "gender": null, "pair": "оби́деться"},
+    {"id": "s3u08w17", "ru": "влюбля́ться", "en": "to fall in love", "pos": "verb", "hint": "В plus accusative, as if you fell into the person.", "gender": null, "pair": "влюби́ться"},
+    {"id": "s3u08w18", "ru": "сочу́вствовать", "en": "to sympathise, to feel for", "pos": "verb", "hint": "Со- (together) plus чу́вство: 'feel with'. Takes the dative.", "gender": null, "pair": null},
+    {"id": "s3u08w19", "ru": "стесня́ться", "en": "to be shy, to feel embarrassed", "pos": "verb", "hint": "Не стесня́йтесь! is what hosts say when you do not take more cake.", "gender": null, "pair": null},
+    {"id": "s3u08w20", "ru": "наде́яться", "en": "to hope, to count on", "pos": "verb", "hint": "Shares a root with the name Наде́жда, Hope.", "gender": null, "pair": null},
+    {"id": "s3u08w21", "ru": "сты́дно", "en": "ashamed (it is shameful)", "pos": "adv", "hint": "With the dative: мне сты́дно.", "gender": null, "pair": null},
+    {"id": "s3u08w22", "ru": "жаль", "en": "sorry, a pity", "pos": "adv", "hint": "Мне жаль is 'I am sorry' as sympathy, not as an apology.", "gender": null, "pair": null},
+    {"id": "s3u08w23", "ru": "одино́ко", "en": "lonely (of how one feels)", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s3u08w24", "ru": "стра́шно", "en": "scared, scary", "pos": "adv", "hint": "Мне стра́шно is 'I am scared'. Before an adjective it can mean 'terribly'.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u08s01", "ru": "Он бои́тся темноты́ и ста́рых ли́фтов.", "en": "He is afraid of the dark and of old lifts.", "focus": "темноты́", "distractors": ["темнота́", "темноту́", "темното́й"]},
+    {"id": "s3u08s02", "ru": "Я доверя́ю то́лько одному́ челове́ку в э́том го́роде.", "en": "I trust only one person in this city.", "focus": "одному́ челове́ку", "distractors": ["одного́ челове́ка", "оди́н челове́к", "одни́м челове́ком"]},
+    {"id": "s3u08s03", "ru": "Мать о́чень горди́тся свои́м мла́дшим сы́ном.", "en": "The mother is very proud of her youngest son.", "focus": "свои́м мла́дшим сы́ном", "distractors": ["своего́ мла́дшего сы́на", "своему́ мла́дшему сы́ну", "свой мла́дший сын"]},
+    {"id": "s3u08s04", "ru": "Ей бы́ло сты́дно, и она́ до́лго молча́ла.", "en": "She was ashamed, and she stayed silent for a long time.", "focus": "Ей", "distractors": ["Она́", "Её", "Е́ю"]},
+    {"id": "s3u08s05", "ru": "Не обижа́йся на меня́, э́то была́ про́сто шу́тка.", "en": "Do not be offended with me, it was just a joke.", "focus": "на меня́", "distractors": ["мне", "со мной", "меня́"]},
+    {"id": "s3u08s06", "ru": "Они́ ча́сто ссо́рились, но бы́стро мири́лись.", "en": "They often quarrelled but quickly made up.", "focus": "мири́лись", "distractors": ["мири́лся", "мири́лась", "мири́ться"]},
+    {"id": "s3u08s07", "ru": "Соба́ка скуча́ет по хозя́ину и ждёт у две́ри.", "en": "The dog misses its owner and waits by the door.", "focus": "хозя́ину", "distractors": ["хозя́ин", "хозя́ина", "хозя́ином"]},
+    {"id": "s3u08s08", "ru": "Мне жаль, что мы так и не помири́лись.", "en": "I am sorry that we never did make up.", "focus": "Мне", "distractors": ["Я", "Меня́", "Мной"]},
+    {"id": "s3u08s09", "ru": "Он влюби́лся в сосе́дку с пе́рвого взгля́да.", "en": "He fell in love with his neighbour at first sight.", "focus": "сосе́дку", "distractors": ["сосе́дке", "сосе́дкой", "сосе́дка"]},
+    {"id": "s3u08s10", "ru": "Никто́ не сочу́вствует челове́ку, кото́рый всегда́ жа́луется.", "en": "Nobody feels for a person who is always complaining.", "focus": "челове́ку", "distractors": ["челове́ка", "челове́ком", "челове́к"]},
+    {"id": "s3u08s11", "ru": "Без дове́рия серьёзные отноше́ния до́лго не живу́т.", "en": "Without trust a serious relationship does not last long.", "focus": "дове́рия", "distractors": ["дове́рие", "дове́рию", "дове́рием"]},
+    {"id": "s3u08s12", "ru": "Ива́н наде́ется на по́мощь ста́рых друзе́й.", "en": "Ivan is counting on the help of old friends.", "focus": "по́мощь", "distractors": ["по́мощи", "по́мощью", "помога́ть"]}
+  ],
+  "drills": [
+    {"id": "s3u08d1", "kind": "substitution", "instruction": "Build a sentence about him. Mind the case.",
+     "model": {"cue": "горди́ться, брат", "answer": "Он горди́тся бра́том."},
+     "items": [
+       {"cue": "боя́ться, вода́", "answer": "Он бои́тся воды́.", "distractors": ["Он бои́тся во́ду.", "Он бои́тся воде́.", "Он бои́тся водо́й."]},
+       {"cue": "доверя́ть, сестра́", "answer": "Он доверя́ет сестре́.", "distractors": ["Он доверя́ет сестру́.", "Он доверя́ет сестро́й.", "Он доверя́ет сестры́."]},
+       {"cue": "зави́довать, сосе́д", "answer": "Он зави́дует сосе́ду.", "distractors": ["Он зави́дует сосе́да.", "Он зави́дует сосе́дом.", "Он зави́дует на сосе́да."]},
+       {"cue": "скуча́ть по, ба́бушка", "answer": "Он скуча́ет по ба́бушке.", "distractors": ["Он скуча́ет по ба́бушку.", "Он скуча́ет ба́бушку.", "Он скуча́ет ба́бушкой."]},
+       {"cue": "обижа́ться на, друг", "answer": "Он обижа́ется на дру́га.", "distractors": ["Он обижа́ется на дру́ге.", "Он обижа́ется дру́гу.", "Он обижа́ется на друг."]},
+       {"cue": "горди́ться, до́чка", "answer": "Он горди́тся до́чкой.", "distractors": ["Он горди́тся до́чку.", "Он горди́тся до́чке.", "Он горди́тся до́чки."]}
+     ]},
+    {"id": "s3u08d2", "kind": "response", "instruction": "Explain how the person feels.",
+     "model": {"cue": "Почему́ И́ра в ша́пке? (хо́лодно)", "answer": "Ей хо́лодно."},
+     "items": [
+       {"cue": "Почему́ Оле́г молчи́т? (сты́дно)", "answer": "Ему́ сты́дно.", "distractors": ["Он сты́дно.", "Его́ сты́дно.", "У него́ сты́дно."]},
+       {"cue": "Почему́ ты не спишь? (стра́шно)", "answer": "Мне стра́шно.", "distractors": ["Я стра́шно.", "Меня́ стра́шно.", "Я стра́шный."]},
+       {"cue": "Почему́ Ма́ша пла́чет? (одино́ко)", "answer": "Ей одино́ко.", "distractors": ["Она́ одино́ко.", "Её одино́ко.", "У неё одино́ко."]},
+       {"cue": "Почему́ де́ти шумя́т? (ску́чно)", "answer": "Им ску́чно.", "distractors": ["Они́ ску́чно.", "Их ску́чно.", "Они́ ску́чные."]},
+       {"cue": "Почему́ вы откры́ли окно́? (жа́рко)", "answer": "Нам жа́рко.", "distractors": ["Мы жа́рко.", "Нас жа́рко.", "Мы жа́ркие."]},
+       {"cue": "Почему́ Анто́н ко́рмит чужо́го кота́? (жаль)", "answer": "Ему́ жаль кота́.", "distractors": ["Он жаль кота́.", "Его́ жаль кота́.", "Ему́ жаль коту́."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u08i", "title": "The bench by the pond", "setting": "Ira finds Pasha alone on a park bench, feeding ducks without much enthusiasm.",
+    "lines": [
+      {"speaker": "И́ра", "ru": "Ты како́й-то гру́стный. Вы опя́ть поссо́рились?", "en": "You look sort of sad. Have you two quarrelled again?"},
+      {"speaker": "Па́ша", "ru": "Да, и на э́тот раз винова́т я.", "en": "Yes, and this time it is my fault."},
+      {"speaker": "И́ра", "ru": "Она́ на тебя́ оби́делась?", "en": "Is she offended with you?"},
+      {"speaker": "Па́ша", "ru": "Да. Она́ ду́мает, что я ей не доверя́ю.", "en": "Yes. She thinks I do not trust her."},
+      {"speaker": "И́ра", "ru": "А ты доверя́ешь?", "en": "And do you?"},
+      {"speaker": "Па́ша", "ru": "Коне́чно! Я про́сто зави́довал её но́вой рабо́те. Тепе́рь мне сты́дно.", "en": "Of course! I just envied her new job. Now I am ashamed."},
+      {"speaker": "И́ра", "ru": "Вот э́то ей и скажи́. То́лько без цвето́в: у неё на них аллерги́я.", "en": "Then tell her exactly that. Only no flowers: she is allergic to them."},
+      {"speaker": "Па́ша", "ru": "Пра́вда? Она́ мне никогда́ не говори́ла!", "en": "Really? She never told me!"},
+      {"speaker": "И́ра", "ru": "Стесня́лась. А я её сестра́, я всё зна́ю.", "en": "She was too shy. But I am her sister, I know everything."}
+    ],
+    "questions": [
+      {"q": "Why is Pasha's girlfriend offended?", "choices": ["He forgot her birthday", "She thinks he does not trust her", "He brought her flowers"], "answer": 1},
+      {"q": "What is Pasha ashamed of?", "choices": ["He envied her new job", "He lost his own job", "He shouted at Ira"], "answer": 0},
+      {"q": "How does Ira know about the allergy?", "choices": ["She is a doctor", "Pasha told her", "She is the girlfriend's sister"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s3u08o", "title": "Tea with Nina", "setting": "A small café, rain on the window. Nina has not touched her cake.",
+    "brief": "Nina is a friend from your language club, and she is upset. Support her, keep her trust, and keep your own past out of the conversation.",
+    "npc": {"name": "Ни́на", "role": "Friend from the language club"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Извини́, я сего́дня не в настрое́нии. Мы с му́жем поссо́рились.", "en": "Sorry, I am not in the mood today. My husband and I had a quarrel.",
+       "replies": [
+         {"ru": "Я о́чень жаль. Что случи́лось?", "en": "I am very sorry. What happened?", "quality": "bad", "feedback": "Kind thought, wrong case. The one who feels goes into the dative: мне о́чень жаль.", "next": "n2"},
+         {"ru": "Мне о́чень жаль. Хо́чешь рассказа́ть?", "en": "I am so sorry. Do you want to tell me about it?", "quality": "good", "feedback": "Мне жаль for sympathy, then an open door. Just right between friends.", "next": "n2"},
+         {"ru": "Поня́тно. Быва́ет.", "en": "I see. It happens.", "quality": "ok", "feedback": "Not rude, but dry. She may feel that you would rather talk about the weather.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Он ревну́ет меня́ к рабо́те. Говори́т, что я живу́ в о́фисе.", "en": "He is jealous of my job. He says I live at the office.",
+       "replies": [
+         {"ru": "Наве́рное, он про́сто скуча́ет по тебе́.", "en": "He probably just misses you.", "quality": "good", "feedback": "Скуча́ть по plus dative, and a kind reading of him that comforts her too.", "next": "n3"},
+         {"ru": "А ты пра́вда живёшь в о́фисе?", "en": "And do you really live at the office?", "quality": "ok", "feedback": "A joke can help, but it is early. She needs a little sympathy first.", "next": "n3"},
+         {"ru": "Он прав. Ты совсе́м забы́ла о семье́.", "en": "He is right. You have forgotten your family completely.", "quality": "bad", "feedback": "Perfect Russian and a perfect way to lose a friend. She came for support, not a verdict.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Мо́жет быть. А я на него́ оби́делась и ушла́ без у́жина.", "en": "Maybe. And I took offence and left without dinner.",
+       "replies": [
+         {"ru": "Не обижа́йся ему́, он хоро́ший.", "en": "Do not be offended with him, he is a good man.", "quality": "bad", "feedback": "Обижа́ться needs на plus accusative: не обижа́йся на него́.", "next": "n5"},
+         {"ru": "Ничего́, он привы́кнет.", "en": "Never mind, he will get used to it.", "quality": "ok", "feedback": "The tone is comforting, but it suggests that nothing needs fixing.", "next": "n5"},
+         {"ru": "Тогда́ позвони́ ему́. Помири́ться никогда́ не по́здно.", "en": "Then call him. It is never too late to make up.", "quality": "good", "feedback": "A clear, warm push. Perfective помири́ться fits: one quarrel, one peace.", "next": "n5"}
+       ]},
+      {"id": "n4", "ru": "Спаси́бо за подде́ржку! Мне и без э́того сты́дно.", "en": "Thanks for the support! I am ashamed enough as it is.",
+       "replies": [
+         {"ru": "Ла́дно, не обижа́йся.", "en": "All right, do not be offended.", "quality": "ok", "feedback": "Better than silence, but it asks her to do the work. An apology would land better.", "next": "n5"},
+         {"ru": "Прости́ меня́, пожа́луйста. Я тебе́ о́чень сочу́вствую.", "en": "Please forgive me. I really do feel for you.", "quality": "good", "feedback": "A real apology first, then sympathy. Прости́ takes the accusative меня́, сочу́вствовать the dative тебе́.", "next": "n5"},
+         {"ru": "Прости́. Я тебя́ о́чень сочу́вствую.", "en": "Forgive me. I really feel for you.", "quality": "bad", "feedback": "Right idea, wrong case. Сочу́вствовать takes the dative: я тебе́ сочу́вствую.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Спаси́бо. О, он мне пи́шет! А почему́ ты никогда́ не расска́зываешь о свои́х отноше́ниях?", "en": "Thank you. Oh, he is texting me! And why do you never talk about your own relationships?",
+       "replies": [
+         {"ru": "Э́то секре́т.", "en": "It is a secret.", "quality": "ok", "feedback": "With a smile it works, but the word секре́т makes any friend curious.", "next": "n6"},
+         {"ru": "Я тебе́ не доверя́ю, поэ́тому и молчу́.", "en": "I do not trust you, that is why I keep quiet.", "quality": "bad", "feedback": "The dative is correct. The honesty ruins an evening that was all about trust.", "next": "n6"},
+         {"ru": "Да расска́зывать не́чего. Лу́чше скажи́, что он пи́шет.", "en": "There is really nothing to tell. Tell me what he is writing instead.", "quality": "good", "feedback": "Не́чего plus infinitive closes your topic softly, and her buzzing phone reopens hers.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ой, он написа́л: «Прости́. У́жин на столе́». Как ты ду́маешь, э́то хоро́ший знак?", "en": "Oh, he has written: 'Forgive me. Dinner is on the table.' What do you think, is that a good sign?",
+       "replies": [
+         {"ru": "Коне́чно! Беги́ домо́й, пока́ у́жин не осты́л.", "en": "Of course! Run home before dinner gets cold.", "quality": "good", "feedback": "Пока́ не with a perfective means 'before' or 'until'. Warm, quick and generous.", "next": "END"},
+         {"ru": "Нет, не ходи́. Он тебе́ зави́дует.", "en": "No, do not go. He envies you.", "quality": "bad", "feedback": "The dative is right, the reading is not. A warm dinner is not envy, and you have restarted the quarrel.", "next": "END"},
+         {"ru": "Да, наве́рное.", "en": "Yes, probably.", "quality": "ok", "feedback": "Acceptable, but lukewarm. She was hoping for a clear yes.", "next": "END"}
+       ]}
+    ]
+  }
+}

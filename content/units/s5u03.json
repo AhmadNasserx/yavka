@@ -1,0 +1,154 @@
+{
+  "id": "s5u03", "stage": 5, "order": 3,
+  "title": "What they didn't say", "titleRu": "Чего́ не сказа́ли",
+  "goal": "Hear irony, understatement and the real message hidden inside a tiny suffix, and answer in kind.",
+  "briefing": {
+    "title": "Small suffixes, large meanings",
+    "blocks": [
+      {"kind": "text", "text": "A Russian noun can shrink, swell or raise an eyebrow without a single extra word. The suffix tells you how the speaker feels about the thing, and the feeling is often the actual message."},
+      {"kind": "table", "rows": [
+        ["neutral", "expressive", "what it adds"],
+        ["день", "денёк", "warmth or a groan, depending on tone"],
+        ["вопро́с", "вопро́сик", "softens a request, sometimes hides a big one"],
+        ["рука́", "ручи́ща", "size and strength"],
+        ["дела́", "дели́шки", "cosy with friends, shady in the third person"],
+        ["сло́во", "словцо́", "a neat, witty word"]
+      ]},
+      {"kind": "text", "text": "Irony has a grammar too. Praise that comes first in the sentence is suspicious: Хоро́ш помо́щник! means he is no help at all. Note the short form хоро́ш. The word order does it even in writing, and a slow, falling intonation confirms it."},
+      {"kind": "example", "ru": "То́же мне знато́к!", "en": "Some expert he is!"},
+      {"kind": "example", "ru": "Он не са́мый пунктуа́льный челове́к на све́те.", "en": "He is not the most punctual man on earth. (He is always late.)"},
+      {"kind": "tip", "text": "If a compliment does not fit the facts, it is not a compliment. The best answer is to show you heard the real message and keep the joking tone. Explaining or apologising at length spoils it for both sides."}
+    ]
+  },
+  "words": [
+    {"id": "s5u03w01", "ru": "недоска́занность", "en": "something left unsaid, reticence", "pos": "noun", "hint": "Недо- means not all the way: told, but not to the end.", "gender": "f", "pair": null},
+    {"id": "s5u03w02", "ru": "ме́жду строк", "en": "between the lines", "pos": "phrase", "hint": "Чита́ть ме́жду строк, just as in English. The old genitive after ме́жду survives here.", "gender": null, "pair": null},
+    {"id": "s5u03w03", "ru": "подтру́нивать", "en": "to tease, to poke gentle fun at", "pos": "verb", "hint": "Над plus instrumental: подтру́нивать над кем.", "gender": null, "pair": "подтруни́ть"},
+    {"id": "s5u03w04", "ru": "ёрничать", "en": "to snark, to be flippantly sarcastic", "pos": "verb", "hint": "Не ёрничай is what you hear when your irony is no longer welcome.", "gender": null, "pair": null},
+    {"id": "s5u03w05", "ru": "язви́тельный", "en": "caustic, biting", "pos": "adj", "hint": "Related to я́зва, an ulcer or sore: remarks that sting.", "gender": null, "pair": null},
+    {"id": "s5u03w06", "ru": "преуменьша́ть", "en": "to understate, to play down", "pos": "verb", "hint": "Ме́ньше (less) sits inside. The opposite is преувели́чивать.", "gender": null, "pair": "преуме́ньшить"},
+    {"id": "s5u03w07", "ru": "обмо́лвиться", "en": "to let slip, to mention in passing", "pos": "verb", "hint": "From мо́лвить, an old word for to say. Often negative: не обмо́лвиться ни сло́вом, not to breathe a word.", "gender": null, "pair": null},
+    {"id": "s5u03w08", "ru": "напускно́й", "en": "feigned, put on", "pos": "adj", "hint": "Напусти́ть на себя́ ва́жный вид: to put on important airs.", "gender": null, "pair": null},
+    {"id": "s5u03w09", "ru": "многозначи́тельный", "en": "meaningful, significant (of a look or pause)", "pos": "adj", "hint": "Мно́го plus зна́чить. A pause that means a lot. Not the same as многозна́чный, polysemous.", "gender": null, "pair": null},
+    {"id": "s5u03w10", "ru": "вполго́лоса", "en": "in an undertone", "pos": "adv", "hint": "В + пол + го́лоса: at half voice.", "gender": null, "pair": null},
+    {"id": "s5u03w11", "ru": "ухмыльну́ться", "en": "to smirk", "pos": "verb", "hint": "Less kind than улыбну́ться, less loud than засмея́ться.", "gender": null, "pair": "ухмыля́ться"},
+    {"id": "s5u03w12", "ru": "лука́вить", "en": "to be disingenuous, to be sly", "pos": "verb", "hint": "Softer than врать. Вы лука́вите lets the other person smile.", "gender": null, "pair": "слука́вить"},
+    {"id": "s5u03w13", "ru": "сюсю́кать", "en": "to talk baby talk, to coo", "pos": "verb", "hint": "It sounds like what it means: сю-сю-сю.", "gender": null, "pair": null},
+    {"id": "s5u03w14", "ru": "уменьши́тельно-ласка́тельный", "en": "diminutive and affectionate (of a word form)", "pos": "adj", "hint": "The schoolbook label for forms like ко́тик and ма́мочка: making small plus caressing.", "gender": null, "pair": null},
+    {"id": "s5u03w15", "ru": "дели́шки", "en": "little affairs, shady dealings", "pos": "noun", "hint": "Как дели́шки? is a friendly hello. Его́ дели́шки is an accusation.", "gender": "pl", "pair": null},
+    {"id": "s5u03w16", "ru": "денёк", "en": "a day (with feeling)", "pos": "noun", "hint": "Ну и денёк! is what you say as you drop into the armchair.", "gender": "m", "pair": null},
+    {"id": "s5u03w17", "ru": "ручи́ща", "en": "huge hand, great paw", "pos": "noun", "hint": "The suffix -ищ- makes things enormous: доми́ще, глази́щи.", "gender": "f", "pair": null},
+    {"id": "s5u03w18", "ru": "словцо́", "en": "witty or apt word", "pos": "noun", "hint": "Ра́ди кра́сного словца́: for the sake of a good line.", "gender": "n", "pair": null},
+    {"id": "s5u03w19", "ru": "у́мник", "en": "smart aleck, clever clogs", "pos": "noun", "hint": "Real praise for a child, irony for an adult.", "gender": "m", "pair": null},
+    {"id": "s5u03w20", "ru": "не ахти́", "en": "not up to much, not great", "pos": "phrase", "hint": "Often не ахти́ како́й, agreeing with the noun: иде́я не ахти́ кака́я.", "gender": null, "pair": null},
+    {"id": "s5u03w21", "ru": "хоро́ш гусь", "en": "a fine one he is", "pos": "phrase", "hint": "A goose in name only. Said of someone who has just let you down.", "gender": null, "pair": null},
+    {"id": "s5u03w22", "ru": "не́чего сказа́ть", "en": "well, I must say (ironic)", "pos": "phrase", "hint": "Added after mock praise: Помо́г, не́чего сказа́ть!", "gender": null, "pair": null},
+    {"id": "s5u03w23", "ru": "держи́ карма́н ши́ре", "en": "fat chance, don't hold your breath", "pos": "phrase", "hint": "Literally hold your pocket wider, for all the money that will not be coming.", "gender": null, "pair": null},
+    {"id": "s5u03w24", "ru": "заде́ть за живо́е", "en": "to touch a nerve, to cut to the quick", "pos": "phrase", "hint": "Живо́е is living flesh, exactly like the quick in cut to the quick.", "gender": null, "pair": "задева́ть за живо́е"}
+  ],
+  "sentences": [
+    {"id": "s5u03s01", "ru": "Ну и денёк: с утра́ авра́л, в обе́д ли́вень, а ве́чером ещё го́сти.", "en": "What a day: a rush job in the morning, a downpour at lunch, and guests in the evening on top of it.", "focus": "денёк", "distractors": ["денька́", "днём", "денько́м"]},
+    {"id": "s5u03s02", "ru": "Вы́ступил я, мя́гко говоря́, не блестя́ще: колле́ги до сих пор ухмыля́ются.", "en": "My talk was, to put it mildly, less than brilliant: my colleagues are still smirking.", "focus": "говоря́", "distractors": ["говори́ть", "говоря́т", "говоря́щий"]},
+    {"id": "s5u03s03", "ru": "Он ве́чно подтру́нивает над мое́й привы́чкой запи́сывать ка́ждую ме́лочь.", "en": "He is forever teasing me about my habit of writing down every little thing.", "focus": "над мое́й привы́чкой", "distractors": ["о мое́й привы́чке", "на мою́ привы́чку", "к мое́й привы́чке"]},
+    {"id": "s5u03s04", "ru": "Обеща́л позвони́ть в понеде́льник, а сам пропа́л на це́лый ме́сяц. Хоро́ш гусь!", "en": "He promised to call on Monday and then vanished for a whole month. A fine one he is!", "focus": "Хоро́ш", "distractors": ["Хоро́ший", "Хорошо́", "Хоро́шего"]},
+    {"id": "s5u03s05", "ru": "Она́ лишь вполго́лоса обмо́лвилась, что зна́ет пра́вду, и многозначи́тельно замолча́ла.", "en": "She only let slip in an undertone that she knew the truth, and fell meaningfully silent.", "focus": "обмо́лвилась", "distractors": ["обмо́лвился", "обмо́лвиться", "обмо́лвились"]},
+    {"id": "s5u03s06", "ru": "За его́ напускно́й весёлостью скрыва́лась оби́да, кото́рую он стара́тельно преуменьша́л.", "en": "Behind his put-on cheerfulness there was a hurt that he carefully played down.", "focus": "весёлостью", "distractors": ["весёлость", "весёлости", "весёлостями"]},
+    {"id": "s5u03s07", "ru": "Ты ду́маешь, он вернёт долг к пя́тнице? Держи́ карма́н ши́ре!", "en": "You think he'll pay the debt back by Friday? Fat chance!", "focus": "ши́ре", "distractors": ["широ́кий", "широко́", "широ́к"]},
+    {"id": "s5u03s08", "ru": "По́мощь от него́, че́стно говоря́, не ахти́ кака́я, зато́ сове́тов хоть отбавля́й.", "en": "Honestly, he's not much help, but he has more advice than anyone needs.", "focus": "не ахти́ кака́я", "distractors": ["не ахти́ како́й", "не ахти́ каку́ю", "не ахти́ како́е"]},
+    {"id": "s5u03s09", "ru": "Он терпе́ть не мо́жет, когда́ взро́слые сюсю́кают с детьми́, сло́вно с котя́тами.", "en": "He can't stand it when adults coo at children as if they were kittens.", "focus": "с детьми́", "distractors": ["с дете́й", "о де́тях", "на дете́й"]},
+    {"id": "s5u03s10", "ru": "Ра́ди кра́сного словца́ он не пожале́ет ни дру́га, ни со́бственной репута́ции.", "en": "For the sake of a good line he will spare neither a friend nor his own reputation.", "focus": "словца́", "distractors": ["словцо́", "словцу́", "словцо́м"]},
+    {"id": "s5u03s11", "ru": "Ва́ша язви́тельная шу́тка заде́ла её за живо́е, хотя́ она́ и ви́ду не подала́.", "en": "Your caustic joke cut her to the quick, though she gave no sign of it.", "focus": "за живо́е", "distractors": ["за живо́го", "за живы́м", "о живо́м"]},
+    {"id": "s5u03s12", "ru": "Тако́й ручи́щей то́лько подко́вы гнуть, а он бе́режно пришива́ет ку́кле пу́говицу.", "en": "With a great paw like that he could be bending horseshoes, and he is gently sewing a button on a doll.", "focus": "ручи́щей", "distractors": ["ручи́ща", "ручи́щу", "ручи́щами"]}
+  ],
+  "drills": [
+    {"id": "s5u03d1", "kind": "transformation", "instruction": "Soften the request with a diminutive. Mind its case.",
+     "model": {"cue": "Да́йте мне мину́ту.", "answer": "Да́йте мне мину́тку."},
+     "items": [
+       {"cue": "Нале́йте мне ча́я.", "answer": "Нале́йте мне чайку́.", "distractors": ["Нале́йте мне чайко́м.", "Нале́йте мне ча́йки.", "Нале́йте мне ча́йник."]},
+       {"cue": "Подожди́те секу́нду.", "answer": "Подожди́те секу́ндочку.", "distractors": ["Подожди́те секу́ндочка.", "Подожди́те секу́ндочкой.", "Подожди́те секунда́нта."]},
+       {"cue": "Закро́йте окно́.", "answer": "Закро́йте око́шко.", "distractors": ["Закро́йте око́шка.", "Закро́йте окни́ще.", "Закро́йте око́шком."]},
+       {"cue": "У меня́ к вам вопро́с.", "answer": "У меня́ к вам вопро́сик.", "distractors": ["У меня́ к вам вопро́сика.", "У меня́ к вам вопро́сище.", "У меня́ к вам вопро́сиком."]},
+       {"cue": "Да́йте мне а́дрес.", "answer": "Да́йте мне адресо́к.", "distractors": ["Да́йте мне адреско́м.", "Да́йте мне адреса́та.", "Да́йте мне адреси́ще."]},
+       {"cue": "Покажи́те ваш биле́т.", "answer": "Покажи́те ваш биле́тик.", "distractors": ["Покажи́те ва́шего биле́тика.", "Покажи́те ваш биле́тика.", "Покажи́те ва́шему биле́тику."]}
+     ]},
+    {"id": "s5u03d2", "kind": "response", "instruction": "Say the opposite of what you mean: pick the well-formed ironic reply.",
+     "model": {"cue": "Он опя́ть всё слома́л.", "answer": "Хоро́ш ма́стер, не́чего сказа́ть!"},
+     "items": [
+       {"cue": "Он нагруби́л официа́нту.", "answer": "Хоро́ш джентльме́н!", "distractors": ["Хорошо́ джентльме́н!", "Хоро́ш джентльме́на!", "Хоро́шего джентльме́н!"]},
+       {"cue": "По́езд опозда́л на пять часо́в.", "answer": "Вот э́то ско́рость, не́чего сказа́ть!", "distractors": ["Вот э́тот ско́рость, не́чего сказа́ть!", "Вот э́то ско́рость, не́кому сказа́ть!", "Вот э́то ско́рость, ничего́ сказа́ть!"]},
+       {"cue": "Дождь идёт уже́ тре́тью неде́лю.", "answer": "Кака́я прекра́сная пого́дка!", "distractors": ["Како́й прекра́сный пого́дка!", "Каку́ю прекра́сную пого́дку!", "Пого́да действи́тельно плоха́я."]},
+       {"cue": "Он обеща́л всё верну́ть за́втра.", "answer": "Как же, держи́ карма́н ши́ре!", "distractors": ["Как же, держи́ карма́н широ́кий!", "Как же, держи́ ши́ре карма́ном!", "Как же, закро́й карма́н ши́ре!"]},
+       {"cue": "Она́ опя́ть забы́ла ключи́ до́ма.", "answer": "Кто бы мог поду́мать!", "distractors": ["Кого́ бы мог поду́мать!", "Кто бы мог поду́мал!", "Кто бы могли́ поду́мать!"]},
+       {"cue": "Он дал сове́т, как жить.", "answer": "То́же мне мудре́ц!", "distractors": ["То́же я мудре́ц!", "То́же мне мудреца́!", "То́же меня́ мудре́ц!"]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u03i", "title": "A tiny puddle", "setting": "Two flatmates on the phone. Ira is at home, her friend is on the way back.",
+    "lines": [
+      {"speaker": "А", "ru": "Приве́т! Как дели́шки?", "en": "Hi! How's life?"},
+      {"speaker": "Б", "ru": "Прекра́сно. Тут у нас на ку́хне небольша́я лу́жица.", "en": "Splendid. We've got a little bit of a puddle in the kitchen."},
+      {"speaker": "А", "ru": "И́ра, я тебя́ зна́ю, ты всегда́ преуменьша́ешь. Наско́лько небольша́я?", "en": "Ira, I know you, you always play things down. How little?"},
+      {"speaker": "Б", "ru": "Ну, ко́врик уже́ пла́вает. Зато́ сосе́ди сни́зу стуча́ли всего́ два́жды.", "en": "Well, the mat is already floating. But then the neighbours below have only knocked twice."},
+      {"speaker": "А", "ru": "Подожди́, вчера́ же Глеб чини́л кран!", "en": "Wait, Gleb fixed the tap yesterday!"},
+      {"speaker": "Б", "ru": "Вот и́менно. Золоты́е ру́ки, не́чего сказа́ть.", "en": "Exactly. Golden hands, I must say."},
+      {"speaker": "А", "ru": "Хоро́ш ма́стер! А где он сейча́с?", "en": "Some handyman! And where is he now?"},
+      {"speaker": "Б", "ru": "Побежа́л за тря́почкой. Со́рок мину́т уже́ бежи́т.", "en": "Ran off to get a cloth. He's been running for forty minutes."},
+      {"speaker": "А", "ru": "Поня́тно. Перекро́й во́ду, я беру́ такси́.", "en": "I see. Turn the water off, I'm taking a taxi."}
+    ],
+    "questions": [
+      {"q": "How bad is the leak really?", "choices": ["A few drops under the tap", "Bad enough to float the mat", "It has already been repaired"], "answer": 1},
+      {"q": "What does Ira mean by «Золоты́е ру́ки»?", "choices": ["Gleb is a gifted plumber", "Gleb charged too much", "Gleb made things worse"], "answer": 2},
+      {"q": "What does the remark about the cloth imply?", "choices": ["Gleb has made himself scarce", "Gleb is a keen runner", "The shop is far away"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s5u03o", "title": "The landlady never complains", "setting": "The kitchen of a rented room, Sunday morning.",
+    "brief": "Your landlady never says anything unpleasant directly. Hear the message under the sweetness, answer what she meant, and stay in her playful tone.",
+    "npc": {"name": "Ри́мма Арка́дьевна", "role": "Landlady"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Кака́я у вас вчера́ му́зычка была́! Весь подъе́зд наслажда́лся, до двух часо́в но́чи.", "en": "What lovely music you had on last night! The whole staircase enjoyed it, until two in the morning.",
+       "replies": [
+         {"ru": "Намёк по́нят. Бо́льше тако́й фестива́ль не повтори́тся.", "en": "Hint taken. There will be no repeat of the festival.", "quality": "good", "feedback": "You heard the complaint, promised a change and kept her tone.", "next": "n2"},
+         {"ru": "Извини́те меня́ за шум.", "en": "I'm sorry about the noise.", "quality": "ok", "feedback": "The message got through. A little heavy, given how lightly she served it.", "next": "n2"},
+         {"ru": "Спаси́бо! Сего́дня включу́ погро́мче.", "en": "Thank you! I'll turn it up a bit tonight.", "quality": "bad", "feedback": "Му́зычка, наслажда́лся, two in the morning: none of that was praise.", "next": "n1b"}
+       ]},
+      {"id": "n1b", "ru": "Чуде́сно. А председа́тель ТСЖ у нас, зна́ете, то́же большо́й мелома́н.", "en": "Wonderful. And the head of our homeowners' association, you know, is a great music lover too.",
+       "replies": [
+         {"ru": "А, вы э́то не всерьёз. Прости́те.", "en": "Oh, you're not being serious. Sorry.", "quality": "ok", "feedback": "You caught the irony on the second try. Now promise something.", "next": "n2"},
+         {"ru": "Отли́чно, пригласи́те и его́!", "en": "Great, invite him along too!", "quality": "bad", "feedback": "That was a polite threat. Twice in a row now you have taken a warning for a compliment.", "next": "n2"},
+         {"ru": "Ка́жется, до меня́ наконе́ц дошло́. По́сле оди́ннадцати бу́дет тишина́.", "en": "I think it has finally dawned on me. There will be silence after eleven.", "quality": "good", "feedback": "Self-irony plus a concrete hour. Peace restored.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Да что вы, я люблю́ молодёжь. А цвето́чки мои́, я смотрю́, отдыха́ют от воды́?", "en": "Oh, don't mention it, I love young people. And my little flowers, I see, are having a rest from water?",
+       "replies": [
+         {"ru": "Да, им поле́зно отдохну́ть.", "en": "Yes, a rest is good for them.", "quality": "bad", "feedback": "She was not describing a holiday. Those flowers are dying and she likes them.", "next": "n3"},
+         {"ru": "Отдохну́ли, и хва́тит. Сейча́с же полью́.", "en": "They've rested long enough. I'll water them right away.", "quality": "good", "feedback": "You took her metaphor, closed it and reached for the watering can.", "next": "n3"},
+         {"ru": "Да, поли́ть их, коне́чно, на́до.", "en": "Yes, they do need watering, of course.", "quality": "ok", "feedback": "Right diagnosis, but it leaves open who will do it. She means you.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Ну и сла́вно. Пирожо́к возьмёте? Они́, пра́вда, сего́дня не ахти́.", "en": "Splendid. Will you have a pie? They're not up to much today, though.",
+       "replies": [
+         {"ru": "Возьму́, спаси́бо.", "en": "I will, thank you.", "quality": "ok", "feedback": "Fine, but you let не ахти́ stand, as if you agreed.", "next": "n4"},
+         {"ru": "Лука́вите, Ри́мма Арка́дьевна! По за́паху слы́шно, что удали́сь.", "en": "You're being sly, Rimma Arkadyevna! I can tell by the smell that they've come out well.", "quality": "good", "feedback": "Her modesty was an invitation. Лука́вите is playful, and in Russian you can hear a smell: слы́шать за́пах.", "next": "n4"},
+         {"ru": "Ну, раз не ахти́, тогда́ не на́до.", "en": "Well, if they're not great, then don't bother.", "quality": "bad", "feedback": "A cook who runs down her own pies expects to be contradicted.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "А вы, говори́те, про́сто бухга́лтер? С таки́ми-то ручи́щами?", "en": "And you say you're just an accountant? With great paws like those?",
+       "replies": [
+         {"ru": "Отчёты ны́нче тяжёлые, Ри́мма Арка́дьевна.", "en": "Reports are heavy these days, Rimma Arkadyevna.", "quality": "good", "feedback": "A joke for a joke. It closes the subject and adds no new facts to your legend.", "next": "n5"},
+         {"ru": "А почему́ вы спра́шиваете? Кто вам что сказа́л?", "en": "Why do you ask? Who told you what?", "quality": "bad", "feedback": "She was teasing. An alarmed answer makes a joke look like a discovery.", "next": "n5"},
+         {"ru": "Да, про́сто бухга́лтер.", "en": "Yes, just an accountant.", "quality": "ok", "feedback": "The story holds, but a flat repeat gives her something to wonder about.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Да я шучу́, шучу́. Ну, не бу́ду меша́ть. Счётчики, кста́ти, са́ми себя́ не спи́шут.", "en": "I'm only joking, only joking. Well, I won't disturb you. The meters, by the way, won't read themselves.",
+       "replies": [
+         {"ru": "Коне́чно, не спи́шут, у них же нет рук.", "en": "Of course they won't, they have no hands.", "quality": "bad", "feedback": "Logically flawless. She was asking you to take the readings.", "next": "n6"},
+         {"ru": "При́нято, показа́ния бу́дут у вас сего́дня ве́чером.", "en": "Noted, you'll have the readings this evening.", "quality": "good", "feedback": "You turned a hint into a job with a deadline. Exactly what she wanted.", "next": "n6"},
+         {"ru": "Да, счётчики. Напо́мните мне пото́м.", "en": "Yes, the meters. Remind me later.", "quality": "ok", "feedback": "You noticed the request, but she has just reminded you. That was the reminder.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Золото́й вы челове́к. Пе́рвого числа́, наде́юсь, то́же не забу́дете зайти́.", "en": "You're worth your weight in gold. I trust you won't forget to drop in on the first, either.",
+       "replies": [
+         {"ru": "А что бу́дет пе́рвого числа́?", "en": "What's happening on the first?", "quality": "bad", "feedback": "The rent is happening. She will now have to say the word money aloud, and she hates that.", "next": "END"},
+         {"ru": "Да, я по́мню про де́ньги.", "en": "Yes, I remember about the money.", "quality": "ok", "feedback": "Correct reading, but you said out loud what she had so carefully left unsaid.", "next": "END"},
+         {"ru": "Как мо́жно! Зайду́, и не с пусты́ми рука́ми.", "en": "How could I! I'll drop in, and not empty-handed.", "quality": "good", "feedback": "The rent is promised and nobody mentioned it. That is недоска́занность at work.", "next": "END"}
+       ]}
+    ]
+  }
+}

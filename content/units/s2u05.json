@@ -1,0 +1,146 @@
+{
+  "id": "s2u05", "stage": 2, "order": 5,
+  "title": "The call", "titleRu": "Звоно́к",
+  "goal": "Make and take phone calls, pass on messages, and put the person you talk to in the right case.",
+  "briefing": {
+    "title": "To whom? The dative on the phone",
+    "blocks": [
+      {"kind": "text", "text": "Many verbs of communication point at a person, and that person stands in the dative: звони́ть, отвеча́ть, обеща́ть, сове́товать, объясня́ть, сообща́ть. So do помога́ть (help), меша́ть (disturb) and ве́рить (believe)."},
+      {"kind": "table", "rows": [
+        ["who", "to whom", "ending"],
+        ["Анто́н", "Анто́ну", "consonant: add -у"],
+        ["Андре́й", "Андре́ю", "-й or masculine -ь: change to -ю"],
+        ["А́нна", "А́нне", "-а: change to -е"],
+        ["Мари́я", "Мари́и", "-я after и: change to -и"],
+        ["друзья́", "друзья́м", "plural: -ам or -ям"]
+      ]},
+      {"kind": "example", "ru": "Я позвоню́ ма́ме.", "en": "I will call Mum. (Dative)"},
+      {"kind": "example", "ru": "Я спрошу́ ма́му.", "en": "I will ask Mum. (Accusative: спроси́ть is the exception to watch.)"},
+      {"kind": "text", "text": "With two objects, the thing goes into the accusative and the person into the dative: Я отпра́влю А́нне посы́лку."},
+      {"kind": "tip", "text": "On the phone, ask for someone with мо́жно and the accusative: Мо́жно А́нну? If you do not want to talk, Вас пло́хо слы́шно is a polite way out. Use it once per person."}
+    ]
+  },
+  "words": [
+    {"id": "s2u05w01", "ru": "звони́ть", "en": "to call, to phone", "pos": "verb", "hint": "The stress stays on the ending: он звони́т. People notice when you get it right.", "gender": null, "pair": "позвони́ть"},
+    {"id": "s2u05w02", "ru": "звоно́к", "en": "phone call, ring", "pos": "noun", "hint": "Same root as звони́ть. Plural: звонки́.", "gender": "m", "pair": null},
+    {"id": "s2u05w03", "ru": "сообще́ние", "en": "message", "pos": "noun", "hint": "From сообща́ть, to inform. The usual word for a text.", "gender": "n", "pair": null},
+    {"id": "s2u05w04", "ru": "отвеча́ть", "en": "to answer", "pos": "verb", "hint": "A person takes the dative, a question takes на: отве́тить на вопро́с.", "gender": null, "pair": "отве́тить"},
+    {"id": "s2u05w05", "ru": "спра́шивать", "en": "to ask (a question)", "pos": "verb", "hint": "Not dative: спроси́ А́нну.", "gender": null, "pair": "спроси́ть"},
+    {"id": "s2u05w06", "ru": "сове́товать", "en": "to advise, to recommend", "pos": "verb", "hint": "From сове́т, advice. Я сове́тую вам.", "gender": null, "pair": "посове́товать"},
+    {"id": "s2u05w07", "ru": "помога́ть", "en": "to help", "pos": "verb", "hint": "Perfective future: я помогу́, ты помо́жешь.", "gender": null, "pair": "помо́чь"},
+    {"id": "s2u05w08", "ru": "объясня́ть", "en": "to explain", "pos": "verb", "hint": "Contains я́сный, clear: to make something clear.", "gender": null, "pair": "объясни́ть"},
+    {"id": "s2u05w09", "ru": "расска́зывать", "en": "to tell (a story, the details)", "pos": "verb", "hint": "Longer than сказа́ть, and so is the telling.", "gender": null, "pair": "рассказа́ть"},
+    {"id": "s2u05w10", "ru": "обеща́ть", "en": "to promise", "pos": "verb", "hint": null, "gender": null, "pair": "пообеща́ть"},
+    {"id": "s2u05w11", "ru": "передава́ть", "en": "to pass on, to hand over", "pos": "verb", "hint": "Пере- (across) plus дава́ть (to give).", "gender": null, "pair": "переда́ть"},
+    {"id": "s2u05w12", "ru": "отправля́ть", "en": "to send", "pos": "verb", "hint": "For messages, files and parcels.", "gender": null, "pair": "отпра́вить"},
+    {"id": "s2u05w13", "ru": "сообща́ть", "en": "to inform, to report", "pos": "verb", "hint": "A little formal. You see it in official texts.", "gender": null, "pair": "сообщи́ть"},
+    {"id": "s2u05w14", "ru": "разгова́ривать", "en": "to talk, to have a conversation", "pos": "verb", "hint": "It takes at least two people, unlike говори́ть.", "gender": null, "pair": null},
+    {"id": "s2u05w15", "ru": "разгово́р", "en": "conversation", "pos": "noun", "hint": "Same root as говори́ть, to speak.", "gender": "m", "pair": null},
+    {"id": "s2u05w16", "ru": "код", "en": "code", "pos": "noun", "hint": "Used for front doors, bank messages and agents alike.", "gender": "m", "pair": null},
+    {"id": "s2u05w17", "ru": "перезва́нивать", "en": "to call back", "pos": "verb", "hint": "Here пере- means 'again'. Я перезвоню́: I will call back.", "gender": null, "pair": "перезвони́ть"},
+    {"id": "s2u05w18", "ru": "алло́", "en": "hello (on the phone)", "pos": "phrase", "hint": "For the phone only. Face to face use здра́вствуйте.", "gender": null, "pair": null},
+    {"id": "s2u05w19", "ru": "за́нято", "en": "busy, engaged (line)", "pos": "adv", "hint": "What you say when you hear the busy tone. It also works for an occupied seat.", "gender": null, "pair": null},
+    {"id": "s2u05w20", "ru": "тру́бка", "en": "receiver, handset", "pos": "noun", "hint": "Literally a little pipe. Взять тру́бку: to pick up the phone.", "gender": "f", "pair": null},
+    {"id": "s2u05w21", "ru": "го́лос", "en": "voice", "pos": "noun", "hint": "Plural with final stress: голоса́.", "gender": "m", "pair": null},
+    {"id": "s2u05w22", "ru": "слы́шно", "en": "audible, can be heard", "pos": "adv", "hint": "Вас пло́хо слы́шно: I can hardly hear you.", "gender": null, "pair": null},
+    {"id": "s2u05w23", "ru": "ве́рить", "en": "to believe", "pos": "verb", "hint": "Я вам ве́рю. The person is in the dative.", "gender": null, "pair": "пове́рить"},
+    {"id": "s2u05w24", "ru": "меша́ть", "en": "to disturb, to get in the way", "pos": "verb", "hint": "Я вам не меша́ю? is a polite way to begin a call.", "gender": null, "pair": "помеша́ть"}
+  ],
+  "sentences": [
+    {"id": "s2u05s01", "ru": "Я позвоню́ бра́ту по́сле обе́да.", "en": "I will call my brother after lunch.", "focus": "бра́ту", "distractors": ["брат", "бра́та", "бра́том"]},
+    {"id": "s2u05s02", "ru": "Дире́ктор ещё не отве́тил Мари́и.", "en": "The director has not answered Maria yet.", "focus": "Мари́и", "distractors": ["Мари́я", "Мари́ю", "Мари́ей"]},
+    {"id": "s2u05s03", "ru": "Кто объясни́т но́вому сосе́ду пра́вила?", "en": "Who will explain the rules to the new neighbour?", "focus": "но́вому сосе́ду", "distractors": ["но́вый сосе́д", "но́вого сосе́да", "но́вым сосе́дом"]},
+    {"id": "s2u05s04", "ru": "Я сейча́с отпра́влю А́нне но́вый код.", "en": "I will send Anna the new code now.", "focus": "А́нне", "distractors": ["А́нна", "А́нну", "А́нной"]},
+    {"id": "s2u05s05", "ru": "Мы сове́туем друзья́м э́тот рестора́н.", "en": "We recommend this restaurant to our friends.", "focus": "друзья́м", "distractors": ["друзья́", "друзе́й", "друзья́ми"]},
+    {"id": "s2u05s06", "ru": "Она́ никому́ не расска́зывает об э́том.", "en": "She does not tell anybody about it.", "focus": "никому́", "distractors": ["никто́", "никого́", "нике́м"]},
+    {"id": "s2u05s07", "ru": "Спроси́ ма́му, кто звони́л у́тром.", "en": "Ask Mum who called this morning.", "focus": "ма́му", "distractors": ["ма́ме", "ма́мой", "ма́мы"]},
+    {"id": "s2u05s08", "ru": "Сосе́дка помога́ет ба́бушке по суббо́там.", "en": "The neighbour helps Grandma on Saturdays.", "focus": "ба́бушке", "distractors": ["ба́бушка", "ба́бушку", "ба́бушкой"]},
+    {"id": "s2u05s09", "ru": "Я не ве́рю э́тому го́лосу.", "en": "I do not trust this voice.", "focus": "э́тому го́лосу", "distractors": ["э́тот го́лос", "э́того го́лоса", "э́тим го́лосом"]},
+    {"id": "s2u05s10", "ru": "Пло́хо слы́шно, я вам перезвоню́.", "en": "The line is bad, I will call you back.", "focus": "вам", "distractors": ["вас", "вы", "ва́ми"]},
+    {"id": "s2u05s11", "ru": "Твоя́ му́зыка меша́ет сестре́ рабо́тать.", "en": "Your music stops my sister from working.", "focus": "сестре́", "distractors": ["сестра́", "сестру́", "сестро́й"]},
+    {"id": "s2u05s12", "ru": "Переда́йте Анто́ну, что я жду.", "en": "Tell Anton that I am waiting.", "focus": "Анто́ну", "distractors": ["Анто́н", "Анто́на", "Анто́ном"]}
+  ],
+  "drills": [
+    {"id": "s2u05d1", "kind": "substitution", "instruction": "Say that you will call this person.",
+     "model": {"cue": "ма́ма", "answer": "Я позвоню́ ма́ме."},
+     "items": [
+       {"cue": "оте́ц", "answer": "Я позвоню́ отцу́.", "distractors": ["Я позвоню́ отца́.", "Я позвоню́ оте́ц.", "Я позвоню́ отцо́м."]},
+       {"cue": "сестра́", "answer": "Я позвоню́ сестре́.", "distractors": ["Я позвоню́ сестру́.", "Я позвоню́ сестро́й.", "Я позвоню́ сестра́."]},
+       {"cue": "учи́тель", "answer": "Я позвоню́ учи́телю.", "distractors": ["Я позвоню́ учи́тель.", "Я позвоню́ учи́теля.", "Я позвоню́ учи́телем."]},
+       {"cue": "Мари́я", "answer": "Я позвоню́ Мари́и.", "distractors": ["Я позвоню́ Мари́е.", "Я позвоню́ Мари́ю.", "Я позвоню́ Мари́я."]},
+       {"cue": "Андре́й", "answer": "Я позвоню́ Андре́ю.", "distractors": ["Я позвоню́ Андре́й.", "Я позвоню́ Андре́я.", "Я позвоню́ Андре́ем."]},
+       {"cue": "роди́тели", "answer": "Я позвоню́ роди́телям.", "distractors": ["Я позвоню́ роди́телей.", "Я позвоню́ роди́тели.", "Я позвоню́ роди́телями."]}
+     ]},
+    {"id": "s2u05d2", "kind": "transformation", "instruction": "Replace the person with a pronoun in the right case. One verb here takes the accusative.",
+     "model": {"cue": "Я отве́чу А́нне.", "answer": "Я отве́чу ей."},
+     "items": [
+       {"cue": "Я помогу́ Анто́ну.", "answer": "Я помогу́ ему́.", "distractors": ["Я помогу́ его́.", "Я помогу́ он.", "Я помогу́ ним."]},
+       {"cue": "Мы напи́шем друзья́м.", "answer": "Мы напи́шем им.", "distractors": ["Мы напи́шем их.", "Мы напи́шем они́.", "Мы напи́шем и́ми."]},
+       {"cue": "Она́ звони́т ма́ме.", "answer": "Она́ звони́т ей.", "distractors": ["Она́ звони́т её.", "Она́ звони́т она́.", "Она́ звони́т ней."]},
+       {"cue": "Я спрошу́ сестру́.", "answer": "Я спрошу́ её.", "distractors": ["Я спрошу́ ей.", "Я спрошу́ она́.", "Я спрошу́ ней."]},
+       {"cue": "Он сове́тует мне и А́нне фильм.", "answer": "Он сове́тует нам фильм.", "distractors": ["Он сове́тует нас фильм.", "Он сове́тует мы фильм.", "Он сове́тует на́ми фильм."]},
+       {"cue": "Я перезвоню́ тебе́ и И́ре.", "answer": "Я перезвоню́ вам.", "distractors": ["Я перезвоню́ вас.", "Я перезвоню́ ва́ми.", "Я перезвоню́ вы."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u05i", "title": "A message for Viktor", "setting": "A phone rings in a quiet flat. The caller does not give a name.",
+    "lines": [
+      {"speaker": "А", "ru": "Алло́! До́брый день. Мо́жно Ви́ктора?", "en": "Hello! Good afternoon. May I speak to Viktor?"},
+      {"speaker": "Б", "ru": "Его́ нет до́ма. А кто говори́т?", "en": "He is not at home. Who is calling?"},
+      {"speaker": "А", "ru": "Э́то его́ колле́га. Вы мо́жете переда́ть ему́ сообще́ние?", "en": "This is his colleague. Can you give him a message?"},
+      {"speaker": "Б", "ru": "Да, коне́чно. Я вас слу́шаю.", "en": "Yes, of course. Go ahead."},
+      {"speaker": "А", "ru": "Скажи́те ему́, что ко́мната гото́ва. Код два́дцать семь.", "en": "Tell him that the room is ready. The code is twenty-seven."},
+      {"speaker": "Б", "ru": "Повтори́те, пожа́луйста. Вас пло́хо слы́шно.", "en": "Could you repeat that, please? I can hardly hear you."},
+      {"speaker": "А", "ru": "Два́дцать семь. Спаси́бо! Я перезвоню́ ему́ ве́чером.", "en": "Twenty-seven. Thank you! I will call him back this evening."}
+    ],
+    "questions": [
+      {"q": "Who does the caller claim to be?", "choices": ["Viktor's brother", "Viktor's colleague", "Viktor's neighbour"], "answer": 1},
+      {"q": "What should Viktor be told?", "choices": ["The meeting is cancelled", "The key is lost", "The room is ready"], "answer": 2},
+      {"q": "What will the caller do in the evening?", "choices": ["Call again", "Send a message", "Come to the flat"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s2u05o", "title": "He is not in", "setting": "Your flat, 9 p.m. The phone rings.",
+    "brief": "A stranger is asking for your flatmate Igor, who is away in Kazan until Sunday. Take a message, reveal nothing about where he is, and end politely.",
+    "npc": {"name": "Константи́н", "role": "Unknown caller"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Алло́! До́брый ве́чер. Мо́жно И́горя?", "en": "Hello! Good evening. May I speak to Igor?",
+       "replies": [
+         {"ru": "Его́ нет.", "en": "He is not here.", "quality": "ok", "feedback": "Correct and discreet, but abrupt. Add a greeting or an offer to help.", "next": "n2"},
+         {"ru": "До́брый ве́чер. Его́ сейча́с нет. Что ему́ переда́ть?", "en": "Good evening. He is not here at the moment. What should I tell him?", "quality": "good", "feedback": "Polite and helpful, with ему́ in the dative, and you have revealed nothing.", "next": "n3"},
+         {"ru": "Он в Каза́ни. Бу́дет в воскресе́нье.", "en": "He is in Kazan. He will be back on Sunday.", "quality": "bad", "feedback": "In two short sentences you told a stranger where he is and for how long.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Поня́тно. А вы кто?", "en": "I see. And who are you?",
+       "replies": [
+         {"ru": "Мы сосе́ди. А как вас зову́т?", "en": "We are flatmates. And what is your name?", "quality": "good", "feedback": "Short and true, and it hands the question back.", "next": "n3"},
+         {"ru": "Э́то нева́жно.", "en": "That is not important.", "quality": "ok", "feedback": "You give nothing away, but it sounds as if you have something to hide.", "next": "n3"},
+         {"ru": "Я вам не ве́рю.", "en": "I do not believe you.", "quality": "bad", "feedback": "A correct dative, but he has not claimed anything yet. It only sounds hostile.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Меня́ зову́т Константи́н, я его́ колле́га. Да́йте мне, пожа́луйста, его́ а́дрес.", "en": "My name is Konstantin, I am his colleague. Please give me his address.",
+       "replies": [
+         {"ru": "Хорошо́, сейча́с скажу́.", "en": "All right, I will tell you now.", "quality": "bad", "feedback": "You agreed at the first request. A real colleague could ask Igor himself.", "next": "n5"},
+         {"ru": "Лу́чше спроси́те его́.", "en": "You had better ask him.", "quality": "ok", "feedback": "The accusative with спроси́ть is right, but you offer no way to reach him.", "next": "n4"},
+         {"ru": "Извини́те, не могу́. Но я переда́м ему́ ваш но́мер.", "en": "Sorry, I cannot. But I will pass your number on to him.", "quality": "good", "feedback": "A firm no with a useful offer. Переда́м takes the dative ему́.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Ла́дно, я сам ему́ напишу́. А он ча́сто рабо́тает ве́чером?", "en": "Fine, I will write to him myself. Does he often work in the evening?",
+       "replies": [
+         {"ru": "Спроси́те об э́том И́горя. Я скажу́ ему́, что вы звони́ли.", "en": "Ask Igor about that. I will tell him that you called.", "quality": "good", "feedback": "Accusative after спроси́ть, dative after сказа́ть, and no information at all.", "next": "n6"},
+         {"ru": "Да, ка́ждый ве́чер до десяти́.", "en": "Yes, every evening until ten.", "quality": "bad", "feedback": "You have just read out his timetable.", "next": "n6"},
+         {"ru": "Не зна́ю, мы ма́ло разгова́риваем.", "en": "I do not know, we do not talk much.", "quality": "ok", "feedback": "It protects him, but it makes life in your flat sound rather sad.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Отли́чно, я слу́шаю.", "en": "Excellent, I am listening.",
+       "replies": [
+         {"ru": "Ой, вас пло́хо слы́шно! Перезвони́те за́втра.", "en": "Oh, I can hardly hear you! Call back tomorrow.", "quality": "ok", "feedback": "The oldest escape on the phone. It works, but he will call again.", "next": "n4"},
+         {"ru": "Извини́те, снача́ла я спрошу́ И́горя.", "en": "Sorry, I will ask Igor first.", "quality": "good", "feedback": "You stopped in time, and спроси́ть takes the accusative: И́горя.", "next": "n4"},
+         {"ru": "Садо́вая у́лица, дом пять.", "en": "Sadovaya Street, building five.", "quality": "bad", "feedback": "Now a stranger has the address, and you live there too.", "next": "n4"}
+       ]},
+      {"id": "n6", "ru": "Поня́тно. Извини́те за по́здний звоно́к.", "en": "I see. Sorry for calling so late.",
+       "replies": [
+         {"ru": "Ничего́. Пока́!", "en": "No problem. Bye!", "quality": "ok", "feedback": "Friendly, but пока́ is for people you know. With a stranger use до свида́ния.", "next": "END"},
+         {"ru": "Да, вы мне помеша́ли.", "en": "Yes, you disturbed me.", "quality": "bad", "feedback": "The dative мне is right, the manners are not. He has just apologised.", "next": "END"},
+         {"ru": "Ничего́ стра́шного. Всего́ до́брого!", "en": "It is quite all right. All the best!", "quality": "good", "feedback": "A calm, polite close. Всего́ до́брого suits strangers perfectly.", "next": "END"}
+       ]}
+    ]
+  }
+}

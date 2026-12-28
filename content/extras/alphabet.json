@@ -1,0 +1,1046 @@
+{
+ "groups": [
+  {
+   "id": "g1",
+   "title": "Old friends",
+   "strategy": "These five look and sound the way you expect. Read them first and you already have real words in your pocket.",
+   "letters": [
+    {
+     "id": "a",
+     "upper": "А",
+     "lower": "а",
+     "translit": "a",
+     "sound": "like a in father",
+     "hint": "Same shape, same job as in English. When it is not stressed it gets shorter and weaker.",
+     "words": [
+      {
+       "ru": "а́том",
+       "en": "atom"
+      },
+      {
+       "ru": "аэропо́рт",
+       "en": "airport"
+      }
+     ],
+     "confusable": [
+      "Д",
+      "Л"
+     ]
+    },
+    {
+     "id": "k",
+     "upper": "К",
+     "lower": "к",
+     "translit": "k",
+     "sound": "like k in sky, with no puff of air",
+     "hint": "Hold a hand in front of your mouth. You should feel almost no breath.",
+     "words": [
+      {
+       "ru": "ка́рта",
+       "en": "map"
+      },
+      {
+       "ru": "ко́фе",
+       "en": "coffee"
+      }
+     ],
+     "confusable": [
+      "Х",
+      "Ж"
+     ]
+    },
+    {
+     "id": "m",
+     "upper": "М",
+     "lower": "м",
+     "translit": "m",
+     "sound": "like m in map",
+     "hint": "The small letter is just a smaller capital: м, not a rounded m.",
+     "words": [
+      {
+       "ru": "ма́ма",
+       "en": "mum"
+      },
+      {
+       "ru": "молоко́",
+       "en": "milk"
+      }
+     ],
+     "confusable": [
+      "Н",
+      "Т"
+     ]
+    },
+    {
+     "id": "o",
+     "upper": "О",
+     "lower": "о",
+     "translit": "o",
+     "sound": "like o in more when stressed, close to a when not",
+     "hint": "It only sounds like o under stress. That is why молоко́ comes out as malakO.",
+     "words": [
+      {
+       "ru": "о́фис",
+       "en": "office"
+      },
+      {
+       "ru": "окно́",
+       "en": "window"
+      }
+     ],
+     "confusable": [
+      "С",
+      "Ю",
+      "А"
+     ]
+    },
+    {
+     "id": "t",
+     "upper": "Т",
+     "lower": "т",
+     "translit": "t",
+     "sound": "like t in stop, tongue touching the teeth",
+     "hint": "In italics and handwriting the small letter often looks like a Latin m. Do not be fooled.",
+     "words": [
+      {
+       "ru": "такси́",
+       "en": "taxi"
+      },
+      {
+       "ru": "теа́тр",
+       "en": "theatre"
+      }
+     ],
+     "confusable": [
+      "Г",
+      "П"
+     ]
+    }
+   ],
+   "decode": [
+    {
+     "ru": "а́том",
+     "en": "atom"
+    },
+    {
+     "ru": "тома́т",
+     "en": "tomato"
+    },
+    {
+     "ru": "кака́о",
+     "en": "cocoa"
+    },
+    {
+     "ru": "ма́ма",
+     "en": "mum"
+    },
+    {
+     "ru": "акт",
+     "en": "act"
+    },
+    {
+     "ru": "такт",
+     "en": "tact, musical beat"
+    },
+    {
+     "ru": "ко́ма",
+     "en": "coma"
+    },
+    {
+     "ru": "мак",
+     "en": "poppy"
+    },
+    {
+     "ru": "кот",
+     "en": "cat"
+    },
+    {
+     "ru": "там",
+     "en": "there"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "title": "False friends",
+   "strategy": "These seven wear Latin disguises but make other sounds. Learn the sound first and ignore what English tells you.",
+   "letters": [
+    {
+     "id": "v",
+     "upper": "В",
+     "lower": "в",
+     "translit": "v",
+     "sound": "like v in van",
+     "hint": "Looks like B, sounds like V. Think of Влади́мир, which English writes with a V.",
+     "words": [
+      {
+       "ru": "вода́",
+       "en": "water"
+      },
+      {
+       "ru": "вино́",
+       "en": "wine"
+      }
+     ],
+     "confusable": [
+      "Б",
+      "Ф"
+     ]
+    },
+    {
+     "id": "ye",
+     "upper": "Е",
+     "lower": "е",
+     "translit": "ye",
+     "sound": "like ye in yes at the start of a word, like e in met after a consonant",
+     "hint": "It softens the consonant in front of it.",
+     "words": [
+      {
+       "ru": "еда́",
+       "en": "food"
+      },
+      {
+       "ru": "Евро́па",
+       "en": "Europe"
+      }
+     ],
+     "confusable": [
+      "Ё",
+      "Э",
+      "З"
+     ]
+    },
+    {
+     "id": "n",
+     "upper": "Н",
+     "lower": "н",
+     "translit": "n",
+     "sound": "like n in net",
+     "hint": "Looks like H, sounds like N. Think of the crossbar as a flattened N.",
+     "words": [
+      {
+       "ru": "нос",
+       "en": "nose"
+      },
+      {
+       "ru": "но́мер",
+       "en": "number, hotel room"
+      }
+     ],
+     "confusable": [
+      "П",
+      "И",
+      "К"
+     ]
+    },
+    {
+     "id": "r",
+     "upper": "Р",
+     "lower": "р",
+     "translit": "r",
+     "sound": "a rolled r, one or two quick taps of the tongue",
+     "hint": "Looks like P, sounds like R. It is the Greek letter rho.",
+     "words": [
+      {
+       "ru": "рука́",
+       "en": "hand, arm"
+      },
+      {
+       "ru": "ры́ба",
+       "en": "fish"
+      }
+     ],
+     "confusable": [
+      "П",
+      "Я",
+      "В"
+     ]
+    },
+    {
+     "id": "s",
+     "upper": "С",
+     "lower": "с",
+     "translit": "s",
+     "sound": "like s in sun, never like k",
+     "hint": "Always s. Think of the C in cent, not the one in cat.",
+     "words": [
+      {
+       "ru": "суп",
+       "en": "soup"
+      },
+      {
+       "ru": "сестра́",
+       "en": "sister"
+      }
+     ],
+     "confusable": [
+      "О",
+      "Э",
+      "Ц"
+     ]
+    },
+    {
+     "id": "u",
+     "upper": "У",
+     "lower": "у",
+     "translit": "u",
+     "sound": "like oo in moon, lips rounded",
+     "hint": "Looks like Y, sounds like oo. Think of a tuning fork humming oo.",
+     "words": [
+      {
+       "ru": "у́тро",
+       "en": "morning"
+      },
+      {
+       "ru": "у́лица",
+       "en": "street"
+      }
+     ],
+     "confusable": [
+      "Ч",
+      "Ю"
+     ]
+    },
+    {
+     "id": "kh",
+     "upper": "Х",
+     "lower": "х",
+     "translit": "kh",
+     "sound": "like ch in Scottish loch",
+     "hint": "Looks like X, sounds like breathing on cold glasses to clean them.",
+     "words": [
+      {
+       "ru": "хлеб",
+       "en": "bread"
+      },
+      {
+       "ru": "хокке́й",
+       "en": "hockey"
+      }
+     ],
+     "confusable": [
+      "К",
+      "Ж"
+     ]
+    }
+   ],
+   "decode": [
+    {
+     "ru": "метро́",
+     "en": "metro"
+    },
+    {
+     "ru": "рестора́н",
+     "en": "restaurant"
+    },
+    {
+     "ru": "теа́тр",
+     "en": "theatre"
+    },
+    {
+     "ru": "ко́смос",
+     "en": "space"
+    },
+    {
+     "ru": "Москва́",
+     "en": "Moscow"
+    },
+    {
+     "ru": "орке́стр",
+     "en": "orchestra"
+    },
+    {
+     "ru": "хара́ктер",
+     "en": "character, temperament"
+    },
+    {
+     "ru": "самова́р",
+     "en": "samovar"
+    },
+    {
+     "ru": "конта́кт",
+     "en": "contact"
+    },
+    {
+     "ru": "мото́р",
+     "en": "motor"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "title": "New faces, known sounds",
+   "strategy": "Strange shapes, but English has a close match for every sound. Several come straight from Greek: gamma, delta, lambda, pi and phi.",
+   "letters": [
+    {
+     "id": "b",
+     "upper": "Б",
+     "lower": "б",
+     "translit": "b",
+     "sound": "like b in bed",
+     "hint": "Compare it with В. Б has an open top with a flag, В is closed and says v.",
+     "words": [
+      {
+       "ru": "банк",
+       "en": "bank"
+      },
+      {
+       "ru": "биле́т",
+       "en": "ticket"
+      }
+     ],
+     "confusable": [
+      "В",
+      "П",
+      "Ь"
+     ]
+    },
+    {
+     "id": "g",
+     "upper": "Г",
+     "lower": "г",
+     "translit": "g",
+     "sound": "like g in go",
+     "hint": "Greek gamma. Think of a crane reaching out over a building site.",
+     "words": [
+      {
+       "ru": "го́род",
+       "en": "city"
+      },
+      {
+       "ru": "газе́та",
+       "en": "newspaper"
+      }
+     ],
+     "confusable": [
+      "Т",
+      "К"
+     ]
+    },
+    {
+     "id": "d",
+     "upper": "Д",
+     "lower": "д",
+     "translit": "d",
+     "sound": "like d in dog, tongue touching the teeth",
+     "hint": "Greek delta standing on two little feet. It also looks a bit like a house, and house is дом.",
+     "words": [
+      {
+       "ru": "дом",
+       "en": "house"
+      },
+      {
+       "ru": "друг",
+       "en": "friend"
+      }
+     ],
+     "confusable": [
+      "Л",
+      "Т"
+     ]
+    },
+    {
+     "id": "z",
+     "upper": "З",
+     "lower": "з",
+     "translit": "z",
+     "sound": "like z in zoo",
+     "hint": "It looks like the number 3. Think of three bees: zzz.",
+     "words": [
+      {
+       "ru": "за́втра",
+       "en": "tomorrow"
+      },
+      {
+       "ru": "зима́",
+       "en": "winter"
+      }
+     ],
+     "confusable": [
+      "Э",
+      "В",
+      "С"
+     ]
+    },
+    {
+     "id": "i",
+     "upper": "И",
+     "lower": "и",
+     "translit": "i",
+     "sound": "like ee in see",
+     "hint": "A backwards N that has nothing to do with n. The diagonal rises from bottom left to top right.",
+     "words": [
+      {
+       "ru": "и́мя",
+       "en": "first name"
+      },
+      {
+       "ru": "институ́т",
+       "en": "institute"
+      }
+     ],
+     "confusable": [
+      "Н",
+      "Й",
+      "Ы"
+     ]
+    },
+    {
+     "id": "j",
+     "upper": "Й",
+     "lower": "й",
+     "translit": "j",
+     "sound": "like y in boy",
+     "hint": "И with a small cap. The cap makes it short, so it glides instead of singing.",
+     "words": [
+      {
+       "ru": "чай",
+       "en": "tea"
+      },
+      {
+       "ru": "музе́й",
+       "en": "museum"
+      },
+      {
+       "ru": "йо́гурт",
+       "en": "yoghurt"
+      }
+     ],
+     "confusable": [
+      "И",
+      "Н"
+     ]
+    },
+    {
+     "id": "l",
+     "upper": "Л",
+     "lower": "л",
+     "translit": "l",
+     "sound": "like l in full",
+     "hint": "Greek lambda with a curled left foot.",
+     "words": [
+      {
+       "ru": "ла́мпа",
+       "en": "lamp"
+      },
+      {
+       "ru": "лимо́н",
+       "en": "lemon"
+      }
+     ],
+     "confusable": [
+      "П",
+      "Д"
+     ]
+    },
+    {
+     "id": "p",
+     "upper": "П",
+     "lower": "п",
+     "translit": "p",
+     "sound": "like p in spin, with no puff of air",
+     "hint": "Greek pi, the one from geometry class.",
+     "words": [
+      {
+       "ru": "па́спорт",
+       "en": "passport"
+      },
+      {
+       "ru": "по́езд",
+       "en": "train"
+      }
+     ],
+     "confusable": [
+      "Л",
+      "Н",
+      "Р"
+     ]
+    },
+    {
+     "id": "f",
+     "upper": "Ф",
+     "lower": "ф",
+     "translit": "f",
+     "sound": "like f in fan",
+     "hint": "Greek phi. It mostly turns up in borrowed words, so a word with Ф is often one you know.",
+     "words": [
+      {
+       "ru": "фо́то",
+       "en": "photo"
+      },
+      {
+       "ru": "футбо́л",
+       "en": "football"
+      }
+     ],
+     "confusable": [
+      "В",
+      "О"
+     ]
+    }
+   ],
+   "decode": [
+    {
+     "ru": "па́спорт",
+     "en": "passport"
+    },
+    {
+     "ru": "банк",
+     "en": "bank"
+    },
+    {
+     "ru": "такси́",
+     "en": "taxi"
+    },
+    {
+     "ru": "телефо́н",
+     "en": "telephone"
+    },
+    {
+     "ru": "музе́й",
+     "en": "museum"
+    },
+    {
+     "ru": "йо́гурт",
+     "en": "yoghurt"
+    },
+    {
+     "ru": "диплома́т",
+     "en": "diplomat"
+    },
+    {
+     "ru": "зоопа́рк",
+     "en": "zoo"
+    },
+    {
+     "ru": "гита́ра",
+     "en": "guitar"
+    },
+    {
+     "ru": "фото́граф",
+     "en": "photographer"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "title": "The yo-yu-ya crew",
+   "strategy": "Ё, Ю and Я are vowels with a built-in y, or they soften the consonant before them. Э and Ы are the plain ones that need a little mouth training.",
+   "letters": [
+    {
+     "id": "yo",
+     "upper": "Ё",
+     "lower": "ё",
+     "translit": "yo",
+     "sound": "like yo in York",
+     "hint": "Always stressed. In most printed texts the dots are left off, so learn words with them now.",
+     "words": [
+      {
+       "ru": "ёлка",
+       "en": "fir tree"
+      },
+      {
+       "ru": "ёж",
+       "en": "hedgehog"
+      }
+     ],
+     "confusable": [
+      "Е",
+      "О"
+     ]
+    },
+    {
+     "id": "yu",
+     "upper": "Ю",
+     "lower": "ю",
+     "translit": "yu",
+     "sound": "like you, but shorter",
+     "hint": "Think of an i holding hands with an o.",
+     "words": [
+      {
+       "ru": "юг",
+       "en": "south"
+      },
+      {
+       "ru": "ю́мор",
+       "en": "humour"
+      }
+     ],
+     "confusable": [
+      "О",
+      "У"
+     ]
+    },
+    {
+     "id": "ya",
+     "upper": "Я",
+     "lower": "я",
+     "translit": "ya",
+     "sound": "like ya in yard",
+     "hint": "A backwards R. On its own it is a whole word: я means I.",
+     "words": [
+      {
+       "ru": "я́блоко",
+       "en": "apple"
+      },
+      {
+       "ru": "язы́к",
+       "en": "language, tongue"
+      }
+     ],
+     "confusable": [
+      "Р",
+      "А"
+     ]
+    },
+    {
+     "id": "eh",
+     "upper": "Э",
+     "lower": "э",
+     "translit": "e",
+     "sound": "like e in met",
+     "hint": "It opens to the left, the opposite way from Е, and has no y sound at the start.",
+     "words": [
+      {
+       "ru": "э́то",
+       "en": "this"
+      },
+      {
+       "ru": "экза́мен",
+       "en": "exam"
+      }
+     ],
+     "confusable": [
+      "З",
+      "Е",
+      "С"
+     ]
+    },
+    {
+     "id": "y",
+     "upper": "Ы",
+     "lower": "ы",
+     "translit": "y",
+     "sound": "between ee and oo: say ee and pull the tongue back",
+     "hint": "One letter in two parts. Native words never begin with it. Smile slightly and keep the tongue back.",
+     "words": [
+      {
+       "ru": "сыр",
+       "en": "cheese"
+      },
+      {
+       "ru": "му́зыка",
+       "en": "music"
+      }
+     ],
+     "confusable": [
+      "И",
+      "Ь"
+     ]
+    }
+   ],
+   "decode": [
+    {
+     "ru": "ю́мор",
+     "en": "humour"
+    },
+    {
+     "ru": "меню́",
+     "en": "menu"
+    },
+    {
+     "ru": "актёр",
+     "en": "actor"
+    },
+    {
+     "ru": "партнёр",
+     "en": "partner"
+    },
+    {
+     "ru": "я́хта",
+     "en": "yacht"
+    },
+    {
+     "ru": "экра́н",
+     "en": "screen"
+    },
+    {
+     "ru": "му́зыка",
+     "en": "music"
+    },
+    {
+     "ru": "рюкза́к",
+     "en": "backpack"
+    },
+    {
+     "ru": "Росси́я",
+     "en": "Russia"
+    },
+    {
+     "ru": "эконо́мика",
+     "en": "economy"
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "title": "Hiss and click",
+   "strategy": "Five consonants from the hissing end of the mouth. Learn them as pairs of sounds: Ж with Ш, Ч with Щ, and Ц on its own.",
+   "letters": [
+    {
+     "id": "zh",
+     "upper": "Ж",
+     "lower": "ж",
+     "translit": "zh",
+     "sound": "like s in measure, tongue further back",
+     "hint": "Think of a beetle with six legs. Beetle is жук, and it buzzes.",
+     "words": [
+      {
+       "ru": "журна́л",
+       "en": "magazine"
+      },
+      {
+       "ru": "жизнь",
+       "en": "life"
+      }
+     ],
+     "confusable": [
+      "Х",
+      "К",
+      "Ш"
+     ]
+    },
+    {
+     "id": "ts",
+     "upper": "Ц",
+     "lower": "ц",
+     "translit": "ts",
+     "sound": "like ts in cats, also at the start of a word",
+     "hint": "A box with a small tail. Say cats, then drop the ca.",
+     "words": [
+      {
+       "ru": "центр",
+       "en": "centre"
+      },
+      {
+       "ru": "цена́",
+       "en": "price"
+      }
+     ],
+     "confusable": [
+      "Щ",
+      "И",
+      "Ч"
+     ]
+    },
+    {
+     "id": "ch",
+     "upper": "Ч",
+     "lower": "ч",
+     "translit": "ch",
+     "sound": "like ch in cheese",
+     "hint": "It looks like the number 4 with an open top. Think of four cups of чай.",
+     "words": [
+      {
+       "ru": "чай",
+       "en": "tea"
+      },
+      {
+       "ru": "час",
+       "en": "hour"
+      }
+     ],
+     "confusable": [
+      "У",
+      "Ц",
+      "Щ"
+     ]
+    },
+    {
+     "id": "sh",
+     "upper": "Ш",
+     "lower": "ш",
+     "translit": "sh",
+     "sound": "like sh in shop, but deeper, tongue pulled back",
+     "hint": "Three posts in a fence, no tail.",
+     "words": [
+      {
+       "ru": "шко́ла",
+       "en": "school"
+      },
+      {
+       "ru": "шарф",
+       "en": "scarf"
+      }
+     ],
+     "confusable": [
+      "Щ",
+      "Ж"
+     ]
+    },
+    {
+     "id": "shch",
+     "upper": "Щ",
+     "lower": "щ",
+     "translit": "shch",
+     "sound": "a long, soft sh, as in fresh sheets",
+     "hint": "Ш with a tail. The tail tells you to make it longer and softer.",
+     "words": [
+      {
+       "ru": "щека́",
+       "en": "cheek"
+      },
+      {
+       "ru": "щётка",
+       "en": "brush"
+      },
+      {
+       "ru": "борщ",
+       "en": "borscht"
+      }
+     ],
+     "confusable": [
+      "Ш",
+      "Ц"
+     ]
+    }
+   ],
+   "decode": [
+    {
+     "ru": "журна́л",
+     "en": "magazine"
+    },
+    {
+     "ru": "бага́ж",
+     "en": "luggage"
+    },
+    {
+     "ru": "центр",
+     "en": "centre"
+    },
+    {
+     "ru": "конце́рт",
+     "en": "concert"
+    },
+    {
+     "ru": "цирк",
+     "en": "circus"
+    },
+    {
+     "ru": "чемпио́н",
+     "en": "champion"
+    },
+    {
+     "ru": "матч",
+     "en": "match"
+    },
+    {
+     "ru": "шокола́д",
+     "en": "chocolate"
+    },
+    {
+     "ru": "шашлы́к",
+     "en": "shashlik, grilled skewers"
+    },
+    {
+     "ru": "борщ",
+     "en": "borscht"
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "title": "The silent agents",
+   "strategy": "These two make no sound of their own. They change how the letters around them behave, which is exactly what a good agent does.",
+   "letters": [
+    {
+     "id": "soft",
+     "upper": "Ь",
+     "lower": "ь",
+     "translit": "'",
+     "sound": "no sound; the consonant before it becomes soft",
+     "hint": "Raise the tongue as if to say y while you hold the consonant. It matters: брат is brother, брать is to take.",
+     "words": [
+      {
+       "ru": "день",
+       "en": "day"
+      },
+      {
+       "ru": "соль",
+       "en": "salt"
+      }
+     ],
+     "confusable": [
+      "Ъ",
+      "Ы",
+      "Б"
+     ]
+    },
+    {
+     "id": "hard",
+     "upper": "Ъ",
+     "lower": "ъ",
+     "translit": "\"",
+     "sound": "no sound; a tiny break before the next vowel",
+     "hint": "Rare. It keeps the consonant and the y sound of the next vowel apart, as in ob-yekt.",
+     "words": [
+      {
+       "ru": "объе́кт",
+       "en": "object, site"
+      },
+      {
+       "ru": "подъе́зд",
+       "en": "building entrance"
+      }
+     ],
+     "confusable": [
+      "Ь",
+      "Ы"
+     ]
+    }
+   ],
+   "decode": [
+    {
+     "ru": "фильм",
+     "en": "film"
+    },
+    {
+     "ru": "альбо́м",
+     "en": "album"
+    },
+    {
+     "ru": "паро́ль",
+     "en": "password"
+    },
+    {
+     "ru": "рубль",
+     "en": "rouble"
+    },
+    {
+     "ru": "апре́ль",
+     "en": "April"
+    },
+    {
+     "ru": "контро́ль",
+     "en": "control"
+    },
+    {
+     "ru": "компью́тер",
+     "en": "computer"
+    },
+    {
+     "ru": "автомоби́ль",
+     "en": "car, automobile"
+    },
+    {
+     "ru": "объе́кт",
+     "en": "object, site"
+    },
+    {
+     "ru": "субъе́кт",
+     "en": "subject"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "s5u08", "stage": 5, "order": 8,
+  "title": "The debrief", "titleRu": "Разбо́р опера́ции",
+  "goal": "Give a long, honest answer in Russian: grade your certainty, hedge gracefully and choose what to leave unsaid.",
+  "briefing": {
+    "title": "How sure are you, exactly?",
+    "blocks": [
+      {"kind": "text", "text": "A good debrief separates what you saw from what you think. Russian has a phrase for almost every step between 'certainly' and 'hardly', and a listener will weigh your words by the one you pick."},
+      {"kind": "table", "rows": [["phrase", "how sure"], ["несомне́нно", "certain"], ["по всей ви́димости", "the signs point to it"], ["должно́ быть", "a confident guess"], ["не исключено́", "possible, no more"], ["едва́ ли", "doubtful"]]},
+      {"kind": "example", "ru": "Он, должно́ быть, нас ви́дел.", "en": "He must have seen us. (a guess)"},
+      {"kind": "example", "ru": "Он до́лжен был нас уви́деть.", "en": "He was supposed to see us. (a plan)"},
+      {"kind": "text", "text": "A long answer needs a frame. State the scope (наско́лько мне изве́стно), give the fact, mark the guess (по всей ви́димости), then close with the limit of your knowledge (руча́ться не могу́). Four steps, and you sound like someone worth listening to."},
+      {"kind": "tip", "text": "One hedge per claim. Возмо́жно, наве́рное, как бы не исключено́ sounds less like caution and more like guilt."},
+      {"kind": "tip", "text": "Conditional verbs soften criticism: сле́довало бы, сто́ило бы, я бы сказа́ла. They let you disagree with someone senior and still be invited to lunch."}
+    ]
+  },
+  "words": [
+    {"id": "s5u08w01", "ru": "недомо́лвка", "en": "something held back, an omission in what is said", "pos": "noun", "hint": "Недо- (not fully) plus молв- (speech). Usually plural: без недомо́лвок, with nothing held back.", "gender": "f", "pair": null},
+    {"id": "s5u08w02", "ru": "полунамёк", "en": "veiled hint", "pos": "noun", "hint": "Полу- (half) plus намёк (hint). Говори́ть полунамёками: to talk in veiled hints.", "gender": "m", "pair": null},
+    {"id": "s5u08w03", "ru": "подте́кст", "en": "subtext", "pos": "noun", "hint": "Под (under) plus текст, built just like the English word.", "gender": "m", "pair": null},
+    {"id": "s5u08w04", "ru": "двусмы́сленный", "en": "having a double meaning, equivocal", "pos": "adj", "hint": "Два + смысл: two senses at once. Often slightly improper.", "gender": null, "pair": null},
+    {"id": "s5u08w05", "ru": "неоднозна́чный", "en": "not clear-cut, mixed", "pos": "adj", "hint": "The diplomat's favourite: неоднозна́чная реа́кция usually means people were unhappy.", "gender": null, "pair": null},
+    {"id": "s5u08w06", "ru": "укло́нчивый", "en": "evasive", "pos": "adj", "hint": "The adjective beside уклони́ться. Укло́нчивый отве́т says something and tells you nothing.", "gender": null, "pair": null},
+    {"id": "s5u08w07", "ru": "осведомлённый", "en": "well-informed", "pos": "adj", "hint": "Осведомлён о чём. Осведоми́тель, an informant, is a relative.", "gender": null, "pair": null},
+    {"id": "s5u08w08", "ru": "оговори́ться", "en": "to add a caveat; to misspeak", "pos": "verb", "hint": "Сра́зу оговорю́сь is a neat way to open with a limitation.", "gender": null, "pair": "огова́риваться"},
+    {"id": "s5u08w09", "ru": "умолча́ть", "en": "to keep silent about, to omit", "pos": "verb", "hint": "Takes о and the prepositional. Not lying, just not mentioning.", "gender": null, "pair": "ума́лчивать"},
+    {"id": "s5u08w10", "ru": "уклони́ться", "en": "to dodge, to evade", "pos": "verb", "hint": "Takes от and the genitive. Накло́н (a tilt) is a relative: you lean out of the way.", "gender": null, "pair": "уклоня́ться"},
+    {"id": "s5u08w11", "ru": "усомни́ться", "en": "to begin to doubt", "pos": "verb", "hint": "Takes в and the prepositional. One moment of doubt, unlike сомнева́ться.", "gender": null, "pair": null},
+    {"id": "s5u08w12", "ru": "руча́ться", "en": "to vouch, to answer for", "pos": "verb", "hint": "Рука́ (hand) is inside: you give your hand on it. За and the accusative.", "gender": null, "pair": "поручи́ться"},
+    {"id": "s5u08w13", "ru": "склоня́ться", "en": "to lean towards (a view)", "pos": "verb", "hint": "Takes к and the dative. Grammarians use the same verb for declining nouns.", "gender": null, "pair": null},
+    {"id": "s5u08w14", "ru": "воздержа́ться", "en": "to refrain, to abstain", "pos": "verb", "hint": "Держа́ть (to hold) is inside: you hold yourself back. От and the genitive.", "gender": null, "pair": "возде́рживаться"},
+    {"id": "s5u08w15", "ru": "отча́сти", "en": "partly", "pos": "adv", "hint": "Часть is a part. One word, stress on the root.", "gender": null, "pair": null},
+    {"id": "s5u08w16", "ru": "предположи́тельно", "en": "presumably", "pos": "adv", "hint": "From предположи́ть. Common in reports: предположи́тельно, в де́вять утра́.", "gender": null, "pair": null},
+    {"id": "s5u08w17", "ru": "досло́вно", "en": "word for word", "pos": "adv", "hint": "До (as far as) plus сло́во: down to the word.", "gender": null, "pair": null},
+    {"id": "s5u08w18", "ru": "вскользь", "en": "in passing", "pos": "adv", "hint": "Скользи́ть is to slide: the remark slips by.", "gender": null, "pair": null},
+    {"id": "s5u08w19", "ru": "едва́ ли", "en": "hardly, I doubt that", "pos": "part", "hint": "A bookish twin of вряд ли.", "gender": null, "pair": null},
+    {"id": "s5u08w20", "ru": "по всей ви́димости", "en": "to all appearances", "pos": "phrase", "hint": "Set off by commas. Ви́димость is how things look from outside.", "gender": null, "pair": null},
+    {"id": "s5u08w21", "ru": "наско́лько мне изве́стно", "en": "as far as I know", "pos": "phrase", "hint": "Honest scope in three words. Мне stays in the dative.", "gender": null, "pair": null},
+    {"id": "s5u08w22", "ru": "не беру́сь суди́ть", "en": "I would not presume to judge", "pos": "phrase", "hint": "Politely declines to give an opinion, and is often followed by one.", "gender": null, "pair": null},
+    {"id": "s5u08w23", "ru": "мя́гко говоря́", "en": "to put it mildly", "pos": "phrase", "hint": "Signals that the harsher word is already on your tongue.", "gender": null, "pair": null},
+    {"id": "s5u08w24", "ru": "не исключено́", "en": "it cannot be ruled out", "pos": "phrase", "hint": "Usually followed by что. Cautious, official, very useful.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s5u08s01", "ru": "Наско́лько мне изве́стно, он ни ра́зу не усомни́лся в мое́й биогра́фии.", "en": "As far as I know, he never once doubted my life story.", "focus": "в мое́й биогра́фии", "distractors": ["мое́й биогра́фии", "о мое́й биогра́фии", "с мое́й биогра́фией"]},
+    {"id": "s5u08s02", "ru": "Не беру́сь суди́ть, наско́лько и́скренним был его́ отве́т на после́дний вопро́с.", "en": "I would not presume to judge how sincere his answer to the last question was.", "focus": "и́скренним", "distractors": ["и́скренне", "и́скреннего", "и́скреннему"]},
+    {"id": "s5u08s03", "ru": "О но́мере ваго́на проводни́ца умолча́ла, а ста́нцию упомяну́ла лишь вскользь.", "en": "The conductor kept quiet about the carriage number, and mentioned the station only in passing.", "focus": "О но́мере", "distractors": ["Но́мер", "Но́мером", "За но́мер"]},
+    {"id": "s5u08s04", "ru": "По всей ви́димости, от прямо́го отве́та он уклони́лся наме́ренно, а не случа́йно.", "en": "To all appearances, he dodged a direct answer deliberately, not by accident.", "focus": "от прямо́го отве́та", "distractors": ["прямо́го отве́та", "к прямо́му отве́ту", "с прямы́м отве́том"]},
+    {"id": "s5u08s05", "ru": "Едва́ ли сто́ит счита́ть э́ту огово́рку случа́йной: он повтори́л её два́жды.", "en": "This slip should hardly be considered accidental: he repeated it twice.", "focus": "случа́йной", "distractors": ["случа́йная", "случа́йную", "случа́йна"]},
+    {"id": "s5u08s06", "ru": "Руча́ться могу́ лишь за да́ту, всё остально́е восстано́влено по па́мяти.", "en": "I can vouch only for the date, everything else is reconstructed from memory.", "focus": "за да́ту", "distractors": ["да́ту", "о да́те", "за да́той"]},
+    {"id": "s5u08s07", "ru": "Не исключено́, что под «дру́гом» он име́л в виду́ совсе́м друго́го челове́ка.", "en": "It cannot be ruled out that by 'friend' he meant a completely different person.", "focus": "друго́го челове́ка", "distractors": ["друго́й челове́к", "друго́му челове́ку", "други́м челове́ком"]},
+    {"id": "s5u08s08", "ru": "Мя́гко говоря́, исто́чник, кото́рому он доверя́л, был предвзя́т и пло́хо осведомлён.", "en": "To put it mildly, the source he trusted was biased and poorly informed.", "focus": "кото́рому", "distractors": ["кото́рого", "кото́рым", "кото́рый"]},
+    {"id": "s5u08s09", "ru": "Отча́сти э́то ве́рно, одна́ко от оконча́тельных вы́водов сле́довало бы воздержа́ться.", "en": "That is partly true, but one ought to refrain from final conclusions.", "focus": "от оконча́тельных вы́водов", "distractors": ["оконча́тельных вы́водов", "к оконча́тельным вы́водам", "с оконча́тельными вы́водами"]},
+    {"id": "s5u08s10", "ru": "Досло́вно он сказа́л одно́, а подте́кст, как мне показа́лось, был ино́й.", "en": "Word for word he said one thing, but the subtext, it seemed to me, was different.", "focus": "ино́й", "distractors": ["ина́я", "ино́е", "ины́е"]},
+    {"id": "s5u08s11", "ru": "Мне сле́довало бы сра́зу оговори́ться, что речь идёт лишь о предположе́нии.", "en": "I should have said at once that this is only an assumption.", "focus": "Мне", "distractors": ["Я", "Меня́", "Мной"]},
+    {"id": "s5u08s12", "ru": "Я склоня́юсь к мы́сли, что полунамёки в его́ письме́ бы́ли вы́нужденными.", "en": "I lean towards the idea that the veiled hints in his letter were forced on him.", "focus": "к мы́сли", "distractors": ["на мысль", "мы́слью", "о мы́сли"]}
+  ],
+  "drills": [
+    {"id": "s5u08d1", "kind": "transformation", "instruction": "Hedge the claim with the phrase in brackets.",
+     "model": {"cue": "Он нас узна́л. (едва́ ли)", "answer": "Едва́ ли он нас узна́л."},
+     "items": [
+       {"cue": "Встре́чу отмени́ли. (по всей ви́димости)", "answer": "По всей ви́димости, встре́чу отмени́ли.", "distractors": ["По всему́ ви́димости, встре́чу отмени́ли.", "По всей ви́димостью, встре́чу отмени́ли.", "На всю ви́димость, встре́чу отмени́ли."]},
+       {"cue": "Она́ оши́блась. (могла́)", "answer": "Она́ могла́ ошиби́ться.", "distractors": ["Она́ могла́ оши́блась.", "Она́ могла́ ошибётся.", "Ей могла́ ошиби́ться."]},
+       {"cue": "Курье́р опозда́л. (должно́ быть)", "answer": "Курье́р, должно́ быть, опозда́л.", "distractors": ["Курье́р до́лжен был опозда́ть.", "Курье́р до́лжен быть опозда́л.", "Курье́ру должно́ быть опозда́л."]},
+       {"cue": "Он ещё в го́роде. (не исключено́)", "answer": "Не исключено́, что он ещё в го́роде.", "distractors": ["Исключено́, что он ещё в го́роде.", "Не исключён, что он ещё в го́роде.", "Не исключено́, е́сли он ещё в го́роде."]},
+       {"cue": "Вы пра́вы. (отча́сти)", "answer": "Отча́сти вы пра́вы.", "distractors": ["Отча́сти вы пра́вые.", "Отча́сти вы не пра́вы.", "Отча́сти вы прав."]},
+       {"cue": "Она́ зна́ет а́дрес. (наско́лько мне изве́стно)", "answer": "Наско́лько мне изве́стно, она́ зна́ет а́дрес.", "distractors": ["Наско́лько я изве́стно, она́ зна́ет а́дрес.", "Наско́лько мне изве́стен, она́ зна́ет а́дрес.", "Наско́лько меня́ изве́стно, она́ зна́ет а́дрес."]}
+     ]},
+    {"id": "s5u08d2", "kind": "response", "instruction": "Answer with care. The verb decides the case.",
+     "model": {"cue": "Вы назовёте исто́чник?", "answer": "От э́того я воздержу́сь."},
+     "items": [
+       {"cue": "Вы уве́рены в да́те?", "answer": "Да, за да́ту я руча́юсь.", "distractors": ["Да, да́ту я руча́юсь.", "Да, за да́той я руча́юсь.", "Да, о да́те я руча́юсь."]},
+       {"cue": "Он отве́тил пря́мо?", "answer": "Нет, он уклони́лся от отве́та.", "distractors": ["Нет, он уклони́лся отве́та.", "Нет, он уклони́лся к отве́ту.", "Нет, он уклони́лся с отве́том."]},
+       {"cue": "Он назва́л её и́мя?", "answer": "Нет, об и́мени он умолча́л.", "distractors": ["Нет, и́мя он умолча́л.", "Нет, и́менем он умолча́л.", "Нет, к и́мени он умолча́л."]},
+       {"cue": "Э́та ве́рсия надёжна?", "answer": "В ней тру́дно не усомни́ться.", "distractors": ["Её тру́дно не усомни́ться.", "Ей тру́дно не усомни́ться.", "С ней тру́дно не усомни́ться."]},
+       {"cue": "Кака́я ве́рсия вам бли́же?", "answer": "Я склоня́юсь ко второ́й.", "distractors": ["Я склоня́юсь на втору́ю.", "Я склоня́юсь второ́й.", "Я склоня́юсь со второ́й."]},
+       {"cue": "Прокомменти́руете э́ти слу́хи?", "answer": "От коммента́риев я воздержу́сь.", "distractors": ["Коммента́рии я воздержу́сь.", "К коммента́риям я воздержу́сь.", "С коммента́риями я воздержу́сь."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u08i", "title": "Two spoons of honey", "setting": "A back office with one lamp. Yuri reports on an evening in a café.",
+    "lines": [
+      {"speaker": "А́лла Миха́йловна", "ru": "Расска́зывайте по поря́дку и, пожа́луйста, отделя́йте уви́денное от предположе́ний.", "en": "Tell it in order and, please, separate what you saw from what you assume."},
+      {"speaker": "Ю́рий", "ru": "Стро́го говоря́, ви́дел я немно́гое: он вошёл, сел у окна́ и заказа́л чай.", "en": "Strictly speaking, I saw little: he came in, sat by the window and ordered tea."},
+      {"speaker": "А́лла Миха́йловна", "ru": "А да́ма в зелёном пальто́? О ней вы почему́-то умолча́ли.", "en": "And the lady in the green coat? For some reason you did not mention her."},
+      {"speaker": "Ю́рий", "ru": "Я как раз собира́лся. Они́, по всей ви́димости, знако́мы, но руча́ться не могу́.", "en": "I was just about to. To all appearances they know each other, but I can't vouch for it."},
+      {"speaker": "А́лла Миха́йловна", "ru": "И на чём осно́вано ва́ше «по всей ви́димости»?", "en": "And what is your 'to all appearances' based on?"},
+      {"speaker": "Ю́рий", "ru": "Она́, не спра́шивая, положи́ла ему́ в чай две ло́жки мёда.", "en": "Without asking, she put two spoons of honey in his tea."},
+      {"speaker": "А́лла Миха́йловна", "ru": "Убеди́тельно. Незнако́мым лю́дям мёд без спро́са не кладу́т.", "en": "Convincing. One does not put honey in a stranger's tea without asking."},
+      {"speaker": "Ю́рий", "ru": "Но не исключено́, что она́ перепу́тала ча́шки: пото́м она́ сама́ вы́пила э́тот чай.", "en": "But it can't be ruled out that she mixed up the cups: afterwards she drank that tea herself."},
+      {"speaker": "А́лла Миха́йловна", "ru": "Тогда́ так и запи́шем: отноше́ния нея́сны, чай сла́дкий.", "en": "Then that is what we'll put down: relationship unclear, tea sweet."}
+    ],
+    "questions": [
+      {"q": "What had Yuri left out of his account?", "choices": ["A woman in a green coat", "The time the man arrived", "The name of the café"], "answer": 0},
+      {"q": "Why does he think the two know each other?", "choices": ["They left together", "She sweetened his tea without asking", "They greeted each other by name"], "answer": 1},
+      {"q": "What makes him doubt his own conclusion?", "choices": ["The light was poor", "The man never spoke", "The woman drank the tea herself"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s5u08o", "title": "The last debrief", "setting": "A quiet office after a long assignment. Rain on the window, two cups, no clock in sight.",
+    "brief": "Report honestly: say what you know, mark what you guess, and do not claim more than you can prove.",
+    "npc": {"name": "А́нна Льво́вна", "role": "Debriefer"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Ну что ж, начнём. Как вы са́ми оце́ниваете э́ти полго́да?", "en": "Well then, let's begin. How do you yourself assess these six months?",
+       "replies": [
+         {"ru": "Норма́льно, в о́бщем-то. Ничего́ осо́бенного.", "en": "Fine, on the whole. Nothing special.", "quality": "ok", "feedback": "Very Russian understatement, but she asked for an assessment and got a shrug.", "next": "n2"},
+         {"ru": "В це́лом успе́шно, хотя́ с одно́й суще́ственной огово́ркой.", "en": "Successful on the whole, though with one substantial caveat.", "quality": "good", "feedback": "A clear verdict with an honest limit. She will ask about the caveat, and you are ready.", "next": "n2"},
+         {"ru": "Всё прошло́ идеа́льно, без еди́ной оши́бки.", "en": "Everything went perfectly, without a single mistake.", "quality": "bad", "feedback": "The Russian is fine, the claim is not. A flawless story is the first thing a debriefer distrusts.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "А что, на ваш взгляд, прошло́ не совсе́м гла́дко?", "en": "And what, in your view, did not go quite smoothly?",
+       "replies": [
+         {"ru": "По всей ви́димости, сосе́дка о чём-то дога́дывалась, но вслух не говори́ла.", "en": "To all appearances, the neighbour suspected something, but never said it aloud.", "quality": "good", "feedback": "The hedge matches the evidence, and the imperfective дога́дывалась shows a state, not a discovery.", "next": "n4"},
+         {"ru": "Я руча́юсь, что сосе́дка всё поняла́.", "en": "I guarantee that the neighbour worked everything out.", "quality": "bad", "feedback": "Руча́юсь stakes your word on something inside another person's head. She will want proof.", "next": "n3"},
+         {"ru": "Мне ка́жется, сосе́дка что-то зна́ла.", "en": "I think the neighbour knew something.", "quality": "ok", "feedback": "Honest and natural, but it does not say how strong the signs were.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Руча́етесь? И чем же вы э́то подтверди́те?", "en": "You guarantee it? And how will you back that up?",
+       "replies": [
+         {"ru": "Спроси́те её са́ми, она́ вам всё расска́жет.", "en": "Ask her yourself, she'll tell you everything.", "quality": "bad", "feedback": "You have just suggested interviewing the one person who should forget you.", "next": "n4"},
+         {"ru": "Ну, подтверди́ть я э́то, коне́чно, не смогу́.", "en": "Well, of course I won't be able to back it up.", "quality": "ok", "feedback": "An honest retreat, though it leaves nothing standing. Offer the weaker claim instead.", "next": "n4"},
+         {"ru": "Точне́е бы́ло бы сказа́ть, что у меня́ сложи́лось тако́е впечатле́ние.", "en": "It would be more accurate to say that I formed that impression.", "quality": "good", "feedback": "Точне́е бы́ло бы сказа́ть corrects you without drama. Сложи́лось впечатле́ние is the set phrase.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Поня́тно. А ваш знако́мый из архи́ва, он говори́л и́скренне?", "en": "I see. And your acquaintance from the archive, was he speaking sincerely?",
+       "replies": [
+         {"ru": "Не беру́сь суди́ть, но он, безусло́вно, лгал.", "en": "I wouldn't presume to judge, but he was definitely lying.", "quality": "bad", "feedback": "The two halves cancel out. If you do not presume to judge, безусло́вно has no place.", "next": "n5"},
+         {"ru": "Не беру́сь суди́ть. Но от прямы́х вопро́сов он не уклоня́лся.", "en": "I wouldn't presume to judge. But he did not dodge direct questions.", "quality": "good", "feedback": "No mind-reading, just one observed fact with the right case after уклоня́ться.", "next": "n5"},
+         {"ru": "Не зна́ю. Наве́рное, да.", "en": "I don't know. Probably, yes.", "quality": "ok", "feedback": "Natural, but thin. Add the one thing you noticed that makes you think so.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Он спра́шивал, с кем вы встреча́етесь? То́лько че́стно.", "en": "Did he ask who you were meeting? Honestly, now.",
+       "replies": [
+         {"ru": "Вскользь, за ча́ем. Имён, наско́лько я по́мню, никто́ не называ́л.", "en": "In passing, over tea. No one, as far as I recall, mentioned any names.", "quality": "good", "feedback": "Manner, place, limit of memory. The genitive имён after a negation is a nice touch.", "next": "n6"},
+         {"ru": "Да, оди́н раз спроси́л.", "en": "Yes, he asked once.", "quality": "ok", "feedback": "True and clear. She now has to pull the rest out of you question by question.", "next": "n6"},
+         {"ru": "Без коммента́риев.", "en": "No comment.", "quality": "bad", "feedback": "That phrase is for the press. Said to your own debriefer, it raises every flag in the room.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "И после́дний вопро́с. Вы бы согласи́лись на тако́е ещё раз?", "en": "And the last question. Would you agree to something like this again?",
+       "replies": [
+         {"ru": "Да, пожа́луй, но то́лько не сейча́с.", "en": "Yes, I suppose, just not right now.", "quality": "ok", "feedback": "Natural and human. A reason would turn it into a full answer.", "next": "n7"},
+         {"ru": "Едва́ ли да, но, возмо́жно, наве́рное.", "en": "Hardly yes, but perhaps, probably.", "quality": "bad", "feedback": "Едва́ ли already leans to no, so it cannot support да, and the other hedges cancel each other.", "next": "n7"},
+         {"ru": "Скоре́е да, чем нет, но снача́ла мне сле́довало бы отдохну́ть.", "en": "More yes than no, but first I really ought to rest.", "quality": "good", "feedback": "Скоре́е да, чем нет is the classic measured answer, and сле́довало бы keeps the request modest.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "Тогда́ отдыха́йте. Кста́ти, говори́те вы тепе́рь совсе́м как ме́стный жи́тель.", "en": "Then get some rest. By the way, you now speak just like a local.",
+       "replies": [
+         {"ru": "Вы ошиба́етесь, я и есть ме́стный жи́тель.", "en": "You are mistaken, I am a local.", "quality": "bad", "feedback": "The legend is over. If you are still defending it to your own debriefer, you really do need that rest.", "next": "END"},
+         {"ru": "Спаси́бо. Трудне́е всего́ оказа́лось научи́ться во́время молча́ть.", "en": "Thank you. The hardest part turned out to be learning when to keep quiet.", "quality": "good", "feedback": "A modest answer with a point to it. She smiles, closes the file, and the rain stops.", "next": "END"},
+         {"ru": "Большо́е спаси́бо, я о́чень стара́юсь.", "en": "Thank you very much, I try hard.", "quality": "ok", "feedback": "Polite and correct, though it is what a student says. You are past that now.", "next": "END"}
+       ]}
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "s4u01", "stage": 4, "order": 1,
+  "title": "The witness", "titleRu": "Свиде́тель",
+  "goal": "Describe people and events precisely, packing whole clauses into active participles.",
+  "briefing": {
+    "title": "One word instead of a кото́рый clause",
+    "blocks": [
+      {"kind": "text", "text": "An active participle is a verb dressed as an adjective: 'the man standing by the door'. It replaces кото́рый plus a verb when кото́рый is the subject of its clause, and it agrees with its noun in gender, number and case."},
+      {"kind": "table", "rows": [["verb", "они́ form", "present active", "past active"], ["чита́ть", "чита́ют", "чита́ющий", "чита́вший"], ["стоя́ть", "стоя́т", "стоя́щий", "стоя́вший"], ["нести́", "несу́т", "несу́щий", "нёсший"], ["вы́йти", "вы́йдут (future)", "none", "вы́шедший"]]},
+      {"kind": "text", "text": "Present: take the они́ form, drop т, add щий. Past: replace л with вший, or add ший if the past has no л. Perfective verbs have only the past form. Verbs built on идти́ are irregular: ше́дший, вы́шедший."},
+      {"kind": "example", "ru": "Я говорю́ с челове́ком, стоя́щим у две́ри.", "en": "I am talking to the man standing by the door."},
+      {"kind": "example", "ru": "Мы нашли́ де́вушку, ви́девшую всё.", "en": "We found the girl who saw everything."},
+      {"kind": "tip", "text": "Participles belong to reports, news and careful description. Across a café table, say кото́рый instead. And note that ся stays ся in a participle, even after a vowel: улыба́ющаяся."}
+    ]
+  },
+  "words": [
+    {"id": "s4u01w01", "ru": "свиде́тель", "en": "witness", "pos": "noun", "gender": "m", "pair": null, "hint": "Covers anyone who can testify, including witnesses at a wedding."},
+    {"id": "s4u01w02", "ru": "очеви́дец", "en": "eyewitness", "pos": "noun", "gender": "m", "pair": null, "hint": "Built from о́чи (old word for eyes) and ви́деть."},
+    {"id": "s4u01w03", "ru": "окружа́ющие", "en": "people around, those nearby", "pos": "noun", "gender": "pl", "pair": null, "hint": "Itself an active participle, from окружа́ть, to surround."},
+    {"id": "s4u01w04", "ru": "приме́та", "en": "distinguishing feature", "pos": "noun", "gender": "f", "pair": null, "hint": "Осо́бые приме́ты is the standard line in a description. It also means an omen."},
+    {"id": "s4u01w05", "ru": "о́блик", "en": "overall appearance, look", "pos": "noun", "gender": "m", "pair": null, "hint": "Contains лик, an old word for face."},
+    {"id": "s4u01w06", "ru": "похо́дка", "en": "gait, way of walking", "pos": "noun", "gender": "f", "pair": null, "hint": "Same root as ходи́ть. The hardest thing to disguise."},
+    {"id": "s4u01w07", "ru": "оса́нка", "en": "posture, bearing", "pos": "noun", "gender": "f", "pair": null, "hint": "Пряма́я оса́нка: a straight back."},
+    {"id": "s4u01w08", "ru": "шрам", "en": "scar", "pos": "noun", "gender": "m", "pair": null, "hint": "Compare German Schramme, a scratch."},
+    {"id": "s4u01w09", "ru": "морщи́на", "en": "wrinkle", "pos": "noun", "gender": "f", "pair": null, "hint": null},
+    {"id": "s4u01w10", "ru": "суту́лый", "en": "stooped, round-shouldered", "pos": "adj", "gender": null, "pair": null, "hint": "The opposite of someone with пряма́я оса́нка."},
+    {"id": "s4u01w11", "ru": "корена́стый", "en": "stocky, thickset", "pos": "adj", "gender": null, "pair": null, "hint": "From ко́рень, root: short, broad and well planted."},
+    {"id": "s4u01w12", "ru": "сму́глый", "en": "dark-complexioned, swarthy", "pos": "adj", "gender": null, "pair": null, "hint": "A neutral word for skin tone or a face, not for hair."},
+    {"id": "s4u01w13", "ru": "насторо́женный", "en": "wary, on guard", "pos": "adj", "gender": null, "pair": null, "hint": "Same root as сто́рож, a watchman."},
+    {"id": "s4u01w14", "ru": "бро́ситься в глаза́", "en": "to catch the eye, to be striking", "pos": "phrase", "gender": null, "pair": "броса́ться в глаза́", "hint": "Literally 'to throw oneself into the eyes'. The person who notices goes in the dative."},
+    {"id": "s4u01w15", "ru": "опозна́ть", "en": "to identify (a person or thing)", "pos": "verb", "gender": null, "pair": "опознава́ть", "hint": "Знать is inside. More official than узна́ть."},
+    {"id": "s4u01w16", "ru": "промелькну́ть", "en": "to flash past", "pos": "verb", "gender": null, "pair": null, "hint": "Seen for a second, then gone. Works for faces, trains and thoughts."},
+    {"id": "s4u01w17", "ru": "прихра́мывать", "en": "to limp slightly", "pos": "verb", "gender": null, "pair": null, "hint": "Хрома́ть is to limp; the prefix при softens it. Use на плus the leg in the accusative."},
+    {"id": "s4u01w18", "ru": "озира́ться", "en": "to glance around uneasily", "pos": "verb", "gender": null, "pair": null, "hint": "Usually озира́ться по сторона́м."},
+    {"id": "s4u01w19", "ru": "припо́мнить", "en": "to recall with effort", "pos": "verb", "gender": null, "pair": "припомина́ть", "hint": "From по́мнить: digging the memory out."},
+    {"id": "s4u01w20", "ru": "переполо́х", "en": "commotion, flurry", "pos": "noun", "gender": "m", "pair": null, "hint": "Noisy confusion after something unexpected. Useful cover for a quiet exit."},
+    {"id": "s4u01w21", "ru": "показа́ния", "en": "testimony, statement", "pos": "noun", "gender": "pl", "pair": null, "hint": "Plural in this sense. Дать показа́ния: to give a statement."},
+    {"id": "s4u01w22", "ru": "столкнове́ние", "en": "collision, clash", "pos": "noun", "gender": "n", "pair": null, "hint": "Same root as толкну́ть, to push."},
+    {"id": "s4u01w23", "ru": "наблюда́тельность", "en": "powers of observation", "pos": "noun", "gender": "f", "pair": null, "hint": "From наблюда́ть, to observe. A trainee's most valuable quality."},
+    {"id": "s4u01w24", "ru": "внеза́пно", "en": "suddenly, without warning", "pos": "adv", "gender": null, "pair": null, "hint": "A more written cousin of вдруг."}
+  ],
+  "sentences": [
+    {"id": "s4u01s01", "ru": "Мужчи́на, стоя́щий у вхо́да, всё вре́мя озира́ется по сторона́м.", "en": "The man standing at the entrance keeps glancing around.", "focus": "стоя́щий", "distractors": ["стоя́щего", "стоя́щим", "стоя́щая"]},
+    {"id": "s4u01s02", "ru": "Свиде́тель обрати́л внима́ние на же́нщину, слегка́ прихра́мывающую на ле́вую но́гу.", "en": "The witness noticed a woman limping slightly on her left leg.", "focus": "прихра́мывающую", "distractors": ["прихра́мывающая", "прихра́мывающей", "прихра́мывающий"]},
+    {"id": "s4u01s03", "ru": "Журнали́ст и́щет очеви́дцев, ви́девших столкнове́ние двух такси́ на мосту́.", "en": "The journalist is looking for eyewitnesses who saw the collision of two taxis on the bridge.", "focus": "ви́девших", "distractors": ["ви́девшие", "ви́девшим", "ви́девшего"]},
+    {"id": "s4u01s04", "ru": "Суту́лый челове́к, вы́шедший из подъе́зда, бы́стро сел в чужу́ю маши́ну.", "en": "The stooped man who came out of the building quickly got into someone else's car.", "focus": "вы́шедший", "distractors": ["вы́шедшая", "вы́шедшего", "вы́шедшие"]},
+    {"id": "s4u01s05", "ru": "Окружа́ющие не смогли́ опозна́ть челове́ка, оста́вившего чемода́н на перро́не.", "en": "The people around could not identify the person who left the suitcase on the platform.", "focus": "оста́вившего", "distractors": ["оста́вивший", "оста́вившему", "оста́вившим"]},
+    {"id": "s4u01s06", "ru": "Мы поговори́ли со старико́м, живу́щим на пе́рвом этаже́ э́того до́ма.", "en": "We spoke with an old man living on the ground floor of this building.", "focus": "живу́щим", "distractors": ["живу́щему", "живу́щего", "живу́щий"]},
+    {"id": "s4u01s07", "ru": "Внеза́пно начался́ переполо́х, и в толпе́ промелькну́ло лицо́ со шра́мом.", "en": "A commotion suddenly broke out, and a face with a scar flashed past in the crowd.", "focus": "промелькну́ло", "distractors": ["промелькну́л", "промелькну́ла", "промелькну́ли"]},
+    {"id": "s4u01s08", "ru": "В его́ показа́ниях мно́го подро́бностей, не име́ющих отноше́ния к происше́ствию.", "en": "His statement contains many details that have nothing to do with the incident.", "focus": "име́ющих", "distractors": ["име́ющие", "име́ющим", "име́ющей"]},
+    {"id": "s4u01s09", "ru": "Очеви́дцам бро́сился в глаза́ жёлтый шарф води́теля, сиде́вшего за рулём.", "en": "The eyewitnesses were struck by the yellow scarf of the driver sitting at the wheel.", "focus": "сиде́вшего", "distractors": ["сиде́вшие", "сиде́вшему", "сиде́вшим"]},
+    {"id": "s4u01s10", "ru": "Корена́стый мужчи́на в тёмном пальто́ разгова́ривал с же́нщиной, держа́вшей жёлтый зо́нтик.", "en": "A stocky man in a dark coat was talking to a woman holding a yellow umbrella.", "focus": "держа́вшей", "distractors": ["держа́вшая", "держа́вшую", "держа́вшие"]},
+    {"id": "s4u01s11", "ru": "Никто́ из находи́вшихся в кафе́ не смог описа́ть о́блик незнако́мца.", "en": "None of those in the café could describe the stranger's appearance.", "focus": "находи́вшихся", "distractors": ["находи́вшиеся", "находи́вшимся", "находи́вшегося"]},
+    {"id": "s4u01s12", "ru": "Сосе́дка описа́ла сму́глого па́рня с прямо́й оса́нкой, неде́лю снима́вшего ко́мнату напро́тив.", "en": "The neighbour described a dark-complexioned young man with a straight back who had rented the room opposite for a week.", "focus": "снима́вшего", "distractors": ["снима́вший", "снима́вшему", "снима́вшим"]}
+  ],
+  "drills": [
+    {"id": "s4u01d1", "kind": "transformation", "instruction": "Replace the кото́рый clause with an active participle. Keep the tense.",
+     "model": {"cue": "Челове́к, кото́рый стои́т у две́ри.", "answer": "Челове́к, стоя́щий у две́ри."},
+     "items": [
+       {"cue": "Же́нщина, кото́рая чита́ет газе́ту.", "answer": "Же́нщина, чита́ющая газе́ту.", "distractors": ["Же́нщина, чита́ющий газе́ту.", "Же́нщина, чита́ющую газе́ту.", "Же́нщина, чита́вшая газе́ту."]},
+       {"cue": "Лю́ди, кото́рые ждут авто́бус.", "answer": "Лю́ди, жду́щие авто́бус.", "distractors": ["Лю́ди, жда́вшие авто́бус.", "Лю́ди, жду́щих авто́бус.", "Лю́ди, жду́щий авто́бус."]},
+       {"cue": "Па́рень, кото́рый озира́ется по сторона́м.", "answer": "Па́рень, озира́ющийся по сторона́м.", "distractors": ["Па́рень, озира́ющий по сторона́м.", "Па́рень, озира́ющиеся по сторона́м.", "Па́рень, озира́вшийся по сторона́м."]},
+       {"cue": "Свиде́тель, кото́рый ви́дел столкнове́ние.", "answer": "Свиде́тель, ви́девший столкнове́ние.", "distractors": ["Свиде́тель, ви́дящий столкнове́ние.", "Свиде́тель, ви́девшего столкнове́ние.", "Свиде́тель, ви́девшие столкнове́ние."]},
+       {"cue": "Де́вушка, кото́рая вы́шла из такси́.", "answer": "Де́вушка, вы́шедшая из такси́.", "distractors": ["Де́вушка, выходя́щая из такси́.", "Де́вушка, вы́шедший из такси́.", "Де́вушка, вы́шедшую из такси́."]},
+       {"cue": "Сосе́ди, кото́рые услы́шали шум.", "answer": "Сосе́ди, услы́шавшие шум.", "distractors": ["Сосе́ди, слы́шащие шум.", "Сосе́ди, услы́шавших шум.", "Сосе́ди, услы́шавший шум."]}
+     ]},
+    {"id": "s4u01d2", "kind": "response", "instruction": "Answer the question. Put the person and the participle in the right case.",
+     "model": {"cue": "Кого́ вы заме́тили? (мужчи́на, бегу́щий к мосту́)", "answer": "Мужчи́ну, бегу́щего к мосту́."},
+     "items": [
+       {"cue": "Кого́ вы опозна́ли? (же́нщина, сидя́щая у окна́)", "answer": "Же́нщину, сидя́щую у окна́.", "distractors": ["Же́нщину, сидя́щая у окна́.", "Же́нщине, сидя́щей у окна́.", "Же́нщина, сидя́щая у окна́."]},
+       {"cue": "С кем вы говори́ли? (сосе́д, живу́щий напро́тив)", "answer": "С сосе́дом, живу́щим напро́тив.", "distractors": ["С сосе́дом, живу́щий напро́тив.", "С сосе́дом, живу́щему напро́тив.", "С сосе́да, живу́щего напро́тив."]},
+       {"cue": "О ком вы расска́зываете? (тури́сты, потеря́вшие ключ)", "answer": "О тури́стах, потеря́вших ключ.", "distractors": ["О тури́стах, потеря́вшие ключ.", "О тури́стов, потеря́вших ключ.", "О тури́стах, потеря́вшим ключ."]},
+       {"cue": "Кому́ вы помогли́? (де́вушка, упа́вшая на льду)", "answer": "Де́вушке, упа́вшей на льду.", "distractors": ["Де́вушку, упа́вшую на льду.", "Де́вушке, упа́вшая на льду.", "Де́вушка, упа́вшей на льду."]},
+       {"cue": "Кого́ вы и́щете? (води́тель, привёзший чемода́н)", "answer": "Води́теля, привёзшего чемода́н.", "distractors": ["Води́теля, привёзший чемода́н.", "Води́тель, привёзшего чемода́н.", "Води́телю, привёзшему чемода́н."]},
+       {"cue": "У кого́ вы спроси́ли доро́гу? (прохо́жие, гуля́ющие в па́рке)", "answer": "У прохо́жих, гуля́ющих в па́рке.", "distractors": ["У прохо́жих, гуля́ющие в па́рке.", "У прохо́жим, гуля́ющим в па́рке.", "У прохо́жие, гуля́ющие в па́рке."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u01i", "title": "Two men on the bridge", "setting": "An insurance agent questions a woman who saw two taxis collide.",
+    "lines": [
+      {"speaker": "А", "ru": "Вы бы́ли на мосту́ в моме́нт столкнове́ния?", "en": "Were you on the bridge at the moment of the collision?"},
+      {"speaker": "Б", "ru": "Да, я стоя́ла у пери́л и ждала́ подру́гу.", "en": "Yes, I was standing at the railing, waiting for a friend."},
+      {"speaker": "А", "ru": "Кого́ вы заме́тили ря́дом с маши́нами?", "en": "Who did you notice near the cars?"},
+      {"speaker": "Б", "ru": "Корена́стого мужчи́ну, выходи́вшего из бе́лого такси́. Он слегка́ прихра́мывал.", "en": "A stocky man getting out of a white taxi. He was limping slightly."},
+      {"speaker": "А", "ru": "А други́е приме́ты? Шрам, очки́?", "en": "Any other features? A scar, glasses?"},
+      {"speaker": "Б", "ru": "Глубо́кие морщи́ны на лбу и насторо́женный взгляд. Бо́льше ничего́ не припо́мню.", "en": "Deep wrinkles on his forehead and a wary look. I can't recall anything else."},
+      {"speaker": "А", "ru": "Друго́й очеви́дец говори́т, что мужчи́на был высо́кий и суту́лый.", "en": "Another eyewitness says the man was tall and stooped."},
+      {"speaker": "Б", "ru": "Он описа́л води́теля, стоя́вшего у второ́й маши́ны. Э́то совсе́м друго́й челове́к.", "en": "He described the driver who was standing by the second car. That is a completely different person."},
+      {"speaker": "А", "ru": "Вот тепе́рь показа́ния схо́дятся. Спаси́бо за наблюда́тельность.", "en": "Now the statements match. Thank you for being so observant."}
+    ],
+    "questions": [
+      {"q": "What was the woman doing on the bridge?", "choices": ["Getting out of a taxi", "Waiting for a friend", "Taking photographs"], "answer": 1},
+      {"q": "What did she notice about the man from the white taxi?", "choices": ["He was tall and stooped", "He wore glasses", "He had a slight limp"], "answer": 2},
+      {"q": "Why did the two statements seem to conflict?", "choices": ["They described two different men", "One of the witnesses was lying", "They were about different bridges"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s4u01o", "title": "A helpful, useless witness", "setting": "A museum gallery, ten minutes before closing.",
+    "brief": "A visitor left a suitcase behind, and he happens to be your contact. Sound helpful, describe him, and make sure nobody could find him from your description.",
+    "npc": {"name": "Лари́са Ви́кторовна", "role": "Gallery attendant"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Прости́те, вы ведь сиде́ли ря́дом с челове́ком, оста́вившим э́тот чемода́н?", "en": "Excuse me, weren't you sitting next to the person who left this suitcase?",
+       "replies": [
+         {"ru": "Да, ря́дом сиде́л како́й-то мужчи́на, чита́вший путеводи́тель.", "en": "Yes, there was some man next to me, reading a guidebook.", "quality": "good", "feedback": "Calm and distant. The word како́й-то says you never met him, and чита́вший agrees with мужчи́на.", "next": "n2"},
+         {"ru": "Да. А что?", "en": "Yes. Why?", "quality": "ok", "feedback": "True, but a little prickly. She was hoping for help.", "next": "n2"},
+         {"ru": "Да, э́то мой ста́рый друг, живу́щий под чужи́м и́менем.", "en": "Yes, that is my old friend, who lives under a false name.", "quality": "bad", "feedback": "A flawless participle and a ruined operation.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "А как он вы́глядел? Опиши́те его́, мне на́до запо́лнить журна́л.", "en": "And what did he look like? Describe him, I have to fill in the logbook.",
+       "replies": [
+         {"ru": "Обы́чно. Челове́к как челове́к.", "en": "Ordinary. A person like any other.", "quality": "ok", "feedback": "Idiomatic, but she has a form to fill in and will keep asking.", "next": "n4"},
+         {"ru": "Сре́днего ро́ста, в се́ром пальто́, без осо́бых приме́т.", "en": "Average height, a grey coat, no distinguishing features.", "quality": "good", "feedback": "Perfect in form, worthless in content. It fits half the city.", "next": "n4"},
+         {"ru": "Мужчи́на, стоя́щая у окна́, в се́ром пальто́.", "en": "The man standing at the window, in a grey coat.", "quality": "bad", "feedback": "Мужчи́на ends in а but is masculine, so the participle must be стоя́щий.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Вы шу́тите? Мне сейча́с не до шу́ток, у меня́ чемода́н без хозя́ина.", "en": "Are you joking? I am in no mood for jokes, I have a suitcase with no owner.",
+       "replies": [
+         {"ru": "Нет, я говорю́ соверше́нно серьёзно.", "en": "No, I am being completely serious.", "quality": "bad", "feedback": "She offered you a way out and you closed the door on it.", "next": "n4"},
+         {"ru": "Извини́те, неуда́чная шу́тка. Мы с ним не знако́мы.", "en": "Sorry, a bad joke. He and I don't know each other.", "quality": "good", "feedback": "Quick repair: apologise, then restate the cover in one short line.", "next": "n4"},
+         {"ru": "Ла́дно, забу́дьте.", "en": "All right, forget it.", "quality": "ok", "feedback": "It moves things along, but it is brusque and leaves the question hanging.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Друга́я посети́тельница говори́т, что у него́ стра́нная похо́дка. Вы э́то заме́тили?", "en": "Another visitor says he had a strange walk. Did you notice that?",
+       "replies": [
+         {"ru": "Возмо́жно, он слегка́ прихра́мывал, но утвержда́ть не бу́ду.", "en": "He may have been limping slightly, but I wouldn't swear to it.", "quality": "good", "feedback": "You agree politely and commit to nothing. Утвержда́ть не бу́ду is a very useful hedge.", "next": "n5"},
+         {"ru": "Да, он повреди́л но́гу во вре́мя на́шей про́шлой встре́чи.", "en": "Yes, he hurt his leg during our last meeting.", "quality": "bad", "feedback": "The words на́шей встре́чи have just made you his acquaintance.", "next": "n5"},
+         {"ru": "Не зна́ю, я на чужи́е но́ги не смотрю́.", "en": "I don't know, I don't look at other people's legs.", "quality": "ok", "feedback": "Believable, but the sharp tone makes you memorable.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "И куда́ он пото́м пошёл, по-ва́шему?", "en": "And where did he go after that, do you think?",
+       "replies": [
+         {"ru": "Куда́-то туда́.", "en": "Somewhere over there.", "quality": "ok", "feedback": "Vague is the goal, but this sounds as if you are avoiding the question.", "next": "n6"},
+         {"ru": "Ка́жется, он вы́шел вме́сте с тури́стами, спуска́вшимися в гардеро́б.", "en": "I think he left with the tourists who were going down to the cloakroom.", "quality": "good", "feedback": "Detailed and impossible to check. Спуска́вшимися is instrumental plural to match с тури́стами.", "next": "n6"},
+         {"ru": "Он ждёт меня́ в кафе́ за угло́м.", "en": "He is waiting for me in the café round the corner.", "quality": "bad", "feedback": "Good Russian, disastrous honesty.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Спаси́бо. Е́сли припо́мните другу́ю подро́бность, оста́вьте мне запи́ску.", "en": "Thank you. If you recall another detail, leave me a note.",
+       "replies": [
+         {"ru": "Обяза́тельно, как то́лько он сам мне всё расска́жет.", "en": "Of course, as soon as he tells me everything himself.", "quality": "bad", "feedback": "You promised to talk to a man you claim not to know.", "next": "END"},
+         {"ru": "Хорошо́, посмо́трим.", "en": "Fine, we'll see.", "quality": "ok", "feedback": "Посмо́трим sounds like a polite no. A warmer line would be forgotten faster.", "next": "END"},
+         {"ru": "Коне́чно. Наде́юсь, рассе́янный хозя́ин ско́ро найдётся.", "en": "Of course. I hope the absent-minded owner turns up soon.", "quality": "good", "feedback": "Friendly, light, and it leaves the owner a stranger to you.", "next": "END"}
+       ]}
+    ]
+  }
+}

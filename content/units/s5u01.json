@@ -1,0 +1,152 @@
+{
+  "id": "s5u01", "stage": 5, "order": 1,
+  "title": "Two registers", "titleRu": "Два реги́стра",
+  "goal": "Recognise officialese, translate it into human speech and shift register at the right moment.",
+  "briefing": {
+    "title": "One fact, three outfits",
+    "blocks": [
+      {"kind": "text", "text": "Russian keeps its written, official voice a long way from its kitchen voice. The facts are the same, the clothes are not. A local moves between them without thinking and notices at once when someone is overdressed."},
+      {"kind": "table", "rows": [
+        ["official", "neutral", "everyday"],
+        ["уве́домить", "сообщи́ть", "дать знать"],
+        ["осуществи́ть опла́ту", "заплати́ть", "отда́ть де́ньги"],
+        ["по истече́нии неде́ли", "че́рез неде́лю", "где-то че́рез неде́льку"],
+        ["не представля́ется возмо́жным", "невозмо́жно", "ника́к не вы́йдет"]
+      ]},
+      {"kind": "text", "text": "Three signs give officialese away: nouns made from verbs instead of verbs, heavy prepositions, and passives with nobody in them. Mind the endings: по истече́нии and по прибы́тии end in -ии, but во избежа́ние ends in -ие. Many native speakers get these wrong in writing."},
+      {"kind": "example", "ru": "Во избежа́ние очереде́й прете́нзии принима́ются по предвари́тельной за́писи.", "en": "To avoid queues, complaints are accepted by appointment."},
+      {"kind": "example", "ru": "Запиши́тесь зара́нее, а то простои́те в о́череди.", "en": "Book ahead or you will be stuck in a queue."},
+      {"kind": "tip", "text": "Watch the government as well as the style. You уве́домить someone (accusative) but сообщи́ть to someone (dative). In a real letter, one or two official formulas are enough. Stack five of them and it reads as parody."}
+    ]
+  },
+  "words": [
+    {"id": "s5u01w01", "ru": "канцеляри́т", "en": "officialese, bureaucratic jargon", "pos": "noun", "hint": "Made popular by the writer Korney Chukovsky, who gave it the -ит of an illness, like бронхи́т.", "gender": "m", "pair": null},
+    {"id": "s5u01w02", "ru": "просторе́чие", "en": "non-standard popular speech", "pos": "noun", "hint": "Built from проста́я речь, plain speech, but the label is critical: below the educated norm.", "gender": "n", "pair": null},
+    {"id": "s5u01w03", "ru": "обы́денный", "en": "everyday, mundane", "pos": "adj", "hint": "Contains день: the stuff of any ordinary day.", "gender": null, "pair": null},
+    {"id": "s5u01w04", "ru": "казённый", "en": "institutional, bureaucratically cold", "pos": "adj", "hint": "From казна́, the treasury. Used of state property, and of furniture or phrases with no soul.", "gender": null, "pair": null},
+    {"id": "s5u01w05", "ru": "уве́домить", "en": "to notify formally", "pos": "verb", "hint": "Takes the accusative: уве́домить кого́ о чём.", "gender": null, "pair": "уведомля́ть"},
+    {"id": "s5u01w06", "ru": "осве́домиться", "en": "to enquire politely", "pos": "verb", "hint": "Bookish cousin of спроси́ть: осве́домиться о чём.", "gender": null, "pair": "осведомля́ться"},
+    {"id": "s5u01w07", "ru": "хода́тайство", "en": "formal request, petition", "pos": "noun", "hint": "Stress the second syllable: хода́-. Getting it wrong is noticed in offices.", "gender": "n", "pair": null},
+    {"id": "s5u01w08", "ru": "надлежа́щий", "en": "proper, due", "pos": "adj", "hint": "Lives mostly in надлежа́щим о́бразом, duly.", "gender": null, "pair": null},
+    {"id": "s5u01w09", "ru": "вышеупомя́нутый", "en": "aforementioned", "pos": "adj", "hint": "Вы́ше (above) plus упомяну́ть (to mention), exactly like the English.", "gender": null, "pair": null},
+    {"id": "s5u01w10", "ru": "безотлага́тельно", "en": "without delay", "pos": "adv", "hint": "Без plus the root of отлага́ть, to put off. In a corridor just say сро́чно.", "gender": null, "pair": null},
+    {"id": "s5u01w11", "ru": "неукосни́тельно", "en": "strictly, without fail", "pos": "adv", "hint": "Keeps company with соблюда́ть and выполня́ть.", "gender": null, "pair": null},
+    {"id": "s5u01w12", "ru": "впредь", "en": "henceforth, from now on", "pos": "adv", "hint": "The usual tail of an official telling-off: впредь прошу́...", "gender": null, "pair": null},
+    {"id": "s5u01w13", "ru": "во избежа́ние", "en": "in order to avoid", "pos": "prep", "hint": "Plus genitive. Always -ие at the end, never -ии.", "gender": null, "pair": null},
+    {"id": "s5u01w14", "ru": "невзира́я на", "en": "notwithstanding, regardless of", "pos": "prep", "hint": "Plus accusative. Literally not looking at: взира́ть is an old word for to gaze.", "gender": null, "pair": null},
+    {"id": "s5u01w15", "ru": "посре́дством", "en": "by means of", "pos": "prep", "hint": "Plus genitive. Speech prefers с по́мощью.", "gender": null, "pair": null},
+    {"id": "s5u01w16", "ru": "по истече́нии", "en": "upon the expiry of", "pos": "prep", "hint": "From исте́чь, to run out. По here means after, so it takes the prepositional ending -ии.", "gender": null, "pair": null},
+    {"id": "s5u01w17", "ru": "расто́ргнуть", "en": "to terminate, to annul", "pos": "verb", "hint": "For contracts and marriages. In everyday speech a contract is simply torn up: разорва́ть.", "gender": null, "pair": "расторга́ть"},
+    {"id": "s5u01w18", "ru": "взима́ть", "en": "to levy, to charge", "pos": "verb", "hint": "Fees, fines and duties. Used only in the imperfective.", "gender": null, "pair": null},
+    {"id": "s5u01w19", "ru": "волоки́та", "en": "red tape, endless delays", "pos": "noun", "hint": "From воло́чь, to drag. The paperwork drags, and so do you.", "gender": "f", "pair": null},
+    {"id": "s5u01w20", "ru": "отпи́ска", "en": "formal reply that answers nothing", "pos": "noun", "hint": "Someone wrote back only to get rid of you: отписа́ться.", "gender": "f", "pair": null},
+    {"id": "s5u01w21", "ru": "отфутбо́лить", "en": "to fob someone off, to pass the buck", "pos": "verb", "hint": "Colloquial, and yes, it is football: you are the ball.", "gender": null, "pair": "отфутбо́ливать"},
+    {"id": "s5u01w22", "ru": "тяну́ть рези́ну", "en": "to drag one's feet, to stall", "pos": "phrase", "hint": "Literally to stretch rubber. Friends only.", "gender": null, "pair": null},
+    {"id": "s5u01w23", "ru": "обзавести́сь", "en": "to acquire, to set oneself up with", "pos": "verb", "hint": "Plus instrumental: обзавести́сь ме́белью, друзья́ми, привы́чками.", "gender": null, "pair": "обзаводи́ться"},
+    {"id": "s5u01w24", "ru": "панибра́тство", "en": "excessive familiarity, chumminess", "pos": "noun", "hint": "From Polish panie bracie, sir brother. Ты to a stranger behind a desk is a fine example.", "gender": "n", "pair": null}
+  ],
+  "sentences": [
+    {"id": "s5u01s01", "ru": "Во избежа́ние недоразуме́ний про́сим зара́нее уве́домить администра́цию о вре́мени прие́зда.", "en": "To avoid misunderstandings, please notify the management of your arrival time in advance.", "focus": "уве́домить", "distractors": ["сообщи́ть", "доложи́ть", "написа́ть"]},
+    {"id": "s5u01s02", "ru": "По истече́нии тридцати́ дней догово́р счита́ется расто́ргнутым без дополни́тельного уведомле́ния сторо́н.", "en": "Upon the expiry of thirty days the contract is deemed terminated without further notice to the parties.", "focus": "истече́нии", "distractors": ["истече́нию", "истече́ние", "истече́нием"]},
+    {"id": "s5u01s03", "ru": "Вме́сто вразуми́тельного отве́та нам присла́ли очередну́ю отпи́ску на трёх страни́цах.", "en": "Instead of a sensible answer they sent us yet another three-page non-reply.", "focus": "отпи́ску", "distractors": ["отпи́ска", "отпи́ски", "отпи́ской"]},
+    {"id": "s5u01s04", "ru": "Я прихожу́ уже́ тре́тий раз, а меня́ опя́ть отфутбо́лили в сосе́дний кабине́т.", "en": "This is the third time I have come, and they have fobbed me off to the next office again.", "focus": "меня́", "distractors": ["мне", "мной", "я"]},
+    {"id": "s5u01s05", "ru": "Невзира́я на по́здний час, дежу́рный администра́тор ве́жливо осве́домился о це́ли на́шего визи́та.", "en": "Notwithstanding the late hour, the duty manager politely enquired about the purpose of our visit.", "focus": "о це́ли", "distractors": ["цель", "це́лью", "на цель"]},
+    {"id": "s5u01s06", "ru": "Коми́ссия за перево́д взима́ется в разме́ре двух проце́нтов от су́ммы платежа́.", "en": "A transfer fee is charged at two per cent of the payment amount.", "focus": "взима́ется", "distractors": ["взима́ет", "взима́ются", "взима́я"]},
+    {"id": "s5u01s07", "ru": "Хода́тайство о продле́нии сро́ка сле́дует пода́ть в пи́сьменной фо́рме и в двух экземпля́рах.", "en": "The request for an extension should be submitted in writing and in duplicate.", "focus": "продле́нии", "distractors": ["продле́ние", "продле́ния", "продле́нием"]},
+    {"id": "s5u01s08", "ru": "Переста́нь тяну́ть рези́ну и скажи́ по-челове́чески, когда́ бу́дет гото́в э́тот несча́стный про́пуск.", "en": "Stop stalling and tell me in plain language when that wretched pass will be ready.", "focus": "тяну́ть", "distractors": ["потяну́ть", "тяни́", "протяну́ть"]},
+    {"id": "s5u01s09", "ru": "Впредь прошу́ неукосни́тельно соблюда́ть поря́док вы́дачи ключе́й от служе́бных помеще́ний.", "en": "From now on, please strictly observe the procedure for issuing keys to staff premises.", "focus": "соблюда́ть", "distractors": ["соблюда́я", "соблюда́йте", "соблюде́ния"]},
+    {"id": "s5u01s10", "ru": "За два ме́сяца он обзавёлся не то́лько ме́белью, но и друзья́ми в ка́ждом подъе́зде.", "en": "In two months he had acquired not only furniture but friends on every staircase.", "focus": "ме́белью", "distractors": ["ме́бель", "ме́бели", "ме́белям"]},
+    {"id": "s5u01s11", "ru": "На́чал он казённым то́ном, а зако́нчил чи́стым просторе́чием: «Да чё вы ко мне прицепи́лись?»", "en": "He began in an institutional tone and ended in pure street talk: 'What are you picking on me for?'", "focus": "просторе́чием", "distractors": ["просторе́чие", "просторе́чия", "просторе́чию"]},
+    {"id": "s5u01s12", "ru": "То, что на канцеляри́те зовётся «уве́домить надлежа́щим о́бразом», в обы́денной ре́чи зна́чит про́сто «предупреди́ть».", "en": "What officialese calls 'to duly notify' simply means 'to let people know' in everyday speech.", "focus": "обы́денной", "distractors": ["обы́денная", "обы́денную", "обы́денном"]}
+  ],
+  "drills": [
+    {"id": "s5u01d1", "kind": "transformation", "instruction": "Take the uniform off: say the same thing in everyday Russian.",
+     "model": {"cue": "Прошу́ уве́домить меня́ о реше́нии.", "answer": "Да́йте мне знать, что реши́те."},
+     "items": [
+       {"cue": "Вам надлежи́т яви́ться безотлага́тельно.", "answer": "Вам на́до сро́чно прийти́.", "distractors": ["Вас на́до сро́чно прийти́.", "Вам не на́до приходи́ть.", "Приходи́те, когда́ бу́дет вре́мя."]},
+       {"cue": "Пла́та взима́ется при вхо́де.", "answer": "Пла́тят на вхо́де.", "distractors": ["Пла́тят на вход.", "Вход беспла́тный.", "Пла́тят на вы́ходе."]},
+       {"cue": "Он прожива́ет по вышеупомя́нутому а́дресу.", "answer": "Он живёт там же.", "distractors": ["Он живёт туда́ же.", "Он там бо́льше не живёт.", "Он живёт в друго́м ме́сте."]},
+       {"cue": "Догово́р был расто́ргнут.", "answer": "Догово́р разорва́ли.", "distractors": ["Догово́ром разорва́ли.", "Догово́р подписа́ли.", "Догово́р продли́ли."]},
+       {"cue": "Вы́дача пропуско́в вре́менно прекращена́.", "answer": "Пропуска́ пока́ не даю́т.", "distractors": ["Пропуска́ми пока́ не даю́т.", "Пропуска́ уже́ даю́т.", "Пропуска́ бо́льше не нужны́."]},
+       {"cue": "Жа́лоба оста́влена без рассмотре́ния.", "answer": "Жа́лобу да́же не ста́ли чита́ть.", "distractors": ["Жа́лобе да́же не ста́ли чита́ть.", "Жа́лобу внима́тельно прочита́ли.", "Жа́лобу да́же не ста́ли прочита́ть."]}
+     ]},
+    {"id": "s5u01d2", "kind": "transformation", "instruction": "Put the uniform on: turn the everyday words into an official formula.",
+     "model": {"cue": "что́бы не ошиби́ться", "answer": "во избежа́ние оши́бок"},
+     "items": [
+       {"cue": "когда́ срок пройдёт", "answer": "по истече́нии сро́ка", "distractors": ["по истече́нию сро́ка", "по истече́нии сро́ком", "во избежа́ние сро́ка"]},
+       {"cue": "хотя́ и запрети́ли", "answer": "невзира́я на запре́т", "distractors": ["невзира́я на запре́те", "невзира́я запре́та", "во избежа́ние запре́та"]},
+       {"cue": "перепи́сываясь", "answer": "посре́дством перепи́ски", "distractors": ["посре́дством перепи́ску", "посре́дством перепи́ской", "по истече́нии перепи́ски"]},
+       {"cue": "что́бы не спо́рить", "answer": "во избежа́ние спо́ров", "distractors": ["во избежа́нии спо́ров", "во избежа́ние спо́рам", "невзира́я на спо́ры"]},
+       {"cue": "потому́ что нет де́нег", "answer": "за неиме́нием средств", "distractors": ["за неиме́ния средств", "за неиме́нием сре́дствами", "посре́дством средств"]},
+       {"cue": "когда́ прие́дете", "answer": "по прибы́тии", "distractors": ["по прибы́тию", "по прибы́тие", "до прибы́тия"]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u01i", "title": "The lift and the phone call", "setting": "A housing office. A clerk (А) speaks to a resident (Б) in perfect officialese, until her phone rings.",
+    "lines": [
+      {"speaker": "А", "ru": "Ва́ше обраще́ние бу́дет рассмо́трено в устано́вленном поря́дке.", "en": "Your request will be considered in accordance with the established procedure."},
+      {"speaker": "Б", "ru": "А е́сли по-челове́чески: когда́ почи́нят лифт?", "en": "And in plain language: when will they fix the lift?"},
+      {"speaker": "А", "ru": "По истече́нии десяти́ рабо́чих дней вы полу́чите надлежа́щий отве́т.", "en": "Upon the expiry of ten working days you will receive a proper reply."},
+      {"speaker": "Б", "ru": "Зна́ю я э́ти отве́ты. В про́шлый раз присла́ли отпи́ску на трёх страни́цах.", "en": "I know those replies. Last time you sent me three pages of nothing."},
+      {"speaker": "А", "ru": "Впредь прошу́ возде́рживаться от подо́бных замеча́ний. Ой, мину́тку, телефо́н.", "en": "In future, kindly refrain from such remarks. Oh, one moment, my phone."},
+      {"speaker": "А", "ru": "Алло́, Све́тка? Да сижу́ тут, отфутбо́ливаю. Лифт? Дета́ль за́втра привезу́т, в четве́рг пое́дет.", "en": "Hello, Svetka? Oh, just sitting here fobbing people off. The lift? The part is coming tomorrow, it will be running on Thursday."},
+      {"speaker": "Б", "ru": "Спаси́бо. Вот тепе́рь вы мне отве́тили.", "en": "Thank you. Now you have answered me."},
+      {"speaker": "А", "ru": "Вы ничего́ не слы́шали! Э́то была́ неофициа́льная информа́ция.", "en": "You heard nothing! That was unofficial information."}
+    ],
+    "questions": [
+      {"q": "What does the resident actually want to know?", "choices": ["Where to send a complaint", "When the lift will work again", "Why the reply was three pages long"], "answer": 1},
+      {"q": "Why is the phone call useful?", "choices": ["The clerk gives the real date in plain speech", "The clerk asks her boss for permission", "The clerk admits the request was lost"], "answer": 0},
+      {"q": "What does the clerk's last line show?", "choices": ["The date was a joke", "She wants an apology", "She let the truth out through the wrong channel"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s5u01o", "title": "Name not on the list", "setting": "Reception desk of an office building, 8:50 a.m.",
+    "brief": "You need a day pass and your name is missing. Match the administrator's register, notice when she changes it, and follow half a step behind.",
+    "npc": {"name": "Зинаи́да Льво́вна", "role": "Front desk administrator"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брое у́тро. Вы по како́му вопро́су?", "en": "Good morning. What is your visit regarding?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Мне бы про́пуск.", "en": "Hello! I could do with a pass.", "quality": "ok", "feedback": "Friendly and clear, but a little bare. At a formal desk, give the reason as well.", "next": "n2"},
+         {"ru": "До́брое у́тро. Я по по́воду вре́менного про́пуска: меня́ должны́ бы́ли внести́ в спи́сок.", "en": "Good morning. It's about a temporary pass: I should have been put on the list.", "quality": "good", "feedback": "Neutral, complete and calm. По по́воду matches her вопро́с without imitating a form.", "next": "n2"},
+         {"ru": "Приве́т! Сде́лай мне про́пуск, а?", "en": "Hi! Do me a pass, will you?", "quality": "bad", "feedback": "Ты to a stranger at a desk is textbook панибра́тство. She will now read you the rules.", "next": "n2b"}
+       ]},
+      {"id": "n2", "ru": "В спи́ске вас нет. Хода́тайство на вас подава́ли?", "en": "You are not on the list. Was a request submitted for you?",
+       "replies": [
+         {"ru": "Да, его́ по́дали во вто́рник. Вас не затрудни́т прове́рить ещё раз?", "en": "Yes, it was submitted on Tuesday. Would you mind checking once more?", "quality": "good", "feedback": "A date and a courteous formula. Вас не затрудни́т is polite without being pompous.", "next": "n3"},
+         {"ru": "Вышеупомя́нутое хода́тайство мно́ю надлежа́щим о́бразом по́дано.", "en": "The aforementioned request has been duly submitted by me.", "quality": "bad", "feedback": "Grammatical, but nobody says this aloud. It sounds as if you are mocking her.", "next": "n3"},
+         {"ru": "Вро́де да. Гля́ньте ещё разо́к, а?", "en": "I think so. Have another look, eh?", "quality": "ok", "feedback": "She understands, but вро́де and гля́ньте belong among friends. Here they sound careless.", "next": "n3"}
+       ]},
+      {"id": "n2b", "ru": "Мы с ва́ми, ка́жется, на «ты» ещё не переходи́ли.", "en": "I don't believe we have switched to 'ty' yet.",
+       "replies": [
+         {"ru": "Да ла́дно вам, что вы така́я серьёзная?", "en": "Oh come on, why so serious?", "quality": "bad", "feedback": "You went back to вы and stayed rude. Commenting on her mood makes it worse.", "next": "n3"},
+         {"ru": "Извиня́юсь. Мне про́пуск ну́жен.", "en": "Sorry. I need a pass.", "quality": "ok", "feedback": "The retreat is noted. Many educated speakers dislike извиня́юсь, so извини́те is safer.", "next": "n3"},
+         {"ru": "Прости́те, неудо́бно вы́шло. Я по по́воду вре́менного про́пуска.", "en": "Forgive me, that was awkward. I'm here about a temporary pass.", "quality": "good", "feedback": "Short apology, back to вы, back to business. Recovered.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Так, нашла́ ва́шу зая́вку. Она́ на рассмотре́нии. Впредь подава́йте за де́сять дней.", "en": "Right, I've found your application. It is under review. In future, submit it ten days ahead.",
+       "replies": [
+         {"ru": "Де́сять дней? Ну вы даёте. И что мне тепе́рь де́лать?", "en": "Ten days? You people are something else. And what am I supposed to do now?", "quality": "ok", "feedback": "Honest and idiomatic, but ну вы даёте puts the blame on her.", "next": "n4"},
+         {"ru": "Хва́тит тяну́ть рези́ну! Дава́йте сюда́ про́пуск.", "en": "Stop dragging your feet! Hand over the pass.", "quality": "bad", "feedback": "The idiom is right, the audience is wrong. You could say this to a flatmate.", "next": "n4"},
+         {"ru": "Поня́тно, впредь учту́. А нельзя́ ли сего́дня вы́дать ра́зовый про́пуск?", "en": "Understood, I'll bear it in mind. Could a one-day pass be issued today?", "quality": "good", "feedback": "You echo her впредь and open a door with нельзя́ ли. Exactly the right height.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Ну ла́дно, что я, зверь, что ли? Па́спорт с собо́й?", "en": "Oh, all right, I'm not a monster, am I? Got your passport on you?",
+       "replies": [
+         {"ru": "С собо́й, вот. Спаси́бо, вы меня́ про́сто спаса́ете!", "en": "I have, here. Thank you, you're a lifesaver!", "quality": "good", "feedback": "She took off the uniform and you loosened your tie. Still вы, but warm.", "next": "n5"},
+         {"ru": "Докуме́нт, удостоверя́ющий ли́чность, име́ется.", "en": "An identity document is available.", "quality": "ok", "feedback": "Correct, but she has just switched to human speech and you stayed in the form.", "next": "n5"},
+         {"ru": "Слу́шай, подру́га, с меня́ шокола́дка!", "en": "Listen, girlfriend, I owe you a chocolate!", "quality": "bad", "feedback": "She relaxed the tone. She did not offer you ты.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "А к кому́ вы, е́сли не секре́т?", "en": "And who are you here to see, if it's not a secret?",
+       "replies": [
+         {"ru": "Да так, к одному́ челове́ку.", "en": "Oh, just someone.", "quality": "ok", "feedback": "Natural, but vague answers make people curious. A dull detail works better.", "next": "n6"},
+         {"ru": "Разглаша́ть э́ти све́дения мне запрещено́.", "en": "I am forbidden to disclose this information.", "quality": "bad", "feedback": "If it was not a secret before, it is now. She will tell the whole canteen by noon.", "next": "n6"},
+         {"ru": "В отде́л заку́пок, на де́вять. Ничего́ секре́тного, одни́ бума́ги.", "en": "To the purchasing department, for nine. Nothing secret, just paperwork.", "quality": "good", "feedback": "Specific, boring and in her tone. Boring is good cover.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Вот ваш про́пуск. То́лько до шести́ верни́те, а то мне влети́т.", "en": "Here's your pass. Just bring it back by six or I'll catch it.",
+       "replies": [
+         {"ru": "Влети́т так влети́т, не моя́ забо́та.", "en": "If you catch it, you catch it, not my concern.", "quality": "bad", "feedback": "Fluent and heartless. She did you a favour and will remember your face.", "next": "END"},
+         {"ru": "Верну́ до шести́, не подведу́. Хоро́шего вам дня!", "en": "I'll bring it back by six, I won't let you down. Have a good day!", "quality": "good", "feedback": "Не подведу́ answers her worry, not only her request. She will wave you through next time.", "next": "END"},
+         {"ru": "Про́пуск бу́дет возвращён в устано́вленный срок.", "en": "The pass will be returned within the established period.", "quality": "ok", "feedback": "Accurate, but it is a sentence for a wall. She was talking to you like a person.", "next": "END"}
+       ]}
+    ]
+  }
+}

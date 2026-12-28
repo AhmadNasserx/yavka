@@ -1,0 +1,142 @@
+{
+  "id": "s1u02", "stage": 1, "order": 2,
+  "title": "Papers", "titleRu": "Докуме́нты",
+  "goal": "Say who and what things are, claim your documents and state your job.",
+  "briefing": {
+    "title": "Every noun has a gender, and the last letter gives it away",
+    "blocks": [
+      {"kind": "text", "text": "Russian nouns are masculine, feminine or neuter. You can usually tell from the last letter. The word for 'my' or 'your' changes to match the thing, not the owner."},
+      {"kind": "table", "rows": [["", "typical ending", "my", "your (ты)"], ["masculine", "consonant: па́спорт", "мой", "твой"], ["feminine", "-а, -я: ви́за", "моя́", "твоя́"], ["neuter", "-о, -е: фо́то", "моё", "твоё"]]},
+      {"kind": "example", "ru": "Э́то мой па́спорт, а э́то моя́ ви́за.", "en": "This is my passport, and this is my visa."},
+      {"kind": "text", "text": "Two traps. Nouns in -ь can be masculine (учи́тель) or feminine (по́дпись), so learn them one by one. И́мя ends in -я but is neuter: моё и́мя."},
+      {"kind": "text", "text": "Э́то means 'this is', 'that is' or 'these are', and here it never changes. To deny something, put не before it: Я не врач. Нет is the answer 'no', so it cannot do this job."},
+      {"kind": "example", "ru": "Нет, я не студе́нт.", "en": "No, I am not a student."},
+      {"kind": "tip", "text": "Фами́лия is your surname, not your family. If a form asks for фами́лия and и́мя, the surname goes first."}
+    ]
+  },
+  "words": [
+    {"id": "s1u02w01", "ru": "э́то", "en": "this is, that is", "pos": "pron", "hint": "Point and speak: э́то plus any noun is a full sentence.", "gender": null, "pair": null},
+    {"id": "s1u02w02", "ru": "кто", "en": "who", "pos": "pron", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u02w03", "ru": "что", "en": "what", "pos": "pron", "hint": "Pronounced 'shto'.", "gender": null, "pair": null},
+    {"id": "s1u02w04", "ru": "мой", "en": "my, mine", "pos": "pron", "hint": "Мой, моя́, моё: it follows the thing you own.", "gender": null, "pair": null},
+    {"id": "s1u02w05", "ru": "твой", "en": "your, yours (informal)", "pos": "pron", "hint": "Goes with ты. The polite one is ваш.", "gender": null, "pair": null},
+    {"id": "s1u02w06", "ru": "не", "en": "not", "pos": "part", "hint": "Stands right before the word it denies.", "gender": null, "pair": null},
+    {"id": "s1u02w07", "ru": "и", "en": "and", "pos": "conj", "hint": "Joins things that go together.", "gender": null, "pair": null},
+    {"id": "s1u02w08", "ru": "а", "en": "and, but (contrast)", "pos": "conj", "hint": "Compares two things: I am this, а he is that.", "gender": null, "pair": null},
+    {"id": "s1u02w09", "ru": "па́спорт", "en": "passport", "pos": "noun", "hint": "Same word, stress on the first syllable.", "gender": "m", "pair": null},
+    {"id": "s1u02w10", "ru": "докуме́нт", "en": "document, ID", "pos": "noun", "hint": "The plural, докуме́нты, means your papers.", "gender": "m", "pair": null},
+    {"id": "s1u02w11", "ru": "ви́за", "en": "visa", "pos": "noun", "hint": "Ends in -а, so моя́ ви́за.", "gender": "f", "pair": null},
+    {"id": "s1u02w12", "ru": "и́мя", "en": "first name", "pos": "noun", "hint": "Neuter despite the -я: моё и́мя.", "gender": "n", "pair": null},
+    {"id": "s1u02w13", "ru": "фами́лия", "en": "surname", "pos": "noun", "hint": "A false friend. It is not 'family'.", "gender": "f", "pair": null},
+    {"id": "s1u02w14", "ru": "фо́то", "en": "photo", "pos": "noun", "hint": "Never changes its form.", "gender": "n", "pair": null},
+    {"id": "s1u02w15", "ru": "по́дпись", "en": "signature", "pos": "noun", "hint": "Под is 'under' and the root means 'write', so 'under-writing'.", "gender": "f", "pair": null},
+    {"id": "s1u02w16", "ru": "страна́", "en": "country", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s1u02w17", "ru": "профе́ссия", "en": "profession", "pos": "noun", "hint": "Forms and officials like this word.", "gender": "f", "pair": null},
+    {"id": "s1u02w18", "ru": "журнали́ст", "en": "journalist", "pos": "noun", "hint": "A woman can be журнали́ст or журнали́стка.", "gender": "m", "pair": null},
+    {"id": "s1u02w19", "ru": "инжене́р", "en": "engineer", "pos": "noun", "hint": "Stress on the last syllable, as in 'engineer'.", "gender": "m", "pair": null},
+    {"id": "s1u02w20", "ru": "врач", "en": "doctor", "pos": "noun", "hint": "Used for men and women.", "gender": "m", "pair": null},
+    {"id": "s1u02w21", "ru": "студе́нт", "en": "university student", "pos": "noun", "hint": "A woman is студе́нтка. School pupils have a different word.", "gender": "m", "pair": null},
+    {"id": "s1u02w22", "ru": "учи́тель", "en": "teacher", "pos": "noun", "hint": "Masculine, although it ends in -ь: мой учи́тель.", "gender": "m", "pair": null},
+    {"id": "s1u02w23", "ru": "америка́нец", "en": "American (man)", "pos": "noun", "hint": "Small letter in Russian. A woman is америка́нка.", "gender": "m", "pair": null},
+    {"id": "s1u02w24", "ru": "ру́сский", "en": "Russian (man; also the adjective)", "pos": "adj", "hint": "A woman is ру́сская.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u02s01", "ru": "Э́то мой па́спорт.", "en": "This is my passport.", "focus": "мой", "distractors": ["моя́", "моё", "мои́"]},
+    {"id": "s1u02s02", "ru": "Э́то моя́ ви́за.", "en": "This is my visa.", "focus": "моя́", "distractors": ["мой", "моё", "мои́"]},
+    {"id": "s1u02s03", "ru": "Да, э́то моё фо́то.", "en": "Yes, this is my photo.", "focus": "моё", "distractors": ["мой", "моя́", "мою́"]},
+    {"id": "s1u02s04", "ru": "Кто э́то? Э́то мой врач.", "en": "Who is this? This is my doctor.", "focus": "Кто", "distractors": ["Что", "Как", "Где"]},
+    {"id": "s1u02s05", "ru": "Что э́то? Э́то твоя́ по́дпись?", "en": "What is this? Is this your signature?", "focus": "твоя́", "distractors": ["твой", "твоё", "твои́"]},
+    {"id": "s1u02s06", "ru": "Я не студе́нт, я журнали́ст.", "en": "I am not a student, I am a journalist.", "focus": "не", "distractors": ["нет", "ни", "что"]},
+    {"id": "s1u02s07", "ru": "Она́ врач, а он инжене́р.", "en": "She is a doctor, and he is an engineer.", "focus": "он", "distractors": ["его́", "ему́", "им"]},
+    {"id": "s1u02s08", "ru": "Он америка́нец? Нет, он ру́сский.", "en": "Is he American? No, he is Russian.", "focus": "ру́сский", "distractors": ["ру́сская", "ру́сское", "по-ру́сски"]},
+    {"id": "s1u02s09", "ru": "Моя́ профе́ссия? Я учи́тель.", "en": "My profession? I am a teacher.", "focus": "Моя́", "distractors": ["Мой", "Моё", "Мои́"]},
+    {"id": "s1u02s10", "ru": "Э́то твой докуме́нт?", "en": "Is this your document?", "focus": "твой", "distractors": ["твоя́", "твоё", "твои́"]},
+    {"id": "s1u02s11", "ru": "Э́то ва́ша фами́лия?", "en": "Is this your surname?", "focus": "ва́ша", "distractors": ["ваш", "ва́ше", "ва́ши"]},
+    {"id": "s1u02s12", "ru": "Извини́те, как ва́ше и́мя?", "en": "Excuse me, what is your first name?", "focus": "ва́ше", "distractors": ["ваш", "ва́ша", "ва́ши"]}
+  ],
+  "drills": [
+    {"id": "s1u02d1", "kind": "substitution", "instruction": "Claim it. Say that this is yours.",
+     "model": {"cue": "па́спорт", "answer": "Э́то мой па́спорт."},
+     "items": [
+       {"cue": "ви́за", "answer": "Э́то моя́ ви́за.", "distractors": ["Э́то мой ви́за.", "Э́то моё ви́за.", "Э́то я ви́за."]},
+       {"cue": "фо́то", "answer": "Э́то моё фо́то.", "distractors": ["Э́то мой фо́то.", "Э́то моя́ фо́то.", "Э́то мою́ фо́то."]},
+       {"cue": "по́дпись", "answer": "Э́то моя́ по́дпись.", "distractors": ["Э́то мой по́дпись.", "Э́то моё по́дпись.", "Э́то мои́ по́дпись."]},
+       {"cue": "учи́тель", "answer": "Э́то мой учи́тель.", "distractors": ["Э́то моя́ учи́тель.", "Э́то моё учи́тель.", "Э́то меня́ учи́тель."]},
+       {"cue": "и́мя", "answer": "Э́то моё и́мя.", "distractors": ["Э́то моя́ и́мя.", "Э́то мой и́мя.", "Э́то мою́ и́мя."]},
+       {"cue": "фами́лия", "answer": "Э́то моя́ фами́лия.", "distractors": ["Э́то моё фами́лия.", "Э́то мой фами́лия.", "Э́то мои́ фами́лия."]}
+     ]},
+    {"id": "s1u02d2", "kind": "response", "instruction": "Say no, then give the fact in brackets.",
+     "model": {"cue": "Он врач? (инжене́р)", "answer": "Нет, он инжене́р."},
+     "items": [
+       {"cue": "Ты студе́нт? (журнали́ст)", "answer": "Нет, я журнали́ст.", "distractors": ["Нет, ты журнали́ст.", "Не, я студе́нт.", "Нет, мой журнали́ст."]},
+       {"cue": "Она́ журнали́ст? (врач)", "answer": "Нет, она́ врач.", "distractors": ["Нет, он врач.", "Да, она́ врач.", "Нет, её врач."]},
+       {"cue": "Э́то па́спорт? (ви́за)", "answer": "Нет, э́то ви́за.", "distractors": ["Нет, э́то не ви́за.", "Нет, кто ви́за.", "Да, э́то па́спорт."]},
+       {"cue": "Э́то твоя́ ви́за? (не моя́)", "answer": "Нет, э́то не моя́ ви́за.", "distractors": ["Нет, э́то нет моя́ ви́за.", "Нет, э́то не мой ви́за.", "Нет, э́то не твоя́ ви́за."]},
+       {"cue": "Вы америка́нец? (ру́сский)", "answer": "Нет, я ру́сский.", "distractors": ["Нет, вы ру́сский.", "Нет, я не ру́сский.", "Нет, меня́ ру́сский."]},
+       {"cue": "Э́то ва́ше фо́то? (не моё)", "answer": "Нет, э́то не моё фо́то.", "distractors": ["Нет, э́то нет моё фо́то.", "Нет, э́то не моя́ фо́то.", "Нет, э́то не ва́ше фо́то."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u02i", "title": "Next, please", "setting": "Passport control, late evening. You are second in line and listening.",
+    "lines": [
+      {"speaker": "А", "ru": "До́брый ве́чер! Ваш па́спорт, пожа́луйста.", "en": "Good evening! Your passport, please."},
+      {"speaker": "Б", "ru": "Э́то мой па́спорт, а э́то моя́ ви́за.", "en": "This is my passport, and this is my visa."},
+      {"speaker": "А", "ru": "Как ва́ша фами́лия?", "en": "What is your surname?"},
+      {"speaker": "Б", "ru": "Моя́ фами́лия Смит.", "en": "My surname is Smith."},
+      {"speaker": "А", "ru": "Вы журнали́ст?", "en": "Are you a journalist?"},
+      {"speaker": "Б", "ru": "Нет, я не журнали́ст. Я инжене́р.", "en": "No, I am not a journalist. I am an engineer."},
+      {"speaker": "А", "ru": "А кто э́то? Э́то ва́ше фо́то?", "en": "And who is this? Is this your photo?"},
+      {"speaker": "Б", "ru": "Да, э́то я!", "en": "Yes, that is me!"},
+      {"speaker": "А", "ru": "Хорошо́. Спаси́бо, до свида́ния.", "en": "Fine. Thank you, goodbye."}
+    ],
+    "questions": [
+      {"q": "What does the traveller hand over?", "choices": ["A passport and a visa", "Only a photo", "A passport and a ticket"], "answer": 0},
+      {"q": "What is the traveller's job?", "choices": ["Journalist", "Doctor", "Engineer"], "answer": 2},
+      {"q": "What makes the officer hesitate at the end?", "choices": ["The signature", "The photo", "The surname"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s1u02o", "title": "Check-in", "setting": "A small hotel, 11 p.m. The receptionist reads every page of every passport.",
+    "brief": "You are Sasha Grant, an engineer. Hand over your papers and make sure your answers match them.",
+    "npc": {"name": "Оле́г Никола́евич", "role": "Hotel receptionist"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый ве́чер! Ваш па́спорт, пожа́луйста.", "en": "Good evening! Your passport, please.",
+       "replies": [
+         {"ru": "Э́то моя́ па́спорт.", "en": "(wrong gender) This is my passport.", "quality": "bad", "feedback": "Па́спорт ends in a consonant, so it is masculine: мой па́спорт.", "next": "n2"},
+         {"ru": "До́брый ве́чер! Вот мой па́спорт.", "en": "Good evening! Here is my passport.", "quality": "good", "feedback": "You return the greeting, and мой matches па́спорт. Вот is 'here is'.", "next": "n2"},
+         {"ru": "Па́спорт? Вот.", "en": "Passport? Here.", "quality": "ok", "feedback": "It works, but you skipped his greeting.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Спаси́бо. Как ва́ша фами́лия?", "en": "Thank you. What is your surname?",
+       "replies": [
+         {"ru": "Моя́ фами́лия Грант.", "en": "My surname is Grant.", "quality": "good", "feedback": "Right information, right gender: моя́ фами́лия.", "next": "n3"},
+         {"ru": "Моя́ фами́лия Са́ша.", "en": "My surname is Sasha.", "quality": "bad", "feedback": "Фами́лия is the surname. Sasha is your и́мя, and he has the passport open.", "next": "n3"},
+         {"ru": "Грант.", "en": "Grant.", "quality": "ok", "feedback": "Correct and common at a desk. The full sentence is friendlier.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Так, Грант. А кто вы по профе́ссии?", "en": "Right, Grant. And what do you do for a living?",
+       "replies": [
+         {"ru": "Моя́ профе́ссия? Инжене́р.", "en": "My profession? Engineer.", "quality": "ok", "feedback": "True to the legend, but repeating the question sounds like stalling.", "next": "n5"},
+         {"ru": "Я журнали́ст.", "en": "I am a journalist.", "quality": "bad", "feedback": "Perfect Russian, wrong legend. Your papers say engineer.", "next": "n4"},
+         {"ru": "Я инжене́р.", "en": "I am an engineer.", "quality": "good", "feedback": "Two words, no verb needed, and it matches the papers.", "next": "n5"}
+       ]},
+      {"id": "n4", "ru": "Журнали́ст? А в докуме́нте инжене́р!", "en": "A journalist? But the document says engineer!",
+       "replies": [
+         {"ru": "Извини́те! Я не журнали́ст, я инжене́р.", "en": "Sorry! I am not a journalist, I am an engineer.", "quality": "good", "feedback": "Clean correction: не before the wrong job, then the right one.", "next": "n5"},
+         {"ru": "Да, инжене́р.", "en": "Yes, engineer.", "quality": "ok", "feedback": "The fact is right now, but you did not explain the slip.", "next": "n5"},
+         {"ru": "Я нет журнали́ст.", "en": "(broken) I no journalist.", "quality": "bad", "feedback": "Нет is the answer 'no'. To say 'not a journalist', use не.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Хорошо́. А кто э́то на фо́то? Вы?", "en": "Fine. And who is this in the photo? You?",
+       "replies": [
+         {"ru": "Да, э́то я.", "en": "Yes, that is me.", "quality": "good", "feedback": "The natural answer. Э́то plus я needs nothing more.", "next": "n6"},
+         {"ru": "Да, э́то моё фо́то.", "en": "Yes, that is my photo.", "quality": "ok", "feedback": "Correct Russian, but he asked who, not whose.", "next": "n6"},
+         {"ru": "Да, э́то вы.", "en": "Yes, that is you.", "quality": "bad", "feedback": "Вы from your mouth means him. Turn it round: э́то я.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "И ещё: э́то ва́ша по́дпись?", "en": "One more thing: is this your signature?",
+       "replies": [
+         {"ru": "Нет, не моя́.", "en": "No, not mine.", "quality": "bad", "feedback": "Grammatically fine, and it tells him that your passport was signed by someone else.", "next": "END"},
+         {"ru": "Да.", "en": "Yes.", "quality": "ok", "feedback": "Enough to pass. Да, моя́ sounds more certain.", "next": "END"},
+         {"ru": "Да, моя́. Спаси́бо!", "en": "Yes, mine. Thank you!", "quality": "good", "feedback": "Моя́ matches по́дпись, which is feminine. He gives you the key.", "next": "END"}
+       ]}
+    ]
+  }
+}

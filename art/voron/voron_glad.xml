@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="116dp"
+    android:viewportWidth="200"
+    android:viewportHeight="232">
+    <group android:translateY="14">
+        <path android:name="legLeft" android:fillColor="#C98A12" android:pathData="M81 187 L88 187 L88 198 L81 198 Z" />
+        <path android:name="legRight" android:fillColor="#C98A12" android:pathData="M119 187 L112 187 L112 198 L119 198 Z" />
+        <path android:name="footLeft" android:fillColor="#EDB024" android:pathData="M70 203 C69 197 74 194 79 196 C81 192 88 192 90 196 C95 194 100 197 99 203 Z" />
+        <path android:name="footRight" android:fillColor="#EDB024" android:pathData="M130 203 C131 197 126 194 121 196 C119 192 112 192 110 196 C105 194 100 197 101 203 Z" />
+        <path android:name="tail" android:fillColor="#14201E" android:pathData="M130 173 L166 187 L155 191 L163 200 L146 198 L148 205 L122 194 Z" />
+        <path android:name="body" android:fillColor="#14201E" android:pathData="M100 113 C130 113 146 137 145 163 C144 184 126 194 100 194 C74 194 56 184 55 163 C54 137 70 113 100 113 Z" />
+        <path android:name="bib" android:fillColor="#2B4842" android:pathData="M66 127 C88 135 112 135 134 127 L129 145 L121 140 L115 155 L107 146 L100 162 L93 146 L85 155 L79 140 L71 145 Z" />
+        <path android:name="wingLeft" android:fillColor="#2B4842" android:pathData="M66.032 136.978 C68.692 119.718 57.978 103.525 38.507 95.658 L39.771 105.876 L28.27 102.308 L32.316 113.649 L22.473 113.987 C31.155 127.201 48.575 137.475 66.032 136.978 Z" />
+        <path android:name="wingRight" android:fillColor="#2B4842" android:pathData="M133.968 136.978 C131.308 119.718 142.022 103.525 161.493 95.658 L160.229 105.876 L171.73 102.308 L167.684 113.649 L177.527 113.987 C168.845 127.201 151.425 137.475 133.968 136.978 Z" />
+        <path android:name="tuft" android:fillColor="#14201E" android:pathData="M80 27 C75 15 79 3 90 -4 C89 4 92 8 97 8 C98 0 104 -6 113 -8 C109 0 111 5 117 7 C122 12 124 19 122 28 Z" />
+        <path android:name="head" android:fillColor="#14201E" android:pathData="M100 21 C141 21 168 45 168 78 C168 88 165 97 160 104 L171 108 L156 113 L163 122 L146 121 C133 128 117 131 100 131 C83 131 67 128 54 121 L37 122 L44 113 L29 108 L40 104 C35 97 32 88 32 78 C32 45 59 21 100 21 Z" />
+        <path android:name="eyeLeft" android:fillColor="#F1F5EE" android:pathData="M52 81 C57 55 87 55 92 81 C90 85 86 84 85 81 C81 67 63 67 59 81 C58 84 54 85 52 81 Z" />
+        <path android:name="eyeRight" android:fillColor="#F1F5EE" android:pathData="M108 81 C113 55 143 55 148 81 C146 85 142 84 141 81 C137 67 119 67 115 81 C114 84 110 85 108 81 Z" />
+        <path android:name="mouth" android:fillColor="#8E2413" android:pathData="M84 99 L116 99 C115 115 108 124 100 124 C92 124 85 115 84 99 Z" />
+        <path android:name="tongue" android:fillColor="#E8836E" android:pathData="M91 116 C94 112 106 112 109 116 C107 121 104 123.5 100 123.5 C96 123.5 93 121 91 116 Z" />
+        <path android:name="beakTop" android:fillColor="#EDB024" android:pathData="M100 79 C108 79 118 89 120 99 C113 104 106 104.5 100 112 C94 104.5 87 104 80 99 C82 89 92 79 100 79 Z" />
+    </group>
+</vector>

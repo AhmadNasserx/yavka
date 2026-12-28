@@ -1,0 +1,148 @@
+{
+  "id": "s2u01", "stage": 2, "order": 1,
+  "title": "Tomorrow's plan", "titleRu": "План на за́втра",
+  "goal": "Talk about hobbies and weekend plans, and choose between the two Russian futures.",
+  "briefing": {
+    "title": "Two ways to say 'I will'",
+    "blocks": [
+      {"kind": "text", "text": "Russian has two futures. Use бу́ду plus an imperfective infinitive to say how you will spend the time. Use a perfective verb on its own to promise one finished result."},
+      {"kind": "table", "rows": [
+        ["", "process", "result"],
+        ["я", "бу́ду рисова́ть", "нарису́ю"],
+        ["ты", "бу́дешь рисова́ть", "нарису́ешь"],
+        ["он, она́", "бу́дет рисова́ть", "нарису́ет"],
+        ["мы", "бу́дем рисова́ть", "нарису́ем"],
+        ["вы", "бу́дете рисова́ть", "нарису́ете"],
+        ["они́", "бу́дут рисова́ть", "нарису́ют"]
+      ]},
+      {"kind": "example", "ru": "В суббо́ту я бу́ду рисова́ть.", "en": "On Saturday I will be drawing. (That is how the day will go.)"},
+      {"kind": "example", "ru": "Я нарису́ю план.", "en": "I will draw a plan. (You will get a finished plan.)"},
+      {"kind": "text", "text": "The perfective future uses the same endings as the present tense. Never put бу́ду in front of a perfective verb: бу́ду нарисова́ть does not exist."},
+      {"kind": "tip", "text": "When somebody asks about your weekend, answer with бу́ду and an activity. When somebody asks for a favour, answer with a perfective verb. Locals hear the first as small talk and the second as a promise."}
+    ]
+  },
+  "words": [
+    {"id": "s2u01w01", "ru": "послеза́втра", "en": "the day after tomorrow", "pos": "adv", "hint": "По́сле (after) plus за́втра (tomorrow), written as one word.", "gender": null, "pair": null},
+    {"id": "s2u01w02", "ru": "план", "en": "plan", "pos": "noun", "hint": "Cognate. Пла́ны на выходны́е are weekend plans.", "gender": "m", "pair": null},
+    {"id": "s2u01w03", "ru": "выходны́е", "en": "weekend, days off", "pos": "noun", "hint": "From вы́ход, a way out. В выходны́е means at the weekend.", "gender": "pl", "pair": null},
+    {"id": "s2u01w04", "ru": "хо́бби", "en": "hobby", "pos": "noun", "hint": "Borrowed from English. It never changes its form.", "gender": "n", "pair": null},
+    {"id": "s2u01w05", "ru": "свобо́дный", "en": "free, not busy", "pos": "adj", "hint": "Свобо́дное вре́мя is free time.", "gender": null, "pair": null},
+    {"id": "s2u01w06", "ru": "гита́ра", "en": "guitar", "pos": "noun", "hint": "Игра́ть на гита́ре: instruments take на plus the prepositional.", "gender": "f", "pair": null},
+    {"id": "s2u01w07", "ru": "ша́хматы", "en": "chess", "pos": "noun", "hint": "Always plural. Игра́ть в ша́хматы: games take в plus the accusative.", "gender": "pl", "pair": null},
+    {"id": "s2u01w08", "ru": "рыба́лка", "en": "fishing trip", "pos": "noun", "hint": "From ры́ба, fish. You go на рыба́лку.", "gender": "f", "pair": null},
+    {"id": "s2u01w09", "ru": "похо́д", "en": "hike", "pos": "noun", "hint": "The root ход means walking. You go в похо́д.", "gender": "m", "pair": null},
+    {"id": "s2u01w10", "ru": "пла́вать", "en": "to swim", "pos": "verb", "hint": "Я пла́ваю, ты пла́ваешь: regular endings.", "gender": null, "pair": null},
+    {"id": "s2u01w11", "ru": "рисова́ть", "en": "to draw", "pos": "verb", "hint": "The -ова́- turns into -у-: я рису́ю.", "gender": null, "pair": "нарисова́ть"},
+    {"id": "s2u01w12", "ru": "фотографи́ровать", "en": "to photograph", "pos": "verb", "hint": "Я фотографи́рую. A long word, but the stress never moves.", "gender": null, "pair": "сфотографи́ровать"},
+    {"id": "s2u01w13", "ru": "танцева́ть", "en": "to dance", "pos": "verb", "hint": "Я танцу́ю. The same pattern as рисова́ть.", "gender": null, "pair": "станцева́ть"},
+    {"id": "s2u01w14", "ru": "петь", "en": "to sing", "pos": "verb", "hint": "Я пою́, ты поёшь.", "gender": null, "pair": "спеть"},
+    {"id": "s2u01w15", "ru": "собира́ться", "en": "to be planning to, to get ready", "pos": "verb", "hint": "Я собира́юсь plus an infinitive works like 'I am going to'.", "gender": null, "pair": "собра́ться"},
+    {"id": "s2u01w16", "ru": "отдыха́ть", "en": "to rest, to relax", "pos": "verb", "hint": "Covers both an hour on the sofa and two weeks at the sea.", "gender": null, "pair": "отдохну́ть"},
+    {"id": "s2u01w17", "ru": "встреча́ться", "en": "to meet up", "pos": "verb", "hint": "Мы встре́тимся в семь: we will meet at seven.", "gender": null, "pair": "встре́титься"},
+    {"id": "s2u01w18", "ru": "начина́ть", "en": "to begin", "pos": "verb", "hint": "Perfective future: я начну́, ты начнёшь.", "gender": null, "pair": "нача́ть"},
+    {"id": "s2u01w19", "ru": "трениро́вка", "en": "training session, workout", "pos": "noun", "hint": "Related to 'training'. На трениро́вке: at practice.", "gender": "f", "pair": null},
+    {"id": "s2u01w20", "ru": "конце́рт", "en": "concert", "pos": "noun", "hint": "Goes with на: на конце́рте, at a concert.", "gender": "m", "pair": null},
+    {"id": "s2u01w21", "ru": "вы́ставка", "en": "exhibition", "pos": "noun", "hint": "Things that are put (став-) out (вы-) for people to see.", "gender": "f", "pair": null},
+    {"id": "s2u01w22", "ru": "кома́нда", "en": "team", "pos": "noun", "hint": "It also means 'command', but in sport it is your team.", "gender": "f", "pair": null},
+    {"id": "s2u01w23", "ru": "обяза́тельно", "en": "definitely, without fail", "pos": "adv", "hint": "The word that turns a plan into a promise.", "gender": null, "pair": null},
+    {"id": "s2u01w24", "ru": "наве́рное", "en": "probably", "pos": "adv", "hint": "Set off by commas in writing. Useful when you prefer not to commit.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u01s01", "ru": "За́втра я бу́ду рисова́ть в па́рке.", "en": "Tomorrow I will be drawing in the park.", "focus": "рисова́ть", "distractors": ["нарисова́ть", "рису́ю", "рисова́л"]},
+    {"id": "s2u01s02", "ru": "В выходны́е мы бу́дем игра́ть в ша́хматы.", "en": "At the weekend we will play chess.", "focus": "бу́дем", "distractors": ["бу́ду", "бу́дут", "бу́дете"]},
+    {"id": "s2u01s03", "ru": "Послеза́втра у нас бу́дет трениро́вка.", "en": "The day after tomorrow we have a training session.", "focus": "бу́дет", "distractors": ["бу́дем", "бу́дут", "была́"]},
+    {"id": "s2u01s04", "ru": "Я обяза́тельно сфотографи́рую э́тот дом.", "en": "I will definitely photograph this building.", "focus": "сфотографи́рую", "distractors": ["сфотографи́ровать", "сфотографи́рует", "фотографи́ровать"]},
+    {"id": "s2u01s05", "ru": "Ве́чером мы встре́тимся на вы́ставке.", "en": "In the evening we will meet at the exhibition.", "focus": "встре́тимся", "distractors": ["встре́титься", "встре́чусь", "встре́тятся"]},
+    {"id": "s2u01s06", "ru": "Ты бу́дешь петь на конце́рте?", "en": "Will you be singing at the concert?", "focus": "петь", "distractors": ["спеть", "поёшь", "споёшь"]},
+    {"id": "s2u01s07", "ru": "Я немно́го отдохну́ и начну́ рабо́тать.", "en": "I will rest a little and start working.", "focus": "начну́", "distractors": ["нача́ть", "начнёт", "начина́ть"]},
+    {"id": "s2u01s08", "ru": "В суббо́ту они́ бу́дут пла́вать в бассе́йне.", "en": "On Saturday they will be swimming in the pool.", "focus": "бу́дут", "distractors": ["бу́дет", "бу́дем", "бу́дете"]},
+    {"id": "s2u01s09", "ru": "Что ты собира́ешься де́лать в воскресе́нье?", "en": "What are you planning to do on Sunday?", "focus": "собира́ешься", "distractors": ["собира́юсь", "собира́ется", "собира́ться"]},
+    {"id": "s2u01s10", "ru": "Наве́рное, я куплю́ но́вую гита́ру.", "en": "I will probably buy a new guitar.", "focus": "куплю́", "distractors": ["купи́ть", "ку́пит", "бу́ду купи́ть"]},
+    {"id": "s2u01s11", "ru": "Ле́том на́ша кома́нда пойдёт в похо́д.", "en": "In summer our team will go on a hike.", "focus": "пойдёт", "distractors": ["пойду́", "пойти́", "пойдём"]},
+    {"id": "s2u01s12", "ru": "За́втра у меня́ не бу́дет свобо́дного вре́мени.", "en": "Tomorrow I will not have any free time.", "focus": "бу́дет", "distractors": ["бу́ду", "бу́дут", "бу́дем"]}
+  ],
+  "drills": [
+    {"id": "s2u01d1", "kind": "transformation", "instruction": "Move it to the future: бу́ду plus the infinitive.",
+     "model": {"cue": "Я рису́ю.", "answer": "Я бу́ду рисова́ть."},
+     "items": [
+       {"cue": "Я пла́ваю.", "answer": "Я бу́ду пла́вать.", "distractors": ["Я бу́ду пла́ваю.", "Я бу́дет пла́вать.", "Я бу́ду попла́вать."]},
+       {"cue": "Ты поёшь.", "answer": "Ты бу́дешь петь.", "distractors": ["Ты бу́дешь спеть.", "Ты бу́дет петь.", "Ты бу́дешь поёшь."]},
+       {"cue": "Она́ танцу́ет.", "answer": "Она́ бу́дет танцева́ть.", "distractors": ["Она́ бу́дут танцева́ть.", "Она́ бу́дет танцу́ет.", "Она́ бу́дет станцева́ть."]},
+       {"cue": "Мы отдыха́ем.", "answer": "Мы бу́дем отдыха́ть.", "distractors": ["Мы бу́дем отдохну́ть.", "Мы бу́дете отдыха́ть.", "Мы бу́дем отдыха́ем."]},
+       {"cue": "Вы игра́ете в ша́хматы.", "answer": "Вы бу́дете игра́ть в ша́хматы.", "distractors": ["Вы бу́дут игра́ть в ша́хматы.", "Вы бу́дете игра́ете в ша́хматы.", "Вы бу́дете сыгра́ть в ша́хматы."]},
+       {"cue": "Они́ фотографи́руют.", "answer": "Они́ бу́дут фотографи́ровать.", "distractors": ["Они́ бу́дут сфотографи́ровать.", "Они́ бу́дет фотографи́ровать.", "Они́ бу́дут фотографи́руют."]}
+     ]},
+    {"id": "s2u01d2", "kind": "response", "instruction": "Promise it will get done: answer with the perfective future.",
+     "model": {"cue": "Ты напи́шешь план?", "answer": "Да, напишу́."},
+     "items": [
+       {"cue": "Ты нарису́ешь дом?", "answer": "Да, нарису́ю.", "distractors": ["Да, нарисова́ть.", "Да, нарису́ет.", "Да, бу́ду нарисова́ть."]},
+       {"cue": "Ты споёшь за́втра?", "answer": "Да, спою́.", "distractors": ["Да, спеть.", "Да, бу́ду спеть.", "Да, споёт."]},
+       {"cue": "Ты ку́пишь гита́ру?", "answer": "Да, куплю́.", "distractors": ["Да, ку́пит.", "Да, купи́ть.", "Да, бу́ду купи́ть."]},
+       {"cue": "Ты отдохнёшь в выходны́е?", "answer": "Да, отдохну́.", "distractors": ["Да, бу́ду отдохну́ть.", "Да, отдохнёт.", "Да, отдохну́ть."]},
+       {"cue": "Вы встре́титесь в суббо́ту?", "answer": "Да, встре́тимся.", "distractors": ["Да, встре́титься.", "Да, бу́дем встре́титься.", "Да, встре́тятся."]},
+       {"cue": "Вы начнёте послеза́втра?", "answer": "Да, начнём.", "distractors": ["Да, начну́т.", "Да, нача́ть.", "Да, бу́дем нача́ть."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u01i", "title": "Saturday, probably", "setting": "Two colleagues compare weekend plans beside the coffee machine.",
+    "lines": [
+      {"speaker": "А", "ru": "Что ты бу́дешь де́лать в выходны́е?", "en": "What are you doing at the weekend?"},
+      {"speaker": "Б", "ru": "В суббо́ту бу́ду отдыха́ть. А в воскресе́нье пойду́ на вы́ставку.", "en": "On Saturday I will be relaxing. And on Sunday I will go to an exhibition."},
+      {"speaker": "А", "ru": "На вы́ставку? Но ты не лю́бишь карти́ны.", "en": "An exhibition? But you do not like paintings."},
+      {"speaker": "Б", "ru": "Там бу́дут ста́рые гита́ры.", "en": "There will be old guitars there."},
+      {"speaker": "А", "ru": "Интере́сно! А кто ещё пойдёт?", "en": "Interesting! And who else is going?"},
+      {"speaker": "Б", "ru": "Наве́рное, О́льга. Мы встре́тимся в час в кафе́.", "en": "Olga, probably. We will meet at one in the café."},
+      {"speaker": "А", "ru": "А я собира́юсь на рыба́лку. Бу́ду весь день молча́ть.", "en": "And I am going fishing. I will be silent all day."},
+      {"speaker": "Б", "ru": "Отли́чный план!", "en": "Excellent plan!"}
+    ],
+    "questions": [
+      {"q": "What will the second speaker do on Saturday?", "choices": ["Go fishing", "Relax", "Visit an exhibition"], "answer": 1},
+      {"q": "What can you see at the exhibition?", "choices": ["Old guitars", "Paintings", "Photographs"], "answer": 0},
+      {"q": "How will the first speaker spend the day?", "choices": ["Singing", "Playing chess", "In silence"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s2u01o", "title": "The weekend alibi", "setting": "Office kitchen, Friday, 5 p.m.",
+    "brief": "Your cover is a keen amateur photographer. A friendly colleague wants to hear your weekend plans. Sound relaxed, keep one story, and say nothing about your quiet meeting on Sunday.",
+    "npc": {"name": "Ле́на", "role": "Colleague"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Наконе́ц пя́тница! Что ты бу́дешь де́лать в выходны́е?", "en": "Friday at last! What are you doing at the weekend?",
+       "replies": [
+         {"ru": "Бу́ду фотографи́ровать ста́рый го́род. Э́то моё хо́бби.", "en": "I will be photographing the old town. It is my hobby.", "quality": "good", "feedback": "Бу́ду plus an imperfective verb describes how you will fill the time, and it fits your cover.", "next": "n2"},
+         {"ru": "Пока́ не зна́ю. Наве́рное, бу́ду отдыха́ть.", "en": "I do not know yet. I will probably relax.", "quality": "ok", "feedback": "Natural, but vague. A concrete hobby makes a better story.", "next": "n3"},
+         {"ru": "Бу́ду сфотографи́ровать ста́рый го́род.", "en": "I will photograph the old town.", "quality": "bad", "feedback": "Бу́ду never takes a perfective infinitive. Say бу́ду фотографи́ровать.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Как интере́сно! А фотогра́фии пото́м пока́жешь?", "en": "How interesting! Will you show me the photos afterwards?",
+       "replies": [
+         {"ru": "Нет. Э́то секре́т.", "en": "No. It is a secret.", "quality": "bad", "feedback": "A hobby you refuse to show does not sound like a hobby. Now she is curious.", "next": "n4"},
+         {"ru": "Коне́чно! Покажу́ в понеде́льник.", "en": "Of course! I will show you on Monday.", "quality": "good", "feedback": "Покажу́ is one clear promise, and naming the day makes it believable.", "next": "n4"},
+         {"ru": "Да, бу́ду пока́зывать.", "en": "Yes, I will be showing them.", "quality": "ok", "feedback": "She understands, but this sounds like a repeated activity. For one promise use покажу́.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Про́сто отдыха́ть? А хо́бби у тебя́ есть?", "en": "Just relax? Do you have a hobby?",
+       "replies": [
+         {"ru": "Да, гита́ра. Но я игра́ю пло́хо.", "en": "Yes, the guitar. But I play badly.", "quality": "ok", "feedback": "Modest and natural, but your cover is photography. Two hobbies are harder to remember.", "next": "n4"},
+         {"ru": "Да, фотогра́фия. За́втра бу́ду фотографи́ровать парк.", "en": "Yes, photography. Tomorrow I will be photographing the park.", "quality": "good", "feedback": "You are back on your cover story, with a plan to match.", "next": "n4"},
+         {"ru": "Нет. Почему́ ты спра́шиваешь?", "en": "No. Why do you ask?", "quality": "bad", "feedback": "It was only small talk. A question like this makes you look guarded.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Слу́шай, в воскресе́нье мы собира́емся в похо́д. Пойдёшь с на́ми?", "en": "Listen, on Sunday we are planning a hike. Will you come with us?",
+       "replies": [
+         {"ru": "Спаси́бо, но в воскресе́нье у меня́ трениро́вка.", "en": "Thank you, but on Sunday I have a training session.", "quality": "good", "feedback": "Thanks first, then a short, dull reason. Hard to argue with.", "next": "n5"},
+         {"ru": "Нет, я не пойду́.", "en": "No, I will not go.", "quality": "ok", "feedback": "Correct, but blunt. A refusal needs спаси́бо and a small reason.", "next": "n6"},
+         {"ru": "Не могу́. В воскресе́нье у меня́ та́йная встре́ча.", "en": "I cannot. On Sunday I have a secret meeting.", "quality": "bad", "feedback": "You have just announced the one thing you had to hide.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Жаль! А что за трениро́вка?", "en": "Pity! What kind of training?",
+       "replies": [
+         {"ru": "Кака́я трениро́вка?", "en": "What training?", "quality": "bad", "feedback": "You mentioned it a moment ago. Keep your story straight.", "next": "n6"},
+         {"ru": "Про́сто спорт.", "en": "Just sport.", "quality": "ok", "feedback": "Acceptable, but such a thin answer invites another question.", "next": "n6"},
+         {"ru": "Бу́ду пла́вать в бассе́йне. А пото́м немно́го отдохну́.", "en": "I will be swimming at the pool. And then I will rest a little.", "quality": "good", "feedback": "An activity with бу́ду, then one completed step with a perfective verb. Well built.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ну хорошо́. В понеде́льник расска́жешь, как всё прошло́?", "en": "All right then. Will you tell me on Monday how it all went?",
+       "replies": [
+         {"ru": "Обяза́тельно расскажу́. Хоро́ших выходны́х!", "en": "I definitely will. Have a good weekend!", "quality": "good", "feedback": "A perfective promise and the standard Friday goodbye.", "next": "END"},
+         {"ru": "Да, в понеде́льник расска́зываю.", "en": "Yes, on Monday I am telling you.", "quality": "bad", "feedback": "The present tense does not work as a promise here. Use расскажу́.", "next": "END"},
+         {"ru": "Да. Пока́.", "en": "Yes. Bye.", "quality": "ok", "feedback": "Fine, but a warmer goodbye costs nothing and is remembered kindly.", "next": "END"}
+       ]}
+    ]
+  }
+}

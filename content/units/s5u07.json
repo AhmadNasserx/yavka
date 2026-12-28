@@ -1,0 +1,141 @@
+{
+  "id": "s5u07", "stage": 5, "order": 7,
+  "title": "The reading room", "titleRu": "Чита́льный зал",
+  "goal": "Read literary prose with its bookish words, participial chains and inverted word order, and borrow a little of it.",
+  "briefing": {
+    "title": "How a sentence learns to walk backwards",
+    "blocks": [
+      {"kind": "text", "text": "Neutral Russian puts the known thing first and the news last. A narrator likes to open with the verb instead: the scene moves before we see who is in it. Adjectives may also slip behind their noun, which slows the voice down."},
+      {"kind": "example", "ru": "Шёл по пусто́й у́лице челове́к с фонарём.", "en": "Down the empty street came a man with a lantern."},
+      {"kind": "text", "text": "Written prose also packs clauses into participles. After the noun, a participial phrase sits between commas and agrees with that noun in gender, number and case, however far it has wandered."},
+      {"kind": "example", "ru": "Он вспо́мнил дом, постро́енный де́дом и давно́ про́данный.", "en": "He remembered the house, built by his grandfather and sold long ago."},
+      {"kind": "table", "rows": [["bookish", "everyday"], ["и́бо", "потому́ что"], ["не́когда", "когда́-то"], ["поро́й", "иногда́"], ["внима́ть", "слу́шать"], ["изре́чь", "сказа́ть"], ["тще́тно", "напра́сно"]]},
+      {"kind": "tip", "text": "Не́когда has two lives. Не́когда он жил здесь means 'he once lived here', but мне не́когда means 'I have no time'. A dative person nearby gives the second one away."},
+      {"kind": "tip", "text": "In speech, one bookish word is a raised eyebrow. Мой брат изрёк is almost always a joke about his importance."}
+    ]
+  },
+  "words": [
+    {"id": "s5u07w01", "ru": "безмо́лвие", "en": "deep silence, wordlessness", "pos": "noun", "hint": "Без (without) plus молв- (speech). Deeper than тишина́.", "gender": "n", "pair": null},
+    {"id": "s5u07w02", "ru": "су́мрак", "en": "gloom, half-dark", "pos": "noun", "hint": "Мрак (darkness) is inside; су́мерки (dusk) is a cousin.", "gender": "m", "pair": null},
+    {"id": "s5u07w03", "ru": "ма́рево", "en": "haze, shimmer", "pos": "noun", "hint": "The trembling air over a hot road or a river.", "gender": "n", "pair": null},
+    {"id": "s5u07w04", "ru": "отголо́сок", "en": "echo, lingering trace", "pos": "noun", "hint": "Го́лос (voice) is inside. Plural: отголо́ски.", "gender": "m", "pair": null},
+    {"id": "s5u07w05", "ru": "преда́ние", "en": "legend handed down", "pos": "noun", "hint": "Something passed on (пе́редано) from one generation to the next.", "gender": "n", "pair": null},
+    {"id": "s5u07w06", "ru": "стра́нник", "en": "wanderer, pilgrim", "pos": "noun", "hint": "A shared root with страна́: one who walks through lands.", "gender": "m", "pair": null},
+    {"id": "s5u07w07", "ru": "незри́мый", "en": "unseen, invisible", "pos": "adj", "hint": "Зре́ние is eyesight. The everyday word is неви́димый.", "gender": null, "pair": null},
+    {"id": "s5u07w08", "ru": "обветша́лый", "en": "dilapidated, worn by age", "pos": "adj", "hint": "From ве́тхий, decrepit. Houses, fences, coats.", "gender": null, "pair": null},
+    {"id": "s5u07w09", "ru": "исполи́нский", "en": "gigantic", "pos": "adj", "hint": "Исполи́н is a giant from old tales.", "gender": null, "pair": null},
+    {"id": "s5u07w10", "ru": "томи́тельный", "en": "agonisingly slow, wearying", "pos": "adj", "hint": "Pairs well with ожида́ние and часы́.", "gender": null, "pair": null},
+    {"id": "s5u07w11", "ru": "багро́вый", "en": "deep crimson", "pos": "adj", "hint": "For sunsets and angry faces, not for sports cars.", "gender": null, "pair": null},
+    {"id": "s5u07w12", "ru": "угрю́мый", "en": "sullen, grim", "pos": "adj", "hint": "People, houses and landscapes can all be угрю́мые.", "gender": null, "pair": null},
+    {"id": "s5u07w13", "ru": "внима́ть", "en": "to listen intently, to heed", "pos": "verb", "hint": "Takes the dative. Внима́ние (attention) is the relative.", "gender": null, "pair": "внять"},
+    {"id": "s5u07w14", "ru": "воцари́ться", "en": "to set in, to begin to reign", "pos": "verb", "hint": "Царь (tsar) is inside. Usually with тишина́ or поря́док.", "gender": null, "pair": "воцаря́ться"},
+    {"id": "s5u07w15", "ru": "брести́", "en": "to trudge, to plod along", "pos": "verb", "hint": "Past: брёл, брела́. Slow and tired, often without a goal.", "gender": null, "pair": null},
+    {"id": "s5u07w16", "ru": "мерца́ть", "en": "to glimmer, to flicker", "pos": "verb", "hint": "Stars, candles and distant windows do it.", "gender": null, "pair": null},
+    {"id": "s5u07w17", "ru": "поме́ркнуть", "en": "to grow dim, to fade", "pos": "verb", "hint": "Past: поме́рк, поме́ркла. Glory can fade this way too.", "gender": null, "pair": "ме́ркнуть"},
+    {"id": "s5u07w18", "ru": "изре́чь", "en": "to pronounce solemnly", "pos": "verb", "hint": "Речь (speech) is inside. Now mostly ironic.", "gender": null, "pair": "изрека́ть"},
+    {"id": "s5u07w19", "ru": "поро́й", "en": "at times", "pos": "adv", "hint": "From пора́, time. A softer иногда́.", "gender": null, "pair": null},
+    {"id": "s5u07w20", "ru": "не́когда", "en": "once, in times past", "pos": "adv", "hint": "Do not confuse it with никогда́, never.", "gender": null, "pair": null},
+    {"id": "s5u07w21", "ru": "тще́тно", "en": "in vain", "pos": "adv", "hint": "Often opens the sentence: Тще́тно он ждал.", "gender": null, "pair": null},
+    {"id": "s5u07w22", "ru": "и́бо", "en": "for, because", "pos": "conj", "hint": "Never starts an answer to 'why'. It adds a reason after a comma.", "gender": null, "pair": null},
+    {"id": "s5u07w23", "ru": "сло́вно", "en": "as if, like", "pos": "conj", "hint": "Сло́во is visible inside. A comma usually comes before it.", "gender": null, "pair": null},
+    {"id": "s5u07w24", "ru": "ка́нуть в Ле́ту", "en": "to vanish into oblivion", "pos": "phrase", "hint": "Ле́та is Lethe, the river of forgetting in Greek myth. Ка́нуть is an old verb for dropping into water.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s5u07s01", "ru": "Над реко́й, уже́ поме́ркшей, стоя́ло ма́рево, сло́вно го́род дыша́л во сне.", "en": "Over the river, already dimmed, hung a haze, as if the city were breathing in its sleep.", "focus": "поме́ркшей", "distractors": ["поме́ркшая", "поме́ркшую", "поме́ркший"]},
+    {"id": "s5u07s02", "ru": "И воцари́лось безмо́лвие, наруша́емое лишь скри́пом обветша́лой ле́стницы на черда́к.", "en": "And silence set in, broken only by the creak of the worn-out stairs to the attic.", "focus": "наруша́емое", "distractors": ["наруша́ющее", "наруша́емая", "наруша́я"]},
+    {"id": "s5u07s03", "ru": "Брёл по доро́ге стра́нник, не замеча́вший ни дождя́, ни су́мрака.", "en": "Along the road trudged a wanderer who noticed neither the rain nor the gloom.", "focus": "замеча́вший", "distractors": ["замеча́вшего", "замеча́вшему", "замеча́вшие"]},
+    {"id": "s5u07s04", "ru": "Не́когда здесь шуме́ла я́рмарка, от кото́рой оста́лись одни́ отголо́ски в пе́снях.", "en": "A fair once bustled here, of which only echoes in songs remain.", "focus": "Не́когда", "distractors": ["Никогда́", "Не́куда", "Ниотку́да"]},
+    {"id": "s5u07s05", "ru": "Тще́тно внима́л он ка́ждому шо́роху: долгожда́нные шаги́ так и не послы́шались.", "en": "In vain did he listen to every rustle: the long-awaited footsteps never came.", "focus": "ка́ждому шо́роху", "distractors": ["ка́ждый шо́рох", "ка́ждого шо́роха", "ка́ждым шо́рохом"]},
+    {"id": "s5u07s06", "ru": "Спо́рить с ней никто́ не стал, и́бо сло́во её бы́ло зако́ном.", "en": "No one chose to argue with her, for her word was law.", "focus": "и́бо", "distractors": ["ли́бо", "не́жели", "тще́тно"]},
+    {"id": "s5u07s07", "ru": "Изрёк э́то ста́рый смотри́тель и, погаси́в ла́мпу, исче́з в темноте́.", "en": "Thus spoke the old caretaker and, having put out the lamp, vanished into the darkness.", "focus": "погаси́в", "distractors": ["погаси́вший", "погаси́вшая", "погаси́ть"]},
+    {"id": "s5u07s08", "ru": "Багро́вый зака́т, отрази́вшийся в о́кнах библиоте́ки, горе́л в них ещё до́лго.", "en": "The crimson sunset, reflected in the library windows, went on burning in them for a long time.", "focus": "отрази́вшийся", "distractors": ["отрази́вшаяся", "отрази́вшегося", "отрази́вшимся"]},
+    {"id": "s5u07s09", "ru": "Дом, не́когда принадлежа́вший купцу́, каза́лся угрю́мым и почти́ исполи́нским.", "en": "The house, once the property of a merchant, seemed grim and almost gigantic.", "focus": "принадлежа́вший", "distractors": ["принадлежа́вшего", "принадлежа́вшему", "принадлежа́вшим"]},
+    {"id": "s5u07s10", "ru": "Поро́й в тишине́ ему́ чу́дилось незри́мое прису́тствие пре́жних чита́телей.", "en": "At times, in the quiet, he seemed to sense the unseen presence of former readers.", "focus": "чу́дилось", "distractors": ["чу́дился", "чу́дилась", "чу́дились"]},
+    {"id": "s5u07s11", "ru": "Тяну́лись томи́тельные часы́, а за окно́м всё мерца́л оди́н-еди́нственный фона́рь.", "en": "The weary hours dragged on, and outside the window a single street lamp kept flickering.", "focus": "Тяну́лись", "distractors": ["Тяну́лся", "Тяну́лось", "Тяну́лась"]},
+    {"id": "s5u07s12", "ru": "Преда́ние об э́той ру́кописи давно́ бы ка́нуло в Ле́ту, е́сли бы не библиоте́карь.", "en": "The legend of this manuscript would long ago have sunk into oblivion, had it not been for the librarian.", "focus": "ка́нуло", "distractors": ["ка́нул", "ка́нула", "ка́нет"]}
+  ],
+  "drills": [
+    {"id": "s5u07d1", "kind": "transformation", "instruction": "Fold the кото́рый clause into a participle.",
+     "model": {"cue": "дом, кото́рый стоя́л на холме́", "answer": "дом, стоя́вший на холме́"},
+     "items": [
+       {"cue": "стра́нник, кото́рый идёт по́лем", "answer": "стра́нник, иду́щий по́лем", "distractors": ["стра́нник, ше́дший по́лем", "стра́нник, идя́ по́лем", "стра́нник, иду́щего по́лем"]},
+       {"cue": "письмо́, кото́рое написа́ла ба́бушка", "answer": "письмо́, напи́санное ба́бушкой", "distractors": ["письмо́, написа́вшее ба́бушкой", "письмо́, напи́санная ба́бушкой", "письмо́, напи́санное ба́бушка"]},
+       {"cue": "свеча́, кото́рая пога́сла на ветру́", "answer": "свеча́, пога́сшая на ветру́", "distractors": ["свеча́, пога́сший на ветру́", "свеча́, га́снущая на ветру́", "свеча́, пога́снув на ветру́"]},
+       {"cue": "голоса́, кото́рые звуча́т в саду́", "answer": "голоса́, звуча́щие в саду́", "distractors": ["голоса́, звуча́вшие в саду́", "голоса́, звуча́щий в саду́", "голоса́, звуча́ в саду́"]},
+       {"cue": "кни́га, кото́рую все забы́ли", "answer": "кни́га, все́ми забы́тая", "distractors": ["кни́га, все́ми забы́вшая", "кни́га, все забы́тая", "кни́га, все́ми забы́тую"]},
+       {"cue": "стари́к, кото́рый ничего́ не сказа́л", "answer": "стари́к, ничего́ не сказа́вший", "distractors": ["стари́к, ничего́ не ска́занный", "стари́к, ничего́ не говоря́щий", "стари́к, ничего́ не сказа́вшего"]}
+     ]},
+    {"id": "s5u07d2", "kind": "substitution", "instruction": "Lift the register: use the bookish word and adjust the grammar.",
+     "model": {"cue": "Иногда́ он молча́л.", "answer": "Поро́й он молча́л."},
+     "items": [
+       {"cue": "Он слу́шал пе́сню.", "answer": "Он внима́л пе́сне.", "distractors": ["Он внима́л пе́сню.", "Он внима́л пе́сней.", "Он мерца́л пе́сне."]},
+       {"cue": "Она́ ушла́, потому́ что уста́ла.", "answer": "Она́ ушла́, и́бо уста́ла.", "distractors": ["Она́ ушла́, да́бы уста́ла.", "Она́ ушла́, поро́й уста́ла.", "Она́ ушла́, тще́тно уста́ла."]},
+       {"cue": "Когда́-то тут жил купе́ц.", "answer": "Не́когда тут жил купе́ц.", "distractors": ["Никогда́ тут жил купе́ц.", "Не́куда тут жил купе́ц.", "Отны́не тут жил купе́ц."]},
+       {"cue": "Он ме́дленно шёл домо́й.", "answer": "Он брёл домо́й.", "distractors": ["Он брела́ домо́й.", "Он бредёт домо́й.", "Он брёл до́ма."]},
+       {"cue": "Она́ ва́жно сказа́ла: «Пора́».", "answer": "Она́ изрекла́: «Пора́».", "distractors": ["Она́ изрёк: «Пора́».", "Она́ вняла́: «Пора́».", "Она́ изре́чь: «Пора́»."]},
+       {"cue": "Наступи́ла по́лная тишина́.", "answer": "Воцари́лось безмо́лвие.", "distractors": ["Воцари́лась безмо́лвие.", "Воцари́лся безмо́лвие.", "Воцари́ло безмо́лвие."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u07i", "title": "One changed word", "setting": "An evening reading in a small library. In the back row, two listeners follow the text with a pencil.",
+    "lines": [
+      {"speaker": "Чтец", "ru": "Не́когда стоя́л на краю́ го́рода обветша́лый дом, о кото́ром ходи́ло стра́нное преда́ние.", "en": "Once there stood on the edge of the town a crumbling house of which a strange legend was told."},
+      {"speaker": "Чтец", "ru": "Поро́й в его́ о́кнах мерца́л свет, хотя́ никто́ там давно́ уже́ не жил.", "en": "At times a light flickered in its windows, though no one had lived there for a long while."},
+      {"speaker": "Ли́дия", "ru": "Стра́нно. У меня́ в кни́ге напеча́тано: «горе́л свет».", "en": "Odd. In my copy it is printed: 'a light burned'."},
+      {"speaker": "Марк", "ru": "Зна́чит, он замени́л сло́во наме́ренно. Е́сли свет мерца́ет, встре́ча перено́сится.", "en": "Then he changed the word on purpose. If the light flickers, the meeting is being moved."},
+      {"speaker": "Ли́дия", "ru": "И на како́й же час её перенесли́?", "en": "And what hour has it been moved to?"},
+      {"speaker": "Марк", "ru": "Слу́шайте да́льше. Сейча́с он назовёт вре́мя, не меня́я то́на.", "en": "Keep listening. He is about to name the time without changing his tone."},
+      {"speaker": "Чтец", "ru": "И в по́лночь, когда́ поме́ркла после́дняя свеча́, воцари́лось безмо́лвие.", "en": "And at midnight, when the last candle had grown dim, silence set in."},
+      {"speaker": "Ли́дия", "ru": "В по́лночь? Библиоте́ка закрыва́ется в де́вять. Рома́нтика рома́нтикой, но замо́к там настоя́щий.", "en": "Midnight? The library closes at nine. Romance is all very well, but the lock on that door is real."}
+    ],
+    "questions": [
+      {"q": "What did the reader change?", "choices": ["The ending of the story", "The verb describing the light", "The name of the town"], "answer": 1},
+      {"q": "What does the change mean, according to Mark?", "choices": ["The house is being watched", "The reader has lost his place", "The meeting has been rescheduled"], "answer": 2},
+      {"q": "What problem does Lidia see with the new time?", "choices": ["The library will be shut by then", "Her last train leaves at nine", "She has no candle"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s5u07o", "title": "The only copy", "setting": "A small library ten minutes before closing. Green lamps, tall shelves, one librarian.",
+    "brief": "Your cover is a translator with old-fashioned taste. Win over the librarian and see the rare copy. Speak well, but do not perform.",
+    "npc": {"name": "Кла́вдия Семёновна", "role": "Librarian"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый ве́чер. Мы ско́ро закрыва́емся. Что и́щете вы в столь по́здний час?", "en": "Good evening. We are closing soon. What are you looking for at so late an hour?",
+       "replies": [
+         {"ru": "Мне ну́жен оди́н ста́рый рома́н, его́ ма́ло кто по́мнит.", "en": "I need an old novel, few people remember it.", "quality": "ok", "feedback": "Clear and natural. She spoke in a more polished tone, though, and you did not pick it up.", "next": "n2"},
+         {"ru": "До́брый ве́чер. Ищу́ рома́н, незаслу́женно забы́тый чита́телями.", "en": "Good evening. I am looking for a novel undeservedly forgotten by readers.", "quality": "good", "feedback": "A participial phrase in the right case, and quiet respect for the book. She puts down her keys.", "next": "n2"},
+         {"ru": "Ищу́ рома́н, незаслу́женно забы́тая чита́телями.", "en": "I am looking for a novel undeservedly forgotten by readers (wrong gender).", "quality": "bad", "feedback": "Рома́н is masculine: забы́тый. The participle must agree with its noun.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Как любопы́тно. И чем же он вас так привлёк?", "en": "How curious. And what drew you to it so?",
+       "replies": [
+         {"ru": "Да там сюже́т про́сто бо́мба, е́сли че́стно.", "en": "Well, the plot is just dynamite, to be honest.", "quality": "bad", "feedback": "Party talk in a reading room. The words are fine, the room is wrong.", "next": "n3"},
+         {"ru": "Мне нра́вится, как он напи́сан.", "en": "I like the way it is written.", "quality": "ok", "feedback": "Honest and correct, but it tells her nothing about you as a reader.", "next": "n4"},
+         {"ru": "Языко́м. Есть в нём фра́зы, кото́рые хо́чется перечи́тывать вслух.", "en": "By its language. There are phrases in it that one wants to reread aloud.", "quality": "good", "feedback": "Языко́м answers чем in the same case, and есть в нём is a gentle inversion.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Прости́те, что? Изъясня́ются ны́нче поро́й весьма́ зага́дочно.", "en": "I beg your pardon? People express themselves rather mysteriously these days.",
+       "replies": [
+         {"ru": "Прошу́ проще́ния. Я хочу́ сказа́ть, что сюже́т в нём великоле́пен.", "en": "I beg your pardon. I mean that its plot is magnificent.", "quality": "good", "feedback": "The short form великоле́пен brings the tone back to where she lives.", "next": "n4"},
+         {"ru": "Сюже́т о́чень хоро́ший, вот и всё.", "en": "The plot is very good, that's all.", "quality": "ok", "feedback": "The meaning is repaired, but вот и всё closes the conversation you need.", "next": "n4"},
+         {"ru": "Внемли́те же мне, о храни́тельница книг!", "en": "Hearken unto me, O keeper of the books!", "quality": "bad", "feedback": "From one ditch into the other. This is theatre, and she may think you are mocking her.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Сохрани́лся у нас оди́н экземпля́р. Выдаю́ его́ неохо́тно, и́бо страни́цы о́чень ве́тхи.", "en": "One copy has survived here. I lend it reluctantly, for the pages are very fragile.",
+       "replies": [
+         {"ru": "Мне не́когда ждать, дава́йте его́ сюда́.", "en": "I have no time to wait, hand it over.", "quality": "bad", "feedback": "With мне, не́когда means 'no time', not 'once upon a time'. And the tone would close any archive.", "next": "n5"},
+         {"ru": "Понима́ю. Позво́льте взгляну́ть на него́ здесь, не вынося́ из за́ла.", "en": "I understand. Allow me to look at it here, without taking it out of the room.", "quality": "good", "feedback": "Позво́льте plus an infinitive suits her, and the offer removes her worry.", "next": "n5"},
+         {"ru": "Я бу́ду листа́ть его́ о́чень аккура́тно.", "en": "I will turn the pages very carefully.", "quality": "ok", "feedback": "A good promise in plain words. Offering to stay in the room would persuade her more.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Сперва́ скажи́те, отку́да вы о нём узна́ли. По́мнят э́тот рома́н едини́цы.", "en": "First tell me how you heard of it. Only a handful of people remember this novel.",
+       "replies": [
+         {"ru": "Из письма́, случа́йно на́йденного в одно́й ста́рой кни́ге.", "en": "From a letter found by chance in an old book.", "quality": "good", "feedback": "Письма́ is genitive, so на́йденного is too. A small mystery, and a harmless one.", "next": "n6"},
+         {"ru": "От челове́ка, и́мя кото́рого я назва́ть не могу́.", "en": "From a person whose name I cannot reveal.", "quality": "bad", "feedback": "Flawless grammar, ruined cover. Nothing makes a librarian more curious than a nameless man.", "next": "n6"},
+         {"ru": "Из одного́ письма́. Оно́ лежа́ло в ста́рой кни́ге.", "en": "From a letter. It was lying in an old book.", "quality": "ok", "feedback": "Two short sentences do the job, though one participle would have joined them neatly.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Что ж, вот он. Чита́йте, а я пока́ погашу́ свет в коридо́ре.", "en": "Well then, here it is. Read, and meanwhile I will put out the light in the corridor.",
+       "replies": [
+         {"ru": "Гаси́те, мне всё равно́.", "en": "Go ahead, I don't care.", "quality": "bad", "feedback": "Мне всё равно́ is 'I don't care', which is a poor thank-you for a rare book.", "next": "END"},
+         {"ru": "Спаси́бо большо́е, я бы́стро.", "en": "Thanks a lot, I'll be quick.", "quality": "ok", "feedback": "Friendly and natural, a shade too brisk for the moment.", "next": "END"},
+         {"ru": "Благодарю́ вас. Постара́юсь не задержа́ть вас надо́лго.", "en": "Thank you. I will try not to keep you long.", "quality": "good", "feedback": "Благодарю́ вас matches her style, and the promise shows you noticed the hour.", "next": "END"}
+       ]}
+    ]
+  }
+}

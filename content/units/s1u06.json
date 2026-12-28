@@ -1,0 +1,140 @@
+{
+  "id": "s1u06", "stage": 1, "order": 6,
+  "title": "Daily pattern", "titleRu": "Распоря́док дня",
+  "goal": "Describe your day, name the days of the week and say what happens at what time.",
+  "briefing": {
+    "title": "One present tense, two sets of endings",
+    "blocks": [
+      {"kind": "text", "text": "Russian has a single present tense. Я чита́ю means both 'I read' and 'I am reading'. The ending shows who is acting, and almost every verb follows one of two patterns."},
+      {"kind": "table", "rows": [["", "чита́ть (to read)", "говори́ть (to speak)"], ["я", "чита́ю", "говорю́"], ["ты", "чита́ешь", "говори́шь"], ["он, она́", "чита́ет", "говори́т"], ["мы", "чита́ем", "говори́м"], ["вы", "чита́ете", "говори́те"], ["они́", "чита́ют", "говоря́т"]]},
+      {"kind": "text", "text": "Three verbs to watch: встава́ть loses -ва- (я встаю́, он встаёт), спать gains an л in the first form only (я сплю, ты спишь, они́ спят), and смотре́ть moves its stress (я смотрю́, ты смо́тришь)."},
+      {"kind": "table", "rows": [["Day or time", "When?"], ["понеде́льник", "в понеде́льник"], ["среда́", "в сре́ду"], ["суббо́та", "в суббо́ту"], ["час", "в час"], ["два часа́", "в два часа́"], ["семь часо́в", "в семь часо́в"]]},
+      {"kind": "example", "ru": "В пя́тницу ве́чером я чита́ю.", "en": "On Friday evening I read."},
+      {"kind": "tip", "text": "Parts of the day need no preposition: у́тром, днём, ве́чером, но́чью. And Tuesday gets a helping vowel, во вто́рник, because в вто́рник is hard to say even for locals."}
+    ]
+  },
+  "words": [
+    {"id": "s1u06w01", "ru": "у́тро", "en": "morning", "pos": "noun", "hint": "You know it from до́брое у́тро. 'In the morning' is у́тром.", "gender": "n", "pair": null},
+    {"id": "s1u06w02", "ru": "день", "en": "day", "pos": "noun", "hint": "The е drops out in other forms: днём, 'in the daytime'.", "gender": "m", "pair": null},
+    {"id": "s1u06w03", "ru": "ве́чер", "en": "evening", "pos": "noun", "hint": "'In the evening' is ве́чером.", "gender": "m", "pair": null},
+    {"id": "s1u06w04", "ru": "ночь", "en": "night", "pos": "noun", "hint": "A distant cousin of English 'night'. 'At night' is но́чью.", "gender": "f", "pair": null},
+    {"id": "s1u06w05", "ru": "час", "en": "hour, o'clock", "pos": "noun", "hint": "On its own, в час means 'at one o'clock'. The plural часы́ also means a watch or clock.", "gender": "m", "pair": null},
+    {"id": "s1u06w06", "ru": "понеде́льник", "en": "Monday", "pos": "noun", "hint": "Days of the week take a small letter in Russian.", "gender": "m", "pair": null},
+    {"id": "s1u06w07", "ru": "вто́рник", "en": "Tuesday", "pos": "noun", "hint": "Related to второ́й, 'second': the second day of the week.", "gender": "m", "pair": null},
+    {"id": "s1u06w08", "ru": "среда́", "en": "Wednesday", "pos": "noun", "hint": "Related to середи́на, 'middle': midweek. Stress jumps in в сре́ду.", "gender": "f", "pair": null},
+    {"id": "s1u06w09", "ru": "четве́рг", "en": "Thursday", "pos": "noun", "hint": "Related to четы́ре: day four.", "gender": "m", "pair": null},
+    {"id": "s1u06w10", "ru": "пя́тница", "en": "Friday", "pos": "noun", "hint": "Related to пять: day five.", "gender": "f", "pair": null},
+    {"id": "s1u06w11", "ru": "суббо́та", "en": "Saturday", "pos": "noun", "hint": "Shares its origin with 'Sabbath'.", "gender": "f", "pair": null},
+    {"id": "s1u06w12", "ru": "воскресе́нье", "en": "Sunday", "pos": "noun", "hint": null, "gender": "n", "pair": null},
+    {"id": "s1u06w13", "ru": "де́лать", "en": "to do, to make", "pos": "verb", "hint": "Что ты де́лаешь? is the question to expect from every neighbour.", "gender": null, "pair": "сде́лать"},
+    {"id": "s1u06w14", "ru": "встава́ть", "en": "to get up", "pos": "verb", "hint": "Я встаю́, ты встаёшь: the -ва- disappears.", "gender": null, "pair": "встать"},
+    {"id": "s1u06w15", "ru": "за́втракать", "en": "to have breakfast", "pos": "verb", "hint": "One verb for the whole phrase, no 'have' needed. Lunch works the same way: обе́дать.", "gender": null, "pair": "поза́втракать"},
+    {"id": "s1u06w16", "ru": "рабо́тать", "en": "to work", "pos": "verb", "hint": "First pattern, just like чита́ть: я рабо́таю, они́ рабо́тают.", "gender": null, "pair": null},
+    {"id": "s1u06w17", "ru": "у́жинать", "en": "to have dinner", "pos": "verb", "hint": null, "gender": null, "pair": "поу́жинать"},
+    {"id": "s1u06w18", "ru": "гуля́ть", "en": "to go for a walk, to stroll", "pos": "verb", "hint": "Walking for pleasure, with no destination. Excellent cover for looking around.", "gender": null, "pair": "погуля́ть"},
+    {"id": "s1u06w19", "ru": "чита́ть", "en": "to read", "pos": "verb", "hint": "The model verb for the first pattern: -ю, -ешь, -ет.", "gender": null, "pair": "прочита́ть"},
+    {"id": "s1u06w20", "ru": "смотре́ть", "en": "to watch, to look", "pos": "verb", "hint": "Second pattern with moving stress: я смотрю́, он смо́трит.", "gender": null, "pair": "посмотре́ть"},
+    {"id": "s1u06w21", "ru": "говори́ть", "en": "to speak, to say", "pos": "verb", "hint": "The model verb for the second pattern: -ю, -ишь, -ит.", "gender": null, "pair": "сказа́ть"},
+    {"id": "s1u06w22", "ru": "спать", "en": "to sleep", "pos": "verb", "hint": "Я сплю, but ты спишь.", "gender": null, "pair": null},
+    {"id": "s1u06w23", "ru": "обы́чно", "en": "usually", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u06w24", "ru": "всегда́", "en": "always", "pos": "adv", "hint": null, "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u06s01", "ru": "Обы́чно я встаю́ в семь часо́в.", "en": "I usually get up at seven o'clock.", "focus": "встаю́", "distractors": ["встаёт", "встаём", "встаёшь"]},
+    {"id": "s1u06s02", "ru": "Что ты де́лаешь ве́чером?", "en": "What do you do in the evening?", "focus": "де́лаешь", "distractors": ["де́лает", "де́лаете", "де́лаю"]},
+    {"id": "s1u06s03", "ru": "А́нна чита́ет ка́ждый день.", "en": "Anna reads every day.", "focus": "чита́ет", "distractors": ["чита́ют", "чита́ешь", "чита́ю"]},
+    {"id": "s1u06s04", "ru": "Мы за́втракаем в во́семь.", "en": "We have breakfast at eight.", "focus": "за́втракаем", "distractors": ["за́втракают", "за́втракаете", "за́втракаю"]},
+    {"id": "s1u06s05", "ru": "В суббо́ту я до́ма.", "en": "On Saturday I am at home.", "focus": "суббо́ту", "distractors": ["суббо́та", "суббо́те", "суббо́той"]},
+    {"id": "s1u06s06", "ru": "Они́ говоря́т по-ру́сски.", "en": "They speak Russian.", "focus": "говоря́т", "distractors": ["говори́т", "говори́шь", "говори́те"]},
+    {"id": "s1u06s07", "ru": "Вы смо́трите телеви́зор ве́чером?", "en": "Do you watch television in the evening?", "focus": "смо́трите", "distractors": ["смо́трят", "смо́трит", "смо́тришь"]},
+    {"id": "s1u06s08", "ru": "Но́чью сосе́д не спит.", "en": "At night the neighbour does not sleep.", "focus": "спит", "distractors": ["спят", "спишь", "сплю"]},
+    {"id": "s1u06s09", "ru": "Ви́ктор всегда́ у́жинает в шесть.", "en": "Viktor always has dinner at six.", "focus": "у́жинает", "distractors": ["у́жинают", "у́жинаю", "у́жинаешь"]},
+    {"id": "s1u06s10", "ru": "В понеде́льник мы не рабо́таем.", "en": "On Monday we do not work.", "focus": "рабо́таем", "distractors": ["рабо́тает", "рабо́тают", "рабо́таю"]},
+    {"id": "s1u06s11", "ru": "В сре́ду они́ гуля́ют в па́рке.", "en": "On Wednesday they walk in the park.", "focus": "сре́ду", "distractors": ["среда́", "среде́", "средо́й"]},
+    {"id": "s1u06s12", "ru": "Сейча́с три часа́.", "en": "It is three o'clock now.", "focus": "часа́", "distractors": ["час", "часо́в", "часы́"]}
+  ],
+  "drills": [
+    {"id": "s1u06d1", "kind": "substitution", "instruction": "Put the person and the verb together. Match the ending.",
+     "model": {"cue": "я, чита́ть", "answer": "Я чита́ю."},
+     "items": [
+       {"cue": "ты, чита́ть", "answer": "Ты чита́ешь.", "distractors": ["Ты чита́ет.", "Ты чита́ю.", "Ты чита́ете."]},
+       {"cue": "мы, говори́ть", "answer": "Мы говори́м.", "distractors": ["Мы говоря́т.", "Мы говори́те.", "Мы говорю́."]},
+       {"cue": "они́, рабо́тать", "answer": "Они́ рабо́тают.", "distractors": ["Они́ рабо́тает.", "Они́ рабо́таем.", "Они́ рабо́таете."]},
+       {"cue": "он, спать", "answer": "Он спит.", "distractors": ["Он спят.", "Он сплю.", "Он спать."]},
+       {"cue": "я, встава́ть", "answer": "Я встаю́.", "distractors": ["Я встаёт.", "Я встава́ть.", "Я встаём."]},
+       {"cue": "вы, смотре́ть", "answer": "Вы смо́трите.", "distractors": ["Вы смо́трят.", "Вы смотрю́.", "Вы смо́тришь."]}
+     ]},
+    {"id": "s1u06d2", "kind": "response", "instruction": "Say when. Use the day or time in brackets.",
+     "model": {"cue": "Когда́ ты рабо́таешь? (пя́тница)", "answer": "В пя́тницу."},
+     "items": [
+       {"cue": "Когда́ ты гуля́ешь? (суббо́та)", "answer": "В суббо́ту.", "distractors": ["В суббо́та.", "В суббо́те.", "В суббо́той."]},
+       {"cue": "Когда́ вы рабо́таете? (вто́рник)", "answer": "Во вто́рник.", "distractors": ["Во вто́рнике.", "На вто́рнике.", "Во вто́рника."]},
+       {"cue": "Когда́ ты встаёшь? (семь)", "answer": "В семь часо́в.", "distractors": ["В семь часа́.", "В семь час.", "На семь часа́х."]},
+       {"cue": "Когда́ вы гуля́ете? (два)", "answer": "В два часа́.", "distractors": ["В два часо́в.", "В два час.", "В два часы́."]},
+       {"cue": "Когда́ ты чита́ешь? (ве́чер)", "answer": "Ве́чером.", "distractors": ["В ве́чер.", "В ве́чере.", "На ве́чер."]},
+       {"cue": "Когда́ сосе́д спит? (день)", "answer": "Днём.", "distractors": ["В день.", "В дне.", "На день."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u06i", "title": "The man from flat twelve", "setting": "Two people at a kitchen window watch a neighbour cross the courtyard.",
+    "lines": [
+      {"speaker": "А", "ru": "Кто э́то?", "en": "Who is that?"},
+      {"speaker": "Б", "ru": "Э́то наш сосе́д Ви́ктор.", "en": "That is our neighbour Viktor."},
+      {"speaker": "А", "ru": "Что он де́лает ка́ждый день?", "en": "What does he do every day?"},
+      {"speaker": "Б", "ru": "У́тром он гуля́ет, а днём спит.", "en": "In the morning he goes for a walk, and in the daytime he sleeps."},
+      {"speaker": "А", "ru": "Спит днём? А но́чью?", "en": "He sleeps in the daytime? And at night?"},
+      {"speaker": "Б", "ru": "Но́чью он рабо́тает. Он такси́ст.", "en": "At night he works. He is a taxi driver."},
+      {"speaker": "А", "ru": "И в воскресе́нье?", "en": "On Sunday too?"},
+      {"speaker": "Б", "ru": "Нет, в воскресе́нье он чита́ет до́ма.", "en": "No, on Sunday he reads at home."}
+    ],
+    "questions": [
+      {"q": "When does Viktor sleep?", "choices": ["At night", "In the daytime", "In the evening"], "answer": 1},
+      {"q": "Why does he keep such hours?", "choices": ["He drives a taxi", "He is a night guard", "He has a noisy neighbour"], "answer": 0},
+      {"q": "What does he do on Sunday?", "choices": ["He walks in the park", "He works", "He reads at home"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s1u06o", "title": "The man on the bench", "setting": "Courtyard bench, Tuesday, 7 p.m.",
+    "brief": "A retired neighbour wants to know your schedule. Your legend: up at seven, at work on weekdays in the daytime, at home in the evening and at the weekend. Tell it calmly and keep it consistent.",
+    "npc": {"name": "Вале́рий Ива́нович", "role": "Retired neighbour"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый ве́чер! Вы рабо́таете ка́ждый день?", "en": "Good evening! Do you work every day?",
+       "replies": [
+         {"ru": "До́брый ве́чер! Нет, в суббо́ту и в воскресе́нье я до́ма.", "en": "Good evening! No, on Saturday and Sunday I am at home.", "quality": "good", "feedback": "Polite, complete and exactly what the legend says.", "next": "n2"},
+         {"ru": "Нет, не ка́ждый день.", "en": "No, not every day.", "quality": "ok", "feedback": "Correct, but you skipped the greeting and left him wondering which days.", "next": "n2"},
+         {"ru": "До́брый ве́чер! Да, он рабо́тает.", "en": "Good evening! Yes, he works.", "quality": "bad", "feedback": "Он рабо́тает is 'he works'. He asked about you, so you need я рабо́таю.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "А когда́ вы встаёте?", "en": "And when do you get up?",
+       "replies": [
+         {"ru": "В семь.", "en": "At seven.", "quality": "ok", "feedback": "Perfectly correct. A question back would keep the chat friendly.", "next": "n4"},
+         {"ru": "Я всегда́ сплю.", "en": "I am always asleep.", "quality": "bad", "feedback": "Grammatically fine and very memorable. Memorable is the problem.", "next": "n3"},
+         {"ru": "Обы́чно в семь часо́в. А вы?", "en": "Usually at seven o'clock. And you?", "quality": "good", "feedback": "Обы́чно sounds relaxed, and now he can talk about himself.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Всегда́? А когда́ вы рабо́таете?", "en": "Always? And when do you work?",
+       "replies": [
+         {"ru": "Я рабо́таю но́чью.", "en": "I work at night.", "quality": "bad", "feedback": "Your legend works in the daytime. One joke has now become a second life.", "next": "n4"},
+         {"ru": "Э́то шу́тка. Я рабо́таю днём.", "en": "That was a joke. I work in the daytime.", "quality": "good", "feedback": "You closed the gap at once and went back to the legend.", "next": "n4"},
+         {"ru": "Днём.", "en": "In the daytime.", "quality": "ok", "feedback": "Right answer, but he is still puzzled about all that sleep.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "А я встаю́ в пять! У́тром я гуля́ю. А вы?", "en": "I get up at five! In the morning I go for a walk. And you?",
+       "replies": [
+         {"ru": "У́тром я гуля́ть.", "en": "In the morning I to walk.", "quality": "bad", "feedback": "Гуля́ть is the dictionary form. With я you need гуля́ю.", "next": "n5"},
+         {"ru": "У́тром я за́втракаю и чита́ю.", "en": "In the morning I have breakfast and read.", "quality": "good", "feedback": "Two ordinary habits, two correct endings.", "next": "n5"},
+         {"ru": "Нет, я не гуля́ю.", "en": "No, I do not go for walks.", "quality": "ok", "feedback": "Correct, but it closes the door. Say what you do instead.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "А что вы де́лаете ве́чером?", "en": "And what do you do in the evening?",
+       "replies": [
+         {"ru": "Ве́чером я до́ма.", "en": "In the evening I am at home.", "quality": "ok", "feedback": "Safe and true to the legend. One small detail would sound more natural.", "next": "n6"},
+         {"ru": "Ве́чером я у́жинаю и смотрю́ фильм.", "en": "In the evening I have dinner and watch a film.", "quality": "good", "feedback": "Pleasantly dull, with смотрю́ stressed on the end as it should be.", "next": "n6"},
+         {"ru": "А почему́ вы спра́шиваете?", "en": "And why are you asking?", "quality": "bad", "feedback": "Good Russian, wrong mood. He is making conversation, and you sound cornered.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "В суббо́ту мы игра́ем в ша́хматы. Вы игра́ете?", "en": "On Saturday we play chess. Do you play?",
+       "replies": [
+         {"ru": "Да, немно́го. Вы игра́ете у́тром и́ли днём?", "en": "Yes, a little. Do you play in the morning or in the afternoon?", "quality": "good", "feedback": "A regular chess game is the best way to become part of the courtyard.", "next": "END"},
+         {"ru": "В суббо́ту я рабо́таю.", "en": "On Saturday I work.", "quality": "bad", "feedback": "Your legend is at home on Saturdays. The bench remembers everything.", "next": "END"},
+         {"ru": "Нет, я не игра́ю.", "en": "No, I do not play.", "quality": "ok", "feedback": "Clear and correct, though he looks a little sad. Спаси́бо would have helped.", "next": "END"}
+       ]}
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "s1u08", "stage": 1, "order": 8,
+  "title": "The flat", "titleRu": "Кварти́ра",
+  "goal": "Describe rooms, furniture and colours, and talk about more than one of anything.",
+  "briefing": {
+    "title": "Adjectives copy the noun",
+    "blocks": [
+      {"kind": "text", "text": "A Russian adjective copies the gender and number of its noun. One look at the noun's ending usually tells you which form you need."},
+      {"kind": "table", "rows": [["", "new", "big", "blue"], ["он (стол)", "но́вый", "большо́й", "си́ний"], ["она́ (ла́мпа)", "но́вая", "больша́я", "си́няя"], ["оно́ (окно́)", "но́вое", "большо́е", "си́нее"], ["они́ (столы́)", "но́вые", "больши́е", "си́ние"]]},
+      {"kind": "text", "text": "For the plural, most masculine and feminine nouns take -ы, or -и after г, к, х, ж, ч, ш, щ and soft endings. Neuter -о becomes -а. The stress often moves, so learn the plural by ear."},
+      {"kind": "table", "rows": [["One", "Many"], ["ла́мпа", "ла́мпы"], ["ключ", "ключи́"], ["дверь", "две́ри"], ["окно́", "о́кна"], ["стена́", "сте́ны"], ["стул", "сту́лья"]]},
+      {"kind": "example", "ru": "Здесь бе́лые сте́ны и чёрная дверь.", "en": "There are white walls and a black door here."},
+      {"kind": "tip", "text": "Си́ний is never light blue. Light blue is голубо́й, and to a Russian eye they are two separate colours, like red and pink. If you describe a pale blue car as си́няя, people will look for the wrong car."}
+    ]
+  },
+  "words": [
+    {"id": "s1u08w01", "ru": "кварти́ра", "en": "flat, apartment", "pos": "noun", "hint": "Think of 'living quarters'.", "gender": "f", "pair": null},
+    {"id": "s1u08w02", "ru": "ко́мната", "en": "room", "pos": "noun", "hint": "The kitchen is not counted: a two-room flat has two rooms plus a kitchen.", "gender": "f", "pair": null},
+    {"id": "s1u08w03", "ru": "ку́хня", "en": "kitchen", "pos": "noun", "hint": "Close to German Küche. Location: на ку́хне.", "gender": "f", "pair": null},
+    {"id": "s1u08w04", "ru": "ва́нная", "en": "bathroom", "pos": "noun", "hint": "Looks like an adjective and changes like one: в ва́нной.", "gender": "f", "pair": null},
+    {"id": "s1u08w05", "ru": "окно́", "en": "window", "pos": "noun", "hint": "Plural о́кна: the stress jumps forward.", "gender": "n", "pair": null},
+    {"id": "s1u08w06", "ru": "дверь", "en": "door", "pos": "noun", "hint": "A distant relative of English 'door'. Feminine.", "gender": "f", "pair": null},
+    {"id": "s1u08w07", "ru": "стена́", "en": "wall", "pos": "noun", "hint": "Think of a wall made of stone.", "gender": "f", "pair": null},
+    {"id": "s1u08w08", "ru": "стол", "en": "table, desk", "pos": "noun", "hint": "Not a stool. The plural is столы́.", "gender": "m", "pair": null},
+    {"id": "s1u08w09", "ru": "стул", "en": "chair", "pos": "noun", "hint": "This is the one related to 'stool'. Irregular plural: сту́лья.", "gender": "m", "pair": null},
+    {"id": "s1u08w10", "ru": "крова́ть", "en": "bed", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s1u08w11", "ru": "шкаф", "en": "wardrobe, cupboard", "pos": "noun", "hint": "'In the wardrobe' is в шкафу́, with a special ending.", "gender": "m", "pair": null},
+    {"id": "s1u08w12", "ru": "ла́мпа", "en": "lamp", "pos": "noun", "hint": "A cognate that behaves: regular in every form.", "gender": "f", "pair": null},
+    {"id": "s1u08w13", "ru": "зе́ркало", "en": "mirror", "pos": "noun", "hint": "The plural moves the stress to the end: зеркала́.", "gender": "n", "pair": null},
+    {"id": "s1u08w14", "ru": "ключ", "en": "key", "pos": "noun", "hint": "Think of a clue: both open things up.", "gender": "m", "pair": null},
+    {"id": "s1u08w15", "ru": "цвет", "en": "colour", "pos": "noun", "hint": "Како́го цве́та? is 'What colour?'. The plural is цвета́.", "gender": "m", "pair": null},
+    {"id": "s1u08w16", "ru": "большо́й", "en": "big", "pos": "adj", "hint": "As in Большо́й теа́тр, the Bolshoi.", "gender": null, "pair": null},
+    {"id": "s1u08w17", "ru": "ма́ленький", "en": "small", "pos": "adj", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u08w18", "ru": "но́вый", "en": "new", "pos": "adj", "hint": "Same old root as 'novel' and 'new'.", "gender": null, "pair": null},
+    {"id": "s1u08w19", "ru": "ста́рый", "en": "old", "pos": "adj", "hint": "The root is in ста́рший, 'elder'.", "gender": null, "pair": null},
+    {"id": "s1u08w20", "ru": "бе́лый", "en": "white", "pos": "adj", "hint": "The beluga, белу́га, is named after this colour.", "gender": null, "pair": null},
+    {"id": "s1u08w21", "ru": "чёрный", "en": "black", "pos": "adj", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u08w22", "ru": "кра́сный", "en": "red", "pos": "adj", "hint": "Shares a root with краси́вый, 'beautiful'.", "gender": null, "pair": null},
+    {"id": "s1u08w23", "ru": "си́ний", "en": "blue, dark blue", "pos": "adj", "hint": "A soft adjective: си́няя, си́нее, си́ние.", "gender": null, "pair": null},
+    {"id": "s1u08w24", "ru": "зелёный", "en": "green", "pos": "adj", "hint": null, "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u08s01", "ru": "У меня́ больша́я ко́мната.", "en": "I have a big room.", "focus": "больша́я", "distractors": ["большо́й", "большо́е", "больши́е"]},
+    {"id": "s1u08s02", "ru": "Э́то но́вый стол.", "en": "This is a new table.", "focus": "но́вый", "distractors": ["но́вая", "но́вое", "но́вые"]},
+    {"id": "s1u08s03", "ru": "Где мои́ ключи́?", "en": "Where are my keys?", "focus": "ключи́", "distractors": ["ключ", "ключа́", "ключу́"]},
+    {"id": "s1u08s04", "ru": "В ва́нной зелёные сте́ны.", "en": "The bathroom has green walls.", "focus": "зелёные", "distractors": ["зелёный", "зелёная", "зелёное"]},
+    {"id": "s1u08s05", "ru": "На ку́хне кра́сная дверь.", "en": "There is a red door in the kitchen.", "focus": "кра́сная", "distractors": ["кра́сный", "кра́сное", "кра́сные"]},
+    {"id": "s1u08s06", "ru": "В кварти́ре больши́е о́кна.", "en": "The flat has big windows.", "focus": "о́кна", "distractors": ["окно́", "окну́", "окно́м"]},
+    {"id": "s1u08s07", "ru": "Э́то ма́ленькое зе́ркало.", "en": "This is a small mirror.", "focus": "ма́ленькое", "distractors": ["ма́ленький", "ма́ленькая", "ма́ленькие"]},
+    {"id": "s1u08s08", "ru": "На столе́ си́няя ла́мпа.", "en": "There is a blue lamp on the table.", "focus": "си́няя", "distractors": ["си́ний", "си́нее", "си́ние"]},
+    {"id": "s1u08s09", "ru": "У нас ста́рые сту́лья.", "en": "We have old chairs.", "focus": "сту́лья", "distractors": ["стул", "сту́ла", "сту́ле"]},
+    {"id": "s1u08s10", "ru": "Како́го цве́та твоя́ маши́на?", "en": "What colour is your car?", "focus": "твоя́", "distractors": ["твой", "твоё", "твои́"]},
+    {"id": "s1u08s11", "ru": "Чёрный шкаф стои́т в ко́мнате.", "en": "The black wardrobe is in the room.", "focus": "Чёрный", "distractors": ["Чёрная", "Чёрное", "Чёрные"]},
+    {"id": "s1u08s12", "ru": "Здесь но́вые бе́лые крова́ти.", "en": "There are new white beds here.", "focus": "крова́ти", "distractors": ["крова́ть", "крова́тью", "крова́тям"]}
+  ],
+  "drills": [
+    {"id": "s1u08d1", "kind": "substitution", "instruction": "Describe the object. Match the adjective to the noun.",
+     "model": {"cue": "но́вый, ла́мпа", "answer": "Э́то но́вая ла́мпа."},
+     "items": [
+       {"cue": "но́вый, окно́", "answer": "Э́то но́вое окно́.", "distractors": ["Э́то но́вый окно́.", "Э́то но́вая окно́.", "Э́то но́вые окно́."]},
+       {"cue": "большо́й, крова́ть", "answer": "Э́то больша́я крова́ть.", "distractors": ["Э́то большо́й крова́ть.", "Э́то большо́е крова́ть.", "Э́то больши́е крова́ть."]},
+       {"cue": "ста́рый, шкаф", "answer": "Э́то ста́рый шкаф.", "distractors": ["Э́то ста́рая шкаф.", "Э́то ста́рое шкаф.", "Э́то ста́рые шкаф."]},
+       {"cue": "си́ний, дверь", "answer": "Э́то си́няя дверь.", "distractors": ["Э́то си́ний дверь.", "Э́то си́нее дверь.", "Э́то си́ние дверь."]},
+       {"cue": "ма́ленький, ку́хня", "answer": "Э́то ма́ленькая ку́хня.", "distractors": ["Э́то ма́ленький ку́хня.", "Э́то ма́ленькое ку́хня.", "Э́то ма́ленькие ку́хня."]},
+       {"cue": "бе́лый, сту́лья", "answer": "Э́то бе́лые сту́лья.", "distractors": ["Э́то бе́лый сту́лья.", "Э́то бе́лая сту́лья.", "Э́то бе́лое сту́лья."]}
+     ]},
+    {"id": "s1u08d2", "kind": "transformation", "instruction": "One becomes many. Change the adjective and the noun.",
+     "model": {"cue": "Здесь но́вый стол.", "answer": "Здесь но́вые столы́."},
+     "items": [
+       {"cue": "Здесь но́вая ла́мпа.", "answer": "Здесь но́вые ла́мпы.", "distractors": ["Здесь но́вая ла́мпы.", "Здесь но́вые ла́мпа.", "Здесь но́вый ла́мпы."]},
+       {"cue": "Здесь бе́лая стена́.", "answer": "Здесь бе́лые сте́ны.", "distractors": ["Здесь бе́лая сте́ны.", "Здесь бе́лые стена́.", "Здесь бе́лый сте́ны."]},
+       {"cue": "Здесь большо́е окно́.", "answer": "Здесь больши́е о́кна.", "distractors": ["Здесь большо́е о́кна.", "Здесь больши́е окно́.", "Здесь больша́я о́кна."]},
+       {"cue": "Здесь чёрный стул.", "answer": "Здесь чёрные сту́лья.", "distractors": ["Здесь чёрный сту́лья.", "Здесь чёрные стул.", "Здесь чёрное сту́лья."]},
+       {"cue": "Здесь ста́рая дверь.", "answer": "Здесь ста́рые две́ри.", "distractors": ["Здесь ста́рая две́ри.", "Здесь ста́рые дверь.", "Здесь ста́рый две́ри."]},
+       {"cue": "Здесь ма́ленький ключ.", "answer": "Здесь ма́ленькие ключи́.", "distractors": ["Здесь ма́ленький ключи́.", "Здесь ма́ленькие ключ.", "Здесь ма́ленькая ключи́."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u08i", "title": "Viewing at six", "setting": "A visitor looks round a flat that is up for rent.",
+    "lines": [
+      {"speaker": "А", "ru": "До́брый день! Э́то кварти́ра но́мер семь?", "en": "Good afternoon! Is this flat number seven?"},
+      {"speaker": "Б", "ru": "Да. Вот больша́я ко́мната и ма́ленькая ку́хня.", "en": "Yes. Here is the big room and the small kitchen."},
+      {"speaker": "А", "ru": "Краси́вые о́кна! А где ва́нная?", "en": "Beautiful windows! And where is the bathroom?"},
+      {"speaker": "Б", "ru": "Там, где бе́лая дверь.", "en": "There, where the white door is."},
+      {"speaker": "А", "ru": "А э́та чёрная дверь?", "en": "And this black door?"},
+      {"speaker": "Б", "ru": "Э́то шкаф. Там ста́рые сту́лья.", "en": "That is a cupboard. There are old chairs in there."},
+      {"speaker": "А", "ru": "Поня́тно. А ключи́ у вас?", "en": "I see. And do you have the keys?"},
+      {"speaker": "Б", "ru": "Нет, ключи́ у сосе́да.", "en": "No, the neighbour has the keys."}
+    ],
+    "questions": [
+      {"q": "Which door leads to the bathroom?", "choices": ["The black one", "The white one", "The red one"], "answer": 1},
+      {"q": "What is behind the black door?", "choices": ["Old chairs", "A second bathroom", "The kitchen"], "answer": 0},
+      {"q": "Where are the keys?", "choices": ["On the table", "In the cupboard", "With the neighbour"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s1u08o", "title": "The landlady calls", "setting": "Video call, Saturday morning. She can see one corner of the room.",
+    "brief": "Your landlady is checking on the flat. You are the perfect tenant: white walls, everything clean, keys in your pocket. The lamp on the table is new and yours, and there is no reason to hide it.",
+    "npc": {"name": "Мари́на Льво́вна", "role": "Landlady"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Ну, как вам кварти́ра?", "en": "Hello! So, how do you like the flat?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Хоро́ший кварти́ра.", "en": "Hello! It is a good flat.", "quality": "bad", "feedback": "Кварти́ра is feminine, so it is хоро́шая кварти́ра.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Хоро́шая кварти́ра, больши́е о́кна.", "en": "Hello! A good flat, big windows.", "quality": "good", "feedback": "Two adjectives, two correct endings and one happy landlady.", "next": "n2"},
+         {"ru": "Норма́льно.", "en": "It is all right.", "quality": "ok", "feedback": "Normal among friends. A landlady hears 'could be better', and no hello.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Так. А что там на столе́? Но́вая ла́мпа?", "en": "Right. And what is that on the table? A new lamp?",
+       "replies": [
+         {"ru": "Да, э́то моя́ но́вая ла́мпа.", "en": "Yes, that is my new lamp.", "quality": "good", "feedback": "True, calm and all feminine: моя́ но́вая ла́мпа.", "next": "n4"},
+         {"ru": "Нет, ла́мпа ста́рая.", "en": "No, the lamp is old.", "quality": "bad", "feedback": "She knows every object in this flat. A small lie now costs more than a lamp.", "next": "n3"},
+         {"ru": "Да.", "en": "Yes.", "quality": "ok", "feedback": "Enough to pass. Adding моя́ would tell her whose lamp it is.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Стра́нно. Моя́ ста́рая ла́мпа кра́сная. Где она́?", "en": "Strange. My old lamp is red. Where is it?",
+       "replies": [
+         {"ru": "Она́ там.", "en": "It is there.", "quality": "ok", "feedback": "Right pronoun, but там could be anywhere, including the street.", "next": "n4"},
+         {"ru": "Он в шкафу́.", "en": "He is in the wardrobe.", "quality": "bad", "feedback": "Ла́мпа is она́. With он she may ask who exactly is in the wardrobe.", "next": "n4"},
+         {"ru": "Извини́те, она́ в шкафу́. Э́то моя́ ла́мпа.", "en": "Sorry, it is in the wardrobe. This is my lamp.", "quality": "good", "feedback": "Apology, location, explanation. And в шкафу́ is exactly the right form.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Хорошо́. А на ку́хне сте́ны бе́лые?", "en": "Good. And are the kitchen walls white?",
+       "replies": [
+         {"ru": "Да, бе́лая.", "en": "Yes, white.", "quality": "bad", "feedback": "Сте́ны is plural, so you need бе́лые.", "next": "n5"},
+         {"ru": "Да, бе́лые.", "en": "Yes, white.", "quality": "ok", "feedback": "Correct. She would also love to hear that they are clean.", "next": "n5"},
+         {"ru": "Да, бе́лые. И там о́чень чи́сто.", "en": "Yes, white. And it is very clean there.", "quality": "good", "feedback": "Чи́сто is a landlady's favourite word.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Отли́чно! А ключи́ у вас?", "en": "Excellent! And do you have the keys?",
+       "replies": [
+         {"ru": "Да, ключи́ у меня́. Вот они́.", "en": "Yes, I have the keys. Here they are.", "quality": "good", "feedback": "Ключи́, они́: plural all the way, with proof on camera.", "next": "n6"},
+         {"ru": "Да, у меня́ есть ключ.", "en": "Yes, I have a key.", "quality": "ok", "feedback": "She asked about keys, plural. Now she wonders where the others are.", "next": "n6"},
+         {"ru": "Нет, ключи́ у дру́га.", "en": "No, a friend has the keys.", "quality": "bad", "feedback": "Good grammar, but a stranger now has her keys.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Поня́тно. А э́та чёрная су́мка ва́ша?", "en": "I see. And is that black bag yours?",
+       "replies": [
+         {"ru": "Да.", "en": "Yes.", "quality": "ok", "feedback": "Honest and short. One dull detail would end her interest.", "next": "END"},
+         {"ru": "Кака́я су́мка?", "en": "What bag?", "quality": "bad", "feedback": "It is in the middle of her screen. Denial turns a bag into a mystery.", "next": "END"},
+         {"ru": "Да, моя́. Там ста́рые кни́ги.", "en": "Yes, it is mine. There are old books in there.", "quality": "good", "feedback": "Nobody has ever asked a second question about old books.", "next": "END"}
+       ]}
+    ]
+  }
+}

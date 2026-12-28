@@ -1,0 +1,140 @@
+{
+  "id": "s1u10", "stage": 1, "order": 10,
+  "title": "Yesterday", "titleRu": "Вчера́",
+  "goal": "Say where you were, what you did and what the weather was like.",
+  "briefing": {
+    "title": "The past shows gender, not person",
+    "blocks": [
+      {"kind": "text", "text": "The past tense is the easy one. Take off -ть, add -л, then match the subject's gender or number. The person (я, ты, он) makes no difference: a man says я чита́л, a woman says я чита́ла."},
+      {"kind": "table", "rows": [["", "чита́ть", "быть", "идти́"], ["он", "чита́л", "был", "шёл"], ["она́", "чита́ла", "была́", "шла"], ["оно́", "чита́ло", "бы́ло", "шло"], ["они́", "чита́ли", "бы́ли", "шли"]]},
+      {"kind": "text", "text": "Вы always takes the plural ending, even for one person: Где вы бы́ли? Weather often has no subject at all, so it takes the neuter: бы́ло."},
+      {"kind": "example", "ru": "Вчера́ бы́ло хо́лодно.", "en": "Yesterday it was cold."},
+      {"kind": "example", "ru": "Весь день шёл дождь.", "en": "It rained all day. (Literally: all day rain was walking.)"},
+      {"kind": "tip", "text": "Short verbs often move the stress to the end, but only for 'she': был, была́, бы́ли; ждал, ждала́, жда́ли; жил, жила́, жи́ли. A correct была́ is one of the quickest ways to sound at home."}
+    ]
+  },
+  "words": [
+    {"id": "s1u10w01", "ru": "вчера́", "en": "yesterday", "pos": "adv", "hint": "Related to ве́чер, 'evening'.", "gender": null, "pair": null},
+    {"id": "s1u10w02", "ru": "позавчера́", "en": "the day before yesterday", "pos": "adv", "hint": "One word for four English ones. It contains вчера́.", "gender": null, "pair": null},
+    {"id": "s1u10w03", "ru": "сего́дня", "en": "today", "pos": "adv", "hint": "The г sounds like в. Literally 'of this day'.", "gender": null, "pair": null},
+    {"id": "s1u10w04", "ru": "ра́ньше", "en": "before, in the past", "pos": "adv", "hint": "Good for 'used to': ра́ньше он жил здесь.", "gender": null, "pair": null},
+    {"id": "s1u10w05", "ru": "давно́", "en": "long ago, for a long time", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u10w06", "ru": "пото́м", "en": "then, afterwards", "pos": "adv", "hint": "The glue of every alibi: first this, пото́м that.", "gender": null, "pair": null},
+    {"id": "s1u10w07", "ru": "неде́ля", "en": "week", "pos": "noun", "hint": "Hidden inside понеде́льник. 'A week ago' is неде́лю наза́д.", "gender": "f", "pair": null},
+    {"id": "s1u10w08", "ru": "наза́д", "en": "ago, back", "pos": "adv", "hint": "Comes after the time, like English 'ago': час наза́д, 'an hour ago'.", "gender": null, "pair": null},
+    {"id": "s1u10w09", "ru": "пого́да", "en": "weather", "pos": "noun", "hint": "The safest topic in any stairwell.", "gender": "f", "pair": null},
+    {"id": "s1u10w10", "ru": "дождь", "en": "rain", "pos": "noun", "hint": "Rain 'walks' in Russian: идёт дождь.", "gender": "m", "pair": null},
+    {"id": "s1u10w11", "ru": "снег", "en": "snow", "pos": "noun", "hint": "An old relative of 'snow'. It also 'walks': идёт снег.", "gender": "m", "pair": null},
+    {"id": "s1u10w12", "ru": "ве́тер", "en": "wind", "pos": "noun", "hint": "The second е drops out in other forms: нет ве́тра.", "gender": "m", "pair": null},
+    {"id": "s1u10w13", "ru": "со́лнце", "en": "sun", "pos": "noun", "hint": "The л is silent.", "gender": "n", "pair": null},
+    {"id": "s1u10w14", "ru": "хо́лодно", "en": "cold (it is cold)", "pos": "adv", "hint": "No subject and no 'it': just хо́лодно.", "gender": null, "pair": null},
+    {"id": "s1u10w15", "ru": "тепло́", "en": "warm (it is warm)", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u10w16", "ru": "жа́рко", "en": "hot (it is hot)", "pos": "adv", "hint": "For weather and rooms. Hot tea is горя́чий чай.", "gender": null, "pair": null},
+    {"id": "s1u10w17", "ru": "зима́", "en": "winter", "pos": "noun", "hint": "'In winter' is зимо́й, no preposition.", "gender": "f", "pair": null},
+    {"id": "s1u10w18", "ru": "весна́", "en": "spring", "pos": "noun", "hint": "'In spring' is весно́й.", "gender": "f", "pair": null},
+    {"id": "s1u10w19", "ru": "ле́то", "en": "summer", "pos": "noun", "hint": "'In summer' is ле́том. After five, лет means 'years': count the summers.", "gender": "n", "pair": null},
+    {"id": "s1u10w20", "ru": "о́сень", "en": "autumn", "pos": "noun", "hint": "'In autumn' is о́сенью.", "gender": "f", "pair": null},
+    {"id": "s1u10w21", "ru": "быть", "en": "to be", "pos": "verb", "hint": "Invisible in the present, back in the past: был, была́, бы́ло, бы́ли.", "gender": null, "pair": null},
+    {"id": "s1u10w22", "ru": "ви́деть", "en": "to see", "pos": "verb", "hint": "Distantly related to 'video'.", "gender": null, "pair": "уви́деть"},
+    {"id": "s1u10w23", "ru": "ждать", "en": "to wait", "pos": "verb", "hint": "No word for 'for': я жду авто́бус.", "gender": null, "pair": "подожда́ть"},
+    {"id": "s1u10w24", "ru": "по́мнить", "en": "to remember", "pos": "verb", "hint": "Related to па́мять, 'memory'.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u10s01", "ru": "Вчера́ А́нна была́ до́ма.", "en": "Yesterday Anna was at home.", "focus": "была́", "distractors": ["был", "бы́ло", "бы́ли"]},
+    {"id": "s1u10s02", "ru": "Вчера́ бы́ло хо́лодно.", "en": "It was cold yesterday.", "focus": "бы́ло", "distractors": ["был", "была́", "бы́ли"]},
+    {"id": "s1u10s03", "ru": "Что вы де́лали вчера́?", "en": "What did you do yesterday?", "focus": "де́лали", "distractors": ["де́лал", "де́лала", "де́лаете"]},
+    {"id": "s1u10s04", "ru": "Весь день шёл дождь.", "en": "It rained all day.", "focus": "шёл", "distractors": ["шла", "шло", "шли"]},
+    {"id": "s1u10s05", "ru": "Мы до́лго жда́ли авто́бус.", "en": "We waited a long time for the bus.", "focus": "жда́ли", "distractors": ["ждал", "ждала́", "ждёт"]},
+    {"id": "s1u10s06", "ru": "Она́ ви́дела ва́шу маши́ну.", "en": "She saw your car.", "focus": "ви́дела", "distractors": ["ви́дел", "ви́дело", "ви́дели"]},
+    {"id": "s1u10s07", "ru": "Ра́ньше Ви́ктор рабо́тал в ба́нке.", "en": "Viktor used to work in a bank.", "focus": "рабо́тал", "distractors": ["рабо́тала", "рабо́тали", "рабо́тает"]},
+    {"id": "s1u10s08", "ru": "Сего́дня со́лнце, а вчера́ был ве́тер.", "en": "Today it is sunny, but yesterday it was windy.", "focus": "был", "distractors": ["была́", "бы́ло", "бы́ли"]},
+    {"id": "s1u10s09", "ru": "Ле́том бы́ло о́чень жа́рко.", "en": "It was very hot in summer.", "focus": "Ле́том", "distractors": ["Ле́то", "Ле́та", "Ле́ту"]},
+    {"id": "s1u10s10", "ru": "Позавчера́ роди́тели бы́ли на да́че.", "en": "The day before yesterday my parents were at the dacha.", "focus": "бы́ли", "distractors": ["был", "была́", "бы́ло"]},
+    {"id": "s1u10s11", "ru": "Неде́лю наза́д мы бы́ли в Каза́ни.", "en": "A week ago we were in Kazan.", "focus": "Неде́лю", "distractors": ["Неде́ля", "Неде́ле", "Неде́лей"]},
+    {"id": "s1u10s12", "ru": "Зимо́й Оле́г жил в Москве́.", "en": "In winter Oleg lived in Moscow.", "focus": "жил", "distractors": ["жила́", "жи́ло", "жи́ли"]}
+  ],
+  "drills": [
+    {"id": "s1u10d1", "kind": "transformation", "instruction": "Move it to yesterday.",
+     "model": {"cue": "А́нна чита́ет.", "answer": "Вчера́ А́нна чита́ла."},
+     "items": [
+       {"cue": "Он рабо́тает.", "answer": "Вчера́ он рабо́тал.", "distractors": ["Вчера́ он рабо́тает.", "Вчера́ он рабо́тала.", "Вчера́ он рабо́тали."]},
+       {"cue": "Мы гуля́ем.", "answer": "Вчера́ мы гуля́ли.", "distractors": ["Вчера́ мы гуля́л.", "Вчера́ мы гуля́ем.", "Вчера́ мы гуля́ла."]},
+       {"cue": "Идёт снег.", "answer": "Вчера́ шёл снег.", "distractors": ["Вчера́ шла снег.", "Вчера́ шли снег.", "Вчера́ идёт снег."]},
+       {"cue": "Хо́лодно.", "answer": "Вчера́ бы́ло хо́лодно.", "distractors": ["Вчера́ был хо́лодно.", "Вчера́ бы́ли хо́лодно.", "Вчера́ была́ хо́лодно."]},
+       {"cue": "Сестра́ до́ма.", "answer": "Вчера́ сестра́ была́ до́ма.", "distractors": ["Вчера́ сестра́ был до́ма.", "Вчера́ сестра́ бы́ло до́ма.", "Вчера́ сестра́ бы́ли до́ма."]},
+       {"cue": "Вы ждёте.", "answer": "Вчера́ вы жда́ли.", "distractors": ["Вчера́ вы ждёте.", "Вчера́ вы ждал.", "Вчера́ вы ждала́."]}
+     ]},
+    {"id": "s1u10d2", "kind": "response", "instruction": "Give the alibi. Use the place in brackets.",
+     "model": {"cue": "Где был Оле́г? (рабо́та)", "answer": "Он был на рабо́те."},
+     "items": [
+       {"cue": "Где была́ А́нна? (магази́н)", "answer": "Она́ была́ в магази́не.", "distractors": ["Она́ был в магази́не.", "Она́ была́ в магази́н.", "Он была́ в магази́не."]},
+       {"cue": "Где бы́ли роди́тели? (дом)", "answer": "Они́ бы́ли до́ма.", "distractors": ["Они́ бы́ли домо́й.", "Они́ был до́ма.", "Они́ бы́ло до́ма."]},
+       {"cue": "Где был брат? (парк)", "answer": "Он был в па́рке.", "distractors": ["Он был в парк.", "Он была́ в па́рке.", "Он бы́ли в па́рке."]},
+       {"cue": "Где бы́ли ключи́? (стол)", "answer": "Они́ бы́ли на столе́.", "distractors": ["Они́ бы́ли на стол.", "Они́ был на столе́.", "Они́ бы́ло на столе́."]},
+       {"cue": "Где была́ ба́бушка? (ку́хня)", "answer": "Она́ была́ на ку́хне.", "distractors": ["Она́ была́ на ку́хню.", "Она́ бы́ло на ку́хне.", "Она́ был на ку́хне."]},
+       {"cue": "Где бы́ло зе́ркало? (ва́нная)", "answer": "Оно́ бы́ло в ва́нной.", "distractors": ["Оно́ был в ва́нной.", "Оно́ бы́ло в ва́нную.", "Оно́ была́ в ва́нной."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u10i", "title": "Saturday, revised", "setting": "Two friends in a car. One of them has a story with a hole in it.",
+    "lines": [
+      {"speaker": "А", "ru": "Где ты был в суббо́ту?", "en": "Where were you on Saturday?"},
+      {"speaker": "Б", "ru": "Я был до́ма. Весь день шёл дождь.", "en": "I was at home. It rained all day."},
+      {"speaker": "А", "ru": "Дождь? В суббо́ту бы́ло тепло́ и со́лнечно.", "en": "Rain? On Saturday it was warm and sunny."},
+      {"speaker": "Б", "ru": "Да? Зна́чит, э́то бы́ло в воскресе́нье.", "en": "Really? Then that was on Sunday."},
+      {"speaker": "А", "ru": "А в суббо́ту А́нна ви́дела тебя́ на вокза́ле.", "en": "But on Saturday Anna saw you at the railway station."},
+      {"speaker": "Б", "ru": "Ла́дно. Я ждал бра́та.", "en": "All right. I was waiting for my brother."},
+      {"speaker": "А", "ru": "Бра́та? У тебя́ есть брат?", "en": "Your brother? You have a brother?"},
+      {"speaker": "Б", "ru": "Да. Он давно́ живёт в Каза́ни.", "en": "Yes. He has lived in Kazan for a long time."}
+    ],
+    "questions": [
+      {"q": "Where does the second speaker first claim he was?", "choices": ["At the station", "At home", "In Kazan"], "answer": 1},
+      {"q": "What gives the story away?", "choices": ["The weather does not match", "The brother says something different", "He names the wrong station"], "answer": 0},
+      {"q": "Who was he waiting for?", "choices": ["Anna", "A colleague", "His brother"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s1u10o", "title": "Quiet evening, heavy rain", "setting": "Office kitchen, Thursday, 9 a.m.",
+    "brief": "Your section head likes details. Your legend for yesterday evening: rain outside, you at home with tea and a book. The phone was in the kitchen, so you missed his call.",
+    "npc": {"name": "И́горь Петро́вич", "role": "Section head with a mug of tea"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Как прошёл ве́чер?", "en": "Hello! How did your evening go?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Хорошо́. Ве́чер был ти́хий.", "en": "Hello! Fine. It was a quiet evening.", "quality": "good", "feedback": "Был agrees with ве́чер, and 'quiet' rarely gets a second question.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Ве́чер была́ хоро́шая.", "en": "Hello! The evening was good.", "quality": "bad", "feedback": "Ве́чер is masculine: ве́чер был хоро́ший.", "next": "n2"},
+         {"ru": "Норма́льно.", "en": "It was all right.", "quality": "ok", "feedback": "Fine with friends. A section head on вы expects a здра́вствуйте.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "А пого́да была́ ужа́сная, да?", "en": "And the weather was awful, right?",
+       "replies": [
+         {"ru": "Нет, бы́ло со́лнце.", "en": "No, it was sunny.", "quality": "bad", "feedback": "The whole city saw the rain. Never argue with the weather.", "next": "n3"},
+         {"ru": "Да, пого́да плоха́я.", "en": "Yes, the weather is bad.", "quality": "ok", "feedback": "Understood, but that is about now. For yesterday: пого́да была́ плоха́я.", "next": "n4"},
+         {"ru": "Да, весь ве́чер шёл дождь.", "en": "Yes, it rained all evening.", "quality": "good", "feedback": "Rain walks in the past tense too: шёл. Exactly how a local says it.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Со́лнце? Ве́чером? А где вы живёте?", "en": "Sun? In the evening? Where on earth do you live?",
+       "replies": [
+         {"ru": "Ой, э́то бы́ло позавчера́.", "en": "Oh, that was the day before yesterday.", "quality": "ok", "feedback": "A quick repair, but now he will think about both evenings.", "next": "n4"},
+         {"ru": "Э́то шу́тка. Вчера́ был си́льный дождь.", "en": "That was a joke. It rained heavily yesterday.", "quality": "good", "feedback": "You are back in the same city as everyone else.", "next": "n4"},
+         {"ru": "Да, бы́ло о́чень жа́рко.", "en": "Yes, it was very hot.", "quality": "bad", "feedback": "Neat neuter бы́ло, but you are digging the hole deeper.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Поня́тно. А где вы бы́ли ве́чером?", "en": "I see. And where were you in the evening?",
+       "replies": [
+         {"ru": "До́ма.", "en": "At home.", "quality": "ok", "feedback": "Correct and true to the legend. One detail would make it feel real.", "next": "n5"},
+         {"ru": "До́ма. Дождь, чай и хоро́шая кни́га.", "en": "At home. Rain, tea and a good book.", "quality": "good", "feedback": "Three small nouns paint the whole evening.", "next": "n5"},
+         {"ru": "В кафе́. Там бы́ло тепло́.", "en": "In a café. It was warm there.", "quality": "bad", "feedback": "Lovely sentence, wrong place. The legend says you were at home.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "В семь часо́в я вам звони́л.", "en": "At seven o'clock I phoned you.",
+       "replies": [
+         {"ru": "Нет, вы не звони́ли.", "en": "No, you did not phone.", "quality": "bad", "feedback": "Your plural ending is perfect. You have also just called your boss a liar.", "next": "n6"},
+         {"ru": "Извини́те, телефо́н был на ку́хне.", "en": "Sorry, the phone was in the kitchen.", "quality": "good", "feedback": "An apology and a dull reason, just as the legend says.", "next": "n6"},
+         {"ru": "Извини́те, я не по́мню.", "en": "Sorry, I do not remember.", "quality": "ok", "feedback": "Polite, but a gap in a story invites more questions.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ла́дно. А сего́дня ве́чером вы до́ма?", "en": "All right. And will you be at home this evening?",
+       "replies": [
+         {"ru": "Да, я до́ма. Звони́те!", "en": "Yes, I will be at home. Do call!", "quality": "good", "feedback": "Open and relaxed. Remember to keep the phone nearby.", "next": "END"},
+         {"ru": "Я не зна́ю.", "en": "I do not know.", "quality": "ok", "feedback": "Correct, but a little cold after a missed call.", "next": "END"},
+         {"ru": "Да, вчера́ я до́ма.", "en": "Yes, yesterday I am at home.", "quality": "bad", "feedback": "Вчера́ is yesterday. He asked about сего́дня ве́чером, this evening.", "next": "END"}
+       ]}
+    ]
+  }
+}

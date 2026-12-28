@@ -1,0 +1,141 @@
+{
+  "id": "s5u06", "stage": 5, "order": 6,
+  "title": "Group chat", "titleRu": "О́бщий чат",
+  "goal": "Read a fast group chat, use a little slang correctly, and know when to drop it.",
+  "briefing": {
+    "title": "Borrowed roots, Russian endings",
+    "blocks": [
+      {"kind": "text", "text": "Chat Russian makes words in two ways. It clips long ones, and it borrows roots and then treats them as fully Russian: a gender, six cases, a conjugation. The root may be foreign, but the ending never is."},
+      {"kind": "table", "rows": [["full form", "chat form"], ["информа́ция", "инфа́"], ["норма́льно", "норм"], ["челове́к", "чел"], ["спаси́бо", "спс"], ["дава́й, пойдём", "го"]]},
+      {"kind": "table", "rows": [["", "вайб", "чи́лить"], ["1", "э́тот вайб", "я чи́лю"], ["2", "нет ва́йба", "ты чи́лишь"], ["3", "с таки́м ва́йбом", "они́ чи́лят"]]},
+      {"kind": "example", "ru": "Го в кино́? Фильм, говоря́т, норм.", "en": "Fancy the cinema? They say the film is all right."},
+      {"kind": "text", "text": "Slang marks age and closeness. The safe zone is friends of your own age, in writing, in small doses. With a boss, an older relative or an institution, switch to full words and вы."},
+      {"kind": "tip", "text": "One slang word per message is plenty. A local who overdoes it sounds like a parent at a school disco, and a foreigner who overdoes it sounds like a script."},
+      {"kind": "tip", "text": "A full stop at the end of a short chat reply can look cold. Many Russians drop it, or type a closing bracket ) as a light smile."}
+    ]
+  },
+  "words": [
+    {"id": "s5u06w01", "ru": "кринж", "en": "cringe, second-hand embarrassment", "pos": "noun", "hint": "From English cringe, but masculine and declined: от э́того кри́нжа.", "gender": "m", "pair": null},
+    {"id": "s5u06w02", "ru": "вайб", "en": "vibe, atmosphere", "pos": "noun", "hint": "From English vibe. The neutral word is атмосфе́ра.", "gender": "m", "pair": null},
+    {"id": "s5u06w03", "ru": "хайп", "en": "hype, buzz", "pos": "noun", "hint": "From English hype. Хайп вокру́г чего́: the buzz around something.", "gender": "m", "pair": null},
+    {"id": "s5u06w04", "ru": "краш", "en": "crush (a person)", "pos": "noun", "hint": "Masculine even when the crush is a woman.", "gender": "m", "pair": null},
+    {"id": "s5u06w05", "ru": "чел", "en": "guy, dude", "pos": "noun", "hint": "Челове́к with the tail cut off. Casual, slightly distant.", "gender": "m", "pair": null},
+    {"id": "s5u06w06", "ru": "пруф", "en": "proof, a link that backs it up", "pos": "noun", "hint": "Usually plural: где пру́фы? Neutral: подтвержде́ние.", "gender": "m", "pair": null},
+    {"id": "s5u06w07", "ru": "инфа́", "en": "info", "pos": "noun", "hint": "Clipped from информа́ция, but the stress jumps to the end.", "gender": "f", "pair": null},
+    {"id": "s5u06w08", "ru": "ли́чка", "en": "private messages, DMs", "pos": "noun", "hint": "From ли́чные сообще́ния. Напиши́ в ли́чку, but я в ли́чке.", "gender": "f", "pair": null},
+    {"id": "s5u06w09", "ru": "голосово́е", "en": "voice message", "pos": "noun", "hint": "Short for голосово́е сообще́ние, so it declines like an adjective.", "gender": "n", "pair": null},
+    {"id": "s5u06w10", "ru": "и́мба", "en": "something outrageously good", "pos": "noun", "hint": "From gamers' 'imbalanced': a character too strong for the game.", "gender": "f", "pair": null},
+    {"id": "s5u06w11", "ru": "жи́за", "en": "so relatable, true to life", "pos": "noun", "hint": "Жизнь, playfully reshaped. Usually a whole reply by itself.", "gender": "f", "pair": null},
+    {"id": "s5u06w12", "ru": "душни́ла", "en": "tiresome pedant", "pos": "noun", "hint": "Ду́шно means stuffy: a person who uses up the air. Also used of women.", "gender": "m", "pair": null},
+    {"id": "s5u06w13", "ru": "прика́лываться", "en": "to joke around, to kid", "pos": "verb", "hint": "Older than the rest of this list and understood by everyone.", "gender": null, "pair": "приколо́ться"},
+    {"id": "s5u06w14", "ru": "чи́лить", "en": "to chill", "pos": "verb", "hint": "From English chill. Neutral: отдыха́ть.", "gender": null, "pair": null},
+    {"id": "s5u06w15", "ru": "тупи́ть", "en": "to be slow, to zone out", "pos": "verb", "hint": "From тупо́й, blunt. Said mostly about yourself: прости́, туплю́.", "gender": null, "pair": "затупи́ть"},
+    {"id": "s5u06w16", "ru": "агри́ться", "en": "to snap at someone, to get angry", "pos": "verb", "hint": "From gaming aggro. Takes на and the accusative.", "gender": null, "pair": "сагри́ться"},
+    {"id": "s5u06w17", "ru": "флуди́ть", "en": "to flood a chat with chatter", "pos": "verb", "hint": "From English flood. Chat rules often say: не флуди́ть.", "gender": null, "pair": null},
+    {"id": "s5u06w18", "ru": "ливну́ть", "en": "to leave (a chat, a call, a game)", "pos": "verb", "hint": "From English leave, with the one-off suffix -ну-.", "gender": null, "pair": null},
+    {"id": "s5u06w19", "ru": "ски́нуть", "en": "to send over (a file, a link)", "pos": "verb", "hint": "Literally 'to throw off'. Fine with colleagues you are on ты with.", "gender": null, "pair": "ски́дывать"},
+    {"id": "s5u06w20", "ru": "заби́ть", "en": "to blow off, to stop bothering", "pos": "verb", "hint": "In this sense always with на and the accusative.", "gender": null, "pair": "забива́ть"},
+    {"id": "s5u06w21", "ru": "норм", "en": "okay, all right", "pos": "adv", "hint": "Clipped норма́льно. Never changes its form.", "gender": null, "pair": null},
+    {"id": "s5u06w22", "ru": "на и́зи", "en": "easily, no sweat", "pos": "phrase", "hint": "English easy behind a Russian preposition.", "gender": null, "pair": null},
+    {"id": "s5u06w23", "ru": "по фа́кту", "en": "in actual fact, fair point", "pos": "phrase", "hint": "In chats it often means 'you are right, no argument'.", "gender": null, "pair": null},
+    {"id": "s5u06w24", "ru": "тако́е себе́", "en": "so-so, not great", "pos": "phrase", "hint": "A polite way to say you did not like it, among friends.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s5u06s01", "ru": "Скинь мне фо́тки в ли́чку, а то в о́бщем ча́те они́ сра́зу потеря́ются.", "en": "Send me the pics in a DM, or they'll get lost in the group chat right away.", "focus": "в ли́чку", "distractors": ["ли́чку", "к ли́чке", "из ли́чки"]},
+    {"id": "s5u06s02", "ru": "Чел вчера́ ливну́л из ча́та посреди́ спо́ра и да́же не попроща́лся.", "en": "The guy left the chat yesterday in the middle of an argument and didn't even say goodbye.", "focus": "ливну́л", "distractors": ["ливну́ла", "ливнёт", "ливну́ть"]},
+    {"id": "s5u06s03", "ru": "Без норма́льных пру́фов твоя́ инфа́ ничего́ не сто́ит, извини́.", "en": "Without decent proof your info isn't worth anything, sorry.", "focus": "пру́фов", "distractors": ["пру́фы", "пру́фам", "пру́фами"]},
+    {"id": "s5u06s04", "ru": "Не агри́сь на него́, он про́сто прика́лывается, как обы́чно.", "en": "Don't snap at him, he's just kidding, as usual.", "focus": "на него́", "distractors": ["ему́", "с ним", "о нём"]},
+    {"id": "s5u06s05", "ru": "По фа́кту он прав, хотя́ душни́ла он, коне́чно, стра́шный.", "en": "He's actually right, though of course he's a terrible pedant.", "focus": "прав", "distractors": ["пра́вый", "права́", "пра́вы"]},
+    {"id": "s5u06s06", "ru": "У э́той кофе́йни тако́й вайб, что хо́чется там чи́лить до ве́чера.", "en": "This coffee shop has such a vibe that you want to chill there until evening.", "focus": "тако́й", "distractors": ["така́я", "тако́е", "таки́е"]},
+    {"id": "s5u06s07", "ru": "Мы на и́зи сдади́м прое́кт, е́сли никто́ не бу́дет тупи́ть.", "en": "We'll hand in the project easily if nobody zones out.", "focus": "тупи́ть", "distractors": ["затупи́ть", "ту́пит", "тупи́л"]},
+    {"id": "s5u06s08", "ru": "Я сего́дня забью́ на трениро́вку и послу́шаю твои́ голосовы́е.", "en": "I'll skip training today and listen to your voice messages.", "focus": "на трениро́вку", "distractors": ["к трениро́вке", "о трениро́вке", "с трениро́вкой"]},
+    {"id": "s5u06s09", "ru": "Хайп вокру́г э́того фи́льма прошёл, и оста́лся оди́н сплошно́й кринж.", "en": "The hype around this film has passed, and all that's left is pure cringe.", "focus": "прошёл", "distractors": ["прошла́", "прошло́", "прошли́"]},
+    {"id": "s5u06s10", "ru": "Моя́ ма́ма вы́учила сло́во «кринж», и тепе́рь кринж испы́тываю я.", "en": "My mum has learned the word 'cringe', and now I'm the one feeling it.", "focus": "испы́тываю", "distractors": ["испы́тывает", "испы́тывают", "испы́тываем"]},
+    {"id": "s5u06s11", "ru": "В рабо́чем ча́те лу́чше не флуди́ть: нача́льник то́же чита́ет сообще́ния.", "en": "Better not to spam the work chat: the boss reads the messages too.", "focus": "флуди́ть", "distractors": ["флужу́", "флуди́т", "флуди́л"]},
+    {"id": "s5u06s12", "ru": "Мой шко́льный краш, оказа́лось, рабо́тает со мной в одно́м зда́нии.", "en": "My school crush, it turned out, works in the same building as me.", "focus": "оказа́лось", "distractors": ["оказа́лся", "оказа́лась", "оказа́лись"]}
+  ],
+  "drills": [
+    {"id": "s5u06d1", "kind": "transformation", "instruction": "Rewrite the chat message for a work email.",
+     "model": {"cue": "Спс за инфу́!", "answer": "Благодарю́ вас за информа́цию."},
+     "items": [
+       {"cue": "Скинь пруф.", "answer": "Пришли́те, пожа́луйста, подтвержде́ние.", "distractors": ["Ски́ньте, пожа́луйста, пруф.", "Пришли́, плиз, подтвержде́ние.", "Пришли́те, пожа́луйста, подтвержде́нию."]},
+       {"cue": "Со́рри, туплю́.", "answer": "Прости́те, я не совсе́м понима́ю.", "distractors": ["Прости́те, я сего́дня туплю́.", "Прости́, я не догоня́ю.", "Прости́те, меня́ не совсе́м понима́ю."]},
+       {"cue": "Го обсу́дим за́втра.", "answer": "Предлага́ю обсуди́ть э́то за́втра.", "distractors": ["Дава́й перетрём э́то за́втра.", "Предлага́ю обсу́дим э́то за́втра.", "Предлага́ю го обсуди́ть за́втра."]},
+       {"cue": "Чел ливну́л с созво́на.", "answer": "Колле́га поки́нул совеща́ние.", "distractors": ["Колле́га свали́л с совеща́ния.", "Колле́га поки́нул с совеща́ния.", "Чел поки́нул совеща́ние."]},
+       {"cue": "Иде́я тако́е себе́.", "answer": "Иде́я ка́жется мне спо́рной.", "distractors": ["Иде́я ка́жется мне спо́рная.", "Иде́я, ну, тако́е себе́.", "Иде́я ка́жется мне кри́нжем."]},
+       {"cue": "Мы заби́ли на отчёт.", "answer": "Мы отложи́ли подгото́вку отчёта.", "distractors": ["Мы заби́ли на подгото́вку отчёта.", "Мы отложи́ли подгото́вка отчёта.", "Мы отложи́ли на подгото́вку отчёта."]}
+     ]},
+    {"id": "s5u06d2", "kind": "substitution", "instruction": "Give the slang verb its Russian ending.",
+     "model": {"cue": "она́ / чи́лить", "answer": "Она́ сего́дня весь день чи́лит."},
+     "items": [
+       {"cue": "ты / флуди́ть", "answer": "Ты сего́дня весь день флуди́шь.", "distractors": ["Ты сего́дня весь день флуди́т.", "Ты сего́дня весь день флужу́.", "Ты сего́дня весь день флудя́т."]},
+       {"cue": "я / тупи́ть", "answer": "Я сего́дня весь день туплю́.", "distractors": ["Я сего́дня весь день ту́пишь.", "Я сего́дня весь день ту́пит.", "Я сего́дня весь день ту́пят."]},
+       {"cue": "они́ / прика́лываться", "answer": "Они́ сего́дня весь день прика́лываются.", "distractors": ["Они́ сего́дня весь день прика́лывается.", "Они́ сего́дня весь день прика́лываемся.", "Они́ сего́дня весь день прика́лываетесь."]},
+       {"cue": "он / агри́ться", "answer": "Он сего́дня весь день агри́тся.", "distractors": ["Он сего́дня весь день агрю́сь.", "Он сего́дня весь день агря́тся.", "Он сего́дня весь день агри́шься."]},
+       {"cue": "вы / чи́лить", "answer": "Вы сего́дня весь день чи́лите.", "distractors": ["Вы сего́дня весь день чи́лим.", "Вы сего́дня весь день чи́лят.", "Вы сего́дня весь день чи́лит."]},
+       {"cue": "мы / ски́дывать ме́мы", "answer": "Мы сего́дня весь день ски́дываем ме́мы.", "distractors": ["Мы сего́дня весь день ски́дывают ме́мы.", "Мы сего́дня весь день ски́дываете ме́мы.", "Мы сего́дня весь день ски́нем ме́мы."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u06i", "title": "Wrong window", "setting": "Friends plan a weekend. It takes them a while to notice which chat they are in.",
+    "lines": [
+      {"speaker": "Да́ша", "ru": "Наро́д, го в суббо́ту к Тёме на да́чу, там вайб про́сто и́мба", "en": "Folks, let's go to Tyoma's dacha on Saturday, the vibe there is unreal"},
+      {"speaker": "Тёма", "ru": "Я за. Лока́цию ски́ну в ли́чку, тут сейча́с опя́ть начну́т флуди́ть", "en": "I'm in. I'll DM the location, they're about to start spamming here again"},
+      {"speaker": "Ли́за", "ru": "То́лько дава́йте без голосовы́х на семь мину́т, как в про́шлый раз", "en": "Just no seven-minute voice messages like last time, please"},
+      {"speaker": "Тёма", "ru": "Жи́за. Я на второ́й мину́те усну́л", "en": "So true. I fell asleep in minute two"},
+      {"speaker": "Да́ша", "ru": "Эй, там была́ ва́жная инфа́ про шашлы́к", "en": "Hey, there was important info about the barbecue in there"},
+      {"speaker": "Оле́г Петро́вич", "ru": "Колле́ги, напомина́ю, что э́то рабо́чий чат. Отчёт жду к пя́тнице.", "en": "Colleagues, a reminder that this is the work chat. I expect the report by Friday."},
+      {"speaker": "Ли́за", "ru": "Како́й кринж. Оле́г Петро́вич, прости́те, мы перепу́тали ча́ты", "en": "How embarrassing. Oleg Petrovich, sorry, we mixed up the chats"},
+      {"speaker": "Оле́г Петро́вич", "ru": "Ничего́ стра́шного. По фа́кту, шашлы́к я то́же люблю́.", "en": "No harm done. In actual fact, I like barbecue too."}
+    ],
+    "questions": [
+      {"q": "Where does Tyoma plan to send the location?", "choices": ["To the group chat", "By email", "In private messages"], "answer": 2},
+      {"q": "What annoyed Liza last time?", "choices": ["A very long voice message", "The burnt barbecue", "A late report"], "answer": 0},
+      {"q": "How does Oleg Petrovich take the mistake?", "choices": ["He deletes the chat", "With good humour", "He cancels the weekend"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s5u06o", "title": "Roof scene", "setting": "A film club's group chat, 11 p.m. Three dots blink at the bottom of the screen.",
+    "brief": "You have just been added. Sound like one of the group without overdoing it, then switch register when the task calls for it.",
+    "npc": {"name": "Со́ня", "role": "Chat admin, 22"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Приве́т! Ты тепе́рь то́же с на́ми в киноклу́бе? Го знако́миться)", "en": "Hi! So you're in the film club with us now too? Let's get acquainted)",
+       "replies": [
+         {"ru": "Приве́т! Ага́, меня́ Ната́ша доба́вила. А что вы сейча́с снима́ете?", "en": "Hi! Yep, Natasha added me. What are you filming at the moment?", "quality": "good", "feedback": "Relaxed, a shared name, and a question back. Nothing to prove.", "next": "n2"},
+         {"ru": "Здра́вствуйте, Со́ня. Да, я тепе́рь в ва́шем киноклу́бе.", "en": "Hello, Sonya. Yes, I am now in your film club.", "quality": "ok", "feedback": "Correct, but she is 22 and has already said ты. You sound like the landlord.", "next": "n2"},
+         {"ru": "О, чел, ты и́мба, го чи́лить, тут тако́й вайб!", "en": "Oh dude, you're the best, let's chill, such a vibe here!", "quality": "bad", "feedback": "Five slang items in one line, addressed to a stranger. It reads as a parody of young people.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "В суббо́ту снима́ем коро́ткий метр на кры́ше. Ты в де́ле?", "en": "On Saturday we're shooting a short on a roof. Are you in?",
+       "replies": [
+         {"ru": "Да забе́й ты на э́ту кры́шу.", "en": "Oh, just forget about that roof.", "quality": "bad", "feedback": "Забе́й на means 'drop it'. You have just told the admin to give up her own project.", "next": "n3"},
+         {"ru": "Да, я с удово́льствием приму́ уча́стие в съёмках.", "en": "Yes, I will gladly take part in the filming.", "quality": "ok", "feedback": "Lovely in an email. In a chat two words, я за, would do the job.", "next": "n4"},
+         {"ru": "Я за! Скинь вре́мя и а́дрес в ли́чку", "en": "I'm in! DM me the time and address", "quality": "good", "feedback": "Short, warm, one natural slang verb and the right case after в.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Ого́, жёстко. Тебе́ что, вообще́ неинтере́сно?", "en": "Wow, harsh. Are you really not interested at all?",
+       "replies": [
+         {"ru": "Приношу́ извине́ния за некорре́ктную формулиро́вку.", "en": "I apologise for the inappropriate wording.", "quality": "ok", "feedback": "The apology is accepted, but office language in a chat can look like sarcasm.", "next": "n4"},
+         {"ru": "Ой, прости́, неуда́чно получи́лось. Мне о́чень интере́сно, я за!", "en": "Oh, sorry, that came out wrong. I'm very interested, I'm in!", "quality": "good", "feedback": "Quick, light and direct. Неуда́чно получи́лось is the everyday repair phrase.", "next": "n4"},
+         {"ru": "Не агри́сь, вот ты душни́ла.", "en": "Don't snap at me, what a bore you are.", "quality": "bad", "feedback": "Perfect grammar for losing a friend. The mistake was yours, not hers.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Ла́дно. То́лько ну́жно разреше́ние от дире́ктора музе́я, кры́ша его́. Напи́шешь ему́?", "en": "All right. But we need permission from the museum director, it's his roof. Will you write to him?",
+       "replies": [
+         {"ru": "Напишу́. Ему́, наве́рное, лу́чше официа́льно, без на́ших слове́чек?", "en": "I will. Probably better to be formal with him, without our little words?", "quality": "good", "feedback": "Noticing that the register has to change is the whole skill.", "next": "n5"},
+         {"ru": "Ща, ски́ну ему́ голосово́е: «Чел, дай кры́шу».", "en": "One sec, I'll send him a voice message: 'Dude, give us the roof'.", "quality": "bad", "feedback": "Slang and a voice message to a stranger in charge of a museum. No roof for you.", "next": "n5"},
+         {"ru": "Хорошо́, я напишу́ ему́ официа́льное письмо́ сего́дня ве́чером.", "en": "Good, I will write him an official letter this evening.", "quality": "ok", "feedback": "The plan is right. For a chat the sentence is a touch textbook-like.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "То́лько учти́, он челове́к ста́рой шко́лы. С чего́ начнёшь?", "en": "Just bear in mind, he's old school. How will you start?",
+       "replies": [
+         {"ru": "«До́брый день! Мы хоти́м снять кино́ на ва́шей кры́ше».", "en": "'Good afternoon! We want to shoot a film on your roof'.", "quality": "ok", "feedback": "Polite enough, but there is no name, and мы хоти́м sounds like a demand.", "next": "n6"},
+         {"ru": "«Уважа́емый Лев Бори́сович, го снима́ть у вас на кры́ше».", "en": "'Dear Lev Borisovich, let's go film on your roof'.", "quality": "bad", "feedback": "The greeting wears a tie and the verb wears slippers. Never mix the two in one sentence.", "next": "n6"},
+         {"ru": "«Уважа́емый Лев Бори́сович! Обраща́юсь к вам с про́сьбой о съёмке».", "en": "'Dear Lev Borisovich! I am writing to you with a request to film'.", "quality": "good", "feedback": "Name and patronymic, then the standard formula обраща́юсь к вам с про́сьбой о.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Кру́то, ты у нас тепе́рь диплома́т. До суббо́ты!", "en": "Cool, you're our diplomat now. See you Saturday!",
+       "replies": [
+         {"ru": "Ага́, уви́димся до суббо́ты.", "en": "Yep, we'll meet before Saturday.", "quality": "bad", "feedback": "До суббо́ты alone is a goodbye. With уви́димся it promises a meeting before Saturday, and she will wonder why.", "next": "END"},
+         {"ru": "Спаси́бо, Со́ня. До свида́ния, до суббо́ты.", "en": "Thank you, Sonya. Goodbye, until Saturday.", "quality": "ok", "feedback": "Polite and correct, just two goodbyes heavier than the chat needs.", "next": "END"},
+         {"ru": "До суббо́ты! Напишу́, как то́лько он отве́тит", "en": "See you Saturday! I'll write as soon as he answers", "quality": "good", "feedback": "Same register as hers, a clear next step, and no stern full stop.", "next": "END"}
+       ]}
+    ]
+  }
+}

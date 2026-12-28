@@ -1,0 +1,147 @@
+{
+  "id": "s1u07", "stage": 1, "order": 7,
+  "title": "Family file", "titleRu": "Семе́йное досье́",
+  "goal": "Say who is in your family, who is not, how old people are and whose relative is whose.",
+  "briefing": {
+    "title": "Russian does not 'have', it 'is at'",
+    "blocks": [
+      {"kind": "text", "text": "To say 'I have a brother', Russian says 'at me there is a brother'. The owner goes after у in the genitive, есть means 'there is', and the thing owned stays in its dictionary form."},
+      {"kind": "table", "rows": [["Owner", "'has'"], ["я", "у меня́ есть"], ["ты", "у тебя́ есть"], ["он", "у него́ есть"], ["она́", "у неё есть"], ["мы", "у нас есть"], ["вы", "у вас есть"], ["они́", "у них есть"]]},
+      {"kind": "text", "text": "When something is missing, есть turns into нет and the missing person or thing goes into the genitive. Most masculine nouns add -а, feminine -а becomes -ы (or -и after г, к, х, ж, ч, ш, щ), and feminine -я becomes -и."},
+      {"kind": "table", "rows": [["There is", "There is no"], ["брат", "нет бра́та"], ["муж", "нет му́жа"], ["сестра́", "нет сестры́"], ["ба́бушка", "нет ба́бушки"], ["тётя", "нет тёти"]]},
+      {"kind": "text", "text": "Наш changes with the noun (наш брат, на́ша сестра́, на́ши роди́тели). Его́, её and их never change. The г in его́ sounds like в."},
+      {"kind": "example", "ru": "Мне три́дцать лет.", "en": "I am thirty. (Literally: to me, thirty years.)"},
+      {"kind": "tip", "text": "Мать and оте́ц belong on forms and in serious talk. In conversation, adults of any age say ма́ма and па́па about their own parents, so a legend with only мать and оте́ц in it sounds like a questionnaire."}
+    ]
+  },
+  "words": [
+    {"id": "s1u07w01", "ru": "семья́", "en": "family", "pos": "noun", "hint": "Contains the letters of семь, 'seven'. Think of seven chairs at one table.", "gender": "f", "pair": null},
+    {"id": "s1u07w02", "ru": "роди́тели", "en": "parents", "pos": "noun", "hint": "Related to роди́ться, 'to be born'.", "gender": "pl", "pair": null},
+    {"id": "s1u07w03", "ru": "мать", "en": "mother", "pos": "noun", "hint": "An old relative of 'mother'. In conversation: ма́ма.", "gender": "f", "pair": null},
+    {"id": "s1u07w04", "ru": "оте́ц", "en": "father", "pos": "noun", "hint": "The е drops out: нет отца́. In conversation: па́па.", "gender": "m", "pair": null},
+    {"id": "s1u07w05", "ru": "брат", "en": "brother", "pos": "noun", "hint": "An old relative of English 'brother'.", "gender": "m", "pair": null},
+    {"id": "s1u07w06", "ru": "сестра́", "en": "sister", "pos": "noun", "hint": "An old relative of 'sister'. The plural is сёстры.", "gender": "f", "pair": null},
+    {"id": "s1u07w07", "ru": "сын", "en": "son", "pos": "noun", "hint": "An old relative of 'son'.", "gender": "m", "pair": null},
+    {"id": "s1u07w08", "ru": "дочь", "en": "daughter", "pos": "noun", "hint": "Ends in -ь and is feminine, like ночь.", "gender": "f", "pair": null},
+    {"id": "s1u07w09", "ru": "муж", "en": "husband", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s1u07w10", "ru": "жена́", "en": "wife", "pos": "noun", "hint": "The plural moves the stress: жёны.", "gender": "f", "pair": null},
+    {"id": "s1u07w11", "ru": "ребёнок", "en": "child", "pos": "noun", "hint": "The usual plural is a different word: де́ти, 'children'. After нет it becomes дете́й.", "gender": "m", "pair": null},
+    {"id": "s1u07w12", "ru": "жить", "en": "to live", "pos": "verb", "hint": "A в appears in the present: я живу́, он живёт, они́ живу́т.", "gender": null, "pair": null},
+    {"id": "s1u07w13", "ru": "ба́бушка", "en": "grandmother", "pos": "noun", "hint": "Stress the first syllable. English moved it to the second.", "gender": "f", "pair": null},
+    {"id": "s1u07w14", "ru": "де́душка", "en": "grandfather", "pos": "noun", "hint": "Looks feminine, but it is masculine: мой де́душка.", "gender": "m", "pair": null},
+    {"id": "s1u07w15", "ru": "дя́дя", "en": "uncle", "pos": "noun", "hint": "Another masculine noun in disguise: наш дя́дя.", "gender": "m", "pair": null},
+    {"id": "s1u07w16", "ru": "тётя", "en": "aunt", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s1u07w17", "ru": "друг", "en": "friend", "pos": "noun", "hint": "A close friend, not just someone you know. The plural is друзья́.", "gender": "m", "pair": null},
+    {"id": "s1u07w18", "ru": "год", "en": "year", "pos": "noun", "hint": "For age: оди́н год, два го́да, пять лет.", "gender": "m", "pair": null},
+    {"id": "s1u07w19", "ru": "у меня́ есть", "en": "I have", "pos": "phrase", "hint": "Literally 'at me there is'.", "gender": null, "pair": null},
+    {"id": "s1u07w20", "ru": "его́", "en": "his", "pos": "pron", "hint": "Pronounced as if written with в in the middle.", "gender": null, "pair": null},
+    {"id": "s1u07w21", "ru": "её", "en": "her", "pos": "pron", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u07w22", "ru": "их", "en": "their", "pos": "pron", "hint": "Never changes, whatever noun follows.", "gender": null, "pair": null},
+    {"id": "s1u07w23", "ru": "ста́рший", "en": "elder, older", "pos": "adj", "hint": "Related to ста́рый, 'old'.", "gender": null, "pair": null},
+    {"id": "s1u07w24", "ru": "мла́дший", "en": "younger", "pos": "adj", "hint": "Its everyday opposite is ста́рший. The д sounds like т.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u07s01", "ru": "У меня́ есть брат.", "en": "I have a brother.", "focus": "меня́", "distractors": ["я", "мне", "мной"]},
+    {"id": "s1u07s02", "ru": "У Ви́ктора нет сестры́.", "en": "Viktor does not have a sister.", "focus": "сестры́", "distractors": ["сестра́", "сестру́", "сестре́"]},
+    {"id": "s1u07s03", "ru": "У неё есть сын и дочь.", "en": "She has a son and a daughter.", "focus": "неё", "distractors": ["она́", "ей", "её"]},
+    {"id": "s1u07s04", "ru": "Э́то их ба́бушка.", "en": "This is their grandmother.", "focus": "их", "distractors": ["они́", "них", "и́ми"]},
+    {"id": "s1u07s05", "ru": "У дя́ди нет жены́.", "en": "My uncle does not have a wife.", "focus": "жены́", "distractors": ["жена́", "жену́", "жене́"]},
+    {"id": "s1u07s06", "ru": "Наш де́душка живёт в Каза́ни.", "en": "Our grandfather lives in Kazan.", "focus": "Наш", "distractors": ["На́ша", "На́ше", "На́ши"]},
+    {"id": "s1u07s07", "ru": "Мне два́дцать пять лет.", "en": "I am twenty-five.", "focus": "лет", "distractors": ["год", "го́да", "го́ды"]},
+    {"id": "s1u07s08", "ru": "Её му́жа зову́т Оле́г.", "en": "Her husband's name is Oleg.", "focus": "Её", "distractors": ["Она́", "Ей", "Неё"]},
+    {"id": "s1u07s09", "ru": "Мой ста́рший брат рабо́тает в ба́нке.", "en": "My older brother works in a bank.", "focus": "ста́рший", "distractors": ["ста́ршая", "ста́ршее", "ста́ршие"]},
+    {"id": "s1u07s10", "ru": "У вас есть де́ти?", "en": "Do you have children?", "focus": "вас", "distractors": ["вы", "вам", "ва́ми"]},
+    {"id": "s1u07s11", "ru": "Сейча́с отца́ нет до́ма.", "en": "Father is not at home now.", "focus": "отца́", "distractors": ["оте́ц", "отцу́", "отцо́м"]},
+    {"id": "s1u07s12", "ru": "Его́ мла́дшая сестра́ чита́ет.", "en": "His younger sister is reading.", "focus": "мла́дшая", "distractors": ["мла́дший", "мла́дшее", "мла́дшие"]}
+  ],
+  "drills": [
+    {"id": "s1u07d1", "kind": "transformation", "instruction": "Deny it. Change есть to нет and fix the noun.",
+     "model": {"cue": "У меня́ есть брат.", "answer": "У меня́ нет бра́та."},
+     "items": [
+       {"cue": "У меня́ есть сестра́.", "answer": "У меня́ нет сестры́.", "distractors": ["У меня́ нет сестра́.", "У меня́ нет сестру́.", "Я нет сестры́."]},
+       {"cue": "У него́ есть сын.", "answer": "У него́ нет сы́на.", "distractors": ["У него́ нет сын.", "У него́ нет сы́ну.", "Он нет сы́на."]},
+       {"cue": "У неё есть муж.", "answer": "У неё нет му́жа.", "distractors": ["У неё нет муж.", "У неё нет му́жу.", "Она́ нет му́жа."]},
+       {"cue": "У нас есть ба́бушка.", "answer": "У нас нет ба́бушки.", "distractors": ["У нас нет ба́бушка.", "У нас нет ба́бушку.", "Мы нет ба́бушки."]},
+       {"cue": "У них есть друг.", "answer": "У них нет дру́га.", "distractors": ["У них нет друг.", "У них нет дру́гу.", "Они́ нет дру́га."]},
+       {"cue": "У вас есть тётя.", "answer": "У вас нет тёти.", "distractors": ["У вас нет тётя.", "У вас нет тётю.", "Вы нет тёти."]}
+     ]},
+    {"id": "s1u07d2", "kind": "substitution", "instruction": "Say who has whom. Start with the new owner.",
+     "model": {"cue": "я, брат", "answer": "У меня́ есть брат."},
+     "items": [
+       {"cue": "ты, сестра́", "answer": "У тебя́ есть сестра́.", "distractors": ["Ты есть сестра́.", "У ты есть сестра́.", "У тебе́ есть сестра́."]},
+       {"cue": "он, дочь", "answer": "У него́ есть дочь.", "distractors": ["Он есть дочь.", "У ему́ есть дочь.", "У он есть дочь."]},
+       {"cue": "она́, семья́", "answer": "У неё есть семья́.", "distractors": ["У она́ есть семья́.", "Она́ есть семья́.", "У ей есть семья́."]},
+       {"cue": "мы, ребёнок", "answer": "У нас есть ребёнок.", "distractors": ["Мы есть ребёнок.", "У нам есть ребёнок.", "У мы есть ребёнок."]},
+       {"cue": "вы, де́душка", "answer": "У вас есть де́душка.", "distractors": ["У вы есть де́душка.", "У вам есть де́душка.", "Вы есть де́душка."]},
+       {"cue": "они́, дя́дя", "answer": "У них есть дя́дя.", "distractors": ["У они́ есть дя́дя.", "Они́ есть дя́дя.", "У им есть дя́дя."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u07i", "title": "The photo on the desk", "setting": "Two colleagues stop at a framed photograph.",
+    "lines": [
+      {"speaker": "А", "ru": "Э́то твоя́ семья́?", "en": "Is this your family?"},
+      {"speaker": "Б", "ru": "Да. Э́то мои́ роди́тели, а э́то брат.", "en": "Yes. These are my parents, and this is my brother."},
+      {"speaker": "А", "ru": "Э́то твой ста́рший брат?", "en": "Is he your older brother?"},
+      {"speaker": "Б", "ru": "Нет, мла́дший. Ему́ два́дцать во́семь лет.", "en": "No, younger. He is twenty-eight."},
+      {"speaker": "А", "ru": "А э́то твоя́ сестра́?", "en": "And is this your sister?"},
+      {"speaker": "Б", "ru": "Нет, у меня́ нет сестры́. Э́то его́ жена́.", "en": "No, I do not have a sister. This is his wife."},
+      {"speaker": "А", "ru": "А де́ти у них есть?", "en": "And do they have children?"},
+      {"speaker": "Б", "ru": "Пока́ нет. У них есть кот.", "en": "Not yet. They have a cat."}
+    ],
+    "questions": [
+      {"q": "Who is the man next to the parents?", "choices": ["An older brother", "A younger brother", "An uncle"], "answer": 1},
+      {"q": "Who is the woman in the photo?", "choices": ["The owner's sister", "A colleague", "The brother's wife"], "answer": 2},
+      {"q": "What does the young couple have?", "choices": ["A cat", "A son", "A new flat"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s1u07o", "title": "Cake and questions", "setting": "A neighbour's kitchen, Sunday afternoon.",
+    "brief": "Your neighbour collects family stories. Your legend: a small family, parents in Kazan, one older brother aged thirty-two, no children. Nobody else exists.",
+    "npc": {"name": "Ни́на Серге́евна", "role": "Neighbour with a cake"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Вот чай и торт. У вас больша́я семья́?", "en": "Here is some tea and cake. Do you have a big family?",
+       "replies": [
+         {"ru": "Нет.", "en": "No.", "quality": "ok", "feedback": "True, but a bare нет over cake feels cold.", "next": "n2"},
+         {"ru": "Спаси́бо! Нет, у нас ма́ленькая семья́.", "en": "Thank you! No, we have a small family.", "quality": "good", "feedback": "Thanks first, then a clear answer with у нас.", "next": "n2"},
+         {"ru": "Спаси́бо! Нет, у меня́ нет семья́.", "en": "Thank you! No, I do not have a family.", "quality": "bad", "feedback": "After нет you need the genitive: семьи́. Besides, your legend does have a family.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "А где живу́т ва́ши роди́тели?", "en": "And where do your parents live?",
+       "replies": [
+         {"ru": "Мои́ роди́тели живу́т в Каза́ни.", "en": "My parents live in Kazan.", "quality": "good", "feedback": "Plural мои́, correct case for the city, story intact.", "next": "n4"},
+         {"ru": "Их роди́тели живу́т в Каза́ни.", "en": "Their parents live in Kazan.", "quality": "bad", "feedback": "Их means 'their'. She is now wondering whose parents these are.", "next": "n4"},
+         {"ru": "В Росси́и.", "en": "In Russia.", "quality": "ok", "feedback": "Technically an answer. She was hoping for a city.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Росси́я больша́я! А в како́м го́роде?", "en": "Russia is big! In which city?",
+       "replies": [
+         {"ru": "Э́то секре́т.", "en": "That is a secret.", "quality": "bad", "feedback": "Nothing feeds curiosity like the word секре́т.", "next": "n4"},
+         {"ru": "Каза́нь.", "en": "Kazan.", "quality": "ok", "feedback": "She understands. The full form is в Каза́ни, because she asked where.", "next": "n4"},
+         {"ru": "В Каза́ни. Э́то краси́вый го́род.", "en": "In Kazan. It is a beautiful city.", "quality": "good", "feedback": "Right case and a friendly detail that costs you nothing.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Хорошо́. А брат и́ли сестра́ у вас есть?", "en": "All right. And do you have a brother or a sister?",
+       "replies": [
+         {"ru": "Нет, у меня́ нет бра́та.", "en": "No, I do not have a brother.", "quality": "bad", "feedback": "Flawless genitive, wrong story. Your legend has an older brother.", "next": "n6"},
+         {"ru": "Да, у меня́ есть ста́рший брат.", "en": "Yes, I have an older brother.", "quality": "good", "feedback": "Complete answer, and ста́рший saves her a question.", "next": "n5"},
+         {"ru": "Да, брат.", "en": "Yes, a brother.", "quality": "ok", "feedback": "Fine and natural. She will now pull out the details one by one.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Брат! А ско́лько ему́ лет?", "en": "A brother! And how old is he?",
+       "replies": [
+         {"ru": "Ему́ три́дцать два го́да.", "en": "He is thirty-two.", "quality": "good", "feedback": "Ему́ for age and го́да after два. Textbook, in a good way.", "next": "n6"},
+         {"ru": "Три́дцать два.", "en": "Thirty-two.", "quality": "ok", "feedback": "Normal in fast conversation. Add ему́ and го́да when you want practice.", "next": "n6"},
+         {"ru": "Он три́дцать два лет.", "en": "He is thirty-two years.", "quality": "bad", "feedback": "Two slips: age needs ему́, and два takes го́да, not лет.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Поня́тно. А де́ти у вас есть?", "en": "I see. And do you have children?",
+       "replies": [
+         {"ru": "Нет, дете́й у меня́ нет. А у вас?", "en": "No, I do not have children. And you?", "quality": "good", "feedback": "Дете́й is the right form, and the question now belongs to her.", "next": "n7"},
+         {"ru": "Да, у меня́ есть сын.", "en": "Yes, I have a son.", "quality": "bad", "feedback": "Now you owe her a name, an age and a school. The legend has no son.", "next": "n7"},
+         {"ru": "Пока́ нет.", "en": "Not yet.", "quality": "ok", "feedback": "Natural and light. A question back would move attention to her.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "А у меня́ есть вну́чка. Вот фо́то!", "en": "Well, I have a granddaughter. Here is a photo!",
+       "replies": [
+         {"ru": "О́чень хорошо́.", "en": "Very good.", "quality": "ok", "feedback": "Polite. A proud grandmother deserves a little more.", "next": "END"},
+         {"ru": "Как его́ зову́т?", "en": "What is his name?", "quality": "bad", "feedback": "Вну́чка is a girl, so ask как её зову́т.", "next": "END"},
+         {"ru": "Кака́я краси́вая! Как её зову́т?", "en": "How pretty she is! What is her name?", "quality": "good", "feedback": "Agreement right, pronoun right, and more cake is on the way.", "next": "END"}
+       ]}
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "s5u04", "stage": 5, "order": 4,
+  "title": "The case for", "titleRu": "До́воды за",
+  "goal": "Build an argument, concede gracefully, hit back politely and use word order for emphasis.",
+  "briefing": {
+    "title": "Where the weight falls",
+    "blocks": [
+      {"kind": "text", "text": "Russian word order is not free, it is meaningful. In a calm sentence the news comes last. Move a word to the front and it becomes the point of contrast, and the listener starts waiting for the but."},
+      {"kind": "example", "ru": "Фа́кты он зна́ет, а вот вы́воды де́лает стра́нные.", "en": "The facts he knows, it's his conclusions that are strange."},
+      {"kind": "table", "rows": [
+        ["what you are doing", "how it sounds"],
+        ["granting a point", "Справедли́вости ра́ди, вы пра́вы."],
+        ["politely disagreeing", "При всём уваже́нии, э́то не так."],
+        ["raising the stakes", "Ма́ло того́, да́нные устаре́ли."],
+        ["using their own premise", "Коль ско́ро так, начнём с нача́ла."],
+        ["denying firmly", "Я отню́дь не про́тив."]
+      ]},
+      {"kind": "text", "text": "Two frames do a lot of work. И́менно э́тот те́зис я и отста́иваю puts one word under a spotlight, with и before the verb. Как бы гро́мко он ни спо́рил means however loudly he argued. The particle there is ни, never не, and the verb with бы is in the past form."},
+      {"kind": "example", "ru": "И́менно об э́том я и спра́шивал.", "en": "That is precisely what I was asking about."},
+      {"kind": "tip", "text": "Concede something small and true in your first sentence. It costs little, it makes you sound fair, and it moves the argument onto ground you chose."}
+    ]
+  },
+  "words": [
+    {"id": "s5u04w01", "ru": "те́зис", "en": "thesis, main claim", "pos": "noun", "hint": "The т is pronounced hard, as if spelled тэ. The plural те́зисы also means a conference abstract.", "gender": "m", "pair": null},
+    {"id": "s5u04w02", "ru": "контрдо́вод", "en": "counterargument", "pos": "noun", "hint": "Контр- works as in English counter-: контрдо́вод, контрприме́р.", "gender": "m", "pair": null},
+    {"id": "s5u04w03", "ru": "оппоне́нт", "en": "opponent in a debate", "pos": "noun", "hint": "For arguments only. In sport and games it is сопе́рник or проти́вник.", "gender": "m", "pair": null},
+    {"id": "s5u04w04", "ru": "пре́ния", "en": "formal debate, discussion from the floor", "pos": "noun", "hint": "Plural only. After the speeches someone announces: перехо́дим к пре́ниям.", "gender": "pl", "pair": null},
+    {"id": "s5u04w05", "ru": "красноре́чие", "en": "eloquence", "pos": "noun", "hint": "Кра́сный once meant beautiful: beautiful speech, as in Red Square.", "gender": "n", "pair": null},
+    {"id": "s5u04w06", "ru": "огово́рка", "en": "proviso, reservation; also a slip of the tongue", "pos": "noun", "hint": "Согла́сен, но с одно́й огово́ркой is a graceful half-yes.", "gender": "f", "pair": null},
+    {"id": "s5u04w07", "ru": "подме́на поня́тий", "en": "equivocation, swapping one concept for another", "pos": "phrase", "hint": "The standard name for the trick where the subject quietly changes.", "gender": null, "pair": null},
+    {"id": "s5u04w08", "ru": "голосло́вный", "en": "unsubstantiated", "pos": "adj", "hint": "Го́лос plus сло́во: just voice and words, nothing behind them.", "gender": null, "pair": null},
+    {"id": "s5u04w09", "ru": "несостоя́тельный", "en": "untenable, that does not hold up", "pos": "adj", "hint": "An argument or a debtor can be this: neither can stand on its own feet.", "gender": null, "pair": null},
+    {"id": "s5u04w10", "ru": "весо́мый", "en": "weighty, substantial", "pos": "adj", "hint": "From вес, weight. Весо́мый аргуме́нт, весо́мый вклад.", "gender": null, "pair": null},
+    {"id": "s5u04w11", "ru": "предвзя́тый", "en": "biased, preconceived", "pos": "adj", "hint": "Пред- plus взять: taken up in advance, before the facts.", "gender": null, "pair": null},
+    {"id": "s5u04w12", "ru": "взве́шенный", "en": "balanced, well considered", "pos": "adj", "hint": "Literally weighed. Взве́шенное реше́ние has been on the scales.", "gender": null, "pair": null},
+    {"id": "s5u04w13", "ru": "опрове́ргнуть", "en": "to refute", "pos": "verb", "hint": "Stronger than возрази́ть: after this the claim is dead.", "gender": null, "pair": "опроверга́ть"},
+    {"id": "s5u04w14", "ru": "оспо́рить", "en": "to dispute, to contest", "pos": "verb", "hint": "Contains спор. You can оспо́рить a point, a will or a parking fine.", "gender": null, "pair": "оспа́ривать"},
+    {"id": "s5u04w15", "ru": "отста́ивать", "en": "to uphold, to stand up for", "pos": "verb", "hint": "From стоя́ть: to stand your ground on behalf of a view.", "gender": null, "pair": "отстоя́ть"},
+    {"id": "s5u04w16", "ru": "апелли́ровать", "en": "to appeal (to reason, to feelings)", "pos": "verb", "hint": "К plus dative: апелли́ровать к фа́ктам. Double л, one п.", "gender": null, "pair": null},
+    {"id": "s5u04w17", "ru": "передёргивать", "en": "to twist someone's words, to distort", "pos": "verb", "hint": "Another gift from card sharps: to switch cards while dealing.", "gender": null, "pair": "передёрнуть"},
+    {"id": "s5u04w18", "ru": "пари́ровать", "en": "to parry, to retort", "pos": "verb", "hint": "A fencing word, and one verb serves both aspects.", "gender": null, "pair": null},
+    {"id": "s5u04w19", "ru": "уйти́ от отве́та", "en": "to dodge the question", "pos": "phrase", "hint": "Literally to walk away from the answer.", "gender": null, "pair": "уходи́ть от отве́та"},
+    {"id": "s5u04w20", "ru": "отню́дь", "en": "by no means", "pos": "adv", "hint": "Usually followed by не: отню́дь не случа́йно. Alone, it is a crisp no.", "gender": null, "pair": null},
+    {"id": "s5u04w21", "ru": "коль ско́ро", "en": "since, given that", "pos": "conj", "hint": "Bookish раз or е́сли уж. Nothing to do with speed.", "gender": null, "pair": null},
+    {"id": "s5u04w22", "ru": "ма́ло того́", "en": "what is more, as if that weren't enough", "pos": "phrase", "hint": "Literally little of that: there is more coming.", "gender": null, "pair": null},
+    {"id": "s5u04w23", "ru": "справедли́вости ра́ди", "en": "in fairness", "pos": "phrase", "hint": "Ра́ди can follow its noun in a few set phrases. This is one.", "gender": null, "pair": null},
+    {"id": "s5u04w24", "ru": "при всём уваже́нии", "en": "with all due respect", "pos": "phrase", "hint": "As in English, the respect usually ends right after the comma.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s5u04s01", "ru": "При всём уваже́нии к оппоне́нту, его́ те́зис не выде́рживает ни мале́йшей кри́тики.", "en": "With all due respect to my opponent, his claim does not stand up to the slightest criticism.", "focus": "уваже́нии", "distractors": ["уваже́ние", "уваже́ния", "уваже́нием"]},
+    {"id": "s5u04s02", "ru": "Как бы красноречи́во он ни говори́л, фа́ктов в его́ ре́чи не приба́вилось.", "en": "However eloquently he spoke, his speech contained no more facts than before.", "focus": "фа́ктов", "distractors": ["фа́кты", "фа́ктам", "фа́ктами"]},
+    {"id": "s5u04s03", "ru": "Коль ско́ро вы апелли́руете к здра́вому смы́слу, дава́йте посмо́трим на ци́фры.", "en": "Since you are appealing to common sense, let us look at the figures.", "focus": "к здра́вому смы́слу", "distractors": ["на здра́вый смысл", "о здра́вом смы́сле", "здра́вым смы́слом"]},
+    {"id": "s5u04s04", "ru": "Справедли́вости ра́ди заме́чу, что така́я огово́рка в докла́де действи́тельно была́.", "en": "In fairness, I will note that the report really did contain such a proviso.", "focus": "Справедли́вости", "distractors": ["Справедли́вость", "Справедли́востью", "Справедли́вый"]},
+    {"id": "s5u04s05", "ru": "Спо́рить не бу́ду, звучи́т краси́во, но краси́во ещё не зна́чит ве́рно.", "en": "I won't argue, it sounds beautiful, but beautiful does not yet mean true.", "focus": "ве́рно", "distractors": ["ве́рный", "ве́рная", "ве́рного"]},
+    {"id": "s5u04s06", "ru": "Вы передёргиваете: я говори́л о возмо́жности, а отню́дь не о гото́вом реше́нии.", "en": "You are twisting my words: I spoke of a possibility, and by no means of a ready solution.", "focus": "о гото́вом реше́нии", "distractors": ["гото́вое реше́ние", "к гото́вому реше́нию", "гото́вым реше́нием"]},
+    {"id": "s5u04s07", "ru": "Тру́дно счита́ть голосло́вным утвержде́ние, под кото́рым стои́т со́рок по́дписей.", "en": "It is hard to call a statement unsubstantiated when it carries forty signatures.", "focus": "голосло́вным", "distractors": ["голосло́вного", "голосло́вному", "голосло́вны"]},
+    {"id": "s5u04s08", "ru": "Ма́ло того́ что да́нные устаре́ли, их ещё и отбира́ли с я́вно предвзя́тых пози́ций.", "en": "Not only are the data out of date, they were also selected from a clearly biased standpoint.", "focus": "предвзя́тых", "distractors": ["предвзя́тые", "предвзя́тым", "предвзя́тыми"]},
+    {"id": "s5u04s09", "ru": "Возрази́ть, коне́чно, хо́чется, но опрове́ргнуть ва́ши ци́фры, увы́, мне не́чем.", "en": "I would love to object, of course, but alas, I have nothing to refute your figures with.", "focus": "не́чем", "distractors": ["ниче́м", "не́чего", "не́кому"]},
+    {"id": "s5u04s10", "ru": "И́менно э́тот те́зис я и собира́юсь отста́ивать до са́мого конца́ пре́ний.", "en": "This is precisely the claim I intend to defend to the very end of the debate.", "focus": "пре́ний", "distractors": ["пре́ния", "пре́ниям", "пре́ниями"]},
+    {"id": "s5u04s11", "ru": "Пе́рвый вопро́с докла́дчик изя́щно пари́ровал, а от второ́го по́просту ушёл.", "en": "The speaker elegantly parried the first question and simply dodged the second.", "focus": "от второ́го", "distractors": ["второ́му", "о второ́м", "над вторы́м"]},
+    {"id": "s5u04s12", "ru": "Красноре́чия вам не занима́ть, но весо́мых до́водов мы так и не услы́шали.", "en": "You are not short of eloquence, but we never did hear any weighty arguments.", "focus": "Красноре́чия", "distractors": ["Красноре́чие", "Красноре́чию", "Красноре́чием"]}
+  ],
+  "drills": [
+    {"id": "s5u04d1", "kind": "transformation", "instruction": "Put the key phrase under the spotlight: и́менно at the front, и before the verb.",
+     "model": {"cue": "Я спра́шивал об э́том.", "answer": "И́менно об э́том я и спра́шивал."},
+     "items": [
+       {"cue": "Мы отста́иваем э́тот те́зис.", "answer": "И́менно э́тот те́зис мы и отста́иваем.", "distractors": ["И́менно э́тому те́зису мы и отста́иваем.", "И́менно э́тим те́зисом мы и отста́иваем.", "И́менно за э́тот те́зис мы и отста́иваем."]},
+       {"cue": "Она́ апелли́рует к фа́ктам.", "answer": "И́менно к фа́ктам она́ и апелли́рует.", "distractors": ["И́менно фа́кты она́ и апелли́рует.", "И́менно на фа́кты она́ и апелли́рует.", "И́менно к фа́ктам она́ и апелли́руют."]},
+       {"cue": "Он ушёл от э́того вопро́са.", "answer": "И́менно от э́того вопро́са он и ушёл.", "distractors": ["И́менно э́тот вопро́с он и ушёл.", "И́менно э́того вопро́са он и ушёл.", "И́менно от э́тому вопро́су он и ушёл."]},
+       {"cue": "Нам не хвата́ет цифр.", "answer": "И́менно цифр нам и не хвата́ет.", "distractors": ["И́менно ци́фрам нам и не хвата́ет.", "И́менно ци́фрами нам и не хвата́ет.", "И́менно цифр мы и не хвата́ем."]},
+       {"cue": "Я сомнева́юсь в вы́водах.", "answer": "И́менно в вы́водах я и сомнева́юсь.", "distractors": ["И́менно вы́воды я и сомнева́юсь.", "И́менно о вы́водах я и сомнева́юсь.", "И́менно в вы́воды я и сомнева́юсь."]},
+       {"cue": "Оппоне́нт избега́ет э́той те́мы.", "answer": "И́менно э́той те́мы оппоне́нт и избега́ет.", "distractors": ["И́менно э́той те́мой оппоне́нт и избега́ет.", "И́менно от э́той те́мы оппоне́нт и избега́ет.", "И́менно к э́той те́ме оппоне́нт и избега́ет."]}
+     ]},
+    {"id": "s5u04d2", "kind": "transformation", "instruction": "Concede with «как бы ... ни» and the past form, then land your point.",
+     "model": {"cue": "Он говори́л до́лго, но никого́ не убеди́л.", "answer": "Как бы до́лго он ни говори́л, он никого́ не убеди́л."},
+     "items": [
+       {"cue": "Он спо́рил гро́мко, но проигра́л.", "answer": "Как бы гро́мко он ни спо́рил, он проигра́л.", "distractors": ["Как бы гро́мко он не спо́рил, он проигра́л.", "Как бы гро́мкий он ни спо́рил, он проигра́л.", "Как бы гро́мко он ни спо́рит, он проигра́л."]},
+       {"cue": "Она́ стара́лась, но не успе́ла.", "answer": "Как бы она́ ни стара́лась, она́ не успе́ла.", "distractors": ["Как бы она́ не стара́лась, она́ не успе́ла.", "Как бы она́ ни стара́ется, она́ не успе́ла.", "Что бы она́ ни стара́лась, она́ не успе́ла."]},
+       {"cue": "Мы спеши́м, но реша́ть на́до взве́шенно.", "answer": "Как бы мы ни спеши́ли, реша́ть на́до взве́шенно.", "distractors": ["Как бы мы не спеши́ли, реша́ть на́до взве́шенно.", "Как бы мы ни спеши́м, реша́ть на́до взве́шенно.", "Как бы нам ни спеши́ли, реша́ть на́до взве́шенно."]},
+       {"cue": "Я объясня́ю, но он не слы́шит.", "answer": "Как бы я ни объясня́л, он не слы́шит.", "distractors": ["Как бы я не объясня́л, он не слы́шит.", "Как бы я ни объясня́ю, он не слы́шит.", "Как бы я ни объясни́ть, он не слы́шит."]},
+       {"cue": "Фа́кты раздража́ют, но их не отме́нишь.", "answer": "Как бы фа́кты ни раздража́ли, их не отме́нишь.", "distractors": ["Как бы фа́кты не раздража́ли, их не отме́нишь.", "Как бы фа́кты ни раздража́ют, их не отме́нишь.", "Как бы фа́ктами ни раздража́ли, их не отме́нишь."]},
+       {"cue": "Кри́тики придира́ются, но фильм хоро́ш.", "answer": "Как бы кри́тики ни придира́лись, фильм хоро́ш.", "distractors": ["Как бы кри́тики не придира́лись, фильм хоро́ш.", "Как бы кри́тики ни придира́ются, фильм хоро́ш.", "Как бы кри́тикам ни придира́лись, фильм хоро́ш."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u04i", "title": "A meeting about meetings", "setting": "An office discussion club. The motion: morning meetings should be abolished.",
+    "lines": [
+      {"speaker": "А", "ru": "Мой те́зис прост: у́тренние совеща́ния на́до отмени́ть. Они́ краду́т у нас час в день.", "en": "My claim is simple: morning meetings should be abolished. They steal an hour a day from us."},
+      {"speaker": "Б", "ru": "При всём уваже́нии, э́то голосло́вно. Кто счита́л?", "en": "With all due respect, that is unsubstantiated. Who counted?"},
+      {"speaker": "А", "ru": "Я и счита́л. Вот табли́ца за три ме́сяца, попро́буйте её оспо́рить.", "en": "I did. Here is a table for three months, try contesting it."},
+      {"speaker": "Б", "ru": "Ци́фры весо́мые, не спо́рю. Но э́то подме́на поня́тий: вре́мя вы посчита́ли, а по́льзу нет.", "en": "The figures carry weight, I don't dispute that. But you are swapping concepts: you counted the time, not the benefit."},
+      {"speaker": "А", "ru": "По́льзу? Справедли́вости ра́ди, оди́н раз мы там действи́тельно что-то реши́ли.", "en": "The benefit? In fairness, we really did decide something there once."},
+      {"speaker": "Б", "ru": "Вот ви́дите! Зна́чит, отменя́ть на́до не совеща́ния, а болтовню́.", "en": "There you are! So it's not the meetings that should be abolished, but the chatter."},
+      {"speaker": "А", "ru": "Коль ско́ро мы об э́том заговори́ли, начнём с сего́дняшнего совеща́ния.", "en": "Since we are on the subject, let's begin with today's meeting."},
+      {"speaker": "Б", "ru": "Согла́сен. Предлага́ю разойти́сь.", "en": "Agreed. I propose that we adjourn."}
+    ],
+    "questions": [
+      {"q": "What does the first speaker produce as evidence?", "choices": ["A three-month table", "A letter from staff", "A newspaper article"], "answer": 0},
+      {"q": "What is the second speaker's stronger objection?", "choices": ["The table contains errors", "Nobody likes early mornings", "The cost was measured but not the benefit"], "answer": 2},
+      {"q": "How does the exchange end?", "choices": ["They agree to meet twice a day", "They agree to break up the present meeting", "They put the motion to a vote"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s5u04o", "title": "Paper against the screen", "setting": "A debate evening in a city library. Fifty people, one microphone.",
+    "brief": "The motion says the paper book is finished. You speak against it. Concede something small, stay courteous and land one solid point.",
+    "npc": {"name": "Ки́ра Вади́мовна", "role": "Moderator and professional sceptic"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Те́зис ве́чера: бума́жная кни́га обречена́. Вы про́тив. Прошу́ вас.", "en": "The motion of the evening: the paper book is doomed. You are against. Please go ahead.",
+       "replies": [
+         {"ru": "Я про́тив, потому́ что о́чень люблю́ бума́жные кни́ги.", "en": "I am against because I love paper books very much.", "quality": "ok", "feedback": "Sincere and clear, but taste is not an argument. A sceptic will ask for more.", "next": "n2"},
+         {"ru": "Так говоря́т то́лько те, кто ничего́ не чита́ет.", "en": "Only people who never read anything say that.", "quality": "bad", "feedback": "You attacked the people instead of the claim. The room notices.", "next": "n1b"},
+         {"ru": "Допу́стим, тиражи́ па́дают. Но из э́того отню́дь не сле́дует, что кни́га исче́знет.", "en": "Granted, print runs are falling. But it by no means follows that the book will disappear.", "quality": "good", "feedback": "A small concession, then отню́дь не сле́дует. You sound fair and you have not given up anything important.", "next": "n2"}
+       ]},
+      {"id": "n1b", "ru": "Перехо́дим на ли́чности? У нас так пре́ния не веду́т.", "en": "Getting personal, are we? That is not how we debate here.",
+       "replies": [
+         {"ru": "Вы пра́вы, прошу́ проще́ния. Вернёмся к те́зису.", "en": "You are right, I apologise. Let us return to the motion.", "quality": "good", "feedback": "One clean sentence and back to the subject. The damage is nearly gone.", "next": "n2"},
+         {"ru": "Ла́дно, ла́дно, бо́льше не бу́ду.", "en": "All right, all right, I won't do it again.", "quality": "ok", "feedback": "She accepts it, though it is what a schoolchild says to a teacher.", "next": "n2"},
+         {"ru": "А вы са́ми на́чали!", "en": "Well, you started it!", "quality": "bad", "feedback": "She read out the motion. Now you are arguing with the referee.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Пока́ э́то голосло́вно. На что вы опира́етесь?", "en": "So far that is unsubstantiated. What are you relying on?",
+       "replies": [
+         {"ru": "Э́то и так всем изве́стно.", "en": "Everyone knows that anyway.", "quality": "bad", "feedback": "She asked for support, and everyone knows is the exact opposite of support.", "next": "n3"},
+         {"ru": "Справедли́вый вопро́с. Огляни́тесь: в э́том чита́льном за́ле нет свобо́дных мест.", "en": "A fair question. Look around: there are no free seats in this reading room.", "quality": "good", "feedback": "You praise the question and offer evidence the whole audience can check at once.", "next": "n3"},
+         {"ru": "То́чных цифр у меня́ с собо́й нет.", "en": "I don't have exact figures with me.", "quality": "ok", "feedback": "Honest, and honesty counts. But the sentence stops where a but should begin.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Допу́стим, зал сего́дня по́лон. Но оппоне́нт возрази́т: здесь про́сто тепло́ и ти́хо. Ваш контрдо́вод?", "en": "Granted, the room is full today. But an opponent will object: it is simply warm and quiet here. Your counterargument?",
+       "replies": [
+         {"ru": "Тепло́ и в кафе́. А вот за кни́гами почему́-то прихо́дят сюда́.", "en": "It's warm in a café too. But for books, for some reason, people come here.", "quality": "good", "feedback": "А вот plus the fronted за кни́гами carries the contrast. Word order did half the work.", "next": "n4"},
+         {"ru": "Вы передёргиваете, с ва́ми бесполе́зно спо́рить.", "en": "You are twisting things, there is no point arguing with you.", "quality": "bad", "feedback": "She only voiced a possible objection. Passing it off as a trick means you have no answer.", "next": "n4"},
+         {"ru": "Ну, не то́лько в э́том де́ло.", "en": "Well, that's not the only thing.", "quality": "ok", "feedback": "Natural, but it promises a reason and does not deliver one.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Хорошо́, идём да́льше. Призна́йте: электро́нная кни́га удо́бнее.", "en": "All right, let us move on. Admit it: an e-book is more convenient.",
+       "replies": [
+         {"ru": "В доро́ге удо́бнее, не спо́рю. А вот надписа́ть её дру́гу не полу́чится.", "en": "On the road, yes, no argument. But you can't sign one for a friend.", "quality": "good", "feedback": "You limited the concession to one situation and answered with something she cannot deny.", "next": "n5"},
+         {"ru": "Да, удо́бнее. Тут вы пра́вы.", "en": "Yes, it is. You're right there.", "quality": "ok", "feedback": "Fair play, but you handed over the point and got nothing back.", "next": "n5"},
+         {"ru": "Нет, не удо́бнее. Никогда́ и никому́.", "en": "No, it isn't. Never, for anyone.", "quality": "bad", "feedback": "Denying the obvious costs you the points you have already won.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "И провокацио́нный вопро́с: ско́лько вам заплати́ли изда́тели?", "en": "And a provocative question: how much did the publishers pay you?",
+       "replies": [
+         {"ru": "Без коммента́риев.", "en": "No comment.", "quality": "bad", "feedback": "It was a joke. Now fifty people really do wonder who sent you.", "next": "n6"},
+         {"ru": "Увы́, ни копе́йки. Но е́сли они́ в за́ле, дава́йте познако́мимся.", "en": "Alas, not a kopeck. But if they are in the room, let's get acquainted.", "quality": "good", "feedback": "You parried lightly and the laugh is on your side.", "next": "n6"},
+         {"ru": "Ниско́лько. Я здесь по со́бственной инициати́ве.", "en": "Nothing at all. I am here on my own initiative.", "quality": "ok", "feedback": "A clear answer, slightly stiff. A teasing question likes a teasing reply.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Вре́мя истекло́. Одна́ фра́за напосле́док.", "en": "Time is up. One sentence to finish.",
+       "replies": [
+         {"ru": "В о́бщем, кни́ги нужны́. Спаси́бо за внима́ние.", "en": "In short, books are needed. Thank you for your attention.", "quality": "ok", "feedback": "Correct and forgettable. В о́бщем often signals that the energy has run out.", "next": "END"},
+         {"ru": "Коро́че, спор вы́играли мы.", "en": "Anyway, we won the argument.", "quality": "bad", "feedback": "The audience decides that. Коро́че also drops you from the stage to the stairwell.", "next": "END"},
+         {"ru": "Листа́ем мы экра́н, а возвраща́емся к кни́ге.", "en": "The screen is what we scroll, the book is what we come back to.", "quality": "good", "feedback": "Two verbs in front, and кни́га last of all, where the weight falls. That is the line they will repeat.", "next": "END"}
+       ]}
+    ]
+  }
+}

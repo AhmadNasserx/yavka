@@ -1,0 +1,146 @@
+{
+  "id": "s4u07", "stage": 4, "order": 7,
+  "title": "Between acts", "titleRu": "В антра́кте",
+  "goal": "Discuss plays, films and books, and build abstract nouns from adjectives and verbs.",
+  "briefing": {
+    "title": "How Russian turns a quality into a thing",
+    "blocks": [
+      {"kind": "text", "text": "A foyer conversation runs on abstract nouns: sincerity, mastery, emptiness. Russian builds them with a handful of suffixes, and the suffix tells you the gender. Learn the ending and you get the declension for nothing."},
+      {"kind": "table", "rows": [
+        ["ending", "gender", "built from", "result"],
+        ["-ость", "feminine", "и́скренний", "и́скренность"],
+        ["-ота́", "feminine", "пусто́й", "пустота́"],
+        ["-ство", "neuter", "ма́стер", "мастерство́"],
+        ["-е́ние", "neuter", "вдохнови́ть", "вдохнове́ние"],
+        ["-ка", "feminine", "поста́вить", "постано́вка"]
+      ]},
+      {"kind": "example", "ru": "Меня́ удиви́ла и́скренность его́ игры́.", "en": "The sincerity of his acting surprised me."},
+      {"kind": "text", "text": "Whatever you do something to turns into a genitive when the verb becomes a noun: поста́вить пье́су, but постано́вка пье́сы."},
+      {"kind": "tip", "text": "If you slept through the first act, praise a quality rather than a scene: и́скренность, мастерство́, то́нкий ю́мор. Nobody ever asks which moment you mean."}
+    ]
+  },
+  "words": [
+    {"id": "s4u07w01", "ru": "антра́кт", "en": "interval, intermission", "pos": "noun", "hint": "From French entracte, between acts.", "gender": "m", "pair": null},
+    {"id": "s4u07w02", "ru": "постано́вка", "en": "production, staging", "pos": "noun", "hint": "From поста́вить: in Russian you 'stand up' a play.", "gender": "f", "pair": null},
+    {"id": "s4u07w03", "ru": "режиссёр", "en": "director (film, theatre)", "pos": "noun", "hint": "Only for stage and screen. The head of a company is дире́ктор.", "gender": "m", "pair": null},
+    {"id": "s4u07w04", "ru": "сюже́т", "en": "plot, storyline", "pos": "noun", "hint": "A false friend: not the subject of a lesson, but what happens in a story.", "gender": "m", "pair": null},
+    {"id": "s4u07w05", "ru": "зри́тель", "en": "viewer, audience member", "pos": "noun", "hint": "Same root as зре́ние, eyesight. A listener is слу́шатель.", "gender": "m", "pair": null},
+    {"id": "s4u07w06", "ru": "тво́рчество", "en": "creative work, an artist's output", "pos": "noun", "hint": "Covers both the process and everything a person has created.", "gender": "n", "pair": null},
+    {"id": "s4u07w07", "ru": "сцена́рий", "en": "script, screenplay", "pos": "noun", "hint": "Cognate of scenario. The stress sits on the second syllable.", "gender": "m", "pair": null},
+    {"id": "s4u07w08", "ru": "изда́ние", "en": "edition, publication", "pos": "noun", "hint": "From изда́ть, to publish.", "gender": "n", "pair": null},
+    {"id": "s4u07w09", "ru": "экраниза́ция", "en": "screen adaptation", "pos": "noun", "hint": "Built on экра́н, screen.", "gender": "f", "pair": null},
+    {"id": "s4u07w10", "ru": "воображе́ние", "en": "imagination", "pos": "noun", "hint": "Contains о́браз, an image: putting images into your head.", "gender": "n", "pair": null},
+    {"id": "s4u07w11", "ru": "вдохнове́ние", "en": "inspiration", "pos": "noun", "hint": "Related to вдох, a breath in, just as inspire once meant breathe into.", "gender": "n", "pair": null},
+    {"id": "s4u07w12", "ru": "мастерство́", "en": "mastery, craftsmanship", "pos": "noun", "hint": "Ма́стер plus -ство, with the stress at the very end.", "gender": "n", "pair": null},
+    {"id": "s4u07w13", "ru": "и́скренность", "en": "sincerity", "pos": "noun", "hint": "Often follows ве́рить в: ве́рить в его́ и́скренность.", "gender": "f", "pair": null},
+    {"id": "s4u07w14", "ru": "пустота́", "en": "emptiness, void", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s4u07w15", "ru": "развя́зка", "en": "denouement, ending of a story", "pos": "noun", "hint": "From развяза́ть, to untie, which is what French dénouement means too.", "gender": "f", "pair": null},
+    {"id": "s4u07w16", "ru": "персона́ж", "en": "character (in a work)", "pos": "noun", "hint": "Not хара́ктер, which is somebody's temperament.", "gender": "m", "pair": null},
+    {"id": "s4u07w17", "ru": "за́навес", "en": "stage curtain", "pos": "noun", "hint": "Stress on the first syllable. The one at home is занаве́ска.", "gender": "m", "pair": null},
+    {"id": "s4u07w18", "ru": "ре́плика", "en": "line of dialogue, remark", "pos": "noun", "hint": "Not a replica: it is a reply on stage.", "gender": "f", "pair": null},
+    {"id": "s4u07w19", "ru": "аплоди́ровать", "en": "to applaud", "pos": "verb", "hint": "Takes the dative: аплоди́ровать актёрам.", "gender": null, "pair": null},
+    {"id": "s4u07w20", "ru": "увлека́тельный", "en": "gripping, absorbing", "pos": "adj", "hint": "From увлека́ть, to carry someone away.", "gender": null, "pair": null},
+    {"id": "s4u07w21", "ru": "затя́нутый", "en": "drawn out, overlong", "pos": "adj", "hint": "From тяну́ть, to pull. A polite way to say you looked at your watch.", "gender": null, "pair": null},
+    {"id": "s4u07w22", "ru": "отры́вок", "en": "excerpt, passage", "pos": "noun", "hint": "Something torn off a longer text: оторва́ть, to tear off.", "gender": "m", "pair": null},
+    {"id": "s4u07w23", "ru": "предисло́вие", "en": "preface, foreword", "pos": "noun", "hint": "Пред- plus сло́во: exactly a fore-word.", "gender": "n", "pair": null},
+    {"id": "s4u07w24", "ru": "воплоти́ть", "en": "to embody, bring to life", "pos": "verb", "hint": "Contains плоть, flesh, just as incarnate contains Latin for flesh.", "gender": null, "pair": "воплоща́ть"}
+  ],
+  "sentences": [
+    {"id": "s4u07s01", "ru": "В его́ и́скренность не пове́рил ни оди́н зри́тель в за́ле.", "en": "Not a single person in the audience believed in his sincerity.", "focus": "и́скренность", "distractors": ["и́скренний", "и́скренне", "и́скренности"]},
+    {"id": "s4u07s02", "ru": "По́сле премье́ры актёры ещё до́лго говори́ли о мастерстве́ ста́рого режиссёра.", "en": "After the premiere the actors went on talking about the old director's mastery for a long time.", "focus": "мастерстве́", "distractors": ["мастерство́", "мастерства́", "мастерско́м"]},
+    {"id": "s4u07s03", "ru": "Сцена́рий напи́сан с больши́м вдохнове́нием, но развя́зка вы́шла сли́шком предсказу́емой.", "en": "The script was written with great inspiration, but the ending came out too predictable.", "focus": "вдохнове́нием", "distractors": ["вдохнове́ние", "вдохнове́нии", "вдохнове́ния"]},
+    {"id": "s4u07s04", "ru": "Кри́тики назва́ли фильм затя́нутым, зато́ зри́тели аплоди́ровали до́льше обы́чного.", "en": "The critics called the film overlong, but the audience applauded longer than usual.", "focus": "затя́нутым", "distractors": ["затя́нуто", "затя́нутого", "затя́нутом"]},
+    {"id": "s4u07s05", "ru": "Экраниза́ция рома́на сохрани́ла сюже́т, но потеря́ла его́ то́нкий ю́мор.", "en": "The screen adaptation of the novel kept the plot but lost its subtle humour.", "focus": "сохрани́ла", "distractors": ["сохрани́л", "сохрани́ло", "сохрани́ли"]},
+    {"id": "s4u07s06", "ru": "У э́той писа́тельницы бога́тое воображе́ние: мо́ря она́ никогда́ не ви́дела.", "en": "This writer has a rich imagination: she has never seen the sea.", "focus": "бога́тое", "distractors": ["бога́тый", "бога́тая", "бога́тую"]},
+    {"id": "s4u07s07", "ru": "Как то́лько опусти́лся за́навес, в за́ле наступи́ла по́лная тишина́.", "en": "As soon as the curtain fell, complete silence settled over the hall.", "focus": "тишина́", "distractors": ["ти́хо", "ти́хая", "тишину́"]},
+    {"id": "s4u07s08", "ru": "Ру́копись пье́сы нашли́ в я́щике стола́ че́рез со́рок лет по́сле премье́ры.", "en": "The manuscript of the play was found in a desk drawer forty years after the premiere.", "focus": "пье́сы", "distractors": ["пье́са", "пье́су", "пье́сой"]},
+    {"id": "s4u07s09", "ru": "В антра́кте спо́рили не об игре́ актёров, а о стра́нности постано́вки.", "en": "During the interval people argued not about the acting but about the strangeness of the production.", "focus": "стра́нности", "distractors": ["стра́нность", "стра́нной", "стра́нно"]},
+    {"id": "s4u07s10", "ru": "Но́вое изда́ние рома́на вы́шло с предисло́вием перево́дчика и ре́дкими фотогра́фиями.", "en": "The new edition of the novel came out with a translator's preface and rare photographs.", "focus": "предисло́вием", "distractors": ["предисло́вие", "предисло́вию", "предисло́вии"]},
+    {"id": "s4u07s11", "ru": "Актри́са забы́ла ре́плику, но сыгра́ла расте́рянность так, что все пове́рили.", "en": "The actress forgot her line, but she played confusion so well that everyone believed it.", "focus": "расте́рянность", "distractors": ["расте́рянный", "расте́рянности", "расте́рянностью"]},
+    {"id": "s4u07s12", "ru": "Режиссёру удало́сь воплоти́ть на сце́не то, что каза́лось невозмо́жным в кни́ге.", "en": "The director managed to bring to life on stage what had seemed impossible in the book.", "focus": "воплоти́ть", "distractors": ["воплоти́л", "воплоще́ние", "воплощено́"]}
+  ],
+  "drills": [
+    {"id": "s4u07d1", "kind": "transformation", "instruction": "Praise the quality itself: turn the adjective into an abstract noun.",
+     "model": {"cue": "Он и́скренний.", "answer": "Мне нра́вится его́ и́скренность."},
+     "items": [
+       {"cue": "Она́ скро́мная.", "answer": "Мне нра́вится её скро́мность.", "distractors": ["Мне нра́вится её скро́мная.", "Мне нра́вится её скро́мностью.", "Мне нра́вятся её скро́мность."]},
+       {"cue": "Он сме́лый.", "answer": "Мне нра́вится его́ сме́лость.", "distractors": ["Мне нра́вится его́ сме́ло.", "Мне нра́вится его́ сме́лый.", "Мне нра́вится его́ сме́лости."]},
+       {"cue": "Она́ до́брая.", "answer": "Мне нра́вится её доброта́.", "distractors": ["Мне нра́вится её до́брость.", "Мне нра́вится её доброту́.", "Мне нра́вится её до́брая."]},
+       {"cue": "Они́ откры́тые.", "answer": "Мне нра́вится их откры́тость.", "distractors": ["Мне нра́вится их откры́тка.", "Мне нра́вятся их откры́тость.", "Мне нра́вится их откры́то."]},
+       {"cue": "Он остроу́мный.", "answer": "Мне нра́вится его́ остроу́мие.", "distractors": ["Мне нра́вится его́ остроу́мный.", "Мне нра́вится его́ остроу́мием.", "Мне нра́вится его́ остроу́мно."]},
+       {"cue": "Она́ проста́я.", "answer": "Мне нра́вится её простота́.", "distractors": ["Мне нра́вится её простоту́.", "Мне нра́вится её про́сто.", "Мне нра́вится её проста́я."]}
+     ]},
+    {"id": "s4u07d2", "kind": "transformation", "instruction": "Turn the news into a headline: verb becomes noun, object goes into the genitive.",
+     "model": {"cue": "Рома́н изда́ли.", "answer": "Изда́ние рома́на."},
+     "items": [
+       {"cue": "Пье́су поста́вили.", "answer": "Постано́вка пье́сы.", "distractors": ["Постано́вка пье́су.", "Поста́вка пье́сы.", "Постано́вка пье́са."]},
+       {"cue": "Теа́тр откры́ли.", "answer": "Откры́тие теа́тра.", "distractors": ["Откры́тость теа́тра.", "Откры́тие теа́тр.", "Откры́тие теа́тру."]},
+       {"cue": "Фильм обсуди́ли.", "answer": "Обсужде́ние фи́льма.", "distractors": ["Обсужде́ние фи́льму.", "Обсужде́ние фильм.", "Осужде́ние фи́льма."]},
+       {"cue": "Рома́н экранизи́ровали.", "answer": "Экраниза́ция рома́на.", "distractors": ["Экраниза́ция рома́н.", "Экраниза́ция рома́ну.", "Экра́н рома́на."]},
+       {"cue": "Сце́ну репети́ровали.", "answer": "Репети́ция сце́ны.", "distractors": ["Репети́ция сце́ну.", "Репети́тор сце́ны.", "Репети́ция сце́на."]},
+       {"cue": "Сцена́рий чита́ли.", "answer": "Чте́ние сцена́рия.", "distractors": ["Чте́ние сцена́рий.", "Чита́тель сцена́рия.", "Чте́ние сцена́рию."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u07i", "title": "Row nine", "setting": "A theatre foyer during the interval. Two strangers are queueing for coffee.",
+    "lines": [
+      {"speaker": "Глеб", "ru": "Прости́те, вы не зна́ете, до́лго ещё продли́тся антра́кт?", "en": "Excuse me, do you know how much longer the interval will last?"},
+      {"speaker": "Ве́ра", "ru": "Мину́т де́сять. Говоря́т, режиссёр не лю́бит спеши́ть.", "en": "About ten minutes. They say the director does not like to hurry."},
+      {"speaker": "Глеб", "ru": "Э́то заме́тно. Пе́рвое де́йствие показа́лось мне затя́нутым.", "en": "It shows. The first act seemed drawn out to me."},
+      {"speaker": "Ве́ра", "ru": "А мне понра́вилось. Осо́бенно сце́на с письмо́м.", "en": "I liked it. Especially the scene with the letter."},
+      {"speaker": "Глеб", "ru": "Стра́нно, в ру́кописи пье́сы никако́го письма́ нет.", "en": "Strange, there is no letter in the manuscript of the play."},
+      {"speaker": "Ве́ра", "ru": "Вы чита́ли ру́копись? Её ведь никогда́ не издава́ли.", "en": "You have read the manuscript? But it was never published."},
+      {"speaker": "Глеб", "ru": "Ну... мне расска́зывал знако́мый. Он увлека́ется теа́тром.", "en": "Well... an acquaintance told me about it. He is keen on theatre."},
+      {"speaker": "Ве́ра", "ru": "Переда́йте знако́мому, что а́втор пье́сы стои́т пе́ред ва́ми.", "en": "Tell your acquaintance that the author of the play is standing in front of you."}
+    ],
+    "questions": [
+      {"q": "What did Gleb think of the first act?", "choices": ["It was too long", "It was too loud", "It was brilliant"], "answer": 0},
+      {"q": "Which remark gives Gleb away?", "choices": ["He calls Vera by name", "He knows what is in an unpublished manuscript", "He knows when the interval ends"], "answer": 1},
+      {"q": "Who does Vera turn out to be?", "choices": ["The director", "An actress", "The playwright"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s4u07o", "title": "The critic by the mirror", "setting": "Premiere night. A well-known critic joins you in the foyer.",
+    "brief": "Your cover is a translator of plays. Hold an opinion about the production, and make sure your profession survives the interval.",
+    "npc": {"name": "И́нна Рома́новна", "role": "Theatre critic"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Вы, ка́жется, перево́дчик? Как вам пе́рвое де́йствие?", "en": "You are a translator, I believe? How did you like the first act?",
+       "replies": [
+         {"ru": "Норма́льно.", "en": "It was all right.", "quality": "ok", "feedback": "Survivable, but a critic lives for the second sentence and you did not offer one.", "next": "n2"},
+         {"ru": "Мне понра́вился э́та постано́вка.", "en": "I liked this production.", "quality": "bad", "feedback": "Постано́вка is feminine: мне понра́вилась. A language professional would not trip here, and she noticed.", "next": "n3"},
+         {"ru": "Си́льная постано́вка, но, по-мо́ему, немно́го затя́нутая.", "en": "A strong production, but a little drawn out, in my opinion.", "quality": "good", "feedback": "One compliment, one reservation. That is what an opinion sounds like in a foyer.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Любопы́тно. А что вы ска́жете об игре́ гла́вной актри́сы?", "en": "Interesting. And what would you say about the lead actress?",
+       "replies": [
+         {"ru": "Её и́скренность убежда́ет. Осо́бенно в ти́хих сце́нах.", "en": "Her sincerity is convincing. Especially in the quiet scenes.", "quality": "good", "feedback": "An abstract noun and no risky details. Every play has quiet scenes.", "next": "n4"},
+         {"ru": "Ску́чный вопро́с. Дава́йте о пого́де.", "en": "A boring question. Let us talk about the weather.", "quality": "bad", "feedback": "Rude to a critic at a premiere. Now she wants to know who you really are.", "next": "n3"},
+         {"ru": "Хоро́шая актри́са, мне нра́вится.", "en": "A good actress, I like her.", "quality": "ok", "feedback": "Fine, though a translator of plays might reach for a richer noun.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Вот как. А каки́е пье́сы вы сейча́с перево́дите?", "en": "I see. And which plays are you translating at the moment?",
+       "replies": [
+         {"ru": "Никаки́х. Я не зна́ю иностра́нных языко́в.", "en": "None. I do not know any foreign languages.", "quality": "bad", "feedback": "A translator's legend, demolished in six words.", "next": "n4"},
+         {"ru": "Совреме́нную коме́дию. Назва́ние пока́ не могу́ раскры́ть: догово́р.", "en": "A modern comedy. I cannot reveal the title yet: the contract.", "quality": "good", "feedback": "Specific enough to be real, and the contract closes the subject for you.", "next": "n4"},
+         {"ru": "Ра́зные. В основно́м коме́дии.", "en": "Various ones. Mostly comedies.", "quality": "ok", "feedback": "Believable but thin. Vague answers make critics curious.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Говоря́т, трудне́е всего́ переводи́ть ю́мор. С чего́ вы начина́ете?", "en": "They say humour is the hardest thing to translate. Where do you start?",
+       "replies": [
+         {"ru": "С пе́рвой страни́цы.", "en": "With page one.", "quality": "ok", "feedback": "True of everyone, and funnier than you intended.", "next": "n5"},
+         {"ru": "С интона́ции персона́жа. Шу́тка рожда́ется из хара́ктера.", "en": "With the character's intonation. A joke is born out of personality.", "quality": "good", "feedback": "Персона́ж for the figure in the play, хара́ктер for the temperament. Exactly right.", "next": "n5"},
+         {"ru": "Ю́мор я про́сто пропуска́ю.", "en": "I simply skip the humour.", "quality": "bad", "feedback": "Honest, perhaps. No translator says it to somebody with a newspaper column.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Прекра́сно. Кста́ти, ва́шей фами́лии нет в програ́мме. Почему́?", "en": "Splendid. By the way, your surname is not in the programme. Why is that?",
+       "replies": [
+         {"ru": "Э́ту пье́су переводи́л мой колле́га. Сего́дня я про́сто зри́тель.", "en": "A colleague of mine translated this play. Tonight I am just a member of the audience.", "quality": "good", "feedback": "Simple, checkable in theory, dull in practice. She moves on.", "next": "n6"},
+         {"ru": "Наве́рное, опеча́тка.", "en": "Probably a misprint.", "quality": "ok", "feedback": "It works tonight, but a misprint is the sort of thing she could look into.", "next": "n6"},
+         {"ru": "Потому́ что э́то не моя́ настоя́щая фами́лия.", "en": "Because it is not my real surname.", "quality": "bad", "feedback": "The grammar is flawless. The career is over.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Звоно́к! Пора́ в зал. Уви́димся по́сле спекта́кля?", "en": "The bell! Time to go in. Shall we meet after the performance?",
+       "replies": [
+         {"ru": "Мо́жет быть, е́сли успе́ю.", "en": "Maybe, if I have time.", "quality": "ok", "feedback": "Polite enough, but you are turning down a useful acquaintance.", "next": "END"},
+         {"ru": "Заче́м? Режиссёр уже́ рассказа́л мне развя́зку.", "en": "What for? The director has already told me the ending.", "quality": "bad", "feedback": "She probably has his phone number, and you have just given her a reason to use it.", "next": "END"},
+         {"ru": "С удово́льствием. Обсу́дим развя́зку за ча́шкой ко́фе.", "en": "With pleasure. We can discuss the ending over a cup of coffee.", "quality": "good", "feedback": "Warm, and it leaves you a whole act to form an opinion.", "next": "END"}
+       ]}
+    ]
+  }
+}

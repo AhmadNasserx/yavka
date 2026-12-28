@@ -1,0 +1,147 @@
+{
+  "id": "s3u09", "stage": 3, "order": 9,
+  "title": "The dacha", "titleRu": "Да́ча",
+  "goal": "Describe nature and village life, name the biggest and the best, and say exactly where things stand.",
+  "briefing": {
+    "title": "The most, and where it stands",
+    "blocks": [
+      {"kind": "text", "text": "To say 'the most', put са́мый before the adjective. Both words agree with the noun in gender, number and case, so са́мый travels through the cases together with its adjective."},
+      {"kind": "table", "rows": [
+        ["", "nominative", "in another case"],
+        ["masculine", "са́мый ста́рый дом", "в са́мом ста́ром до́ме"],
+        ["feminine", "са́мая ста́рая берёза", "у са́мой ста́рой берёзы"],
+        ["neuter", "са́мое глубо́кое о́зеро", "вокру́г са́мого глубо́кого о́зера"],
+        ["plural", "са́мые кру́пные я́годы", "без са́мых кру́пных я́год"]
+      ]},
+      {"kind": "example", "ru": "Бо́льше всего́ я люблю́ ра́ннее у́тро.", "en": "Most of all I love the early morning."},
+      {"kind": "text", "text": "Many prepositions that draw a map take the genitive: во́зле (beside), вокру́г (around), вдоль (along), напро́тив (opposite), посреди́ (in the middle of), среди́ (among). The old friends у, из, от, до, по́сле and без do the same."},
+      {"kind": "example", "ru": "Вдоль забо́ра расту́т я́годы.", "en": "Berries grow along the fence."},
+      {"kind": "tip", "text": "Са́мый also means 'right up to' a point: до са́мого бе́рега is 'all the way to the shore', and с са́мого утра́ is 'since first thing in the morning'."}
+    ]
+  },
+  "words": [
+    {"id": "s3u09w01", "ru": "да́ча", "en": "summer house, dacha", "pos": "noun", "hint": "На да́че, with на: at the dacha. Historically related to дать, to give: a plot that was granted.", "gender": "f", "pair": null},
+    {"id": "s3u09w02", "ru": "дере́вня", "en": "village, countryside", "pos": "noun", "hint": "В дере́вне can mean 'in the village' or simply 'in the country'.", "gender": "f", "pair": null},
+    {"id": "s3u09w03", "ru": "огоро́д", "en": "vegetable garden", "pos": "noun", "hint": "Shares a root with огороди́ть, to fence in. Flowers and fruit trees live in the сад.", "gender": "m", "pair": null},
+    {"id": "s3u09w04", "ru": "гря́дка", "en": "vegetable bed", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s3u09w05", "ru": "забо́р", "en": "fence", "pos": "noun", "hint": "The place where dacha neighbours exchange news.", "gender": "m", "pair": null},
+    {"id": "s3u09w06", "ru": "коло́дец", "en": "well (for water)", "pos": "noun", "hint": "The е drops out: во́зле коло́дца.", "gender": "m", "pair": null},
+    {"id": "s3u09w07", "ru": "тропи́нка", "en": "path, trail", "pos": "noun", "hint": "A diminutive of тропа́: narrow, trodden by feet, not by cars.", "gender": "f", "pair": null},
+    {"id": "s3u09w08", "ru": "по́ле", "en": "field", "pos": "noun", "hint": "In the field is в по́ле. The plural is поля́.", "gender": "n", "pair": null},
+    {"id": "s3u09w09", "ru": "о́зеро", "en": "lake", "pos": "noun", "hint": "The plural shifts the stress and gains a ё: озёра.", "gender": "n", "pair": null},
+    {"id": "s3u09w10", "ru": "бе́рег", "en": "shore, bank", "pos": "noun", "hint": "On the shore is на берегу́.", "gender": "m", "pair": null},
+    {"id": "s3u09w11", "ru": "корзи́на", "en": "basket", "pos": "noun", "hint": "For mushrooms and berries. On a shopping site it is the cart.", "gender": "f", "pair": null},
+    {"id": "s3u09w12", "ru": "я́года", "en": "berry", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s3u09w13", "ru": "берёза", "en": "birch", "pos": "noun", "hint": "A distant cousin of the English word 'birch'.", "gender": "f", "pair": null},
+    {"id": "s3u09w14", "ru": "урожа́й", "en": "harvest, crop", "pos": "noun", "hint": "Собра́ть урожа́й is to bring in the harvest.", "gender": "m", "pair": null},
+    {"id": "s3u09w15", "ru": "рассве́т", "en": "dawn", "pos": "noun", "hint": "Contains свет, light: the light spreads.", "gender": "m", "pair": null},
+    {"id": "s3u09w16", "ru": "зака́т", "en": "sunset", "pos": "noun", "hint": "From кати́ться, to roll: the sun rolls behind the horizon.", "gender": "m", "pair": null},
+    {"id": "s3u09w17", "ru": "костёр", "en": "campfire, bonfire", "pos": "noun", "hint": "Разводи́ть костёр is to make one. The ё drops out: у костра́.", "gender": "m", "pair": null},
+    {"id": "s3u09w18", "ru": "сажа́ть", "en": "to plant", "pos": "verb", "hint": "Literally to make something sit. Also used for seating guests.", "gender": null, "pair": "посади́ть"},
+    {"id": "s3u09w19", "ru": "полива́ть", "en": "to water", "pos": "verb", "hint": "Contains лить, to pour.", "gender": null, "pair": "поли́ть"},
+    {"id": "s3u09w20", "ru": "копа́ть", "en": "to dig", "pos": "verb", "hint": "You do it with a лопа́та, a spade.", "gender": null, "pair": "вскопа́ть"},
+    {"id": "s3u09w21", "ru": "глубо́кий", "en": "deep", "pos": "adj", "hint": "Works for lakes, sleep and thoughts. The comparative is глу́бже.", "gender": null, "pair": null},
+    {"id": "s3u09w22", "ru": "вокру́г", "en": "around", "pos": "prep", "hint": "Contains круг, circle. Genitive.", "gender": null, "pair": null},
+    {"id": "s3u09w23", "ru": "вдоль", "en": "along", "pos": "prep", "hint": "Genitive: вдоль реки́. Think of длина́, length.", "gender": null, "pair": null},
+    {"id": "s3u09w24", "ru": "во́зле", "en": "beside, near", "pos": "prep", "hint": "Genitive. A close neighbour of о́коло in meaning.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u09s01", "ru": "Вокру́г до́ма расту́т высо́кие ста́рые берёзы.", "en": "Tall old birches grow around the house.", "focus": "до́ма", "distractors": ["дом", "до́му", "до́мом"]},
+    {"id": "s3u09s02", "ru": "Э́то са́мое глубо́кое о́зеро в на́шей о́бласти.", "en": "This is the deepest lake in our region.", "focus": "са́мое глубо́кое", "distractors": ["са́мый глубо́кий", "са́мая глубо́кая", "са́мого глубо́кого"]},
+    {"id": "s3u09s03", "ru": "Сосе́дка полива́ет огоро́д водо́й из коло́дца.", "en": "Our neighbour waters the vegetable garden with water from the well.", "focus": "коло́дца", "distractors": ["коло́дец", "коло́дцу", "коло́дцем"]},
+    {"id": "s3u09s04", "ru": "Вдоль забо́ра расту́т са́мые сла́дкие я́годы.", "en": "The sweetest berries grow along the fence.", "focus": "забо́ра", "distractors": ["забо́р", "забо́ре", "забо́ром"]},
+    {"id": "s3u09s05", "ru": "В ию́не у нас са́мые коро́ткие но́чи в году́.", "en": "In June we have the shortest nights of the year.", "focus": "са́мые коро́ткие", "distractors": ["са́мых коро́тких", "са́мая коро́ткая", "са́мым коро́тким"]},
+    {"id": "s3u09s06", "ru": "Мы посади́ли карто́шку во́зле ста́рой ба́ни.", "en": "We planted potatoes beside the old bathhouse.", "focus": "ста́рой ба́ни", "distractors": ["ста́рая ба́ня", "ста́рую ба́ню", "ста́рой ба́ней"]},
+    {"id": "s3u09s07", "ru": "Лу́чше всего́ здесь о́сенью, по́сле пе́рвых дожде́й.", "en": "It is best here in autumn, after the first rains.", "focus": "пе́рвых дожде́й", "distractors": ["пе́рвые дожди́", "пе́рвым дождя́м", "пе́рвыми дождя́ми"]},
+    {"id": "s3u09s08", "ru": "Де́душка принёс из ле́са са́мый большо́й гриб.", "en": "Grandpa brought the biggest mushroom from the forest.", "focus": "ле́са", "distractors": ["лес", "ле́се", "ле́сом"]},
+    {"id": "s3u09s09", "ru": "Из-за дождя́ мы не ста́ли разводи́ть костёр.", "en": "Because of the rain we decided not to make a campfire.", "focus": "дождя́", "distractors": ["дождь", "дождю́", "дождём"]},
+    {"id": "s3u09s10", "ru": "Э́та тропи́нка идёт че́рез по́ле до са́мого бе́рега.", "en": "This path goes across the field all the way to the shore.", "focus": "са́мого бе́рега", "distractors": ["са́мый бе́рег", "са́мому бе́регу", "са́мым бе́регом"]},
+    {"id": "s3u09s11", "ru": "В э́том году́ у нас са́мый лу́чший урожа́й.", "en": "This year we have our best harvest ever.", "focus": "са́мый лу́чший", "distractors": ["са́мая лу́чшая", "са́мого лу́чшего", "са́мый лу́чше"]},
+    {"id": "s3u09s12", "ru": "До рассве́та оста́лось ме́ньше ча́са, пора́ встава́ть.", "en": "There is less than an hour left until dawn, it is time to get up.", "focus": "рассве́та", "distractors": ["рассве́т", "рассве́ту", "рассве́том"]}
+  ],
+  "drills": [
+    {"id": "s3u09d1", "kind": "transformation", "instruction": "Make it the most. Keep the case.",
+     "model": {"cue": "Э́то ста́рая да́ча.", "answer": "Э́то са́мая ста́рая да́ча."},
+     "items": [
+       {"cue": "Э́то высо́кая берёза.", "answer": "Э́то са́мая высо́кая берёза.", "distractors": ["Э́то са́мый высо́кая берёза.", "Э́то са́мая вы́ше берёза.", "Э́то бо́лее высо́кая берёза."]},
+       {"cue": "Э́то ти́хое ме́сто.", "answer": "Э́то са́мое ти́хое ме́сто.", "distractors": ["Э́то са́мый ти́хое ме́сто.", "Э́то са́мое ти́ше ме́сто.", "Э́то бо́лее ти́хое ме́сто."]},
+       {"cue": "Э́то кру́пные я́годы.", "answer": "Э́то са́мые кру́пные я́годы.", "distractors": ["Э́то са́мая кру́пные я́годы.", "Э́то са́мые крупне́е я́годы.", "Э́то са́мых кру́пных я́год."]},
+       {"cue": "Я зна́ю коро́ткую доро́гу.", "answer": "Я зна́ю са́мую коро́ткую доро́гу.", "distractors": ["Я зна́ю са́мая коро́ткая доро́га.", "Я зна́ю са́мый коро́ткую доро́гу.", "Я зна́ю са́мую коро́че доро́гу."]},
+       {"cue": "Мы живём в ста́ром до́ме.", "answer": "Мы живём в са́мом ста́ром до́ме.", "distractors": ["Мы живём в са́мый ста́рый дом.", "Мы живём в са́мый ста́ром до́ме.", "Мы живём в са́мым ста́рым до́ме."]},
+       {"cue": "Она́ говори́т о вку́сных гриба́х.", "answer": "Она́ говори́т о са́мых вку́сных гриба́х.", "distractors": ["Она́ говори́т о са́мые вку́сные грибы́.", "Она́ говори́т о са́мым вку́сным гриба́м.", "Она́ говори́т о са́мые вку́сных гриба́х."]}
+     ]},
+    {"id": "s3u09d2", "kind": "substitution", "instruction": "Say where your contact is waiting.",
+     "model": {"cue": "во́зле, дом", "answer": "Он ждёт во́зле до́ма."},
+     "items": [
+       {"cue": "во́зле, коло́дец", "answer": "Он ждёт во́зле коло́дца.", "distractors": ["Он ждёт во́зле коло́дец.", "Он ждёт во́зле коло́дце.", "Он ждёт во́зле коло́дцем."]},
+       {"cue": "у, кали́тка", "answer": "Он ждёт у кали́тки.", "distractors": ["Он ждёт у кали́тку.", "Он ждёт у кали́тке.", "Он ждёт у кали́ткой."]},
+       {"cue": "напро́тив, магази́н", "answer": "Он ждёт напро́тив магази́на.", "distractors": ["Он ждёт напро́тив магази́н.", "Он ждёт напро́тив магази́ном.", "Он ждёт напро́тив магази́не."]},
+       {"cue": "посреди́, по́ле", "answer": "Он ждёт посреди́ по́ля.", "distractors": ["Он ждёт посреди́ по́ле.", "Он ждёт посреди́ по́лем.", "Он ждёт посреди́ по́лю."]},
+       {"cue": "недалеко́ от, о́зеро", "answer": "Он ждёт недалеко́ от о́зера.", "distractors": ["Он ждёт недалеко́ от о́зеро.", "Он ждёт недалеко́ от о́зеру.", "Он ждёт недалеко́ от о́зером."]},
+       {"cue": "среди́, берёзы", "answer": "Он ждёт среди́ берёз.", "distractors": ["Он ждёт среди́ берёзы.", "Он ждёт среди́ берёзам.", "Он ждёт среди́ берёзами."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u09i", "title": "A mushroom secret", "setting": "Olya meets her neighbour, uncle Kolya, on the village road. His basket is full.",
+    "lines": [
+      {"speaker": "О́ля", "ru": "Дя́дя Ко́ля, где вы нашли́ таки́е грибы́?", "en": "Uncle Kolya, where did you find mushrooms like that?"},
+      {"speaker": "Ко́ля", "ru": "В лесу́, О́ленька. Где же ещё?", "en": "In the forest, Olenka. Where else?"},
+      {"speaker": "О́ля", "ru": "Лес большо́й. Во́зле о́зера и́ли за по́лем?", "en": "It is a big forest. Beside the lake or beyond the field?"},
+      {"speaker": "Ко́ля", "ru": "Среди́ дере́вьев.", "en": "Among the trees."},
+      {"speaker": "О́ля", "ru": "Вы са́мый скры́тный челове́к в дере́вне!", "en": "You are the most secretive person in the village!"},
+      {"speaker": "Ко́ля", "ru": "Нет, са́мый скры́тный у нас Петро́вич. Он говори́т, что грибо́в в э́том году́ нет.", "en": "No, our most secretive one is Petrovich. He says there are no mushrooms this year."},
+      {"speaker": "О́ля", "ru": "А е́сли я принесу́ вам пиро́г с я́годами?", "en": "And what if I bring you a berry pie?"},
+      {"speaker": "Ко́ля", "ru": "Тогда́ встава́й до рассве́та и приходи́ к коло́дцу.", "en": "Then get up before dawn and come to the well."},
+      {"speaker": "О́ля", "ru": "Договори́лись. И никому́ ни сло́ва!", "en": "Deal. And not a word to anyone!"}
+    ],
+    "questions": [
+      {"q": "What is Olya trying to find out?", "choices": ["Where the mushrooms grow", "How to cook mushrooms", "Who lives by the lake"], "answer": 0},
+      {"q": "What does she offer in return?", "choices": ["Money", "Help in the garden", "A berry pie"], "answer": 2},
+      {"q": "When should she come to the well?", "choices": ["After sunset", "Before dawn", "At midday"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s3u09o", "title": "Over the fence", "setting": "Your first evening at a rented dacha. A straw hat appears above the fence.",
+    "brief": "Your cover: a tired city person who has rented the house for the summer. Win over the best-informed neighbour in the village without becoming tomorrow's news.",
+    "npc": {"name": "Зинаи́да Миха́йловна", "role": "Dacha neighbour"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Э́то вы сня́ли да́чу во́зле о́зера?", "en": "Hello! Was it you who rented the dacha beside the lake?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Да, на всё ле́то. Здесь о́чень краси́во!", "en": "Hello! Yes, for the whole summer. It is very beautiful here!", "quality": "good", "feedback": "На plus accusative for the planned period, and a compliment to the village. A strong start.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Да, мы сосе́ди, я живу́ во́зле о́зеро.", "en": "Hello! Yes, we are neighbours, I live beside the lake.", "quality": "bad", "feedback": "Во́зле needs the genitive. She had just said во́зле о́зера: borrow the form you hear.", "next": "n2"},
+         {"ru": "Да, я.", "en": "Yes, it was me.", "quality": "ok", "feedback": "True and correct, but a village neighbour expects more than two syllables.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Вот и хорошо́. А отку́да вы прие́хали?", "en": "Well, that is good. And where have you come from?",
+       "replies": [
+         {"ru": "Издалека́.", "en": "From far away.", "quality": "ok", "feedback": "Correct but mysterious. In a village a mysterious answer becomes news by evening.", "next": "n3"},
+         {"ru": "Из го́рода. Там сли́шком шу́мно.", "en": "From the city. It is too noisy there.", "quality": "good", "feedback": "Из plus genitive, and a reason that everyone here agrees with.", "next": "n4"},
+         {"ru": "Из-за го́рода.", "en": "Because of the city.", "quality": "bad", "feedback": "Из-за is not из. It gives 'because of the city' or 'from out of town'. You wanted из го́рода.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Издалека́? Как интере́сно! А отку́да то́чно?", "en": "From far away? How interesting! And where exactly?",
+       "replies": [
+         {"ru": "Не скажу́.", "en": "I will not say.", "quality": "bad", "feedback": "Flat refusal. Tomorrow the whole village will be guessing, and guesses travel.", "next": "n4"},
+         {"ru": "Из са́мого большо́го го́рода.", "en": "From the biggest city.", "quality": "ok", "feedback": "The superlative in the genitive is well built. As an answer it is still a riddle.", "next": "n4"},
+         {"ru": "С се́вера. Но тепе́рь я живу́ в го́роде.", "en": "From the north. But now I live in the city.", "quality": "good", "feedback": "С се́вера is the right preposition, and a region is not an address. Curiosity satisfied.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "А у нас тут споко́йно. За гриба́ми вы уже́ ходи́ли?", "en": "Well, it is peaceful here. Have you been out for mushrooms yet?",
+       "replies": [
+         {"ru": "Нет. Я бою́сь лесны́х грибо́в.", "en": "No. I am afraid of forest mushrooms.", "quality": "ok", "feedback": "Correct genitive and a sensible fear, but it closes her favourite subject.", "next": "n5"},
+         {"ru": "Нет. Са́мые лу́чше грибы́ в магази́не.", "en": "No. The best mushrooms are in the shop.", "quality": "bad", "feedback": "After са́мые you need the full adjective: са́мые лу́чшие. And praising shop mushrooms here is heresy.", "next": "n5"},
+         {"ru": "Ещё нет. А где здесь са́мые грибны́е места́?", "en": "Not yet. And where are the best mushroom spots here?", "quality": "good", "feedback": "Asking a local expert for advice is the best cover there is. Грибно́е ме́сто is what collectors say.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Ла́дно, одно́ ме́сто я вам покажу́. Приходи́те за́втра до рассве́та!", "en": "All right, I will show you one spot. Come tomorrow before dawn!",
+       "replies": [
+         {"ru": "Так ра́но? Ну хорошо́.", "en": "That early? Well, all right.", "quality": "ok", "feedback": "Very human, but a gift like this deserves a thank-you.", "next": "n6"},
+         {"ru": "Спаси́бо! А где мы встре́тимся?", "en": "Thank you! And where shall we meet?", "quality": "good", "feedback": "Thanks first, then the one detail still missing. Perfective встре́тимся for one meeting.", "next": "n6"},
+         {"ru": "За́втра по́сле зака́та? Хорошо́.", "en": "Tomorrow after sunset? All right.", "quality": "bad", "feedback": "Зака́т is sunset. You would arrive most of a day late and in the dark. She said до рассве́та.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Зна́чит, так: до рассве́та, во́зле коло́дца. И возьми́те большу́ю корзи́ну!", "en": "So then: before dawn, beside the well. And bring a big basket!",
+       "replies": [
+         {"ru": "Договори́лись: до рассве́та, во́зле коло́дца, с корзи́ной.", "en": "Agreed: before dawn, beside the well, with a basket.", "quality": "good", "feedback": "You repeat time and place in the right cases, like any careful contact.", "next": "END"},
+         {"ru": "Хорошо́, я бу́ду ждать вас в коло́дце.", "en": "All right, I will be waiting for you in the well.", "quality": "bad", "feedback": "В коло́дце puts you at the bottom of the well. Stay во́зле коло́дца, where it is dry.", "next": "END"},
+         {"ru": "Хорошо́. До за́втра!", "en": "All right. See you tomorrow!", "quality": "ok", "feedback": "Nothing wrong here. Repeating the time and place would show that you caught them.", "next": "END"}
+       ]}
+    ]
+  }
+}

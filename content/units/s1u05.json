@@ -1,0 +1,147 @@
+{
+  "id": "s1u05", "stage": 1, "order": 5,
+  "title": "Counting out", "titleRu": "Ско́лько э́то сто́ит?",
+  "goal": "Count to 100, ask prices and check your change.",
+  "briefing": {
+    "title": "One rouble, two of a rouble, five of roubles",
+    "blocks": [
+      {"kind": "text", "text": "After a number, the noun changes. Look only at the last word of the number: 1, then 2 to 4, then everything else."},
+      {"kind": "table", "rows": [["the number ends in", "form", "example"], ["оди́н", "рубль", "два́дцать оди́н рубль"], ["два, три, четы́ре", "рубля́", "со́рок два рубля́"], ["пять and up, tens, сто", "рубле́й", "сто рубле́й"], ["11 to 19", "рубле́й", "оди́ннадцать рубле́й"]]},
+      {"kind": "table", "rows": [["11 to 19", "tens"], ["оди́ннадцать, двена́дцать, трина́дцать", "два́дцать, три́дцать, со́рок"], ["четы́рнадцать, пятна́дцать, шестна́дцать", "пятьдеся́т, шестьдеся́т, се́мьдесят"], ["семна́дцать, восемна́дцать, девятна́дцать", "во́семьдесят, девяно́сто, сто"]]},
+      {"kind": "text", "text": "Оди́н and два also have a gender. Masculine: оди́н чай, два ча́я. Feminine: одна́ пи́цца, две пи́ццы. When you order one feminine thing, it is одну́."},
+      {"kind": "example", "ru": "Ско́лько э́то сто́ит?", "en": "How much does this cost?"},
+      {"kind": "example", "ru": "Со́рок два рубля́.", "en": "Forty-two roubles."},
+      {"kind": "tip", "text": "Семна́дцать is 17 and се́мьдесят is 70. Listen to the end: -на́дцать is a teen, -десят is a ten. Repeat the price back and you will catch your own mistakes."}
+    ]
+  },
+  "words": [
+    {"id": "s1u05w01", "ru": "ско́лько", "en": "how much, how many", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u05w02", "ru": "ноль", "en": "zero", "pos": "num", "hint": "Like 'null'.", "gender": null, "pair": null},
+    {"id": "s1u05w03", "ru": "оди́н", "en": "one", "pos": "num", "hint": "Оди́н, одна́, одно́: it matches the noun.", "gender": null, "pair": null},
+    {"id": "s1u05w04", "ru": "два", "en": "two", "pos": "num", "hint": "Две with feminine nouns: две пи́ццы.", "gender": null, "pair": null},
+    {"id": "s1u05w05", "ru": "три", "en": "three", "pos": "num", "hint": "A cousin of 'three'.", "gender": null, "pair": null},
+    {"id": "s1u05w06", "ru": "четы́ре", "en": "four", "pos": "num", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u05w07", "ru": "пять", "en": "five", "pos": "num", "hint": "From here on: рубле́й.", "gender": null, "pair": null},
+    {"id": "s1u05w08", "ru": "шесть", "en": "six", "pos": "num", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u05w09", "ru": "семь", "en": "seven", "pos": "num", "hint": "A distant cousin of 'seven'.", "gender": null, "pair": null},
+    {"id": "s1u05w10", "ru": "во́семь", "en": "eight", "pos": "num", "hint": "It hides семь inside. Do not mix them up at the till.", "gender": null, "pair": null},
+    {"id": "s1u05w11", "ru": "де́вять", "en": "nine", "pos": "num", "hint": "Nine and ten differ by one letter: де́вять, де́сять.", "gender": null, "pair": null},
+    {"id": "s1u05w12", "ru": "де́сять", "en": "ten", "pos": "num", "hint": "Back in shortened form in пятьдеся́т, 'five tens'.", "gender": null, "pair": null},
+    {"id": "s1u05w13", "ru": "два́дцать", "en": "twenty", "pos": "num", "hint": "Два plus an old short form of 'ten'. Три́дцать works the same way.", "gender": null, "pair": null},
+    {"id": "s1u05w14", "ru": "со́рок", "en": "forty", "pos": "num", "hint": "The odd one out. It looks nothing like четы́ре.", "gender": null, "pair": null},
+    {"id": "s1u05w15", "ru": "пятьдеся́т", "en": "fifty", "pos": "num", "hint": "Пять plus 'tens'.", "gender": null, "pair": null},
+    {"id": "s1u05w16", "ru": "сто", "en": "one hundred", "pos": "num", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u05w17", "ru": "рубль", "en": "rouble", "pos": "noun", "hint": "Оди́н рубль, два рубля́, пять рубле́й.", "gender": "m", "pair": null},
+    {"id": "s1u05w18", "ru": "де́ньги", "en": "money", "pos": "noun", "hint": "Always plural, so money is 'they': вот они́.", "gender": "pl", "pair": null},
+    {"id": "s1u05w19", "ru": "цена́", "en": "price", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s1u05w20", "ru": "ка́рта", "en": "card; map", "pos": "noun", "hint": "Мо́жно ка́ртой? is 'can I pay by card?'", "gender": "f", "pair": null},
+    {"id": "s1u05w21", "ru": "сто́ить", "en": "to cost", "pos": "verb", "hint": "One thing сто́ит, several things сто́ят.", "gender": null, "pair": null},
+    {"id": "s1u05w22", "ru": "купи́ть", "en": "to buy", "pos": "verb", "hint": "Use it after хочу́: я хочу́ купи́ть.", "gender": null, "pair": "покупа́ть"},
+    {"id": "s1u05w23", "ru": "до́рого", "en": "expensive, it costs a lot", "pos": "adv", "hint": "Say Э́то до́рого, pause, and see what happens.", "gender": null, "pair": null},
+    {"id": "s1u05w24", "ru": "дёшево", "en": "cheap, it costs little", "pos": "adv", "hint": "The stress is on ё, right at the start.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u05s01", "ru": "Извини́те, ско́лько э́то сто́ит?", "en": "Excuse me, how much does this cost?", "focus": "сто́ит", "distractors": ["сто́ят", "сто́ить", "сто́ишь"]},
+    {"id": "s1u05s02", "ru": "Ко́фе сто́ит сто рубле́й.", "en": "The coffee costs one hundred roubles.", "focus": "рубле́й", "distractors": ["рубль", "рубля́", "рубли́"]},
+    {"id": "s1u05s03", "ru": "Вода́ сто́ит со́рок два рубля́.", "en": "The water costs forty-two roubles.", "focus": "рубля́", "distractors": ["рубль", "рубле́й", "рубли́"]},
+    {"id": "s1u05s04", "ru": "Хлеб сто́ит пятьдеся́т оди́н рубль.", "en": "The bread costs fifty-one roubles.", "focus": "рубль", "distractors": ["рубля́", "рубле́й", "рубли́"]},
+    {"id": "s1u05s05", "ru": "Здесь то́лько де́вять рубле́й.", "en": "There are only nine roubles here.", "focus": "рубле́й", "distractors": ["рубль", "рубля́", "рубли́"]},
+    {"id": "s1u05s06", "ru": "Две пи́ццы, пожа́луйста.", "en": "Two pizzas, please.", "focus": "Две", "distractors": ["Два", "Одна́", "Пять"]},
+    {"id": "s1u05s07", "ru": "Де́сять рубле́й? Э́то дёшево!", "en": "Ten roubles? That is cheap!", "focus": "дёшево", "distractors": ["дешёвый", "дешёвая", "дешёвые"]},
+    {"id": "s1u05s08", "ru": "Э́то о́чень до́рого!", "en": "That is very expensive!", "focus": "до́рого", "distractors": ["дорогу́ю", "до́роги", "дорого́му"]},
+    {"id": "s1u05s09", "ru": "Где де́ньги? Вот они́.", "en": "Where is the money? Here it is.", "focus": "они́", "distractors": ["он", "она́", "оно́"]},
+    {"id": "s1u05s10", "ru": "Я хочу́ купи́ть сыр.", "en": "I want to buy cheese.", "focus": "купи́ть", "distractors": ["куплю́", "ку́пит", "ку́пят"]},
+    {"id": "s1u05s11", "ru": "Кака́я цена́? Два́дцать три рубля́.", "en": "What is the price? Twenty-three roubles.", "focus": "Кака́я", "distractors": ["Како́й", "Како́е", "Каки́е"]},
+    {"id": "s1u05s12", "ru": "Мо́жно одну́ во́ду, пожа́луйста?", "en": "Can I have one water, please?", "focus": "одну́", "distractors": ["оди́н", "одна́", "одно́"]}
+  ],
+  "drills": [
+    {"id": "s1u05d1", "kind": "substitution", "instruction": "Read the price aloud with the right form of рубль.",
+     "model": {"cue": "43", "answer": "Со́рок три рубля́."},
+     "items": [
+       {"cue": "2", "answer": "Два рубля́.", "distractors": ["Две рубля́.", "Два рубле́й.", "Два рубль."]},
+       {"cue": "11", "answer": "Оди́ннадцать рубле́й.", "distractors": ["Оди́ннадцать рубль.", "Оди́ннадцать рубля́.", "Двена́дцать рубле́й."]},
+       {"cue": "21", "answer": "Два́дцать оди́н рубль.", "distractors": ["Два́дцать оди́н рубле́й.", "Два́дцать одна́ рубль.", "Два́дцать оди́н рубля́."]},
+       {"cue": "44", "answer": "Со́рок четы́ре рубля́.", "distractors": ["Со́рок четы́ре рубле́й.", "Четы́рнадцать рубле́й.", "Со́рок четы́ре рубль."]},
+       {"cue": "56", "answer": "Пятьдеся́т шесть рубле́й.", "distractors": ["Пятьдеся́т шесть рубля́.", "Пятна́дцать рубле́й.", "Пятьдеся́т шесть рубль."]},
+       {"cue": "100", "answer": "Сто рубле́й.", "distractors": ["Сто рубль.", "Сто рубля́.", "Де́сять рубле́й."]}
+     ]},
+    {"id": "s1u05d2", "kind": "response", "instruction": "Answer with the price in brackets.",
+     "model": {"cue": "Ско́лько сто́ит сок? (53)", "answer": "Сок сто́ит пятьдеся́т три рубля́."},
+     "items": [
+       {"cue": "Ско́лько сто́ит чай? (30)", "answer": "Чай сто́ит три́дцать рубле́й.", "distractors": ["Чай сто́ит трина́дцать рубле́й.", "Чай сто́ит три́дцать рубля́.", "Чай сто́ят три́дцать рубле́й."]},
+       {"cue": "Ско́лько сто́ит суп? (61)", "answer": "Суп сто́ит шестьдеся́т оди́н рубль.", "distractors": ["Суп сто́ит шестьдеся́т оди́н рубле́й.", "Суп сто́ит шестна́дцать рубле́й.", "Суп сто́ит шестьдеся́т одна́ рубль."]},
+       {"cue": "Ско́лько сто́ит сала́т? (92)", "answer": "Сала́т сто́ит девяно́сто два рубля́.", "distractors": ["Сала́т сто́ит девяно́сто две рубля́.", "Сала́т сто́ит девяно́сто два рубле́й.", "Сала́т сто́ит двена́дцать рубле́й."]},
+       {"cue": "Ско́лько сто́ит ры́ба? (75)", "answer": "Ры́ба сто́ит се́мьдесят пять рубле́й.", "distractors": ["Ры́ба сто́ит се́мьдесят пять рубля́.", "Ры́ба сто́ит семна́дцать рубле́й.", "Ры́ба сто́ить се́мьдесят пять рубле́й."]},
+       {"cue": "Ско́лько сто́ит сыр? (84)", "answer": "Сыр сто́ит во́семьдесят четы́ре рубля́.", "distractors": ["Сыр сто́ит во́семьдесят четы́ре рубле́й.", "Сыр сто́ит се́мьдесят четы́ре рубля́.", "Сыр сто́ят во́семьдесят четы́ре рубля́."]},
+       {"cue": "Ско́лько сто́ит хлеб? (40)", "answer": "Хлеб сто́ит со́рок рубле́й.", "distractors": ["Хлеб сто́ит со́рок рубля́.", "Хлеб сто́ит четы́ре рубля́.", "Хлеб сто́ит со́рок рубль."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u05i", "title": "The careful customer", "setting": "A corner shop. You are waiting your turn and listening to the prices.",
+    "lines": [
+      {"speaker": "А", "ru": "Здра́вствуйте! Ско́лько сто́ит сыр?", "en": "Hello! How much is the cheese?"},
+      {"speaker": "Б", "ru": "Сыр? Девяно́сто рубле́й.", "en": "The cheese? Ninety roubles."},
+      {"speaker": "А", "ru": "О, э́то до́рого. А хлеб?", "en": "Oh, that is expensive. And the bread?"},
+      {"speaker": "Б", "ru": "Хлеб сто́ит два́дцать два рубля́.", "en": "The bread costs twenty-two roubles."},
+      {"speaker": "А", "ru": "Хорошо́. Хлеб и сок, пожа́луйста.", "en": "Good. Bread and juice, please."},
+      {"speaker": "Б", "ru": "Сок сто́ит со́рок. Шестьдеся́т два рубля́.", "en": "The juice is forty. Sixty-two roubles."},
+      {"speaker": "А", "ru": "Мо́жно ка́ртой?", "en": "Can I pay by card?"},
+      {"speaker": "Б", "ru": "Да, мо́жно. Спаси́бо!", "en": "Yes, you can. Thank you!"}
+    ],
+    "questions": [
+      {"q": "How much is the cheese?", "choices": ["19 roubles", "90 roubles", "9 roubles"], "answer": 1},
+      {"q": "What does the customer buy?", "choices": ["Cheese and bread", "Cheese and juice", "Bread and juice"], "answer": 2},
+      {"q": "How much does the customer pay?", "choices": ["62 roubles", "72 roubles", "40 roubles"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s1u05o", "title": "Exact change", "setting": "A kiosk near the station. You have one hundred-rouble note and a train to catch.",
+    "brief": "Buy one water and one coffee. Listen to the numbers, pay with your hundred and count what comes back.",
+    "npc": {"name": "Ни́на Серге́евна", "role": "Kiosk owner"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Что вы хоти́те?", "en": "Hello! What would you like?",
+       "replies": [
+         {"ru": "Ско́лько сто́ит во́ду?", "en": "(wrong form) How much does the water cost?", "quality": "bad", "feedback": "Here the water does the costing, so it stays in the basic form: вода́.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Ско́лько сто́ит вода́?", "en": "Hello! How much is the water?", "quality": "good", "feedback": "Greeting first, then the price. Just like everyone else in the queue.", "next": "n2"},
+         {"ru": "Ско́лько вода́?", "en": "How much, the water?", "quality": "ok", "feedback": "She understands, but add сто́ит to make it a proper question.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Вода́ сто́ит со́рок рубле́й.", "en": "The water costs forty roubles.",
+       "replies": [
+         {"ru": "Хорошо́. Одну́ во́ду, пожа́луйста.", "en": "Good. One water, please.", "quality": "good", "feedback": "Both words change together: одна́ вода́, одну́ во́ду.", "next": "n4"},
+         {"ru": "Хорошо́, я хочу́ во́ду.", "en": "Good, I want water.", "quality": "ok", "feedback": "Correct. Одну́ во́ду, пожа́луйста is softer and says how many.", "next": "n4"},
+         {"ru": "Четы́ре рубля́? О́чень дёшево!", "en": "Four roubles? Very cheap!", "quality": "bad", "feedback": "Со́рок is forty, not four. The grammar was good, the maths was not.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Нет, не четы́ре. Со́рок!", "en": "No, not four. Forty!",
+       "replies": [
+         {"ru": "Да, со́рок.", "en": "Yes, forty.", "quality": "ok", "feedback": "You heard the number, but she is still waiting for your order.", "next": "n4"},
+         {"ru": "Четы́рнадцать?", "en": "Fourteen?", "quality": "bad", "feedback": "Fourteen is another trap. Со́рок is 40 and sounds like nothing else.", "next": "n4"},
+         {"ru": "Извини́те, со́рок! Одну́ во́ду, пожа́луйста.", "en": "Sorry, forty! One water, please.", "quality": "good", "feedback": "You repeat the right number and move on. Nobody will remember it.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Вот вода́. А ко́фе? Он сто́ит три́дцать.", "en": "Here is the water. And coffee? It costs thirty.",
+       "replies": [
+         {"ru": "Да, оди́н ко́фе, пожа́луйста.", "en": "Yes, one coffee, please.", "quality": "good", "feedback": "Ко́фе is masculine in standard Russian, so оди́н is right.", "next": "n5"},
+         {"ru": "Да, одну́ ко́фе, пожа́луйста.", "en": "(wrong gender) Yes, one coffee, please.", "quality": "bad", "feedback": "Одну́ is feminine. Ко́фе takes оди́н, and some people judge you by this very word.", "next": "n5"},
+         {"ru": "Да, хочу́.", "en": "Yes, I do.", "quality": "ok", "feedback": "Clear, but a bit abrupt. Add пожа́луйста.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Вода́ и ко́фе. Се́мьдесят рубле́й.", "en": "Water and coffee. Seventy roubles.",
+       "replies": [
+         {"ru": "Вот де́ньги.", "en": "Here is the money.", "quality": "ok", "feedback": "Fine, but you did not show that you checked the price.", "next": "n7"},
+         {"ru": "Семна́дцать рубле́й? Хорошо́!", "en": "Seventeen roubles? Good!", "quality": "bad", "feedback": "Семна́дцать is 17, се́мьдесят is 70. Listen to the end of the word.", "next": "n6"},
+         {"ru": "Се́мьдесят? Хорошо́, вот сто.", "en": "Seventy? Good, here is a hundred.", "quality": "good", "feedback": "You repeat the price and name the note. Now the change is easy to check.", "next": "n7"}
+       ]},
+      {"id": "n6", "ru": "Нет, не семна́дцать, а се́мьдесят!", "en": "No, not seventeen but seventy!",
+       "replies": [
+         {"ru": "Э́то до́рого! До свида́ния!", "en": "That is expensive! Goodbye!", "quality": "bad", "feedback": "Correct words, but you leave empty-handed and she will describe you for a week.", "next": "END"},
+         {"ru": "Извини́те, се́мьдесят! Вот сто.", "en": "Sorry, seventy! Here is a hundred.", "quality": "good", "feedback": "Right number, quick apology, note on the counter.", "next": "n7"},
+         {"ru": "Хорошо́. Вот сто.", "en": "All right. Here is a hundred.", "quality": "ok", "feedback": "It solves the problem. A short извини́те would warm it up.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "Сто, хорошо́. Вот ва́ши два́дцать рубле́й.", "en": "A hundred, good. Here are your twenty roubles.",
+       "replies": [
+         {"ru": "Извини́те, не два́дцать, а три́дцать.", "en": "Sorry, not twenty but thirty.", "quality": "good", "feedback": "A hundred minus seventy is thirty. Calm, polite and correct.", "next": "END"},
+         {"ru": "Спаси́бо, до свида́ния!", "en": "Thank you, goodbye!", "quality": "bad", "feedback": "Flawless manners, but she owes you thirty. You just left ten roubles behind.", "next": "END"},
+         {"ru": "Два́дцать?", "en": "Twenty?", "quality": "ok", "feedback": "She will probably count again, but you did not say the right number.", "next": "END"}
+       ]}
+    ]
+  }
+}

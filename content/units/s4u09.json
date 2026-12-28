@@ -1,0 +1,146 @@
+{
+  "id": "s4u09", "stage": 4, "order": 9,
+  "title": "Off the record", "titleRu": "Не для протоко́ла",
+  "goal": "Follow relaxed talk and add your own colour with particles and everyday idioms.",
+  "briefing": {
+    "title": "Small words that carry the attitude",
+    "blocks": [
+      {"kind": "text", "text": "Remove же, ведь and -то from a kitchen conversation and the facts survive, but the people disappear. Particles tell the listener how you feel about what you are saying: impatient, reminding, resigned."},
+      {"kind": "table", "rows": [
+        ["particle", "what it adds", "example"],
+        ["же", "you know this already, or impatience", "Я же говори́ла!"],
+        ["ведь", "a gentle reminder of something shared", "Ты ведь его́ зна́ешь."],
+        ["-то", "points at the topic, often in contrast", "Я-то зна́ю."],
+        ["уж", "softens or gives in", "Не так уж пло́хо."],
+        ["вот", "presents or sums up", "Вот почему́ он молчи́т."]
+      ]},
+      {"kind": "example", "ru": "Где же ты был?", "en": "Where on earth were you?"},
+      {"kind": "text", "text": "Position matters. Же follows the word it presses on and never opens a sentence. Ведь is freer: Ведь ты его́ зна́ешь is fine too. And -то is written with a hyphen, glued to the word it points at."},
+      {"kind": "tip", "text": "One particle per sentence sounds local. Three sound like an actor playing a local."}
+    ]
+  },
+  "words": [
+    {"id": "s4u09w01", "ru": "ведь", "en": "after all, you know", "pos": "part", "hint": "Reminds the listener of something you both know.", "gender": null, "pair": null},
+    {"id": "s4u09w02", "ru": "же", "en": "but, surely (adds pressure)", "pos": "part", "hint": "Stands right after the word it stresses, never first.", "gender": null, "pair": null},
+    {"id": "s4u09w03", "ru": "уж", "en": "really, all that (softens or concedes)", "pos": "part", "hint": "Не так уж мно́го: not all that much.", "gender": null, "pair": null},
+    {"id": "s4u09w04", "ru": "прое́хали", "en": "never mind, let us drop it", "pos": "phrase", "hint": "Literally 'we have driven past'. Closes a topic between friends.", "gender": null, "pair": null},
+    {"id": "s4u09w05", "ru": "без поня́тия", "en": "no idea, not a clue", "pos": "phrase", "hint": "The casual cousin of не зна́ю.", "gender": null, "pair": null},
+    {"id": "s4u09w06", "ru": "вот и́менно", "en": "exactly, that is the point", "pos": "phrase", "hint": "Said when the other person has just put your thought into words.", "gender": null, "pair": null},
+    {"id": "s4u09w07", "ru": "ещё бы", "en": "of course, I should think so", "pos": "phrase", "hint": "Stronger and warmer than коне́чно.", "gender": null, "pair": null},
+    {"id": "s4u09w08", "ru": "да ну", "en": "no way, come off it", "pos": "phrase", "hint": "Disbelief in two syllables. Friends only.", "gender": null, "pair": null},
+    {"id": "s4u09w09", "ru": "ничего́ себе́", "en": "wow, would you believe it", "pos": "phrase", "hint": "Literally 'nothing to oneself'. Do not translate, just raise your eyebrows.", "gender": null, "pair": null},
+    {"id": "s4u09w10", "ru": "так и быть", "en": "all right then, so be it", "pos": "phrase", "hint": "Giving in, with a small sigh for effect.", "gender": null, "pair": null},
+    {"id": "s4u09w11", "ru": "как наро́чно", "en": "as luck would have it (bad luck)", "pos": "phrase", "hint": "Наро́чно is on purpose: as if the universe had planned it.", "gender": null, "pair": null},
+    {"id": "s4u09w12", "ru": "де́лать вид", "en": "to pretend", "pos": "phrase", "hint": "Literally 'to make a look'. Followed by что. A core professional skill.", "gender": null, "pair": "сде́лать вид"},
+    {"id": "s4u09w13", "ru": "моро́чить го́лову", "en": "to mess someone about, fool someone", "pos": "phrase", "hint": "The victim is in the dative: не моро́чь мне го́лову.", "gender": null, "pair": "заморо́чить го́лову"},
+    {"id": "s4u09w14", "ru": "име́ть в виду́", "en": "to mean, bear in mind", "pos": "phrase", "hint": "Two words, в виду́, stress at the end. Что ты име́ешь в виду́?", "gender": null, "pair": null},
+    {"id": "s4u09w15", "ru": "держа́ть язы́к за зуба́ми", "en": "to keep one's mouth shut", "pos": "phrase", "hint": "Literally 'to keep the tongue behind the teeth'.", "gender": null, "pair": null},
+    {"id": "s4u09w16", "ru": "сесть в лу́жу", "en": "to make a fool of oneself", "pos": "phrase", "hint": "Literally 'to sit down in a puddle'.", "gender": null, "pair": "сади́ться в лу́жу"},
+    {"id": "s4u09w17", "ru": "взять себя́ в ру́ки", "en": "to pull oneself together", "pos": "phrase", "hint": "Literally 'to take oneself into one's hands'.", "gender": null, "pair": "брать себя́ в ру́ки"},
+    {"id": "s4u09w18", "ru": "не в свое́й таре́лке", "en": "ill at ease, out of sorts", "pos": "phrase", "hint": "Literally 'not in one's own plate'.", "gender": null, "pair": null},
+    {"id": "s4u09w19", "ru": "спустя́ рукава́", "en": "carelessly, in a slapdash way", "pos": "phrase", "hint": "With sleeves hanging down. The opposite is засучи́в рукава́, sleeves rolled up.", "gender": null, "pair": null},
+    {"id": "s4u09w20", "ru": "ни пу́ха ни пера́", "en": "break a leg, good luck", "pos": "phrase", "hint": "Before an exam or a performance. The required answer is К чёрту!", "gender": null, "pair": null},
+    {"id": "s4u09w21", "ru": "руко́й пода́ть", "en": "a stone's throw away", "pos": "phrase", "hint": "Close enough to reach with your hand. Starts with до or отсю́да.", "gender": null, "pair": null},
+    {"id": "s4u09w22", "ru": "сболтну́ть", "en": "to blurt out", "pos": "verb", "hint": "From болта́ть, to chatter, plus -ну- for one quick, regrettable moment.", "gender": null, "pair": null},
+    {"id": "s4u09w23", "ru": "намекну́ть", "en": "to hint", "pos": "verb", "hint": "Takes на plus accusative: намекну́ть на пробле́му.", "gender": null, "pair": "намека́ть"},
+    {"id": "s4u09w24", "ru": "чушь", "en": "nonsense, rubbish", "pos": "noun", "hint": "Feminine, as the soft sign after ш tells you: по́лная чушь.", "gender": "f", "pair": null}
+  ],
+  "sentences": [
+    {"id": "s4u09s01", "ru": "Я же проси́ла тебя́ не звони́ть мне на рабо́ту.", "en": "But I asked you not to call me at work.", "focus": "же", "distractors": ["и́ли", "ни", "ли́бо"]},
+    {"id": "s4u09s02", "ru": "Ты ведь обеща́л держа́ть язы́к за зуба́ми, а сам всё рассказа́л.", "en": "You did promise to keep your mouth shut, and then you told everything.", "focus": "зуба́ми", "distractors": ["зу́бы", "зуба́х", "зуба́м"]},
+    {"id": "s4u09s03", "ru": "Он сде́лал вид, что не узна́л меня́, хотя́ мы знако́мы сто лет.", "en": "He pretended not to recognise me, although we have known each other for ages.", "focus": "вид", "distractors": ["лицо́", "взгляд", "слу́чай"]},
+    {"id": "s4u09s04", "ru": "По́сле перее́зда я до́лго чу́вствовал себя́ не в свое́й таре́лке.", "en": "After the move I felt ill at ease for a long time.", "focus": "таре́лке", "distractors": ["ча́шке", "ми́ске", "кастрю́ле"]},
+    {"id": "s4u09s05", "ru": "Вы сде́лали рабо́ту спустя́ рукава́, и э́то, увы́, сра́зу ви́дно.", "en": "You did the job carelessly, and that, alas, is obvious at once.", "focus": "рукава́", "distractors": ["рукава́ми", "ру́ки", "рука́ми"]},
+    {"id": "s4u09s06", "ru": "Не моро́чь мне го́лову, я прекра́сно зна́ю, кто вчера́ звони́л.", "en": "Do not mess me about, I know perfectly well who called yesterday.", "focus": "го́лову", "distractors": ["ду́шу", "ру́ку", "ше́ю"]},
+    {"id": "s4u09s07", "ru": "До вокза́ла отсю́да руко́й пода́ть, так что такси́ не ну́жно.", "en": "The station is a stone's throw from here, so there is no need for a taxi.", "focus": "пода́ть", "distractors": ["взять", "держа́ть", "писа́ть"]},
+    {"id": "s4u09s08", "ru": "Вряд ли он придёт, ведь дождь идёт с са́мого утра́.", "en": "He is unlikely to come: after all, it has been raining since early morning.", "focus": "ведь", "distractors": ["хотя́", "зато́", "что́бы"]},
+    {"id": "s4u09s09", "ru": "Она́ я́кобы заболе́ла, но ве́чером её ви́дели в теа́тре.", "en": "She was supposedly ill, but in the evening she was seen at the theatre.", "focus": "я́кобы", "distractors": ["что́бы", "е́сли", "и́бо"]},
+    {"id": "s4u09s10", "ru": "Тебе́-то хорошо́, а мне за́втра встава́ть в пять утра́.", "en": "It is all right for you, but I have to get up at five tomorrow.", "focus": "Тебе́-то", "distractors": ["Тебя́-то", "Ты-то", "Тобо́й-то"]},
+    {"id": "s4u09s11", "ru": "Возьми́ себя́ в ру́ки и объясни́ всё споко́йно, по поря́дку.", "en": "Pull yourself together and explain everything calmly, step by step.", "focus": "ру́ки", "distractors": ["рука́х", "руке́", "рука́м"]},
+    {"id": "s4u09s12", "ru": "Так и быть, расскажу́, но то́лько вы никому́ не говори́те.", "en": "All right then, I will tell you, but do not tell anyone.", "focus": "быть", "distractors": ["жить", "стать", "быва́ть"]}
+  ],
+  "drills": [
+    {"id": "s4u09d1", "kind": "response", "instruction": "Ask what they have to fuss about: dative plus -то, then чего́ and an infinitive.",
+     "model": {"cue": "Он волну́ется.", "answer": "Ему́-то чего́ волнова́ться?"},
+     "items": [
+       {"cue": "Она́ спеши́т.", "answer": "Ей-то чего́ спеши́ть?", "distractors": ["Она́-то чего́ спеши́ть?", "Её-то чего́ спеши́ть?", "Ей-то чего́ спеши́т?"]},
+       {"cue": "Они́ боя́тся.", "answer": "Им-то чего́ боя́ться?", "distractors": ["Они́-то чего́ боя́ться?", "И́ми-то чего́ боя́ться?", "Им-то чего́ боя́лись?"]},
+       {"cue": "Ты не́рвничаешь.", "answer": "Тебе́-то чего́ не́рвничать?", "distractors": ["Ты-то чего́ не́рвничать?", "Тебя́-то чего́ не́рвничать?", "Тебе́-то чего́ не́рвничаешь?"]},
+       {"cue": "Он жа́луется.", "answer": "Ему́-то чего́ жа́ловаться?", "distractors": ["Он-то чего́ жа́ловаться?", "Его́-то чего́ жа́ловаться?", "Ему́-то чего́ жа́луется?"]},
+       {"cue": "Вы молчи́те.", "answer": "Вам-то чего́ молча́ть?", "distractors": ["Вы-то чего́ молча́ть?", "Вас-то чего́ молча́ть?", "Вам-то чего́ молчи́те?"]},
+       {"cue": "И́ра пла́чет.", "answer": "И́ре-то чего́ пла́кать?", "distractors": ["И́ра-то чего́ пла́кать?", "И́ру-то чего́ пла́кать?", "И́ре-то чего́ пла́чет?"]}
+     ]},
+    {"id": "s4u09d2", "kind": "response", "instruction": "React the way a local would, with one idiom.",
+     "model": {"cue": "Пойдёшь с на́ми на конце́рт?", "answer": "Ещё бы!"},
+     "items": [
+       {"cue": "Я вы́играл маши́ну!", "answer": "Ничего́ себе́!", "distractors": ["Так и быть!", "Руко́й пода́ть!", "Ни пу́ха ни пера́!"]},
+       {"cue": "У меня́ за́втра экза́мен.", "answer": "Ни пу́ха ни пера́!", "distractors": ["Вряд ли!", "Руко́й пода́ть!", "Так и быть!"]},
+       {"cue": "Расскажи́ секре́т, ну пожа́луйста!", "answer": "Так и быть, слу́шай.", "distractors": ["Как наро́чно, слу́шай.", "Ни пу́ха ни пера́, слу́шай.", "Спустя́ рукава́, слу́шай."]},
+       {"cue": "До метро́ далеко́?", "answer": "Да нет, руко́й пода́ть.", "distractors": ["Да нет, спустя́ рукава́.", "Да нет, не в свое́й таре́лке.", "Да нет, ни пу́ха ни пера́."]},
+       {"cue": "Он успе́ет до за́втра?", "answer": "Вряд ли.", "distractors": ["Как наро́чно.", "Руко́й пода́ть.", "Ни пу́ха ни пера́."]},
+       {"cue": "Е́сли опозда́ем, нас ждать не бу́дут.", "answer": "Вот и́менно, поспеши́.", "distractors": ["Ни пу́ха ни пера́, поспеши́.", "Спустя́ рукава́, поспеши́.", "Руко́й пода́ть, поспеши́."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u09i", "title": "How was the interview", "setting": "A kitchen, late evening. Two old friends and a kettle.",
+    "lines": [
+      {"speaker": "Сла́ва", "ru": "Ну что, как прошло́ собесе́дование?", "en": "So, how did the interview go?"},
+      {"speaker": "Ки́ра", "ru": "Се́ла в лу́жу. Забы́ла, как зову́т дире́ктора.", "en": "I made a fool of myself. I forgot the director's name."},
+      {"speaker": "Сла́ва", "ru": "Да ну! Ты же весь ве́чер учи́ла его́ и́мя.", "en": "No way! You spent the whole evening learning his name."},
+      {"speaker": "Ки́ра", "ru": "Вот и́менно. А тут, как наро́чно, вы́летело из головы́.", "en": "Exactly. And then, as luck would have it, it went clean out of my head."},
+      {"speaker": "Сла́ва", "ru": "И что ты сде́лала?", "en": "And what did you do?"},
+      {"speaker": "Ки́ра", "ru": "Сде́лала вид, что ка́шляю. Мину́ты две ка́шляла.", "en": "I pretended to be coughing. I coughed for about two minutes."},
+      {"speaker": "Сла́ва", "ru": "Ло́вко. Но рабо́ту ты тепе́рь вряд ли полу́чишь.", "en": "Clever. But you will hardly get the job now."},
+      {"speaker": "Ки́ра", "ru": "Представля́ешь, взя́ли! Дире́ктор-то и сам забы́л, как меня́ зову́т.", "en": "Can you imagine, they took me! The director had forgotten my name too."}
+    ],
+    "questions": [
+      {"q": "What went wrong at the interview?", "choices": ["Kira arrived late", "Kira forgot the director's name", "Kira lost her papers"], "answer": 1},
+      {"q": "How did she cover it up?", "choices": ["She pretended to cough", "She left the room", "She asked his assistant"], "answer": 0},
+      {"q": "How did it end?", "choices": ["She has to come back", "She was turned down", "She got the job"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s4u09o", "title": "The colleague who loves to chat", "setting": "The office kitchen, 10 a.m. The kettle takes exactly as long as an interrogation.",
+    "brief": "Zhora talks a lot and listens even more. Sound like a friend, enjoy the gossip, and keep your real plans to yourself.",
+    "npc": {"name": "Жо́ра", "role": "Colleague and rumour exchange"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "О, приве́т! Мы тебя́ вчера́ весь ве́чер жда́ли. Где ты пропада́ешь?", "en": "Oh, hi! We waited for you all evening yesterday. Where do you keep disappearing to?",
+       "replies": [
+         {"ru": "Приве́т! Да рабо́та же, сам зна́ешь. Как посиде́ли?", "en": "Hi! It is work, you know how it is. How was the evening?", "quality": "good", "feedback": "Же says 'as you well know', and the question sends the talking back to him.", "next": "n2"},
+         {"ru": "Приве́т. Дела́.", "en": "Hi. Things to do.", "quality": "ok", "feedback": "Natural, but so short that he will fill the gap with theories.", "next": "n2"},
+         {"ru": "Здра́вствуйте. Прошу́ прости́ть моё отсу́тствие.", "en": "Good day. I ask you to forgive my absence.", "quality": "bad", "feedback": "Court Russian beside a kettle. He said приве́т and ты, so give him the same.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Кста́ти, говоря́т, ты ско́ро уезжа́ешь. То́лько че́стно!", "en": "By the way, they say you are leaving soon. Be honest now!",
+       "replies": [
+         {"ru": "Да, в пя́тницу, у́тренним по́ездом. Но э́то секре́т.", "en": "Yes, on Friday, on the morning train. But it is a secret.", "quality": "bad", "feedback": "Сболтну́ть, demonstrated live: day, time and transport in one breath.", "next": "n3"},
+         {"ru": "Да ну, чушь! Кто э́то сболтну́л?", "en": "Come off it, nonsense! Who blurted that out?", "quality": "good", "feedback": "You sound amused rather than worried, and now he owes you a source.", "next": "n4"},
+         {"ru": "Нет, не уезжа́ю.", "en": "No, I am not leaving.", "quality": "ok", "feedback": "Clear, but a flat denial is a poor way to calm a gossip.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Ничего́ себе́! Да не бо́йся, я же никому́ не скажу́.", "en": "Wow! Don't worry, you know I won't tell anyone.",
+       "replies": [
+         {"ru": "Наде́юсь. Держи́ язы́к за зуба́ми.", "en": "I hope so. Keep your mouth shut.", "quality": "ok", "feedback": "The right idiom, but it confirms that there is something to hide.", "next": "n4"},
+         {"ru": "Да я же шучу́! У меня́ и биле́та нет.", "en": "I am only joking! I do not even have a ticket.", "quality": "good", "feedback": "Же plus a laugh. The slip becomes a joke he fell for.", "next": "n4"},
+         {"ru": "Вот и напиши́ об э́том в о́бщий чат.", "en": "Go on then, write about it in the group chat.", "quality": "bad", "feedback": "Irony is lost on Zhora. He already has his phone out.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Ла́дно, прое́хали. А нача́льник-то наш в после́днее вре́мя не в свое́й таре́лке.", "en": "Fine, let's drop it. But our boss has been out of sorts lately.",
+       "replies": [
+         {"ru": "А где же тогда́ его́ таре́лка?", "en": "Then where is his plate?", "quality": "bad", "feedback": "You took the idiom literally. Не в свое́й таре́лке means ill at ease, and no crockery is missing.", "next": "n5"},
+         {"ru": "Вот и́менно, мне то́же так ка́жется. А что случи́лось?", "en": "Exactly, I think so too. What has happened?", "quality": "good", "feedback": "Вот и́менно makes you an ally, and allies get the details.", "next": "n5"},
+         {"ru": "Быва́ет.", "en": "It happens.", "quality": "ok", "feedback": "Perfectly native and perfectly useless: he was about to tell you more.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Он я́кобы потеря́л ва́жную па́пку. Тебе́ она́ случа́йно не попада́лась?", "en": "He has supposedly lost an important folder. You have not come across it by any chance?",
+       "replies": [
+         {"ru": "Без поня́тия.", "en": "No idea.", "quality": "ok", "feedback": "Good casual Russian, though a little too quick for an innocent question.", "next": "n6"},
+         {"ru": "Кака́я? Си́няя, с печа́тью?", "en": "Which one? The blue one with the stamp?", "quality": "bad", "feedback": "He never mentioned a colour. Or a stamp.", "next": "n6"},
+         {"ru": "Нет, не попада́лась. Мо́жет, сам куда́-то положи́л?", "en": "No, I have not. Maybe he put it somewhere himself?", "quality": "good", "feedback": "You mirror his verb and offer the likeliest explanation in any office.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ну, поня́тно. Ла́дно, побежа́л: у меня́ сего́дня экза́мен по вожде́нию.", "en": "I see. Right, I must run: I have my driving test today.",
+       "replies": [
+         {"ru": "Ни пу́ха ни пера́!", "en": "Break a leg!", "quality": "good", "feedback": "He answers К чёрту!, which is good manners here, not an insult.", "next": "END"},
+         {"ru": "Жела́ю вам больши́х успе́хов.", "en": "I wish you great success.", "quality": "ok", "feedback": "Kind, but it belongs on a greetings card, and вам has replaced ты.", "next": "END"},
+         {"ru": "Не забу́дь сесть в лу́жу!", "en": "Do not forget to make a fool of yourself!", "quality": "bad", "feedback": "Сесть в лу́жу is what he hopes to avoid. The lucky phrase is ни пу́ха ни пера́.", "next": "END"}
+       ]}
+    ]
+  }
+}

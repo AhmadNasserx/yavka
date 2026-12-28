@@ -1,0 +1,146 @@
+{
+  "id": "s2u06", "stage": 2, "order": 6,
+  "title": "Known associates", "titleRu": "Круг знако́мых",
+  "goal": "Say who you are with, what you use and what is between, above and under what.",
+  "briefing": {
+    "title": "One case for company, tools and position",
+    "blocks": [
+      {"kind": "text", "text": "The instrumental case has two everyday jobs. With с it names your company: с колле́гой, with a colleague. Without any preposition it names your tool: ножо́м, with a knife."},
+      {"kind": "table", "rows": [["", "dictionary form", "instrumental"], ["masculine", "друг", "дру́гом"], ["masculine in -ь", "учи́тель", "учи́телем"], ["feminine", "сестра́", "сестро́й"], ["feminine in -ь", "дверь", "две́рью"], ["plural", "колле́ги", "колле́гами"]]},
+      {"kind": "example", "ru": "Я ре́жу хлеб ножо́м.", "en": "I cut bread with a knife. (tool, no с)"},
+      {"kind": "example", "ru": "Я пью чай с дру́гом.", "en": "I am drinking tea with a friend. (company, с)"},
+      {"kind": "text", "text": "Four position words also take this case when nothing is moving: над (above), под (under), пе́ред (in front of) and ме́жду (between). After a preposition the pronouns for он, она́ and они́ start with н: с ним, с ней, с ни́ми."},
+      {"kind": "tip", "text": "To say 'Olga and I', Russians say мы с О́льгой, literally 'we with Olga'. It is still only two people. Miss this and you will report a third person who was never there."}
+    ]
+  },
+  "words": [
+    {"id": "s2u06w01", "ru": "знако́мый", "en": "acquaintance", "pos": "noun", "hint": "Same root as знать, to know. It declines like an adjective: со знако́мым.", "gender": "m", "pair": null},
+    {"id": "s2u06w02", "ru": "колле́га", "en": "colleague", "pos": "noun", "hint": "Ends in -а but works for men and women: мой колле́га, моя́ колле́га.", "gender": "m", "pair": null},
+    {"id": "s2u06w03", "ru": "компа́ния", "en": "company, group of friends", "pos": "noun", "hint": "A firm, but also the people you spend an evening with.", "gender": "f", "pair": null},
+    {"id": "s2u06w04", "ru": "инструме́нт", "en": "tool", "pos": "noun", "hint": "Cognate of 'instrument'. Also used for musical instruments.", "gender": "m", "pair": null},
+    {"id": "s2u06w05", "ru": "нож", "en": "knife", "pos": "noun", "hint": "The stress jumps to the ending: ножа́, ножо́м.", "gender": "m", "pair": null},
+    {"id": "s2u06w06", "ru": "ви́лка", "en": "fork", "pos": "noun", "hint": "Also the everyday word for an electric plug.", "gender": "f", "pair": null},
+    {"id": "s2u06w07", "ru": "ло́жка", "en": "spoon", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s2u06w08", "ru": "каранда́ш", "en": "pencil", "pos": "noun", "hint": "The stress moves to the ending: карандашо́м.", "gender": "m", "pair": null},
+    {"id": "s2u06w09", "ru": "но́жницы", "en": "scissors", "pos": "noun", "hint": "Built on нож, knife. Plural only, like the English word.", "gender": "pl", "pair": null},
+    {"id": "s2u06w10", "ru": "молото́к", "en": "hammer", "pos": "noun", "hint": "The last о drops out: молотка́, молотко́м.", "gender": "m", "pair": null},
+    {"id": "s2u06w11", "ru": "фона́рик", "en": "torch, flashlight", "pos": "noun", "hint": "Literally a little фона́рь, a street lamp for your pocket.", "gender": "m", "pair": null},
+    {"id": "s2u06w12", "ru": "верёвка", "en": "rope, string", "pos": "noun", "hint": "Always worth having in a bag of tools.", "gender": "f", "pair": null},
+    {"id": "s2u06w13", "ru": "над", "en": "above, over", "pos": "prep", "hint": "Instrumental: над столо́м.", "gender": null, "pair": null},
+    {"id": "s2u06w14", "ru": "под", "en": "under", "pos": "prep", "hint": "Instrumental for position: под столо́м.", "gender": null, "pair": null},
+    {"id": "s2u06w15", "ru": "ме́жду", "en": "between", "pos": "prep", "hint": "Both sides go into the instrumental: ме́жду до́мом и па́рком.", "gender": null, "pair": null},
+    {"id": "s2u06w16", "ru": "пе́ред", "en": "in front of, just before", "pos": "prep", "hint": "Works for place and time: пе́ред до́мом, пе́ред обе́дом.", "gender": null, "pair": null},
+    {"id": "s2u06w17", "ru": "вме́сте", "en": "together", "pos": "adv", "hint": "Do not mix it up with вме́сто, instead of.", "gender": null, "pair": null},
+    {"id": "s2u06w18", "ru": "о́бщий", "en": "shared, common, mutual", "pos": "adj", "hint": "Same root as обща́ться: о́бщие друзья́ are mutual friends.", "gender": null, "pair": null},
+    {"id": "s2u06w19", "ru": "знако́миться", "en": "to meet for the first time, get acquainted", "pos": "verb", "hint": "С + instrumental: познако́миться с сосе́дом.", "gender": null, "pair": "познако́миться"},
+    {"id": "s2u06w20", "ru": "представля́ть", "en": "to introduce", "pos": "verb", "hint": "Предста́вьте меня́! is how you ask for an introduction. It can also mean to imagine.", "gender": null, "pair": "предста́вить"},
+    {"id": "s2u06w21", "ru": "обща́ться", "en": "to talk, be in contact", "pos": "verb", "hint": "Covers chatting, messaging and simply keeping in touch.", "gender": null, "pair": null},
+    {"id": "s2u06w22", "ru": "дружи́ть", "en": "to be friends", "pos": "verb", "hint": "Friendship as a verb: мы дру́жим.", "gender": null, "pair": null},
+    {"id": "s2u06w23", "ru": "по́льзоваться", "en": "to use", "pos": "verb", "hint": "Always takes the instrumental, with no preposition.", "gender": null, "pair": "воспо́льзоваться"},
+    {"id": "s2u06w24", "ru": "ре́зать", "en": "to cut", "pos": "verb", "hint": "Think of a razor. The present changes з to ж: я ре́жу.", "gender": null, "pair": "разре́зать"}
+  ],
+  "sentences": [
+    {"id": "s2u06s01", "ru": "Сего́дня я обе́даю с колле́гой.", "en": "Today I am having lunch with a colleague.", "focus": "колле́гой", "distractors": ["колле́га", "колле́гу", "колле́ги"]},
+    {"id": "s2u06s02", "ru": "Он прие́хал с большо́й компа́нией.", "en": "He arrived with a big group of friends.", "focus": "компа́нией", "distractors": ["компа́ния", "компа́нию", "компа́нии"]},
+    {"id": "s2u06s03", "ru": "Она́ ре́жет хлеб но́вым ножо́м.", "en": "She is cutting the bread with a new knife.", "focus": "ножо́м", "distractors": ["нож", "ножа́", "ноже́"]},
+    {"id": "s2u06s04", "ru": "Он откры́л ста́рый замо́к молотко́м.", "en": "He opened the old lock with a hammer.", "focus": "молотко́м", "distractors": ["молото́к", "молотка́", "молотке́"]},
+    {"id": "s2u06s05", "ru": "Твой фона́рик лежи́т под столо́м.", "en": "Your torch is under the table.", "focus": "столо́м", "distractors": ["стол", "стола́", "столе́"]},
+    {"id": "s2u06s06", "ru": "Над две́рью виси́т ста́рая ла́мпа.", "en": "An old lamp hangs above the door.", "focus": "две́рью", "distractors": ["дверь", "две́ри", "дверя́м"]},
+    {"id": "s2u06s07", "ru": "Кафе́ нахо́дится ме́жду ба́нком и апте́кой.", "en": "The café is between the bank and the pharmacy.", "focus": "ба́нком", "distractors": ["банк", "ба́нку", "ба́нке"]},
+    {"id": "s2u06s08", "ru": "Вы по́льзуетесь э́тими но́жницами?", "en": "Are you using these scissors?", "focus": "но́жницами", "distractors": ["но́жницы", "но́жниц", "но́жницам"]},
+    {"id": "s2u06s09", "ru": "Мы давно́ дру́жим с её бра́том.", "en": "We have been friends with her brother for a long time.", "focus": "бра́том", "distractors": ["брат", "бра́та", "бра́ту"]},
+    {"id": "s2u06s10", "ru": "Мы встреча́емся пе́ред теа́тром в семь.", "en": "We are meeting in front of the theatre at seven.", "focus": "теа́тром", "distractors": ["теа́тр", "теа́тра", "теа́тре"]},
+    {"id": "s2u06s11", "ru": "Я ча́сто обща́юсь с ни́ми.", "en": "I am often in touch with them.", "focus": "ни́ми", "distractors": ["и́ми", "них", "им"]},
+    {"id": "s2u06s12", "ru": "За́втра я обе́даю со ста́рым знако́мым.", "en": "Tomorrow I am having lunch with an old acquaintance.", "focus": "знако́мым", "distractors": ["знако́мый", "знако́мого", "знако́мому"]}
+  ],
+  "drills": [
+    {"id": "s2u06d1", "kind": "substitution", "instruction": "Say who is having lunch with you.",
+     "model": {"cue": "колле́га", "answer": "Я обе́даю с колле́гой."},
+     "items": [
+       {"cue": "сестра́", "answer": "Я обе́даю с сестро́й.", "distractors": ["Я обе́даю с сестра́.", "Я обе́даю с сестру́.", "Я обе́даю с сестре́."]},
+       {"cue": "нача́льник", "answer": "Я обе́даю с нача́льником.", "distractors": ["Я обе́даю с нача́льник.", "Я обе́даю с нача́льника.", "Я обе́даю с нача́льнику."]},
+       {"cue": "подру́га", "answer": "Я обе́даю с подру́гой.", "distractors": ["Я обе́даю с подру́га.", "Я обе́даю с подру́гу.", "Я обе́даю с подру́ге."]},
+       {"cue": "друзья́", "answer": "Я обе́даю с друзья́ми.", "distractors": ["Я обе́даю с друзья́.", "Я обе́даю с друзе́й.", "Я обе́даю с друзья́м."]},
+       {"cue": "она́", "answer": "Я обе́даю с ней.", "distractors": ["Я обе́даю с ей.", "Я обе́даю с её.", "Я обе́даю с она́."]},
+       {"cue": "знако́мый", "answer": "Я обе́даю со знако́мым.", "distractors": ["Я обе́даю со знако́мый.", "Я обе́даю со знако́мого.", "Я обе́даю со знако́мому."]}
+     ]},
+    {"id": "s2u06d2", "kind": "response", "instruction": "Name your tool. No preposition needed.",
+     "model": {"cue": "Чем ты пи́шешь? (каранда́ш)", "answer": "Я пишу́ карандашо́м."},
+     "items": [
+       {"cue": "Чем ты ре́жешь сыр? (нож)", "answer": "Я ре́жу сыр ножо́м.", "distractors": ["Я ре́жу сыр с ножо́м.", "Я ре́жу сыр нож.", "Я ре́жу сыр ножа́."]},
+       {"cue": "Чем ты ешь суп? (ло́жка)", "answer": "Я ем суп ло́жкой.", "distractors": ["Я ем суп с ло́жкой.", "Я ем суп ло́жка.", "Я ем суп ло́жку."]},
+       {"cue": "Чем ты ешь ры́бу? (ви́лка)", "answer": "Я ем ры́бу ви́лкой.", "distractors": ["Я ем ры́бу ви́лку.", "Я ем ры́бу с ви́лкой.", "Я ем ры́бу ви́лка."]},
+       {"cue": "Чем ты ре́жешь бума́гу? (но́жницы)", "answer": "Я ре́жу бума́гу но́жницами.", "distractors": ["Я ре́жу бума́гу но́жницы.", "Я ре́жу бума́гу но́жниц.", "Я ре́жу бума́гу с но́жницами."]},
+       {"cue": "Чем ты рабо́таешь? (молото́к)", "answer": "Я рабо́таю молотко́м.", "distractors": ["Я рабо́таю молото́к.", "Я рабо́таю молотка́.", "Я рабо́таю молотку́."]},
+       {"cue": "Чем ты по́льзуешься? (фона́рик)", "answer": "Я по́льзуюсь фона́риком.", "distractors": ["Я по́льзуюсь фона́рик.", "Я по́льзуюсь фона́рика.", "Я по́льзуюсь с фона́риком."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u06i", "title": "The man in the middle", "setting": "Two friends look through photos from a party.",
+    "lines": [
+      {"speaker": "А", "ru": "Кто э́то ме́жду И́рой и Па́влом?", "en": "Who is that between Ira and Pavel?"},
+      {"speaker": "Б", "ru": "Э́то Макси́м. Мы вме́сте рабо́таем.", "en": "That is Maxim. We work together."},
+      {"speaker": "А", "ru": "А что у него́ под столо́м?", "en": "And what does he have under the table?"},
+      {"speaker": "Б", "ru": "Су́мка с инструме́нтами: молото́к, фона́рик, но́жницы.", "en": "A bag of tools: a hammer, a torch, scissors."},
+      {"speaker": "А", "ru": "Он пришёл на пра́здник с молотко́м?", "en": "He came to a party with a hammer?"},
+      {"speaker": "Б", "ru": "Да. Он живёт в ста́ром до́ме.", "en": "Yes. He lives in an old building."},
+      {"speaker": "А", "ru": "Ну и что?", "en": "So what?"},
+      {"speaker": "Б", "ru": "Там ча́сто не рабо́тает замо́к.", "en": "The lock there often does not work."}
+    ],
+    "questions": [
+      {"q": "Where is Maxim in the photo?", "choices": ["Between Ira and Pavel", "In front of the door", "Next to the window"], "answer": 0},
+      {"q": "What is under the table?", "choices": ["A box of cutlery", "A sleeping dog", "A bag of tools"], "answer": 2},
+      {"q": "Why does Maxim bring it along?", "choices": ["He repairs offices", "The lock at home often fails", "He wants to sell it"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s2u06o", "title": "Who came with whom", "setting": "Anton's birthday dinner, the corner table.",
+    "brief": "The host's cousin collects connections. Explain who you came with and how you know Anton, and keep your contact Viktor out of the story.",
+    "npc": {"name": "Жа́нна", "role": "The host's cousin"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый ве́чер! А вы здесь с кем?", "en": "Good evening! Who are you here with?",
+       "replies": [
+         {"ru": "С О́льгой.", "en": "With Olga.", "quality": "ok", "feedback": "The case is right, but so short that she will have to dig. One extra detail closes the subject.", "next": "n2"},
+         {"ru": "До́брый ве́чер! С О́льгой. Она́ там, ме́жду окно́м и две́рью.", "en": "Good evening! With Olga. She is over there, between the window and the door.", "quality": "good", "feedback": "Three correct instrumentals, and a harmless name for her to hold on to.", "next": "n2"},
+         {"ru": "С Ви́ктором. Но э́то секре́т.", "en": "With Viktor. But it is a secret.", "quality": "bad", "feedback": "The grammar is fine. The tradecraft is not: you just named the one person you had to hide.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "О́льга? Я её зна́ю! Вы вме́сте рабо́таете?", "en": "Olga? I know her! Do you work together?",
+       "replies": [
+         {"ru": "Да, мы с О́льгой рабо́таем в одно́м о́фисе.", "en": "Yes, Olga and I work in the same office.", "quality": "good", "feedback": "Мы с О́льгой means 'Olga and I'. Very natural.", "next": "n4"},
+         {"ru": "Да, вме́сте.", "en": "Yes, together.", "quality": "ok", "feedback": "Correct, but you only echoed her word. Give her a little more.", "next": "n4"},
+         {"ru": "Да, О́льга рабо́тает столо́м.", "en": "Yes, Olga works as a table.", "quality": "bad", "feedback": "After рабо́тать a bare instrumental names the job or the tool, so Olga is now furniture. You wanted за столо́м, at a desk.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Секре́т? Как интере́сно! А кто тако́й Ви́ктор?", "en": "A secret? How interesting! And who is Viktor?",
+       "replies": [
+         {"ru": "Мы с Ви́ктором рабо́таем под прикры́тием.", "en": "Viktor and I work under cover.", "quality": "bad", "feedback": "Под прикры́тием is a perfect instrumental and the worst possible answer.", "next": "n4"},
+         {"ru": "Э́то шу́тка. Ви́ктор про́сто мой сосе́д.", "en": "That was a joke. Viktor is just my neighbour.", "quality": "good", "feedback": "Light, boring and quick. Boring is what you need.", "next": "n4"},
+         {"ru": "Я не о́чень хорошо́ его́ зна́ю.", "en": "I do not know him very well.", "quality": "ok", "feedback": "Good Russian, but you said you came with him. She will remember that.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Поня́тно. А отку́да вы зна́ете Анто́на?", "en": "I see. And how do you know Anton?",
+       "replies": [
+         {"ru": "Мы познако́мились в о́бщей компа́нии.", "en": "We met through mutual friends.", "quality": "good", "feedback": "Natural, true of half the room and impossible to check.", "next": "n5"},
+         {"ru": "Я его́ не зна́ю.", "en": "I do not know him.", "quality": "bad", "feedback": "You are eating at his birthday table. Now she is really curious.", "next": "n5"},
+         {"ru": "Он мой знако́мый.", "en": "He is an acquaintance of mine.", "quality": "ok", "feedback": "Correct, but she asked how you met, not who he is.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Ой, а где мой телефо́н? Вы не ви́дите?", "en": "Oh, where is my phone? Can you see it?",
+       "replies": [
+         {"ru": "Да, он над столо́м.", "en": "Yes, it is above the table.", "quality": "bad", "feedback": "Над means above, in the air. A phone lies на столе́.", "next": "n6"},
+         {"ru": "Да, вот он.", "en": "Yes, here it is.", "quality": "ok", "feedback": "It works if you point. A position phrase works without a finger.", "next": "n6"},
+         {"ru": "Вот он, ме́жду таре́лкой и су́мкой.", "en": "Here it is, between the plate and the bag.", "quality": "good", "feedback": "Both nouns after ме́жду are in the instrumental. Sharp eyes, too.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Спаси́бо! Помо́жете мне с то́ртом? Чем его́ ре́зать?", "en": "Thank you! Will you help me with the cake? What shall I cut it with?",
+       "replies": [
+         {"ru": "Мо́жно ло́жкой.", "en": "You could use a spoon.", "quality": "ok", "feedback": "The right case for a tool, though not the best tool for a cake.", "next": "n7"},
+         {"ru": "Коне́чно. Вот э́тим ножо́м.", "en": "Of course. With this knife here.", "quality": "good", "feedback": "A tool takes the instrumental without с. Clean.", "next": "n7"},
+         {"ru": "Вот с э́тим ножо́м.", "en": "Together with this knife here.", "quality": "bad", "feedback": "С is for company. A tool stands alone: э́тим ножо́м.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "За́втра мы с друзья́ми пьём ко́фе. Вы с на́ми?", "en": "Tomorrow my friends and I are having coffee. Are you joining us?",
+       "replies": [
+         {"ru": "С удово́льствием! Где вы встреча́етесь?", "en": "With pleasure! Where are you meeting?", "quality": "good", "feedback": "Warm, and С удово́льствием is one more instrumental in the bag.", "next": "END"},
+         {"ru": "Я не хочу́ с ва́ми обща́ться.", "en": "I do not want to have anything to do with you.", "quality": "bad", "feedback": "Correct grammar, brutal meaning. A polite refusal is К сожале́нию, я не могу́.", "next": "END"},
+         {"ru": "Мо́жет быть.", "en": "Maybe.", "quality": "ok", "feedback": "Neutral, but it sounds cool after a friendly invitation. Add спаси́бо.", "next": "END"}
+       ]}
+    ]
+  }
+}

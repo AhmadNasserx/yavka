@@ -1,0 +1,148 @@
+{
+  "id": "s2u03", "stage": 2, "order": 3,
+  "title": "The market", "titleRu": "Ры́нок",
+  "goal": "Buy food by weight and quantity, taste before you buy, and say what you want left out.",
+  "briefing": {
+    "title": "What 'many' does to a noun",
+    "blocks": [
+      {"kind": "text", "text": "After мно́го, ма́ло, не́сколько, ско́лько and after numbers from 5 to 20, things you can count go into the genitive plural. The ending depends on how the noun looks in the nominative."},
+      {"kind": "table", "rows": [
+        ["nominative", "genitive plural", "what happens"],
+        ["помидо́р", "помидо́ров", "consonant: add -ов"],
+        ["рубль", "рубле́й", "soft sign: change to -ей"],
+        ["гру́ша", "груш", "-а drops off"],
+        ["ба́нка", "ба́нок", "-а drops, a vowel slips in"],
+        ["огуре́ц", "огурцо́в", "the vowel before -ц drops"],
+        ["яйцо́", "яи́ц", "learn this one by heart"]
+      ]},
+      {"kind": "example", "ru": "Да́йте, пожа́луйста, пять груш.", "en": "Five pears, please."},
+      {"kind": "text", "text": "Food you cannot count stays in the genitive singular: мно́го карто́шки, ма́ло лу́ка, килогра́мм морко́ви."},
+      {"kind": "example", "ru": "Сала́т без лу́ка, пожа́луйста.", "en": "The salad without onion, please."},
+      {"kind": "tip", "text": "At a market, Мо́жно попро́бовать? is a normal question, not a cheeky one. Taste, say something kind, then name the amount. That order makes you look like a regular."}
+    ]
+  },
+  "words": [
+    {"id": "s2u03w01", "ru": "ры́нок", "en": "market", "pos": "noun", "hint": "Goes with на: на ры́нке. The о drops out.", "gender": "m", "pair": null},
+    {"id": "s2u03w02", "ru": "о́вощи", "en": "vegetables", "pos": "noun", "hint": "Mostly plural. Genitive plural: овоще́й, with the stress at the end.", "gender": "pl", "pair": null},
+    {"id": "s2u03w03", "ru": "фру́кты", "en": "fruit", "pos": "noun", "hint": "Cognate, but plural in Russian. Genitive plural: фру́ктов.", "gender": "pl", "pair": null},
+    {"id": "s2u03w04", "ru": "карто́шка", "en": "potatoes", "pos": "noun", "hint": "Singular in Russian even for a whole sack.", "gender": "f", "pair": null},
+    {"id": "s2u03w05", "ru": "помидо́р", "en": "tomato", "pos": "noun", "hint": "Close to Italian 'pomodoro'.", "gender": "m", "pair": null},
+    {"id": "s2u03w06", "ru": "огуре́ц", "en": "cucumber", "pos": "noun", "hint": "The е disappears: огурцы́, огурцо́в.", "gender": "m", "pair": null},
+    {"id": "s2u03w07", "ru": "лук", "en": "onion", "pos": "noun", "hint": "Singular only for the vegetable. It sounds like English 'look'.", "gender": "m", "pair": null},
+    {"id": "s2u03w08", "ru": "морко́вь", "en": "carrots", "pos": "noun", "hint": "Feminine and singular: килогра́мм морко́ви.", "gender": "f", "pair": null},
+    {"id": "s2u03w09", "ru": "гру́ша", "en": "pear", "pos": "noun", "hint": "Genitive plural: груш, no ending at all.", "gender": "f", "pair": null},
+    {"id": "s2u03w10", "ru": "гриб", "en": "mushroom", "pos": "noun", "hint": "The stress moves to the ending: грибы́, грибо́в.", "gender": "m", "pair": null},
+    {"id": "s2u03w11", "ru": "яйцо́", "en": "egg", "pos": "noun", "hint": "Plural я́йца, genitive plural яи́ц.", "gender": "n", "pair": null},
+    {"id": "s2u03w12", "ru": "смета́на", "en": "sour cream", "pos": "noun", "hint": "Goes into borscht, onto pancakes and next to most other things.", "gender": "f", "pair": null},
+    {"id": "s2u03w13", "ru": "творо́г", "en": "curd cheese", "pos": "noun", "hint": "You will also hear тво́рог. Both are correct.", "gender": "m", "pair": null},
+    {"id": "s2u03w14", "ru": "килогра́мм", "en": "kilogram", "pos": "noun", "hint": "In a shop people often say just кило́.", "gender": "m", "pair": null},
+    {"id": "s2u03w15", "ru": "полкило́", "en": "half a kilo", "pos": "noun", "hint": "Пол- means half. The word never changes.", "gender": "n", "pair": null},
+    {"id": "s2u03w16", "ru": "буты́лка", "en": "bottle", "pos": "noun", "hint": "Related to 'bottle'. Genitive plural: буты́лок.", "gender": "f", "pair": null},
+    {"id": "s2u03w17", "ru": "ба́нка", "en": "jar, tin", "pos": "noun", "hint": "Do not mix it up with банк, a bank.", "gender": "f", "pair": null},
+    {"id": "s2u03w18", "ru": "паке́т", "en": "bag, carton", "pos": "noun", "hint": "Паке́т ну́жен? is what the cashier asks: do you need a bag?", "gender": "m", "pair": null},
+    {"id": "s2u03w19", "ru": "деся́ток", "en": "ten (of something)", "pos": "noun", "hint": "From де́сять. Eggs in Russia are sold in tens, not dozens.", "gender": "m", "pair": null},
+    {"id": "s2u03w20", "ru": "све́жий", "en": "fresh", "pos": "adj", "hint": null, "gender": null, "pair": null},
+    {"id": "s2u03w21", "ru": "солёный", "en": "salted, pickled", "pos": "adj", "hint": "From соль, salt. Солёные огурцы́ are pickled cucumbers.", "gender": null, "pair": null},
+    {"id": "s2u03w22", "ru": "про́бовать", "en": "to try, to taste", "pos": "verb", "hint": "Think of a probe: you test a small piece first.", "gender": null, "pair": "попро́бовать"},
+    {"id": "s2u03w23", "ru": "не́сколько", "en": "several, a few", "pos": "num", "hint": "Не plus ско́лько. Takes the genitive plural.", "gender": null, "pair": null},
+    {"id": "s2u03w24", "ru": "без", "en": "without", "pos": "prep", "hint": "Always followed by the genitive.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u03s01", "ru": "На ры́нке мно́го све́жих овоще́й.", "en": "There are lots of fresh vegetables at the market.", "focus": "овоще́й", "distractors": ["о́вощи", "овоща́м", "овоща́ми"]},
+    {"id": "s2u03s02", "ru": "Да́йте, пожа́луйста, пять помидо́ров.", "en": "Five tomatoes, please.", "focus": "помидо́ров", "distractors": ["помидо́ры", "помидо́ра", "помидо́рам"]},
+    {"id": "s2u03s03", "ru": "Я люблю́ сала́т без лу́ка.", "en": "I like salad without onion.", "focus": "лу́ка", "distractors": ["лук", "лу́ком", "лу́ке"]},
+    {"id": "s2u03s04", "ru": "В паке́те лежи́т не́сколько груш.", "en": "There are several pears in the bag.", "focus": "груш", "distractors": ["гру́ши", "гру́шу", "гру́шей"]},
+    {"id": "s2u03s05", "ru": "Нам ну́жен деся́ток яи́ц.", "en": "We need ten eggs.", "focus": "яи́ц", "distractors": ["я́йца", "яйцо́", "яйцо́м"]},
+    {"id": "s2u03s06", "ru": "У нас до́ма ма́ло карто́шки.", "en": "We do not have many potatoes at home.", "focus": "карто́шки", "distractors": ["карто́шка", "карто́шку", "карто́шкой"]},
+    {"id": "s2u03s07", "ru": "Две ба́нки солёных огурцо́в, пожа́луйста.", "en": "Two jars of pickled cucumbers, please.", "focus": "огурцо́в", "distractors": ["огурцы́", "огурца́", "огурца́м"]},
+    {"id": "s2u03s08", "ru": "Сего́дня на ры́нке нет грибо́в.", "en": "There are no mushrooms at the market today.", "focus": "грибо́в", "distractors": ["грибы́", "гриба́м", "гриба́ми"]},
+    {"id": "s2u03s09", "ru": "На столе́ стоя́т шесть буты́лок воды́.", "en": "There are six bottles of water on the table.", "focus": "буты́лок", "distractors": ["буты́лки", "буты́лка", "буты́лку"]},
+    {"id": "s2u03s10", "ru": "Без смета́ны борщ не тако́й вку́сный.", "en": "Borscht is not as tasty without sour cream.", "focus": "смета́ны", "distractors": ["смета́на", "смета́ну", "смета́ной"]},
+    {"id": "s2u03s11", "ru": "Ско́лько сто́ит полкило́ творога́?", "en": "How much is half a kilo of curd cheese?", "focus": "творога́", "distractors": ["творо́г", "творого́м", "твороге́"]},
+    {"id": "s2u03s12", "ru": "Да́йте, пожа́луйста, два килогра́мма морко́ви.", "en": "Two kilos of carrots, please.", "focus": "морко́ви", "distractors": ["морко́вь", "морко́вью", "морко́вка"]}
+  ],
+  "drills": [
+    {"id": "s2u03d1", "kind": "substitution", "instruction": "Say there are a lot of them here.",
+     "model": {"cue": "помидо́р", "answer": "Здесь мно́го помидо́ров."},
+     "items": [
+       {"cue": "гриб", "answer": "Здесь мно́го грибо́в.", "distractors": ["Здесь мно́го грибы́.", "Здесь мно́го грибе́й.", "Здесь мно́го гриба́м."]},
+       {"cue": "огуре́ц", "answer": "Здесь мно́го огурцо́в.", "distractors": ["Здесь мно́го огуре́цов.", "Здесь мно́го огурцы́.", "Здесь мно́го огурца́м."]},
+       {"cue": "гру́ша", "answer": "Здесь мно́го груш.", "distractors": ["Здесь мно́го гру́ши.", "Здесь мно́го гру́шей.", "Здесь мно́го гру́шов."]},
+       {"cue": "ба́нка", "answer": "Здесь мно́го ба́нок.", "distractors": ["Здесь мно́го ба́нки.", "Здесь мно́го ба́нкам.", "Здесь мно́го ба́нка."]},
+       {"cue": "паке́т", "answer": "Здесь мно́го паке́тов.", "distractors": ["Здесь мно́го паке́ты.", "Здесь мно́го паке́тей.", "Здесь мно́го паке́та."]},
+       {"cue": "яйцо́", "answer": "Здесь мно́го яи́ц.", "distractors": ["Здесь мно́го я́йца.", "Здесь мно́го я́йцов.", "Здесь мно́го яйцо́."]}
+     ]},
+    {"id": "s2u03d2", "kind": "substitution", "instruction": "You do not eat this. Order the salad without it.",
+     "model": {"cue": "лук", "answer": "Сала́т без лу́ка, пожа́луйста."},
+     "items": [
+       {"cue": "смета́на", "answer": "Сала́т без смета́ны, пожа́луйста.", "distractors": ["Сала́т без смета́на, пожа́луйста.", "Сала́т без смета́ну, пожа́луйста.", "Сала́т без смета́ной, пожа́луйста."]},
+       {"cue": "грибы́", "answer": "Сала́т без грибо́в, пожа́луйста.", "distractors": ["Сала́т без грибы́, пожа́луйста.", "Сала́т без гриба́ми, пожа́луйста.", "Сала́т без грибе́й, пожа́луйста."]},
+       {"cue": "морко́вь", "answer": "Сала́т без морко́ви, пожа́луйста.", "distractors": ["Сала́т без морко́вь, пожа́луйста.", "Сала́т без морко́вью, пожа́луйста.", "Сала́т без морко́вя, пожа́луйста."]},
+       {"cue": "помидо́ры", "answer": "Сала́т без помидо́ров, пожа́луйста.", "distractors": ["Сала́т без помидо́ры, пожа́луйста.", "Сала́т без помидо́рами, пожа́луйста.", "Сала́т без помидо́рей, пожа́луйста."]},
+       {"cue": "карто́шка", "answer": "Сала́т без карто́шки, пожа́луйста.", "distractors": ["Сала́т без карто́шка, пожа́луйста.", "Сала́т без карто́шкой, пожа́луйста.", "Сала́т без карто́шку, пожа́луйста."]},
+       {"cue": "я́йца", "answer": "Сала́т без яи́ц, пожа́луйста.", "distractors": ["Сала́т без я́йца, пожа́луйста.", "Сала́т без я́йцами, пожа́луйста.", "Сала́т без я́йцов, пожа́луйста."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u03i", "title": "Half a kilo of cucumbers", "setting": "A customer stops at a stall in a covered market.",
+    "lines": [
+      {"speaker": "А", "ru": "Здра́вствуйте! Ско́лько сто́ят огурцы́?", "en": "Hello! How much are the cucumbers?"},
+      {"speaker": "Б", "ru": "Све́жие девяно́сто рубле́й за кило́, а солёные сто.", "en": "The fresh ones are ninety roubles a kilo, and the pickled ones a hundred."},
+      {"speaker": "А", "ru": "Мо́жно попро́бовать солёные?", "en": "Can I taste the pickled ones?"},
+      {"speaker": "Б", "ru": "Коне́чно. Вот э́тот огуре́ц о́чень хоро́ший.", "en": "Of course. This one here is very good."},
+      {"speaker": "А", "ru": "Да, вку́сно! Да́йте полкило́ солёных.", "en": "Yes, tasty! Half a kilo of the pickled ones, please."},
+      {"speaker": "Б", "ru": "Что ещё? Есть све́жие грибы́.", "en": "Anything else? We have fresh mushrooms."},
+      {"speaker": "А", "ru": "Нет, спаси́бо. Лу́чше деся́ток яи́ц.", "en": "No, thank you. Ten eggs would be better."},
+      {"speaker": "Б", "ru": "Яи́ц сего́дня нет. Бу́дут за́втра у́тром.", "en": "There are no eggs today. We will have some tomorrow morning."}
+    ],
+    "questions": [
+      {"q": "How much is a kilo of pickled cucumbers?", "choices": ["Ninety roubles", "A hundred roubles", "Fifty roubles"], "answer": 1},
+      {"q": "How many cucumbers does the customer ask for?", "choices": ["Half a kilo", "One kilo", "Ten"], "answer": 0},
+      {"q": "What has the stall run out of today?", "choices": ["Mushrooms", "Fresh cucumbers", "Eggs"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s2u03o", "title": "Ten eggs, no questions", "setting": "Covered market, Saturday morning.",
+    "brief": "You are shopping for a dinner with your neighbours. Buy like a regular: name amounts, taste, refuse politely. Keep personal details short.",
+    "npc": {"name": "Ни́на Па́вловна", "role": "Market seller"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Подходи́те, о́вощи све́жие! Что вам?", "en": "Come closer, the vegetables are fresh! What would you like?",
+       "replies": [
+         {"ru": "До́брое у́тро! Да́йте, пожа́луйста, килогра́мм помидо́ров.", "en": "Good morning! A kilo of tomatoes, please.", "quality": "good", "feedback": "A greeting, an amount and the genitive plural. You sound like a regular.", "next": "n2"},
+         {"ru": "Да́йте килогра́мм помидо́ры.", "en": "Give me a kilo of tomatoes.", "quality": "bad", "feedback": "After a quantity you need the genitive: килогра́мм помидо́ров.", "next": "n2"},
+         {"ru": "Помидо́ры, пожа́луйста.", "en": "Tomatoes, please.", "quality": "ok", "feedback": "Polite, but she still has to ask how much.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Вот, о́чень сла́дкие. Хоти́те попро́бовать?", "en": "Here, very sweet ones. Would you like to taste?",
+       "replies": [
+         {"ru": "Нет, спаси́бо, я спешу́.", "en": "No, thank you, I am in a hurry.", "quality": "ok", "feedback": "Polite, but people who stop to taste get better tomatoes.", "next": "n4"},
+         {"ru": "Да, спаси́бо. О, как вку́сно!", "en": "Yes, thank you. Oh, how tasty!", "quality": "good", "feedback": "Tasting is normal at a market, and a compliment is good manners.", "next": "n4"},
+         {"ru": "Нет! Я не ем на ры́нке.", "en": "No! I do not eat at markets.", "quality": "bad", "feedback": "The grammar is fine, but it sounds like an insult to her tomatoes.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Хорошо́. А ско́лько вам?", "en": "Good. And how much would you like?",
+       "replies": [
+         {"ru": "Мно́го помидо́ры.", "en": "Many tomatoes.", "quality": "bad", "feedback": "Мно́го takes the genitive plural, помидо́ров, and she still has no amount.", "next": "n4"},
+         {"ru": "Пять.", "en": "Five.", "quality": "ok", "feedback": "Five tomatoes or five kilos? Add a unit or a noun.", "next": "n4"},
+         {"ru": "Килогра́мм. И не́сколько огурцо́в, пожа́луйста.", "en": "A kilo. And a few cucumbers, please.", "quality": "good", "feedback": "Не́сколько plus the genitive plural, and an easy, local tone.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Возьми́те ещё карто́шку и лук. Что бу́дете гото́вить?", "en": "Take some potatoes and onions too. What will you be cooking?",
+       "replies": [
+         {"ru": "Большо́й сала́т для сосе́дей. Но без лу́ка.", "en": "A big salad for the neighbours. But without onion.", "quality": "good", "feedback": "Без takes the genitive, and the dinner fits your story.", "next": "n5"},
+         {"ru": "Ещё не зна́ю. Наве́рное, суп.", "en": "I do not know yet. Soup, probably.", "quality": "ok", "feedback": "Believable, but you planned a dinner with neighbours. Use the story you have.", "next": "n5"},
+         {"ru": "Э́то ли́чный вопро́с.", "en": "That is a personal question.", "quality": "bad", "feedback": "Food is the safest small talk there is. Now she will remember you.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Тогда́ возьми́те я́йца, они́ сего́дня све́жие.", "en": "Then take some eggs, they are fresh today.",
+       "replies": [
+         {"ru": "Да́йте де́сять я́йца.", "en": "Give me ten eggs.", "quality": "bad", "feedback": "Ten takes the genitive plural: де́сять яи́ц.", "next": "n6"},
+         {"ru": "Хорошо́, деся́ток яи́ц, пожа́луйста.", "en": "All right, ten eggs, please.", "quality": "good", "feedback": "Деся́ток is exactly how eggs are sold here.", "next": "n6"},
+         {"ru": "Спаси́бо, у меня́ до́ма мно́го яи́ц.", "en": "Thank you, I have a lot of eggs at home.", "quality": "ok", "feedback": "Correct and polite. Still, one small extra purchase wins you a friendly seller.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "А я вас здесь ра́ньше не ви́дела. Вы отку́да?", "en": "I have not seen you here before. Where are you from?",
+       "replies": [
+         {"ru": "Я живу́ здесь ря́дом. Про́сто у меня́ ма́ло вре́мени.", "en": "I live close by. I just do not have much time.", "quality": "good", "feedback": "You explain why she has not seen you, and ма́ло вре́мени is a correct genitive.", "next": "END"},
+         {"ru": "Я живу́ недалеко́.", "en": "I live not far away.", "quality": "ok", "feedback": "Good and short, but it does not explain why you are a new face.", "next": "END"},
+         {"ru": "А почему́ вы спра́шиваете?", "en": "And why do you ask?", "quality": "bad", "feedback": "A counter-question turns small talk into an interrogation. She was only being friendly.", "next": "END"}
+       ]}
+    ]
+  }
+}

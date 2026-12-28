@@ -1,0 +1,146 @@
+{
+  "id": "s2u04", "stage": 2, "order": 4,
+  "title": "A cough and a cover story", "titleRu": "Ка́шель и леге́нда",
+  "goal": "Say what hurts, what you need to do and what you like, using the dative for the person.",
+  "briefing": {
+    "title": "It hurts, it is needed, it pleases",
+    "blocks": [
+      {"kind": "text", "text": "In Russian you do not have a headache. The head does the hurting: у меня́ боли́т голова́. The body part is the subject, so the verb is боли́т for one thing and боля́т for several."},
+      {"kind": "example", "ru": "У меня́ боли́т го́рло.", "en": "My throat hurts."},
+      {"kind": "example", "ru": "У неё боля́т глаза́.", "en": "Her eyes hurt."},
+      {"kind": "text", "text": "With ну́жно, на́до and нра́вится the person stands in the dative: мне ну́жно отдохну́ть (I need to rest), мне нра́вится врач (I like the doctor). The thing you like is the subject, so several things take нра́вятся."},
+      {"kind": "table", "rows": [
+        ["who", "to whom", "who", "to whom"],
+        ["я", "мне", "мы", "нам"],
+        ["ты", "тебе́", "вы", "вам"],
+        ["он", "ему́", "они́", "им"],
+        ["она́", "ей", "", ""]
+      ]},
+      {"kind": "tip", "text": "A small symptom closes a conversation politely. У меня́ боли́т голова́ needs no further explanation, and few people will ask for proof."}
+    ]
+  },
+  "words": [
+    {"id": "s2u04w01", "ru": "голова́", "en": "head", "pos": "noun", "hint": "The stress jumps in the accusative: го́лову.", "gender": "f", "pair": null},
+    {"id": "s2u04w02", "ru": "го́рло", "en": "throat", "pos": "noun", "hint": "Think of a gargle in your throat.", "gender": "n", "pair": null},
+    {"id": "s2u04w03", "ru": "живо́т", "en": "stomach, belly", "pos": "noun", "hint": "Same root as жить, to live.", "gender": "m", "pair": null},
+    {"id": "s2u04w04", "ru": "спина́", "en": "back", "pos": "noun", "hint": "Think of the spine.", "gender": "f", "pair": null},
+    {"id": "s2u04w05", "ru": "рука́", "en": "hand, arm", "pos": "noun", "hint": "One word for hand and arm. Plural: ру́ки.", "gender": "f", "pair": null},
+    {"id": "s2u04w06", "ru": "нога́", "en": "leg, foot", "pos": "noun", "hint": "One word for leg and foot. Plural: но́ги.", "gender": "f", "pair": null},
+    {"id": "s2u04w07", "ru": "зуб", "en": "tooth", "pos": "noun", "hint": "A dentist is зубно́й врач.", "gender": "m", "pair": null},
+    {"id": "s2u04w08", "ru": "глаз", "en": "eye", "pos": "noun", "hint": "Irregular plural with final stress: глаза́.", "gender": "m", "pair": null},
+    {"id": "s2u04w09", "ru": "у́хо", "en": "ear", "pos": "noun", "hint": "In the plural х turns into ш: у́ши.", "gender": "n", "pair": null},
+    {"id": "s2u04w10", "ru": "боле́ть", "en": "to hurt, to be ill", "pos": "verb", "hint": "Two patterns: голова́ боли́т (it hurts), but я боле́ю (I am ill).", "gender": null, "pair": "заболе́ть"},
+    {"id": "s2u04w11", "ru": "здоро́вье", "en": "health", "pos": "noun", "hint": "Related to здра́вствуйте, which began as a wish for good health.", "gender": "n", "pair": null},
+    {"id": "s2u04w12", "ru": "температу́ра", "en": "temperature, fever", "pos": "noun", "hint": "У меня́ температу́ра means you have a fever.", "gender": "f", "pair": null},
+    {"id": "s2u04w13", "ru": "ка́шель", "en": "cough", "pos": "noun", "hint": "Masculine. The е drops out: табле́тки от ка́шля.", "gender": "m", "pair": null},
+    {"id": "s2u04w14", "ru": "на́сморк", "en": "runny nose", "pos": "noun", "hint": "Related to сморка́ться, to blow your nose.", "gender": "m", "pair": null},
+    {"id": "s2u04w15", "ru": "просту́да", "en": "a cold", "pos": "noun", "hint": null, "gender": "f", "pair": null},
+    {"id": "s2u04w16", "ru": "лека́рство", "en": "medicine", "pos": "noun", "hint": "Лека́рство от ка́шля: medicine 'from' a cough, that is, against it.", "gender": "n", "pair": null},
+    {"id": "s2u04w17", "ru": "табле́тка", "en": "tablet, pill", "pos": "noun", "hint": "Cognate. Genitive plural: табле́ток.", "gender": "f", "pair": null},
+    {"id": "s2u04w18", "ru": "поликли́ника", "en": "outpatient clinic", "pos": "noun", "hint": "Where you see a doctor without staying in hospital.", "gender": "f", "pair": null},
+    {"id": "s2u04w19", "ru": "реце́пт", "en": "prescription", "pos": "noun", "hint": "It also means a recipe. The context tells you which.", "gender": "m", "pair": null},
+    {"id": "s2u04w20", "ru": "ну́жно", "en": "necessary, need to", "pos": "adv", "hint": "Мне ну́жно plus an infinitive: I need to.", "gender": null, "pair": null},
+    {"id": "s2u04w21", "ru": "на́до", "en": "have to, must", "pos": "adv", "hint": "Close to ну́жно, a little more conversational.", "gender": null, "pair": null},
+    {"id": "s2u04w22", "ru": "нра́виться", "en": "to please, to be liked", "pos": "verb", "hint": "The thing is the subject: мне нра́вится чай.", "gender": null, "pair": "понра́виться"},
+    {"id": "s2u04w23", "ru": "принима́ть", "en": "to take (medicine)", "pos": "verb", "hint": "It also means 'to receive': врач принима́ет, the doctor is seeing patients.", "gender": null, "pair": "приня́ть"},
+    {"id": "s2u04w24", "ru": "чу́вствовать себя́", "en": "to feel (well or unwell)", "pos": "phrase", "hint": "The first в in чу́вство is silent.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u04s01", "ru": "У меня́ второ́й день боли́т го́рло.", "en": "My throat has been hurting for two days.", "focus": "боли́т", "distractors": ["боля́т", "боле́ю", "боле́ть"]},
+    {"id": "s2u04s02", "ru": "У него́ о́чень боля́т глаза́.", "en": "His eyes hurt a lot.", "focus": "боля́т", "distractors": ["боли́т", "боле́ет", "боле́ть"]},
+    {"id": "s2u04s03", "ru": "Мне ну́жно купи́ть табле́тки от ка́шля.", "en": "I need to buy cough tablets.", "focus": "Мне", "distractors": ["Я", "Меня́", "Мной"]},
+    {"id": "s2u04s04", "ru": "Ей на́до лежа́ть ещё два дня.", "en": "She has to stay in bed for two more days.", "focus": "Ей", "distractors": ["Она́", "Её", "Он"]},
+    {"id": "s2u04s05", "ru": "Тебе́ нра́вится но́вый врач?", "en": "Do you like the new doctor?", "focus": "Тебе́", "distractors": ["Ты", "Тебя́", "Тобо́й"]},
+    {"id": "s2u04s06", "ru": "Вам на́до принима́ть лека́рство по́сле обе́да.", "en": "You have to take the medicine after lunch.", "focus": "Вам", "distractors": ["Вы", "Вас", "Ва́ми"]},
+    {"id": "s2u04s07", "ru": "Мне не нра́вится э́то лека́рство.", "en": "I do not like this medicine.", "focus": "э́то лека́рство", "distractors": ["э́того лека́рства", "э́тим лека́рством", "э́тому лека́рству"]},
+    {"id": "s2u04s08", "ru": "Анто́ну ну́жно пойти́ в поликли́нику.", "en": "Anton needs to go to the clinic.", "focus": "Анто́ну", "distractors": ["Анто́н", "Анто́на", "Анто́ном"]},
+    {"id": "s2u04s09", "ru": "Как вы себя́ чу́вствуете сего́дня?", "en": "How are you feeling today?", "focus": "себя́", "distractors": ["себе́", "вас", "вам"]},
+    {"id": "s2u04s10", "ru": "Мое́й сестре́ нра́вится рабо́тать в поликли́нике.", "en": "My sister likes working at the clinic.", "focus": "Мое́й сестре́", "distractors": ["Моя́ сестра́", "Мою́ сестру́", "Мое́й сестры́"]},
+    {"id": "s2u04s11", "ru": "У неё высо́кая температу́ра и на́сморк.", "en": "She has a high fever and a runny nose.", "focus": "неё", "distractors": ["она́", "ней", "ей"]},
+    {"id": "s2u04s12", "ru": "Нам о́чень понра́вилась но́вая поликли́ника.", "en": "We really liked the new clinic.", "focus": "понра́вилась", "distractors": ["понра́вился", "понра́вились", "понра́вилось"]}
+  ],
+  "drills": [
+    {"id": "s2u04d1", "kind": "substitution", "instruction": "Say that it hurts. Watch singular and plural.",
+     "model": {"cue": "голова́", "answer": "У меня́ боли́т голова́."},
+     "items": [
+       {"cue": "спина́", "answer": "У меня́ боли́т спина́.", "distractors": ["У меня́ боля́т спина́.", "У меня́ боли́т спи́ну.", "Я боли́т спина́."]},
+       {"cue": "но́ги", "answer": "У меня́ боля́т но́ги.", "distractors": ["У меня́ боли́т но́ги.", "Я боля́т но́ги.", "Мне боля́т но́ги."]},
+       {"cue": "живо́т", "answer": "У меня́ боли́т живо́т.", "distractors": ["Мне боли́т живо́т.", "У меня́ боля́т живо́т.", "У меня́ боли́т живота́."]},
+       {"cue": "у́ши", "answer": "У меня́ боля́т у́ши.", "distractors": ["У меня́ боля́т уше́й.", "Меня́ боля́т у́ши.", "У меня́ боли́т у́ши."]},
+       {"cue": "зуб", "answer": "У меня́ боли́т зуб.", "distractors": ["Я боли́т зуб.", "У меня́ боли́т зу́ба.", "У меня́ боля́т зуб."]},
+       {"cue": "ру́ки", "answer": "У меня́ боля́т ру́ки.", "distractors": ["У меня́ боли́т ру́ки.", "Мне боля́т ру́ки.", "У меня́ боля́т рука́."]}
+     ]},
+    {"id": "s2u04d2", "kind": "transformation", "instruction": "Say who needs to do it. Put the person in the dative.",
+     "model": {"cue": "я: отдохну́ть", "answer": "Мне ну́жно отдохну́ть."},
+     "items": [
+       {"cue": "ты: купи́ть табле́тки", "answer": "Тебе́ ну́жно купи́ть табле́тки.", "distractors": ["Ты ну́жно купи́ть табле́тки.", "Тебя́ ну́жно купи́ть табле́тки.", "Тебе́ ну́жно ку́пишь табле́тки."]},
+       {"cue": "он: лежа́ть до́ма", "answer": "Ему́ ну́жно лежа́ть до́ма.", "distractors": ["Его́ ну́жно лежа́ть до́ма.", "Он ну́жно лежа́ть до́ма.", "Ему́ ну́жно лежи́т до́ма."]},
+       {"cue": "она́: принима́ть лека́рство", "answer": "Ей ну́жно принима́ть лека́рство.", "distractors": ["Ей ну́жно принима́ет лека́рство.", "Она́ ну́жно принима́ть лека́рство.", "Её ну́жно принима́ть лека́рство."]},
+       {"cue": "мы: показа́ть реце́пт", "answer": "Нам ну́жно показа́ть реце́пт.", "distractors": ["Мы ну́жно показа́ть реце́пт.", "Нам ну́жно пока́жем реце́пт.", "Нас ну́жно показа́ть реце́пт."]},
+       {"cue": "вы: бо́льше спать", "answer": "Вам ну́жно бо́льше спать.", "distractors": ["Вас ну́жно бо́льше спать.", "Вам ну́жно бо́льше спи́те.", "Вы ну́жно бо́льше спать."]},
+       {"cue": "А́нна: пойти́ в поликли́нику", "answer": "А́нне ну́жно пойти́ в поликли́нику.", "distractors": ["А́нна ну́жно пойти́ в поликли́нику.", "А́нну ну́жно пойти́ в поликли́нику.", "А́нне ну́жно пойдёт в поликли́нику."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u04i", "title": "Three days in bed", "setting": "A consulting room. The patient does not look very ill.",
+    "lines": [
+      {"speaker": "А", "ru": "До́брый день. Что у вас боли́т?", "en": "Good afternoon. What is hurting?"},
+      {"speaker": "Б", "ru": "У меня́ боли́т го́рло, и ещё ка́шель.", "en": "My throat hurts, and I have a cough too."},
+      {"speaker": "А", "ru": "А температу́ра есть?", "en": "And do you have a fever?"},
+      {"speaker": "Б", "ru": "Вчера́ была́, сего́дня нет.", "en": "Yesterday I did, today I do not."},
+      {"speaker": "А", "ru": "Голова́ боли́т?", "en": "Does your head hurt?"},
+      {"speaker": "Б", "ru": "Нет, но боля́т глаза́.", "en": "No, but my eyes hurt."},
+      {"speaker": "А", "ru": "Э́то просту́да. Вам на́до лежа́ть три дня.", "en": "It is a cold. You have to stay in bed for three days."},
+      {"speaker": "Б", "ru": "Три дня? До́ктор, мне о́чень нра́вится ваш сове́т.", "en": "Three days? Doctor, I like your advice very much."}
+    ],
+    "questions": [
+      {"q": "What hurts besides the throat?", "choices": ["The head", "The eyes", "The ears"], "answer": 1},
+      {"q": "When did the patient have a fever?", "choices": ["Yesterday", "Today", "Never"], "answer": 0},
+      {"q": "How long should the patient stay in bed?", "choices": ["One day", "Two days", "Three days"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s2u04o", "title": "The convenient cold", "setting": "Office corridor, Monday morning.",
+    "brief": "You need a free afternoon for a quiet meeting, so today you have a cold. Convince your manager, keep the symptoms small and stay with one version.",
+    "npc": {"name": "Вади́м Серге́евич", "role": "Manager"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брое у́тро! Вы пло́хо вы́глядите. Что случи́лось?", "en": "Good morning! You do not look well. What has happened?",
+       "replies": [
+         {"ru": "До́брое у́тро! У меня́ второ́й день боли́т го́рло.", "en": "Good morning! My throat has been hurting for two days.", "quality": "good", "feedback": "The throat is the subject, and the detail about time sounds real.", "next": "n2"},
+         {"ru": "Я боли́т го́рло.", "en": "I hurt throat.", "quality": "bad", "feedback": "The throat does the hurting, not you. Say у меня́ боли́т го́рло.", "next": "n2"},
+         {"ru": "Ничего́, всё норма́льно.", "en": "It is nothing, everything is fine.", "quality": "ok", "feedback": "Polite, but you have just given away a ready-made excuse.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Поня́тно. А температу́ра есть?", "en": "I see. And do you have a fever?",
+       "replies": [
+         {"ru": "Да, со́рок два!", "en": "Yes, forty-two!", "quality": "bad", "feedback": "At forty-two degrees you would not be standing in a corridor. Keep the lie small.", "next": "n5"},
+         {"ru": "Небольша́я. Мне на́до немно́го полежа́ть.", "en": "A slight one. I need to lie down for a bit.", "quality": "good", "feedback": "A modest symptom, then мне на́до with the infinitive. Calm and believable.", "next": "n4"},
+         {"ru": "Не зна́ю. У меня́ до́ма нет гра́дусника.", "en": "I do not know. I have no thermometer at home.", "quality": "ok", "feedback": "Believable, and нет takes the genitive, but it leaves the question open. A simple небольша́я is enough.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Норма́льно? А почему́ вы так ка́шляете?", "en": "Fine? Then why are you coughing like that?",
+       "replies": [
+         {"ru": "Ка́жется, у меня́ просту́да. И голова́ боли́т.", "en": "It seems I have a cold. And my head hurts.", "quality": "good", "feedback": "A good recovery: you simply admit what he can already hear.", "next": "n2"},
+         {"ru": "Мне нра́вится ка́шель.", "en": "I like coughs.", "quality": "bad", "feedback": "Мне нра́вится means you enjoy it. You want у меня́ ка́шель.", "next": "n2"},
+         {"ru": "Э́то про́сто ко́фе.", "en": "It is just the coffee.", "quality": "ok", "feedback": "Quick and natural, but it will not get you out of the office.", "next": "n2"}
+       ]},
+      {"id": "n4", "ru": "Тогда́ вам ну́жно домо́й. Вы принима́ете лека́рство?", "en": "Then you need to go home. Are you taking any medicine?",
+       "replies": [
+         {"ru": "Да, табле́тки.", "en": "Yes, tablets.", "quality": "ok", "feedback": "Fine and short. One more detail would make it real.", "next": "n6"},
+         {"ru": "Нет, я не боле́ю.", "en": "No, I am not ill.", "quality": "bad", "feedback": "Correct Russian, but it cancels your whole story.", "next": "n6"},
+         {"ru": "Да, принима́ю табле́тки. А пото́м пойду́ в поликли́нику.", "en": "Yes, I am taking tablets. And then I will go to the clinic.", "quality": "good", "feedback": "The present for what you are doing, the perfective future for the next step. He now knows where you will be.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Со́рок два?! Вам сро́чно ну́жно в больни́цу!", "en": "Forty-two?! You need to go to hospital at once!",
+       "replies": [
+         {"ru": "Нет, нет, мне ну́жно то́лько отдохну́ть.", "en": "No, no, I only need to rest.", "quality": "ok", "feedback": "The dative is right, but the strange number is still hanging in the air.", "next": "n6"},
+         {"ru": "Извини́те, я шучу́. Три́дцать семь и два.", "en": "Sorry, I am joking. Thirty-seven point two.", "quality": "good", "feedback": "37.2 is a mild fever, and this is exactly how Russians say it.", "next": "n6"},
+         {"ru": "Не на́до. Мне не нра́вится больни́ца.", "en": "There is no need. I do not like the hospital.", "quality": "bad", "feedback": "The grammar is fine, but nobody with that fever would argue. He is starting to wonder.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Лу́чше иди́те домо́й. А за́втра вы бу́дете на рабо́те?", "en": "You had better go home. And will you be at work tomorrow?",
+       "replies": [
+         {"ru": "Ду́маю, да. Ве́чером я вам напишу́.", "en": "I think so. I will write to you this evening.", "quality": "good", "feedback": "Careful, polite, and one clear promise with a dative вам.", "next": "END"},
+         {"ru": "Не зна́ю.", "en": "I do not know.", "quality": "ok", "feedback": "Honest for a sick person, but a manager likes to know when he will hear from you.", "next": "END"},
+         {"ru": "Да! А сего́дня у меня́ ва́жная встре́ча.", "en": "Yes! And today I have an important meeting.", "quality": "bad", "feedback": "You are supposed to be in bed this afternoon. The cold was going so well.", "next": "END"}
+       ]}
+    ]
+  }
+}

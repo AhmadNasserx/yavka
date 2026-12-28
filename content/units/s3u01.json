@@ -1,0 +1,149 @@
+{
+  "id": "s3u01", "stage": 3, "order": 1,
+  "title": "Entry and exit", "titleRu": "Вход и вы́ход",
+  "goal": "Describe a route through a city precisely, using prefixed verbs of motion.",
+  "briefing": {
+    "title": "One small prefix, one exact direction",
+    "blocks": [
+      {"kind": "text", "text": "A prefix on a motion verb tells you the direction: into, out of, up to, past. The good news is that prefixed motion verbs behave like ordinary aspect pairs. The maze of идти́ and ходи́ть is behind you."},
+      {"kind": "table", "rows": [
+        ["movement", "process or habit", "single result", "goes with"],
+        ["into", "входи́ть", "войти́", "в + accusative"],
+        ["out of", "выходи́ть", "вы́йти", "из + genitive"],
+        ["up to", "подходи́ть", "подойти́", "к + dative"],
+        ["away from", "отходи́ть", "отойти́", "от + genitive"],
+        ["across", "переходи́ть", "перейти́", "че́рез + accusative"],
+        ["as far as", "доезжа́ть", "дое́хать", "до + genitive"]
+      ]},
+      {"kind": "text", "text": "On foot, the pair is built on -ходи́ть and -йти. By vehicle, it is built on -езжа́ть and -е́хать: приезжа́ть, прие́хать. In perfective verbs the prefix вы- always takes the stress: вы́йти, вы́шел, вы́йду."},
+      {"kind": "example", "ru": "Он вы́шел из метро́ и перешёл че́рез доро́гу.", "en": "He came out of the metro and crossed the road."},
+      {"kind": "example", "ru": "По́езд отхо́дит от платфо́рмы.", "en": "The train is pulling away from the platform."},
+      {"kind": "tip", "text": "Listen for the aspect when someone reports a visit. Он прие́хал usually means he is still here. Он приезжа́л means he came and has already left."}
+    ]
+  },
+  "words": [
+    {"id": "s3u01w01", "ru": "входи́ть", "en": "to enter, to go in (on foot)", "pos": "verb", "hint": "Takes в plus the accusative. Вход on a door means 'entrance'.", "gender": null, "pair": "войти́"},
+    {"id": "s3u01w02", "ru": "выходи́ть", "en": "to go out, to exit (on foot)", "pos": "verb", "hint": "Вы- is 'out'. Вы́ход on a door means 'exit'.", "gender": null, "pair": "вы́йти"},
+    {"id": "s3u01w03", "ru": "приезжа́ть", "en": "to arrive (by vehicle)", "pos": "verb", "hint": "При- marks arrival.", "gender": null, "pair": "прие́хать"},
+    {"id": "s3u01w04", "ru": "уезжа́ть", "en": "to leave (by vehicle)", "pos": "verb", "hint": "У- marks departure: gone, no longer here.", "gender": null, "pair": "уе́хать"},
+    {"id": "s3u01w05", "ru": "подходи́ть", "en": "to walk up to, to approach", "pos": "verb", "hint": "Takes к plus the dative.", "gender": null, "pair": "подойти́"},
+    {"id": "s3u01w06", "ru": "отходи́ть", "en": "to step away; to depart (of a train)", "pos": "verb", "hint": "Takes от plus the genitive. The opposite of подходи́ть.", "gender": null, "pair": "отойти́"},
+    {"id": "s3u01w07", "ru": "переходи́ть", "en": "to cross (on foot)", "pos": "verb", "hint": "Перехо́д is a pedestrian crossing or underpass.", "gender": null, "pair": "перейти́"},
+    {"id": "s3u01w08", "ru": "проходи́ть", "en": "to walk through or past", "pos": "verb", "hint": "Проходи́те! is what a host says to invite you in.", "gender": null, "pair": "пройти́"},
+    {"id": "s3u01w09", "ru": "спуска́ться", "en": "to go down, to descend", "pos": "verb", "hint": "The opposite of поднима́ться. Also for going down into the metro: спусти́ться в метро́.", "gender": null, "pair": "спусти́ться"},
+    {"id": "s3u01w10", "ru": "доезжа́ть", "en": "to get as far as (by vehicle)", "pos": "verb", "hint": "До appears twice: дое́хать до це́нтра.", "gender": null, "pair": "дое́хать"},
+    {"id": "s3u01w11", "ru": "обходи́ть", "en": "to walk around, to go round", "pos": "verb", "hint": "Takes a direct object: обойти́ дом.", "gender": null, "pair": "обойти́"},
+    {"id": "s3u01w12", "ru": "поднима́ться", "en": "to go up, to climb", "pos": "verb", "hint": "Works for stairs, lifts and hills.", "gender": null, "pair": "подня́ться"},
+    {"id": "s3u01w13", "ru": "свора́чивать", "en": "to turn off (into a street)", "pos": "verb", "hint": "Used when you leave the main road: сверну́ть в подворо́тню.", "gender": null, "pair": "сверну́ть"},
+    {"id": "s3u01w14", "ru": "перекрёсток", "en": "crossroads, intersection", "pos": "noun", "hint": "Крест, 'cross', is inside.", "gender": "m", "pair": null},
+    {"id": "s3u01w15", "ru": "тупи́к", "en": "dead end", "pos": "noun", "hint": "Related to тупо́й, 'blunt'. Also a deadlock in talks.", "gender": "m", "pair": null},
+    {"id": "s3u01w16", "ru": "подъе́зд", "en": "entrance to a block of flats, stairwell", "pos": "noun", "hint": "In St Petersburg you will hear пара́дная instead. A useful giveaway.", "gender": "m", "pair": null},
+    {"id": "s3u01w17", "ru": "подворо́тня", "en": "archway leading into a courtyard", "pos": "noun", "hint": "Под 'under' plus воро́та 'gate'.", "gender": "f", "pair": null},
+    {"id": "s3u01w18", "ru": "на́бережная", "en": "embankment, waterfront", "pos": "noun", "hint": "Built on бе́рег, 'bank, shore'. It declines like an adjective.", "gender": "f", "pair": null},
+    {"id": "s3u01w19", "ru": "окра́ина", "en": "outskirts", "pos": "noun", "hint": "Contains край, 'edge'.", "gender": "f", "pair": null},
+    {"id": "s3u01w20", "ru": "край", "en": "edge", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s3u01w21", "ru": "объе́зд", "en": "detour, diversion (for vehicles)", "pos": "noun", "hint": "The driving relative of обходи́ть.", "gender": "m", "pair": null},
+    {"id": "s3u01w22", "ru": "ми́мо", "en": "past, by", "pos": "prep", "hint": "Takes the genitive: ми́мо до́ма.", "gender": null, "pair": null},
+    {"id": "s3u01w23", "ru": "навстре́чу", "en": "towards (coming to meet)", "pos": "adv", "hint": "Contains встре́ча, 'meeting'. The person stands in the dative.", "gender": null, "pair": null},
+    {"id": "s3u01w24", "ru": "незаме́тно", "en": "unnoticed, inconspicuously", "pos": "adv", "hint": "From заме́тить, 'to notice'.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u01s01", "ru": "Он вы́шел из подъе́зда и поверну́л нале́во.", "en": "He came out of the building entrance and turned left.", "focus": "вы́шел", "distractors": ["вошёл", "подошёл", "перешёл"]},
+    {"id": "s3u01s02", "ru": "Осторо́жно, не подходи́те к кра́ю платфо́рмы.", "en": "Careful, do not go near the edge of the platform.", "focus": "кра́ю", "distractors": ["кра́я", "кра́ем", "край"]},
+    {"id": "s3u01s03", "ru": "Авто́бус доезжа́ет то́лько до окра́ины го́рода.", "en": "The bus only goes as far as the outskirts of the city.", "focus": "окра́ины", "distractors": ["окра́ину", "окра́ине", "окра́иной"]},
+    {"id": "s3u01s04", "ru": "Мы перешли́ че́рез мост и вы́шли на на́бережную.", "en": "We crossed the bridge and came out onto the embankment.", "focus": "перешли́", "distractors": ["подошли́", "вошли́", "дошли́"]},
+    {"id": "s3u01s05", "ru": "Когда́ ты прие́дешь, позвони́ мне с вокза́ла.", "en": "When you arrive, call me from the station.", "focus": "прие́дешь", "distractors": ["прие́хал", "приезжа́л", "приезжа́ть"]},
+    {"id": "s3u01s06", "ru": "Она́ зашла́ в апте́ку и бы́стро вы́шла отту́да.", "en": "She stopped by the pharmacy and quickly came out of there.", "focus": "зашла́", "distractors": ["дошла́", "обошла́", "сошла́"]},
+    {"id": "s3u01s07", "ru": "Обойди́те дом сле́ва и сверни́те в подворо́тню.", "en": "Go round the building on the left and turn into the archway.", "focus": "Обойди́те", "distractors": ["Войди́те", "Подойди́те", "Зайди́те"]},
+    {"id": "s3u01s08", "ru": "Маши́на дое́хала до перекрёстка и сверну́ла напра́во.", "en": "The car got as far as the crossroads and turned off to the right.", "focus": "перекрёстка", "distractors": ["перекрёсток", "перекрёстке", "перекрёстку"]},
+    {"id": "s3u01s09", "ru": "Он прошёл ми́мо меня́ и не поздоро́вался.", "en": "He walked past me and did not say hello.", "focus": "прошёл", "distractors": ["вошёл", "перешёл", "подошёл"]},
+    {"id": "s3u01s10", "ru": "Незнако́мец шёл мне навстре́чу и смотре́л в телефо́н.", "en": "A stranger was walking towards me, looking at his phone.", "focus": "мне", "distractors": ["меня́", "мной", "я"]},
+    {"id": "s3u01s11", "ru": "По́езд отхо́дит от платфо́рмы че́рез пять мину́т.", "en": "The train leaves the platform in five minutes.", "focus": "отхо́дит", "distractors": ["вхо́дит", "схо́дит", "перехо́дит"]},
+    {"id": "s3u01s12", "ru": "Э́та у́лица зака́нчивается тупико́м, придётся обойти́ кварта́л.", "en": "This street ends in a dead end, we will have to go round the block.", "focus": "обойти́", "distractors": ["войти́", "отойти́", "подойти́"]}
+  ],
+  "drills": [
+    {"id": "s3u01d1", "kind": "transformation", "instruction": "Reverse the movement. Keep the tense and the aspect.",
+     "model": {"cue": "Он вошёл в дом.", "answer": "Он вы́шел из до́ма."},
+     "items": [
+       {"cue": "Она́ вошла́ в подъе́зд.", "answer": "Она́ вы́шла из подъе́зда.", "distractors": ["Она́ вы́шла с подъе́зда.", "Она́ выходи́ла из подъе́зда.", "Она́ вы́шла из подъе́зд."]},
+       {"cue": "Мы прие́хали в го́род.", "answer": "Мы уе́хали из го́рода.", "distractors": ["Мы уе́хали с го́рода.", "Мы уе́хали от го́рода.", "Мы уезжа́ли из го́рода."]},
+       {"cue": "Он подошёл к окну́.", "answer": "Он отошёл от окна́.", "distractors": ["Он отошёл из окна́.", "Он отходи́л от окна́.", "Он отошёл от окну́."]},
+       {"cue": "По́езд подхо́дит к платфо́рме.", "answer": "По́езд отхо́дит от платфо́рмы.", "distractors": ["По́езд отхо́дит от платфо́рме.", "По́езд отхо́дит из платфо́рмы.", "По́езд отойдёт от платфо́рмы."]},
+       {"cue": "Они́ вхо́дят в зал.", "answer": "Они́ выхо́дят из за́ла.", "distractors": ["Они́ вы́йдут из за́ла.", "Они́ выхо́дят из зал.", "Они́ выхо́дят с за́ла."]},
+       {"cue": "Я уезжа́ю из Москвы́.", "answer": "Я приезжа́ю в Москву́.", "distractors": ["Я приезжа́ю в Москве́.", "Я прие́ду в Москву́.", "Я приезжа́ю к Москву́."]}
+     ]},
+    {"id": "s3u01d2", "kind": "transformation", "instruction": "It is a habit. Now report that it happened once, yesterday.",
+     "model": {"cue": "Обы́чно он выхо́дит в семь.", "answer": "Вчера́ он вы́шел в семь."},
+     "items": [
+       {"cue": "Обы́чно она́ спуска́ется в метро́.", "answer": "Вчера́ она́ спусти́лась в метро́.", "distractors": ["Вчера́ она́ спу́стится в метро́.", "Вчера́ она́ спуска́ется в метро́.", "Вчера́ она́ спусти́лся в метро́."]},
+       {"cue": "Обы́чно мы перехо́дим здесь.", "answer": "Вчера́ мы перешли́ здесь.", "distractors": ["Вчера́ мы перехо́дим здесь.", "Вчера́ мы перешёл здесь.", "Вчера́ мы перейдём здесь."]},
+       {"cue": "Обы́чно они́ приезжа́ют в по́лдень.", "answer": "Вчера́ они́ прие́хали в по́лдень.", "distractors": ["Вчера́ они́ прие́дут в по́лдень.", "Вчера́ они́ прие́хал в по́лдень.", "Вчера́ они́ приезжа́ют в по́лдень."]},
+       {"cue": "Обы́чно он доезжа́ет до це́нтра.", "answer": "Вчера́ он дое́хал до це́нтра.", "distractors": ["Вчера́ он доезжа́ет до це́нтра.", "Вчера́ он дое́дет до це́нтра.", "Вчера́ он дое́хал до центр."]},
+       {"cue": "Обы́чно она́ обхо́дит парк.", "answer": "Вчера́ она́ обошла́ парк.", "distractors": ["Вчера́ она́ обошёл парк.", "Вчера́ она́ обойдёт парк.", "Вчера́ она́ обхо́дит парк."]},
+       {"cue": "Обы́чно они́ поднима́ются пешко́м.", "answer": "Вчера́ они́ подняли́сь пешко́м.", "distractors": ["Вчера́ они́ подни́мутся пешко́м.", "Вчера́ они́ поднима́ются пешко́м.", "Вчера́ они́ поднялся́ пешко́м."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u01i", "title": "The long way round", "setting": "A phone call. One person is lost, the other is waiting.",
+    "lines": [
+      {"speaker": "А", "ru": "Я вы́шел из метро́, но тебя́ не ви́жу.", "en": "I have come out of the metro, but I cannot see you."},
+      {"speaker": "Б", "ru": "Ты вы́шел не с той стороны́. Перейди́ че́рез доро́гу.", "en": "You came out on the wrong side. Cross the road."},
+      {"speaker": "А", "ru": "Перешёл. Здесь на́бережная и како́й-то объе́зд.", "en": "Done. There is an embankment here and some kind of diversion."},
+      {"speaker": "Б", "ru": "Хорошо́. Иди́ ми́мо ры́нка до перекрёстка.", "en": "Good. Walk past the market to the crossroads."},
+      {"speaker": "А", "ru": "Дошёл. Куда́ тепе́рь свора́чивать?", "en": "I am there. Where do I turn now?"},
+      {"speaker": "Б", "ru": "Зайди́ в подворо́тню и вы́йди с друго́й стороны́.", "en": "Go into the archway and come out on the other side."},
+      {"speaker": "А", "ru": "Подожди́, там тупи́к!", "en": "Wait, it is a dead end!"},
+      {"speaker": "Б", "ru": "Тогда́ обойди́ дом. Я стою́ у второ́го подъе́зда.", "en": "Then go round the building. I am standing by the second entrance."},
+      {"speaker": "А", "ru": "Ви́жу тебя́. Жёлтый зонт, о́чень незаме́тно.", "en": "I see you. A yellow umbrella, very inconspicuous."}
+    ],
+    "questions": [
+      {"q": "Why can the first speaker not find his contact at first?", "choices": ["He came out on the wrong side of the metro", "He got off at the wrong station", "He arrived an hour early"], "answer": 0},
+      {"q": "What is wrong with the route through the archway?", "choices": ["The gate is locked", "It is a dead end", "A guard is standing there"], "answer": 1},
+      {"q": "Where is the contact waiting?", "choices": ["By the market", "At the crossroads", "By the second entrance"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s3u01o", "title": "The wrong courtyard", "setting": "A courtyard near the embankment, 8 a.m.",
+    "brief": "You cut through a courtyard to see whether anyone is behind you. The concierge is not pleased. Your story: you are on your way to view a flat in building five. Get out politely and leave nothing to remember.",
+    "npc": {"name": "Зо́я Льво́вна", "role": "Concierge"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брое у́тро! Вы к кому́? Че́рез наш двор не хо́дят.", "en": "Good morning! Who are you here to see? People do not walk through our courtyard.",
+       "replies": [
+         {"ru": "До́брое у́тро! Подскажи́те, как отсю́да вы́йти к пя́тому до́му?", "en": "Good morning! Could you tell me how to get out to building five from here?", "quality": "good", "feedback": "A polite question about the way out explains why you are here at all.", "next": "n2"},
+         {"ru": "Мне про́сто на́до пройти́.", "en": "I just need to get through.", "quality": "ok", "feedback": "Correct, but so bare that it invites another question.", "next": "n3"},
+         {"ru": "Я вхожу́ из пя́того до́ма.", "en": "I am entering out of building five.", "quality": "bad", "feedback": "Входи́ть goes with в plus the accusative. With из you need выхожу́.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "К пя́тому? Э́то про́сто: обойди́те наш дом и перейди́те доро́гу.", "en": "Building five? That is easy: go round our building and cross the road.",
+       "replies": [
+         {"ru": "Обойти́ и перейти́. Поня́тно.", "en": "Go round and cross. Understood.", "quality": "ok", "feedback": "You repeated the route well, but a thank you would be natural here.", "next": "n4"},
+         {"ru": "Сли́шком до́лго. Я пройду́ че́рез ваш подъе́зд.", "en": "Too long. I will go through your stairwell.", "quality": "bad", "feedback": "The grammar is fine, but keeping strangers out of the stairwell is exactly her job.", "next": "n3"},
+         {"ru": "Спаси́бо! А че́рез подворо́тню пройти́ мо́жно?", "en": "Thank you! And can one get through the archway?", "quality": "good", "feedback": "Thanks first, then a normal question from someone new to the area.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Подожди́те. А куда́ вы вообще́ идёте? Я здесь всех зна́ю.", "en": "Wait. Where are you actually going? I know everyone here.",
+       "replies": [
+         {"ru": "Я не могу́ сказа́ть, куда́ иду́.", "en": "I cannot say where I am going.", "quality": "bad", "feedback": "Nothing wakes up a concierge faster than a secret.", "next": "n5"},
+         {"ru": "В пя́тый дом. Меня́ там ждёт хозя́йка кварти́ры.", "en": "To building five. The landlady is waiting for me there.", "quality": "good", "feedback": "Short, checkable and true to your story.", "next": "n4"},
+         {"ru": "К дру́гу, он живёт на на́бережной.", "en": "To a friend, he lives on the embankment.", "quality": "ok", "feedback": "Believable, but it is not your story, and she may ask for his name.", "next": "n5"}
+       ]},
+      {"id": "n4", "ru": "Че́рез подворо́тню не вы́йдете, там ремо́нт. А вы кварти́ру снима́ете?", "en": "You will not get out through the archway, there are repairs. So you are renting a flat?",
+       "replies": [
+         {"ru": "Снима́ю? Нет, я живу́ здесь давно́.", "en": "Renting? No, I have lived here for ages.", "quality": "bad", "feedback": "A concierge knows everyone who lives here. The story falls apart.", "next": "n5"},
+         {"ru": "Пока́ то́лько смотрю́. Говоря́т, райо́н споко́йный.", "en": "Just looking for now. They say it is a quiet area.", "quality": "good", "feedback": "A small compliment to the area makes you ordinary and pleasant.", "next": "n6"},
+         {"ru": "Да, возмо́жно.", "en": "Yes, possibly.", "quality": "ok", "feedback": "Safe, though a little cold for a chat in the yard.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Интере́сно. А почему́ вы всё вре́мя огля́дываетесь?", "en": "Interesting. And why do you keep looking back?",
+       "replies": [
+         {"ru": "Про́сто так.", "en": "No reason.", "quality": "ok", "feedback": "Natural Russian, but it answers nothing.", "next": "n6"},
+         {"ru": "Проверя́ю, не идёт ли кто за мной.", "en": "I am checking whether anyone is following me.", "quality": "bad", "feedback": "True, and the last thing to say aloud.", "next": "n6"},
+         {"ru": "Бою́сь потеря́ться: все подъе́зды одина́ковые!", "en": "I am afraid of getting lost: all the entrances look the same!", "quality": "good", "feedback": "A harmless reason that anyone in a large block would accept.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ну ла́дно. Вы са́ми дойдёте и́ли вас проводи́ть?", "en": "Well, all right. Will you get there yourself or shall I walk you?",
+       "replies": [
+         {"ru": "Спаси́бо, дойду́. Мне отсю́да недалеко́.", "en": "Thank you, I will get there. It is not far from here.", "quality": "good", "feedback": "Дойду́ is the right prefix: all the way to the goal.", "next": "END"},
+         {"ru": "Не подходи́те ко мне!", "en": "Do not come near me!", "quality": "bad", "feedback": "Correct imperative, alarming message. She was only being kind.", "next": "END"},
+         {"ru": "Не на́до.", "en": "No need.", "quality": "ok", "feedback": "Understood, but abrupt. Add спаси́бо.", "next": "END"}
+       ]}
+    ]
+  }
+}

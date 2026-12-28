@@ -1,0 +1,674 @@
+{
+ "sets": [
+  {
+   "id": "t1",
+   "title": "Coat pockets",
+   "cefr": "A1",
+   "items": [
+    {
+     "ru": "ключ",
+     "en": "key",
+     "emoji": "🔑"
+    },
+    {
+     "ru": "телефо́н",
+     "en": "phone",
+     "emoji": "📱"
+    },
+    {
+     "ru": "биле́т",
+     "en": "ticket",
+     "emoji": "🎫"
+    },
+    {
+     "ru": "моне́та",
+     "en": "coin",
+     "emoji": "🪙"
+    },
+    {
+     "ru": "ру́чка",
+     "en": "pen",
+     "emoji": "🖊️"
+    },
+    {
+     "ru": "очки́",
+     "en": "glasses",
+     "emoji": "👓"
+    },
+    {
+     "ru": "часы́",
+     "en": "watch",
+     "emoji": "⌚"
+    },
+    {
+     "ru": "перча́тки",
+     "en": "gloves",
+     "emoji": "🧤"
+    },
+    {
+     "ru": "конфе́та",
+     "en": "sweet",
+     "emoji": "🍬"
+    },
+    {
+     "ru": "кошелёк",
+     "en": "purse",
+     "emoji": "👛"
+    },
+    {
+     "ru": "ка́рта",
+     "en": "map",
+     "emoji": "🗺️"
+    },
+    {
+     "ru": "кольцо́",
+     "en": "ring",
+     "emoji": "💍"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Café table",
+   "cefr": "A1",
+   "items": [
+    {
+     "ru": "ко́фе",
+     "en": "coffee",
+     "emoji": "☕"
+    },
+    {
+     "ru": "чай",
+     "en": "tea",
+     "emoji": "🍵"
+    },
+    {
+     "ru": "хлеб",
+     "en": "bread",
+     "emoji": "🍞"
+    },
+    {
+     "ru": "сыр",
+     "en": "cheese",
+     "emoji": "🧀"
+    },
+    {
+     "ru": "молоко́",
+     "en": "milk",
+     "emoji": "🥛"
+    },
+    {
+     "ru": "яйцо́",
+     "en": "egg",
+     "emoji": "🥚"
+    },
+    {
+     "ru": "сала́т",
+     "en": "salad",
+     "emoji": "🥗"
+    },
+    {
+     "ru": "пи́цца",
+     "en": "pizza",
+     "emoji": "🍕"
+    },
+    {
+     "ru": "торт",
+     "en": "cake",
+     "emoji": "🎂"
+    },
+    {
+     "ru": "мёд",
+     "en": "honey",
+     "emoji": "🍯"
+    },
+    {
+     "ru": "ло́жка",
+     "en": "spoon",
+     "emoji": "🥄"
+    },
+    {
+     "ru": "соль",
+     "en": "salt",
+     "emoji": "🧂"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Market stall",
+   "cefr": "A1",
+   "items": [
+    {
+     "ru": "я́блоко",
+     "en": "apple",
+     "emoji": "🍎"
+    },
+    {
+     "ru": "бана́н",
+     "en": "banana",
+     "emoji": "🍌"
+    },
+    {
+     "ru": "лимо́н",
+     "en": "lemon",
+     "emoji": "🍋"
+    },
+    {
+     "ru": "помидо́р",
+     "en": "tomato",
+     "emoji": "🍅"
+    },
+    {
+     "ru": "огуре́ц",
+     "en": "cucumber",
+     "emoji": "🥒"
+    },
+    {
+     "ru": "морко́вь",
+     "en": "carrot",
+     "emoji": "🥕"
+    },
+    {
+     "ru": "карто́шка",
+     "en": "potato",
+     "emoji": "🥔"
+    },
+    {
+     "ru": "лук",
+     "en": "onion",
+     "emoji": "🧅"
+    },
+    {
+     "ru": "виногра́д",
+     "en": "grapes",
+     "emoji": "🍇"
+    },
+    {
+     "ru": "клубни́ка",
+     "en": "strawberry",
+     "emoji": "🍓"
+    },
+    {
+     "ru": "гриб",
+     "en": "mushroom",
+     "emoji": "🍄"
+    },
+    {
+     "ru": "ры́ба",
+     "en": "fish",
+     "emoji": "🐟"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Street corner",
+   "cefr": "A1",
+   "items": [
+    {
+     "ru": "авто́бус",
+     "en": "bus",
+     "emoji": "🚌"
+    },
+    {
+     "ru": "трамва́й",
+     "en": "tram",
+     "emoji": "🚋"
+    },
+    {
+     "ru": "такси́",
+     "en": "taxi",
+     "emoji": "🚕"
+    },
+    {
+     "ru": "велосипе́д",
+     "en": "bicycle",
+     "emoji": "🚲"
+    },
+    {
+     "ru": "мотоци́кл",
+     "en": "motorcycle",
+     "emoji": "🏍️"
+    },
+    {
+     "ru": "грузови́к",
+     "en": "lorry",
+     "emoji": "🚚"
+    },
+    {
+     "ru": "самока́т",
+     "en": "scooter",
+     "emoji": "🛴"
+    },
+    {
+     "ru": "светофо́р",
+     "en": "traffic light",
+     "emoji": "🚦"
+    },
+    {
+     "ru": "дом",
+     "en": "house",
+     "emoji": "🏠"
+    },
+    {
+     "ru": "мост",
+     "en": "bridge",
+     "emoji": "🌉"
+    },
+    {
+     "ru": "фонта́н",
+     "en": "fountain",
+     "emoji": "⛲"
+    },
+    {
+     "ru": "де́рево",
+     "en": "tree",
+     "emoji": "🌳"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Safe flat",
+   "cefr": "A2",
+   "items": [
+    {
+     "ru": "стул",
+     "en": "chair",
+     "emoji": "🪑"
+    },
+    {
+     "ru": "крова́ть",
+     "en": "bed",
+     "emoji": "🛏️"
+    },
+    {
+     "ru": "дива́н",
+     "en": "sofa",
+     "emoji": "🛋️"
+    },
+    {
+     "ru": "дверь",
+     "en": "door",
+     "emoji": "🚪"
+    },
+    {
+     "ru": "окно́",
+     "en": "window",
+     "emoji": "🪟"
+    },
+    {
+     "ru": "ва́нна",
+     "en": "bathtub",
+     "emoji": "🛁"
+    },
+    {
+     "ru": "телеви́зор",
+     "en": "television",
+     "emoji": "📺"
+    },
+    {
+     "ru": "зе́ркало",
+     "en": "mirror",
+     "emoji": "🪞"
+    },
+    {
+     "ru": "буди́льник",
+     "en": "alarm clock",
+     "emoji": "⏰"
+    },
+    {
+     "ru": "карти́на",
+     "en": "picture",
+     "emoji": "🖼️"
+    },
+    {
+     "ru": "ла́мпочка",
+     "en": "light bulb",
+     "emoji": "💡"
+    },
+    {
+     "ru": "свеча́",
+     "en": "candle",
+     "emoji": "🕯️"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Change of clothes",
+   "cefr": "A2",
+   "items": [
+    {
+     "ru": "пальто́",
+     "en": "coat",
+     "emoji": "🧥"
+    },
+    {
+     "ru": "футбо́лка",
+     "en": "T-shirt",
+     "emoji": "👕"
+    },
+    {
+     "ru": "джи́нсы",
+     "en": "jeans",
+     "emoji": "👖"
+    },
+    {
+     "ru": "пла́тье",
+     "en": "dress",
+     "emoji": "👗"
+    },
+    {
+     "ru": "шарф",
+     "en": "scarf",
+     "emoji": "🧣"
+    },
+    {
+     "ru": "носки́",
+     "en": "socks",
+     "emoji": "🧦"
+    },
+    {
+     "ru": "ке́пка",
+     "en": "cap",
+     "emoji": "🧢"
+    },
+    {
+     "ru": "шля́па",
+     "en": "hat",
+     "emoji": "👒"
+    },
+    {
+     "ru": "кроссо́вки",
+     "en": "trainers",
+     "emoji": "👟"
+    },
+    {
+     "ru": "боти́нки",
+     "en": "boots",
+     "emoji": "🥾"
+    },
+    {
+     "ru": "су́мка",
+     "en": "handbag",
+     "emoji": "👜"
+    },
+    {
+     "ru": "рюкза́к",
+     "en": "backpack",
+     "emoji": "🎒"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Forest edge",
+   "cefr": "A2",
+   "items": [
+    {
+     "ru": "ёж",
+     "en": "hedgehog",
+     "emoji": "🦔"
+    },
+    {
+     "ru": "лиса́",
+     "en": "fox",
+     "emoji": "🦊"
+    },
+    {
+     "ru": "медве́дь",
+     "en": "bear",
+     "emoji": "🐻"
+    },
+    {
+     "ru": "волк",
+     "en": "wolf",
+     "emoji": "🐺"
+    },
+    {
+     "ru": "бе́лка",
+     "en": "squirrel",
+     "emoji": "🐿️"
+    },
+    {
+     "ru": "оле́нь",
+     "en": "deer",
+     "emoji": "🦌"
+    },
+    {
+     "ru": "сова́",
+     "en": "owl",
+     "emoji": "🦉"
+    },
+    {
+     "ru": "у́тка",
+     "en": "duck",
+     "emoji": "🦆"
+    },
+    {
+     "ru": "лягу́шка",
+     "en": "frog",
+     "emoji": "🐸"
+    },
+    {
+     "ru": "пчела́",
+     "en": "bee",
+     "emoji": "🐝"
+    },
+    {
+     "ru": "ба́бочка",
+     "en": "butterfly",
+     "emoji": "🦋"
+    },
+    {
+     "ru": "ули́тка",
+     "en": "snail",
+     "emoji": "🐌"
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Analyst's desk",
+   "cefr": "B1",
+   "items": [
+    {
+     "ru": "ноутбу́к",
+     "en": "laptop",
+     "emoji": "💻"
+    },
+    {
+     "ru": "клавиату́ра",
+     "en": "keyboard",
+     "emoji": "⌨️"
+    },
+    {
+     "ru": "при́нтер",
+     "en": "printer",
+     "emoji": "🖨️"
+    },
+    {
+     "ru": "нау́шники",
+     "en": "headphones",
+     "emoji": "🎧"
+    },
+    {
+     "ru": "календа́рь",
+     "en": "calendar",
+     "emoji": "📅"
+    },
+    {
+     "ru": "па́пка",
+     "en": "folder",
+     "emoji": "📁"
+    },
+    {
+     "ru": "скре́пка",
+     "en": "paper clip",
+     "emoji": "📎"
+    },
+    {
+     "ru": "кно́пка",
+     "en": "drawing pin",
+     "emoji": "📌"
+    },
+    {
+     "ru": "каранда́ш",
+     "en": "pencil",
+     "emoji": "✏️"
+    },
+    {
+     "ru": "конве́рт",
+     "en": "envelope",
+     "emoji": "✉️"
+    },
+    {
+     "ru": "лу́па",
+     "en": "magnifying glass",
+     "emoji": "🔍"
+    },
+    {
+     "ru": "газе́та",
+     "en": "newspaper",
+     "emoji": "📰"
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "title": "Toolbox",
+   "cefr": "B1",
+   "items": [
+    {
+     "ru": "молото́к",
+     "en": "hammer",
+     "emoji": "🔨"
+    },
+    {
+     "ru": "пила́",
+     "en": "saw",
+     "emoji": "🪚"
+    },
+    {
+     "ru": "отвёртка",
+     "en": "screwdriver",
+     "emoji": "🪛"
+    },
+    {
+     "ru": "га́ечный ключ",
+     "en": "spanner",
+     "emoji": "🔧"
+    },
+    {
+     "ru": "болт",
+     "en": "bolt",
+     "emoji": "🔩"
+    },
+    {
+     "ru": "ле́стница",
+     "en": "ladder",
+     "emoji": "🪜"
+    },
+    {
+     "ru": "лине́йка",
+     "en": "ruler",
+     "emoji": "📏"
+    },
+    {
+     "ru": "но́жницы",
+     "en": "scissors",
+     "emoji": "✂️"
+    },
+    {
+     "ru": "магни́т",
+     "en": "magnet",
+     "emoji": "🧲"
+    },
+    {
+     "ru": "батаре́йка",
+     "en": "battery",
+     "emoji": "🔋"
+    },
+    {
+     "ru": "фона́рик",
+     "en": "torch",
+     "emoji": "🔦"
+    },
+    {
+     "ru": "ведро́",
+     "en": "bucket",
+     "emoji": "🪣"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "title": "Antique dealer's shelf",
+   "cefr": "B2",
+   "items": [
+    {
+     "ru": "ко́мпас",
+     "en": "compass",
+     "emoji": "🧭"
+    },
+    {
+     "ru": "микроско́п",
+     "en": "microscope",
+     "emoji": "🔬"
+    },
+    {
+     "ru": "телеско́п",
+     "en": "telescope",
+     "emoji": "🔭"
+    },
+    {
+     "ru": "скри́пка",
+     "en": "violin",
+     "emoji": "🎻"
+    },
+    {
+     "ru": "бараба́н",
+     "en": "drum",
+     "emoji": "🥁"
+    },
+    {
+     "ru": "пе́шка",
+     "en": "pawn",
+     "emoji": "♟️"
+    },
+    {
+     "ru": "коро́на",
+     "en": "crown",
+     "emoji": "👑"
+    },
+    {
+     "ru": "я́корь",
+     "en": "anchor",
+     "emoji": "⚓"
+    },
+    {
+     "ru": "весы́",
+     "en": "scales",
+     "emoji": "⚖️"
+    },
+    {
+     "ru": "песо́чные часы́",
+     "en": "hourglass",
+     "emoji": "⌛"
+    },
+    {
+     "ru": "сви́ток",
+     "en": "scroll",
+     "emoji": "📜"
+    },
+    {
+     "ru": "матрёшка",
+     "en": "nesting doll",
+     "emoji": "🪆"
+    }
+   ]
+  }
+ ]
+}

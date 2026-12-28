@@ -1,0 +1,148 @@
+{
+  "id": "s3u02", "stage": 3, "order": 2,
+  "title": "Character reference", "titleRu": "Характери́стика",
+  "goal": "Describe what someone is like and add detail with кото́рый in any case.",
+  "briefing": {
+    "title": "Кото́рый looks both ways",
+    "blocks": [
+      {"kind": "text", "text": "Кото́рый means 'who', 'which' or 'that'. It takes its gender and number from the noun before it, but its case from the job it does in its own clause. Ask what the clause needs: кому́? с кем? о ком?"},
+      {"kind": "table", "rows": [
+        ["job in the clause", "masculine", "feminine", "plural"],
+        ["subject", "кото́рый", "кото́рая", "кото́рые"],
+        ["object (person)", "кото́рого", "кото́рую", "кото́рых"],
+        ["'whose', у, без", "кото́рого", "кото́рой", "кото́рых"],
+        ["'to whom'", "кото́рому", "кото́рой", "кото́рым"],
+        ["with с", "с кото́рым", "с кото́рой", "с кото́рыми"],
+        ["about", "о кото́ром", "о кото́рой", "о кото́рых"]
+      ]},
+      {"kind": "example", "ru": "Э́то колле́га, кото́рому я доверя́ю.", "en": "This is a colleague whom I trust."},
+      {"kind": "example", "ru": "Сосе́д, дверь кото́рого всегда́ откры́та, зна́ет всё.", "en": "The neighbour whose door is always open knows everything."},
+      {"kind": "text", "text": "For 'whose', put кото́рого, кото́рой or кото́рых after the thing owned: дверь кото́рого, literally 'the door of whom'."},
+      {"kind": "tip", "text": "English can leave a preposition at the end: 'the man I work with'. Russian never does. Say the preposition first, then кото́рый: челове́к, с кото́рым я рабо́таю. In writing, a comma always goes before the clause."}
+    ]
+  },
+  "words": [
+    {"id": "s3u02w01", "ru": "хара́ктер", "en": "character, temperament", "pos": "noun", "hint": "Personality only. A character in a book is геро́й or персона́ж.", "gender": "m", "pair": null},
+    {"id": "s3u02w02", "ru": "че́стный", "en": "honest", "pos": "adj", "hint": "From честь, 'honour'. The т is silent.", "gender": null, "pair": null},
+    {"id": "s3u02w03", "ru": "скры́тный", "en": "secretive", "pos": "adj", "hint": "Related to скрыть, 'to hide'.", "gender": null, "pair": null},
+    {"id": "s3u02w04", "ru": "общи́тельный", "en": "sociable, outgoing", "pos": "adj", "hint": "From обща́ться, 'to socialise'.", "gender": null, "pair": null},
+    {"id": "s3u02w05", "ru": "надёжный", "en": "reliable", "pos": "adj", "hint": "Shares a root with наде́жда, 'hope'.", "gender": null, "pair": null},
+    {"id": "s3u02w06", "ru": "любопы́тный", "en": "curious, nosy", "pos": "adj", "hint": "The root люб- 'love' is at the front: loves to find out.", "gender": null, "pair": null},
+    {"id": "s3u02w07", "ru": "осторо́жный", "en": "cautious, careful", "pos": "adj", "hint": "You know the warning on signs: Осторо́жно!", "gender": null, "pair": null},
+    {"id": "s3u02w08", "ru": "упря́мый", "en": "stubborn", "pos": "adj", "hint": "Contains the root of прямо́й, 'straight': straight ahead, whatever you say.", "gender": null, "pair": null},
+    {"id": "s3u02w09", "ru": "ще́дрый", "en": "generous", "pos": "adj", "hint": null, "gender": null, "pair": null},
+    {"id": "s3u02w10", "ru": "жа́дный", "en": "greedy, stingy", "pos": "adj", "hint": "The usual opposite of ще́дрый.", "gender": null, "pair": null},
+    {"id": "s3u02w11", "ru": "ве́жливый", "en": "polite", "pos": "adj", "hint": null, "gender": null, "pair": null},
+    {"id": "s3u02w12", "ru": "гру́бый", "en": "rude, rough", "pos": "adj", "hint": "Also for rough fabric and crude work.", "gender": null, "pair": null},
+    {"id": "s3u02w13", "ru": "терпели́вый", "en": "patient", "pos": "adj", "hint": "From терпе́ть, 'to endure'. Only the trait: a hospital patient is пацие́нт.", "gender": null, "pair": null},
+    {"id": "s3u02w14", "ru": "скро́мный", "en": "modest", "pos": "adj", "hint": null, "gender": null, "pair": null},
+    {"id": "s3u02w15", "ru": "высокоме́рный", "en": "arrogant", "pos": "adj", "hint": "Высо́кий 'high' plus ме́ра 'measure': measures himself high.", "gender": null, "pair": null},
+    {"id": "s3u02w16", "ru": "наблюда́тельный", "en": "observant", "pos": "adj", "hint": "From наблюда́ть, 'to observe'.", "gender": null, "pair": null},
+    {"id": "s3u02w17", "ru": "нахо́дчивый", "en": "resourceful, quick-witted", "pos": "adj", "hint": "From находи́ть, 'to find': always finds a way out.", "gender": null, "pair": null},
+    {"id": "s3u02w18", "ru": "ла́дить", "en": "to get along (with someone)", "pos": "verb", "hint": "Takes с plus the instrumental. I get along: я ла́жу.", "gender": null, "pair": "пола́дить"},
+    {"id": "s3u02w19", "ru": "привы́чка", "en": "habit", "pos": "noun", "hint": "From привы́кнуть, 'to get used to'.", "gender": "f", "pair": null},
+    {"id": "s3u02w20", "ru": "недоста́ток", "en": "fault, shortcoming", "pos": "noun", "hint": "Also 'shortage'. The second о disappears: два недоста́тка.", "gender": "m", "pair": null},
+    {"id": "s3u02w21", "ru": "досто́инство", "en": "strong point, virtue", "pos": "noun", "hint": "Also 'dignity'. The opposite of недоста́ток.", "gender": "n", "pair": null},
+    {"id": "s3u02w22", "ru": "чу́вство ю́мора", "en": "sense of humour", "pos": "phrase", "hint": "The first в in чу́вство is silent.", "gender": null, "pair": null},
+    {"id": "s3u02w23", "ru": "хва́статься", "en": "to boast", "pos": "verb", "hint": "What you boast about stands in the instrumental: хва́статься маши́ной.", "gender": null, "pair": "похва́статься"},
+    {"id": "s3u02w24", "ru": "на пе́рвый взгляд", "en": "at first glance", "pos": "phrase", "hint": "Взгляд is 'a look'.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s3u02s01", "ru": "Мне нра́вятся че́стные лю́ди, кото́рые уме́ют слу́шать.", "en": "I like honest people who know how to listen.", "focus": "кото́рые", "distractors": ["кото́рых", "кото́рым", "кото́рый"]},
+    {"id": "s3u02s02", "ru": "Э́то сосе́дка, кото́рую все счита́ют скры́тной.", "en": "This is a neighbour whom everyone considers secretive.", "focus": "кото́рую", "distractors": ["кото́рая", "кото́рой", "кото́рый"]},
+    {"id": "s3u02s03", "ru": "Ну́жен надёжный и осторо́жный челове́к, кото́рому мо́жно дать ключи́.", "en": "We need a reliable and careful person to whom we can give the keys.", "focus": "кото́рому", "distractors": ["кото́рого", "кото́рый", "кото́рым"]},
+    {"id": "s3u02s04", "ru": "У неё есть привы́чка, кото́рая меня́ раздража́ет.", "en": "She has a habit that irritates me.", "focus": "кото́рая", "distractors": ["кото́рую", "кото́рой", "кото́рый"]},
+    {"id": "s3u02s05", "ru": "Колле́га, с кото́рым я рабо́таю, о́чень упря́мый.", "en": "The colleague I work with is very stubborn.", "focus": "кото́рым", "distractors": ["кото́рого", "кото́рому", "кото́рый"]},
+    {"id": "s3u02s06", "ru": "Он расска́зывал о ще́дром дру́ге, кото́рого он зна́ет с де́тства.", "en": "He was talking about a generous friend he has known since childhood.", "focus": "кото́рого", "distractors": ["кото́рый", "кото́рому", "кото́ром"]},
+    {"id": "s3u02s07", "ru": "Же́нщина, о кото́рой ты спра́шивал, о́чень общи́тельная.", "en": "The woman you were asking about is very sociable.", "focus": "кото́рой", "distractors": ["кото́рую", "кото́рая", "кото́ром"]},
+    {"id": "s3u02s08", "ru": "На пе́рвый взгляд он гру́бый, но э́то не так.", "en": "At first glance he is rude, but that is not so.", "focus": "взгляд", "distractors": ["взгля́да", "взгля́де", "взгля́дом"]},
+    {"id": "s3u02s09", "ru": "У него́ два недоста́тка: он жа́дный и высокоме́рный.", "en": "He has two faults: he is greedy and arrogant.", "focus": "недоста́тка", "distractors": ["недоста́ток", "недоста́тки", "недоста́тков"]},
+    {"id": "s3u02s10", "ru": "Он хва́стается маши́ной, кото́рой у него́ нет.", "en": "He boasts about a car he does not have.", "focus": "кото́рой", "distractors": ["кото́рую", "кото́рая", "кото́рый"]},
+    {"id": "s3u02s11", "ru": "Тру́дно ла́дить с людьми́, у кото́рых нет чу́вства ю́мора.", "en": "It is hard to get along with people who have no sense of humour.", "focus": "кото́рых", "distractors": ["кото́рые", "кото́рым", "кото́рыми"]},
+    {"id": "s3u02s12", "ru": "Э́то челове́к, хара́ктер кото́рого я до сих пор не понима́ю.", "en": "This is a person whose character I still do not understand.", "focus": "кото́рого", "distractors": ["кото́рый", "кото́рому", "кото́рым"]}
+  ],
+  "drills": [
+    {"id": "s3u02d1", "kind": "transformation", "instruction": "Join the two sentences with кото́рый.",
+     "model": {"cue": "Э́то сосе́д. Я ему́ помога́ю.", "answer": "Э́то сосе́д, кото́рому я помога́ю."},
+     "items": [
+       {"cue": "Э́то колле́га. Я с ней рабо́таю.", "answer": "Э́то колле́га, с кото́рой я рабо́таю.", "distractors": ["Э́то колле́га, с кото́рую я рабо́таю.", "Э́то колле́га, кото́рая я рабо́таю.", "Э́то колле́га, с кото́рым я рабо́таю."]},
+       {"cue": "Э́то друг. Я его́ давно́ зна́ю.", "answer": "Э́то друг, кото́рого я давно́ зна́ю.", "distractors": ["Э́то друг, кото́рый я давно́ зна́ю.", "Э́то друг, кото́рому я давно́ зна́ю.", "Э́то друг, кото́рую я давно́ зна́ю."]},
+       {"cue": "Э́то лю́ди. О них все говоря́т.", "answer": "Э́то лю́ди, о кото́рых все говоря́т.", "distractors": ["Э́то лю́ди, о кото́рые все говоря́т.", "Э́то лю́ди, кото́рым все говоря́т.", "Э́то лю́ди, о кото́рыми все говоря́т."]},
+       {"cue": "Э́то любопы́тная же́нщина. Она́ всё замеча́ет.", "answer": "Э́то любопы́тная же́нщина, кото́рая всё замеча́ет.", "distractors": ["Э́то любопы́тная же́нщина, кото́рую всё замеча́ет.", "Э́то любопы́тная же́нщина, кото́рой всё замеча́ет.", "Э́то любопы́тная же́нщина, кото́рый всё замеча́ет."]},
+       {"cue": "Э́то сосе́д. У него́ три кота́.", "answer": "Э́то сосе́д, у кото́рого три кота́.", "distractors": ["Э́то сосе́д, у кото́рый три кота́.", "Э́то сосе́д, кото́рый три кота́.", "Э́то сосе́д, у кото́рому три кота́."]},
+       {"cue": "Э́то подру́га. Я ей ча́сто звоню́.", "answer": "Э́то подру́га, кото́рой я ча́сто звоню́.", "distractors": ["Э́то подру́га, кото́рую я ча́сто звоню́.", "Э́то подру́га, кото́рая я ча́сто звоню́.", "Э́то подру́га, кото́рому я ча́сто звоню́."]}
+     ]},
+    {"id": "s3u02d2", "kind": "response", "instruction": "Deny it with a кото́рый clause.",
+     "model": {"cue": "Ты доверя́ешь э́тому челове́ку?", "answer": "Э́то челове́к, кото́рому я не доверя́ю."},
+     "items": [
+       {"cue": "Ты ла́дишь с э́той колле́гой?", "answer": "Э́то колле́га, с кото́рой я не ла́жу.", "distractors": ["Э́то колле́га, с кото́рую я не ла́жу.", "Э́то колле́га, кото́рой я не ла́жу.", "Э́то колле́га, с кото́рым я не ла́жу."]},
+       {"cue": "Ты зна́ешь э́тих люде́й?", "answer": "Э́то лю́ди, кото́рых я не зна́ю.", "distractors": ["Э́то лю́ди, кото́рые я не зна́ю.", "Э́то лю́ди, кото́рым я не зна́ю.", "Э́то лю́ди, кото́рого я не зна́ю."]},
+       {"cue": "Ты звони́шь э́тому сосе́ду?", "answer": "Э́то сосе́д, кото́рому я не звоню́.", "distractors": ["Э́то сосе́д, кото́рого я не звоню́.", "Э́то сосе́д, кото́рый я не звоню́.", "Э́то сосе́д, кото́рым я не звоню́."]},
+       {"cue": "Ты ду́маешь об э́той исто́рии?", "answer": "Э́то исто́рия, о кото́рой я не ду́маю.", "distractors": ["Э́то исто́рия, о кото́рую я не ду́маю.", "Э́то исто́рия, кото́рой я не ду́маю.", "Э́то исто́рия, о кото́ром я не ду́маю."]},
+       {"cue": "Ты лю́бишь э́ту привы́чку?", "answer": "Э́то привы́чка, кото́рую я не люблю́.", "distractors": ["Э́то привы́чка, кото́рая я не люблю́.", "Э́то привы́чка, кото́рый я не люблю́.", "Э́то привы́чка, кото́рым я не люблю́."]},
+       {"cue": "Ты у́жинаешь с э́тими друзья́ми?", "answer": "Э́то друзья́, с кото́рыми я не у́жинаю.", "distractors": ["Э́то друзья́, с кото́рых я не у́жинаю.", "Э́то друзья́, с кото́рым я не у́жинаю.", "Э́то друзья́, кото́рыми я не у́жинаю."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u02i", "title": "The man by the window", "setting": "Two colleagues are choosing someone for a delicate job. Tea is involved.",
+    "lines": [
+      {"speaker": "А", "ru": "Ты зна́ешь Кири́лла, кото́рый сиди́т у окна́?", "en": "Do you know Kirill, the one who sits by the window?"},
+      {"speaker": "Б", "ru": "Зна́ю. На пе́рвый взгляд он скро́мный и ве́жливый.", "en": "I do. At first glance he is modest and polite."},
+      {"speaker": "А", "ru": "А на са́мом де́ле?", "en": "And in reality?"},
+      {"speaker": "Б", "ru": "На са́мом де́ле э́то челове́к, с кото́рым тру́дно ла́дить.", "en": "In reality he is a person who is hard to get along with."},
+      {"speaker": "А", "ru": "Почему́? Он гру́бый?", "en": "Why? Is he rude?"},
+      {"speaker": "Б", "ru": "Нет, упря́мый. Зато́ надёжный и о́чень наблюда́тельный.", "en": "No, stubborn. But he is reliable and very observant."},
+      {"speaker": "А", "ru": "Наблюда́тельный? И́менно тако́й челове́к нам и ну́жен.", "en": "Observant? That is exactly the kind of person we need."},
+      {"speaker": "Б", "ru": "Он уже́ заме́тил, что ты пьёшь чай из его́ ча́шки.", "en": "He has already noticed that you are drinking tea from his cup."}
+    ],
+    "questions": [
+      {"q": "How does Kirill seem at first glance?", "choices": ["Loud and stubborn", "Modest and polite", "Generous and funny"], "answer": 1},
+      {"q": "Why is he hard to get along with?", "choices": ["He is stubborn", "He is rude", "He is greedy"], "answer": 0},
+      {"q": "What has Kirill already noticed?", "choices": ["Someone is sitting in his chair", "A document is missing", "Someone is using his cup"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s3u02o", "title": "A friendly reference", "setting": "A café near an office, lunchtime.",
+    "brief": "Your contact Lena is applying for a job and gave your name as a reference. Praise her believably, admit one harmless fault and stick to the story: you know each other from a chess club.",
+    "npc": {"name": "Мари́на Серге́евна", "role": "Recruiter"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Расскажи́те о Ле́не. Отку́да вы её зна́ете?", "en": "Hello! Tell me about Lena. How do you know her?",
+       "replies": [
+         {"ru": "Мы зна́ем друг дру́га давно́.", "en": "We have known each other for a long time.", "quality": "ok", "feedback": "True to the story, but it answers 'how long', not 'how'. She will ask again.", "next": "n3"},
+         {"ru": "Здра́вствуйте! Мы игра́ем в одно́м ша́хматном клу́бе.", "en": "Hello! We play at the same chess club.", "quality": "good", "feedback": "A concrete, ordinary fact. Exactly your story.", "next": "n2"},
+         {"ru": "Об э́том я не могу́ говори́ть.", "en": "I cannot talk about that.", "quality": "bad", "feedback": "You have just turned a routine question into a mystery.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Как интере́сно! И како́й у неё хара́ктер?", "en": "How interesting! And what is she like?",
+       "replies": [
+         {"ru": "Она́ терпели́вая и нахо́дчивая. Э́то челове́к, на кото́рого мо́жно положи́ться.", "en": "She is patient and resourceful. She is a person you can rely on.", "quality": "good", "feedback": "Положи́ться takes на plus the accusative, so на кото́рого is right. Челове́к is masculine even about a woman.", "next": "n4"},
+         {"ru": "Э́то челове́к, кото́рую я уважа́ю.", "en": "This is a person whom I respect. (wrong gender)", "quality": "bad", "feedback": "Кото́рый agrees with челове́к, which is masculine: кото́рого я уважа́ю.", "next": "n4"},
+         {"ru": "Хоро́ший.", "en": "A good one.", "quality": "ok", "feedback": "Correct, but one word sounds as if you barely know her.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Хм. А где и́менно вы познако́мились?", "en": "Hm. And where exactly did you meet?",
+       "replies": [
+         {"ru": "А почему́ вы спра́шиваете?", "en": "Why do you ask?", "quality": "bad", "feedback": "Asking is her job. Defensive answers make people curious.", "next": "n4"},
+         {"ru": "Где-то в го́роде.", "en": "Somewhere in the city.", "quality": "ok", "feedback": "Vague. People usually remember where they met a friend.", "next": "n2"},
+         {"ru": "В ша́хматном клу́бе, в кото́рый я хожу́ по суббо́там.", "en": "At the chess club I go to on Saturdays.", "quality": "good", "feedback": "Movement towards the club, so в кото́рый with the accusative. Well recovered.", "next": "n2"}
+       ]},
+      {"id": "n4", "ru": "Поня́тно. А недоста́тки у неё есть?", "en": "I see. And does she have any faults?",
+       "replies": [
+         {"ru": "Нет, никаки́х недоста́тков.", "en": "No, no faults at all.", "quality": "ok", "feedback": "Good genitive, but nobody believes in perfect people.", "next": "n5"},
+         {"ru": "Она́ всем расска́зывает чужи́е секре́ты.", "en": "She tells everyone other people's secrets.", "quality": "bad", "feedback": "You were asked for a harmless fault. This one ends careers.", "next": "n6"},
+         {"ru": "Она́ упря́мая, но у неё отли́чное чу́вство ю́мора.", "en": "She is stubborn, but she has an excellent sense of humour.", "quality": "good", "feedback": "One small fault, softened at once. That sounds honest.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "А она́ не сли́шком скры́тная? В её анке́те ма́ло информа́ции.", "en": "Is she not a little too secretive? There is not much information in her form.",
+       "replies": [
+         {"ru": "Коне́чно, скры́тная. У неё есть причи́ны.", "en": "Of course she is secretive. She has her reasons.", "quality": "bad", "feedback": "Now the recruiter wants to hear about the reasons.", "next": "n6"},
+         {"ru": "Нет, про́сто скро́мная. Она́ не лю́бит хва́статься.", "en": "No, just modest. She does not like to boast.", "quality": "good", "feedback": "You swapped скры́тная for скро́мная and turned a doubt into a virtue.", "next": "n6"},
+         {"ru": "Я не чита́ю чужи́е анке́ты.", "en": "I do not read other people's forms.", "quality": "ok", "feedback": "Fair enough, but a bit sharp for a friendly chat.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Так, я записа́ла. После́дний вопро́с: вы ей доверя́ете?", "en": "Right, I have written that down. Last question: do you trust her?",
+       "replies": [
+         {"ru": "Да, я доверя́ю её.", "en": "Yes, I trust her. (wrong case)", "quality": "bad", "feedback": "Доверя́ть takes the dative: я доверя́ю ей. The recruiter even gave you the form.", "next": "END"},
+         {"ru": "Да. У неё есть ключи́ от мое́й кварти́ры.", "en": "Yes. She has the keys to my flat.", "quality": "good", "feedback": "One concrete detail says more than five adjectives.", "next": "END"},
+         {"ru": "В о́бщем, да.", "en": "On the whole, yes.", "quality": "ok", "feedback": "The words 'on the whole' leave a small doubt behind.", "next": "END"}
+       ]}
+    ]
+  }
+}

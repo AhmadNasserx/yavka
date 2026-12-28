@@ -1,0 +1,147 @@
+{
+  "id": "s3u10", "stage": 3, "order": 10,
+  "title": "Signal lost", "titleRu": "Нет сигна́ла",
+  "goal": "Explain what is wrong with a phone or a connection, give instructions, and tell people what not to do.",
+  "briefing": {
+    "title": "Do not do it, and mind you don't",
+    "blocks": [
+      {"kind": "text", "text": "To ask for one result, use a perfective imperative: Включи́ свет. To forbid the same thing, switch to the imperfective: Не включа́й свет. Make the switch a reflex."},
+      {"kind": "table", "rows": [
+        ["do it", "do not do it"],
+        ["Нажми́ кно́пку.", "Не нажима́й кно́пку."],
+        ["Удали́ файл.", "Не удаля́й файл."],
+        ["Скажи́ паро́ль.", "Не говори́ паро́ль."]
+      ]},
+      {"kind": "text", "text": "There is one exception. Не plus a perfective imperative is a warning about an accident: nobody plans to forget a password or to break a screen."},
+      {"kind": "example", "ru": "Не забу́дь паро́ль!", "en": "Do not forget the password!"},
+      {"kind": "example", "ru": "Осторо́жно, не слома́й экра́н!", "en": "Careful, mind you do not break the screen!"},
+      {"kind": "text", "text": "In the past, compare Ма́стер не чини́л телефо́н (he never worked on it) with Ма́стер не почини́л телефо́н (it was expected, but the phone is still broken)."},
+      {"kind": "tip", "text": "After не на́до, не сто́ит, хва́тит and переста́ть the infinitive is imperfective: не на́до звони́ть, хва́тит звони́ть."}
+    ]
+  },
+  "words": [
+    {"id": "s3u10w01", "ru": "связь", "en": "connection, reception", "pos": "noun", "hint": "From связа́ть, to tie together. Used for phone reception and for human ties.", "gender": "f", "pair": null},
+    {"id": "s3u10w02", "ru": "сигна́л", "en": "signal", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s3u10w03", "ru": "заря́дка", "en": "charger", "pos": "noun", "hint": "The same word means morning exercises. Either way, it gives you energy.", "gender": "f", "pair": null},
+    {"id": "s3u10w04", "ru": "батаре́я", "en": "battery", "pos": "noun", "hint": "At home it is also the radiator under the window.", "gender": "f", "pair": null},
+    {"id": "s3u10w05", "ru": "экра́н", "en": "screen", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s3u10w06", "ru": "кно́пка", "en": "button (to press)", "pos": "noun", "hint": "For devices. The button on a shirt is пу́говица.", "gender": "f", "pair": null},
+    {"id": "s3u10w07", "ru": "паро́ль", "en": "password", "pos": "noun", "hint": "From French 'parole', word. Masculine, despite the soft sign.", "gender": "m", "pair": null},
+    {"id": "s3u10w08", "ru": "устро́йство", "en": "device", "pos": "noun", "hint": null, "gender": "n", "pair": null},
+    {"id": "s3u10w09", "ru": "приложе́ние", "en": "app", "pos": "noun", "hint": "In documents it also means 'appendix' or 'attachment'.", "gender": "n", "pair": null},
+    {"id": "s3u10w10", "ru": "файл", "en": "file", "pos": "noun", "hint": "A digital file. A paper file is a па́пка.", "gender": "m", "pair": null},
+    {"id": "s3u10w11", "ru": "ссы́лка", "en": "link", "pos": "noun", "hint": "The same word means 'exile'. Both come from verbs of sending.", "gender": "f", "pair": null},
+    {"id": "s3u10w12", "ru": "настро́йка", "en": "setting, adjustment", "pos": "noun", "hint": "Usually plural on a phone: настро́йки.", "gender": "f", "pair": null},
+    {"id": "s3u10w13", "ru": "обновле́ние", "en": "update", "pos": "noun", "hint": "Contains но́вый, new.", "gender": "n", "pair": null},
+    {"id": "s3u10w14", "ru": "поло́мка", "en": "breakdown, fault", "pos": "noun", "hint": "From лома́ть, to break.", "gender": "f", "pair": null},
+    {"id": "s3u10w15", "ru": "ма́стер", "en": "repairman, technician", "pos": "noun", "hint": "Cognate of 'master'. Anyone who is very good with their hands.", "gender": "m", "pair": null},
+    {"id": "s3u10w16", "ru": "ремо́нт", "en": "repair, renovation", "pos": "noun", "hint": "Телефо́н в ремо́нте means it is being repaired. At home, де́лать ремо́нт is to renovate.", "gender": "m", "pair": null},
+    {"id": "s3u10w17", "ru": "лома́ться", "en": "to break down", "pos": "verb", "hint": "With -ся it breaks by itself, which is also what everyone tells the repairman.", "gender": null, "pair": "слома́ться"},
+    {"id": "s3u10w18", "ru": "включа́ть", "en": "to switch on", "pos": "verb", "hint": "Shares a root with ключ, key: think of a key going in.", "gender": null, "pair": "включи́ть"},
+    {"id": "s3u10w19", "ru": "выключа́ть", "en": "to switch off", "pos": "verb", "hint": "В- becomes вы-, 'out'. The perfective is stressed on the prefix.", "gender": null, "pair": "вы́ключить"},
+    {"id": "s3u10w20", "ru": "нажима́ть", "en": "to press", "pos": "verb", "hint": "Нажима́ть кно́пку or нажима́ть на кно́пку: both are used.", "gender": null, "pair": "нажа́ть"},
+    {"id": "s3u10w21", "ru": "заряжа́ть", "en": "to charge", "pos": "verb", "hint": null, "gender": null, "pair": "заряди́ть"},
+    {"id": "s3u10w22", "ru": "ска́чивать", "en": "to download", "pos": "verb", "hint": "From кача́ть, to pump: you pump the file down.", "gender": null, "pair": "скача́ть"},
+    {"id": "s3u10w23", "ru": "удаля́ть", "en": "to delete, to remove", "pos": "verb", "hint": "Contains the root of далеко́: you send it far away.", "gender": null, "pair": "удали́ть"},
+    {"id": "s3u10w24", "ru": "зависа́ть", "en": "to freeze (of a device)", "pos": "verb", "hint": "From висе́ть, to hang. English computers hang too. Past: телефо́н зави́с.", "gender": null, "pair": "зави́снуть"}
+  ],
+  "sentences": [
+    {"id": "s3u10s01", "ru": "Никогда́ не нажима́й на э́ту кра́сную кно́пку.", "en": "Never press this red button.", "focus": "нажима́й", "distractors": ["нажми́", "нажа́л", "нажа́ть"]},
+    {"id": "s3u10s02", "ru": "Включи́те телефо́н и введи́те но́вый паро́ль.", "en": "Switch on the phone and enter the new password.", "focus": "введи́те", "distractors": ["введёте", "ввести́", "вводи́ли"]},
+    {"id": "s3u10s03", "ru": "Не удаля́йте э́тот файл, он мне ну́жен.", "en": "Do not delete this file, I need it.", "focus": "удаля́йте", "distractors": ["удаля́ете", "удаля́ли", "удали́ть"]},
+    {"id": "s3u10s04", "ru": "Телефо́н зави́с и ни на что не реаги́рует.", "en": "The phone has frozen and does not react to anything.", "focus": "зави́с", "distractors": ["зависа́ть", "зави́сла", "зави́сли"]},
+    {"id": "s3u10s05", "ru": "Он ещё не скача́л обновле́ние: интерне́та нет.", "en": "He has not downloaded the update yet: there is no internet.", "focus": "скача́л", "distractors": ["скача́й", "скача́ть", "скача́ла"]},
+    {"id": "s3u10s06", "ru": "Ма́стер чини́л телефо́н два часа́, но не почини́л.", "en": "The repairman worked on the phone for two hours but did not fix it.", "focus": "почини́л", "distractors": ["чини́л", "почини́ть", "чини́ть"]},
+    {"id": "s3u10s07", "ru": "Не забу́дь, пожа́луйста, заряди́ть батаре́ю пе́ред пое́здкой.", "en": "Please do not forget to charge the battery before the trip.", "focus": "забу́дь", "distractors": ["забу́дешь", "забы́ть", "забыва́л"]},
+    {"id": "s3u10s08", "ru": "Э́ту ссы́лку лу́чше не открыва́ть: она́ подозри́тельная.", "en": "It is better not to open this link: it is suspicious.", "focus": "открыва́ть", "distractors": ["откры́ть", "открыва́ет", "откро́ешь"]},
+    {"id": "s3u10s09", "ru": "На экра́не появи́лась стра́нная на́дпись: «Нет сигна́ла».", "en": "A strange message appeared on the screen: 'No signal'.", "focus": "сигна́ла", "distractors": ["сигна́л", "сигна́лу", "сигна́лом"]},
+    {"id": "s3u10s10", "ru": "По́сле обновле́ния э́то приложе́ние переста́ло открыва́ться.", "en": "After the update this app stopped opening.", "focus": "открыва́ться", "distractors": ["откры́ться", "открыва́лось", "откро́ется"]},
+    {"id": "s3u10s11", "ru": "Не волну́йтесь, я никому́ не скажу́ ваш паро́ль.", "en": "Do not worry, I will not tell anyone your password.", "focus": "волну́йтесь", "distractors": ["волну́етесь", "волнова́лись", "взволну́йтесь"]},
+    {"id": "s3u10s12", "ru": "Без заря́дки э́то устро́йство рабо́тает то́лько три часа́.", "en": "Without a charger this device works for only three hours.", "focus": "заря́дки", "distractors": ["заря́дка", "заря́дку", "заря́дкой"]}
+  ],
+  "drills": [
+    {"id": "s3u10d1", "kind": "transformation", "instruction": "Turn the instruction to a friend into a ban.",
+     "model": {"cue": "Вы́ключи свет.", "answer": "Не выключа́й свет."},
+     "items": [
+       {"cue": "Нажми́ кно́пку.", "answer": "Не нажима́й кно́пку.", "distractors": ["Не нажми́ кно́пку.", "Не нажима́ешь кно́пку.", "Нет нажима́й кно́пку."]},
+       {"cue": "Удали́ файл.", "answer": "Не удаля́й файл.", "distractors": ["Не удали́ файл.", "Не удаля́ешь файл.", "Нет удаля́й файл."]},
+       {"cue": "Включи́ звук.", "answer": "Не включа́й звук.", "distractors": ["Не включи́ звук.", "Не включа́ешь звук.", "Не включа́л звук."]},
+       {"cue": "Откро́й ссы́лку.", "answer": "Не открыва́й ссы́лку.", "distractors": ["Не откро́й ссы́лку.", "Не открыва́ешь ссы́лку.", "Не открыва́й ссы́лка."]},
+       {"cue": "Скача́й приложе́ние.", "answer": "Не ска́чивай приложе́ние.", "distractors": ["Не скача́й приложе́ние.", "Не ска́чиваешь приложе́ние.", "Нет ска́чивай приложе́ние."]},
+       {"cue": "Позвони́ ма́стеру.", "answer": "Не звони́ ма́стеру.", "distractors": ["Не позвони́ ма́стеру.", "Не звони́ ма́стера.", "Не звони́шь ма́стеру."]}
+     ]},
+    {"id": "s3u10d2", "kind": "response", "instruction": "No result yet: say that it is still in progress right now.",
+     "model": {"cue": "Они́ почини́ли экра́н?", "answer": "Нет, ещё чи́нят."},
+     "items": [
+       {"cue": "Он скача́л файл?", "answer": "Нет, ещё ска́чивает.", "distractors": ["Нет, ещё скача́ет.", "Нет, ещё скача́л.", "Нет, ещё ска́чивают."]},
+       {"cue": "Она́ заряди́ла телефо́н?", "answer": "Нет, ещё заряжа́ет.", "distractors": ["Нет, ещё заряди́ла.", "Нет, ещё заряжа́ла.", "Нет, ещё заряжа́ют."]},
+       {"cue": "Они́ нашли́ поло́мку?", "answer": "Нет, ещё и́щут.", "distractors": ["Нет, ещё найду́т.", "Нет, ещё и́щет.", "Нет, ещё нашли́."]},
+       {"cue": "Ма́стер прове́рил связь?", "answer": "Нет, ещё проверя́ет.", "distractors": ["Нет, ещё прове́рит.", "Нет, ещё прове́рил.", "Нет, ещё проверя́л."]},
+       {"cue": "Он удали́л фотогра́фии?", "answer": "Нет, ещё удаля́ет.", "distractors": ["Нет, ещё удали́т.", "Нет, ещё удали́л.", "Нет, ещё удаля́ют."]},
+       {"cue": "Вы почини́ли заря́дку?", "answer": "Нет, ещё чи́ним.", "distractors": ["Нет, ещё почи́ним.", "Нет, ещё чи́нишь.", "Нет, ещё почини́ли."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u10i", "title": "Soup of the day", "setting": "A tiny phone repair shop in an underpass. Dasha puts her phone on the counter.",
+    "lines": [
+      {"speaker": "Да́ша", "ru": "Здра́вствуйте! У меня́ слома́лся телефо́н.", "en": "Hello! My phone has broken."},
+      {"speaker": "Ма́стер", "ru": "Он включа́ется?", "en": "Does it switch on?"},
+      {"speaker": "Да́ша", "ru": "Включа́ется, но че́рез мину́ту зависа́ет.", "en": "It does, but after a minute it freezes."},
+      {"speaker": "Ма́стер", "ru": "Поня́тно. Вы его́ не роня́ли?", "en": "I see. You have not dropped it, have you?"},
+      {"speaker": "Да́ша", "ru": "Нет, не роня́ла! Он сам упа́л. В суп.", "en": "No, I have not! It fell by itself. Into the soup."},
+      {"speaker": "Ма́стер", "ru": "В суп. Хорошо́. То́лько бо́льше его́ не включа́йте.", "en": "Into the soup. All right. Just do not switch it on any more."},
+      {"speaker": "Да́ша", "ru": "А мои́ фотогра́фии? Вы их не удали́те?", "en": "And my photos? You will not delete them?"},
+      {"speaker": "Ма́стер", "ru": "Не бо́йтесь, ничего́ не удалю́. Приходи́те в четве́рг.", "en": "Do not be afraid, I will not delete anything. Come on Thursday."},
+      {"speaker": "Да́ша", "ru": "Спаси́бо. И, пожа́луйста, никому́ не говори́те про суп.", "en": "Thank you. And please do not tell anyone about the soup."}
+    ],
+    "questions": [
+      {"q": "What is wrong with the phone?", "choices": ["It does not switch on", "It freezes after a minute", "It has no sound"], "answer": 1},
+      {"q": "What happened to it?", "choices": ["She left it in the rain", "She lost it in the metro", "It fell into some soup"], "answer": 2},
+      {"q": "What must Dasha not do?", "choices": ["Switch the phone on", "Come on Thursday", "Delete the photos"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s3u10o", "title": "The repair kiosk", "setting": "A repair kiosk near the station, two hours before your meeting.",
+    "brief": "Your cover: a tour guide. Your phone has frozen and you need it tonight. Get it repaired, but do not let the repairman wander through it.",
+    "npc": {"name": "Арту́р", "role": "Phone repairman"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Что случи́лось?", "en": "Hello! What happened?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Телефо́н виси́т на стене́.", "en": "Hello! The phone is hanging on the wall.", "quality": "bad", "feedback": "На стене́ makes it literal: the phone is hanging on a wall. For a frozen phone say телефо́н зави́с.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Телефо́н зави́с и не выключа́ется.", "en": "Hello! The phone has frozen and will not switch off.", "quality": "good", "feedback": "Perfective зави́с for what happened, imperfective не выключа́ется for what it refuses to do.", "next": "n2"},
+         {"ru": "Вот телефо́н. Не рабо́тает.", "en": "Here is the phone. It does not work.", "quality": "ok", "feedback": "He understands, but every phone on his counter does not work. Details save time.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Сейча́с посмо́трим. Како́й у вас паро́ль?", "en": "Let us take a look. What is your password?",
+       "replies": [
+         {"ru": "Ноль, оди́н, два, три. Смотри́те всё, что хоти́те!", "en": "Zero, one, two, three. Look at anything you like!", "quality": "bad", "feedback": "Fluent and reckless. You have just handed a stranger your whole legend.", "next": "n3"},
+         {"ru": "Паро́ль не скажу́. Да́йте сюда́, я введу́.", "en": "I will not tell you the password. Give it here, I will enter it.", "quality": "ok", "feedback": "The right instinct, but it sounds brusque. Дава́йте я введу́ says the same thing politely.", "next": "n4"},
+         {"ru": "Дава́йте я введу́ его́ при вас.", "en": "Let me enter it here in front of you.", "quality": "good", "feedback": "Дава́йте я plus a perfective future offers help and keeps the password yours.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Ой, я случа́йно откры́л фо́то. Кака́я ста́рая кре́пость! Вы там рабо́таете?", "en": "Oops, I opened a photo by accident. What an old fortress! Do you work there?",
+       "replies": [
+         {"ru": "Да, я вожу́ туда́ тури́стов. Но не открыва́йте фо́то, пожа́луйста.", "en": "Yes, I take tourists there. But please do not open the photos.", "quality": "good", "feedback": "The cover explains the picture, and the imperfective не открыва́йте closes the album politely.", "next": "n4"},
+         {"ru": "Э́то не моё фо́то.", "en": "That is not my photo.", "quality": "bad", "feedback": "Good grammar, poor cover. On your own phone it only raises more questions.", "next": "n4"},
+         {"ru": "Да, иногда́.", "en": "Yes, sometimes.", "quality": "ok", "feedback": "It passes, but your photos are still open on his counter.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Хорошо́. Па́мять почти́ по́лная. Удали́ть ста́рые фа́йлы?", "en": "All right. The memory is almost full. Shall I delete the old files?",
+       "replies": [
+         {"ru": "Лу́чше не на́до.", "en": "Better not.", "quality": "ok", "feedback": "Natural and soft. For files that matter, a clear ничего́ не удаля́йте is safer.", "next": "n5"},
+         {"ru": "Нет, пожа́луйста, ничего́ не удаля́йте.", "en": "No, please do not delete anything.", "quality": "good", "feedback": "Double negative and imperfective imperative: a complete, polite ban.", "next": "n5"},
+         {"ru": "Нет, пожа́луйста, ничего́ не удали́те.", "en": "No, please mind you do not delete anything.", "quality": "bad", "feedback": "A ban needs the imperfective: не удаля́йте. The perfective only warns about an accident.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Поня́тно. Батаре́я у вас то́же ста́рая. Меня́ем?", "en": "Understood. Your battery is old too. Shall we replace it?",
+       "replies": [
+         {"ru": "Да, меня́йте. Ско́лько вре́мени э́то займёт?", "en": "Yes, go ahead. How long will it take?", "quality": "good", "feedback": "Without не, the imperfective меня́йте is a natural go-ahead for something already on the table.", "next": "n6"},
+         {"ru": "А э́то до́рого?", "en": "Is it expensive?", "quality": "ok", "feedback": "A fair question that any local would ask, but he is still waiting for a yes or no.", "next": "n6"},
+         {"ru": "Нет, не на́до поменя́ть.", "en": "No, no need to replace it.", "quality": "bad", "feedback": "After не на́до use the imperfective: не на́до меня́ть. And an old battery may not last until your meeting.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Э́то недо́рого и бы́стро, полчаса́. То́лько не забу́дьте пото́м скача́ть обновле́ние!", "en": "It is cheap and quick, half an hour. Just do not forget to download the update afterwards!",
+       "replies": [
+         {"ru": "Угу́, ла́дно.", "en": "Uh-huh, fine.", "quality": "ok", "feedback": "Fine among friends, a little careless with the man who holds your phone.", "next": "END"},
+         {"ru": "Спаси́бо. За́втра я слома́ю ещё оди́н!", "en": "Thank you. Tomorrow I will break another one!", "quality": "bad", "feedback": "The grammar is fine, but he will tell this one to every customer. You came here to be forgettable.", "next": "END"},
+         {"ru": "Спаси́бо, не забу́ду! Приду́ че́рез полчаса́.", "en": "Thank you, I will not forget! I will come back in half an hour.", "quality": "good", "feedback": "You answer не забу́дьте with не забу́ду and confirm the time. Neat and forgettable.", "next": "END"}
+       ]}
+    ]
+  }
+}

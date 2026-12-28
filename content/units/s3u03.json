@@ -1,0 +1,147 @@
+{
+  "id": "s3u03", "stage": 3, "order": 3,
+  "title": "The office", "titleRu": "О́фис",
+  "goal": "Talk about jobs, roles and meetings with the instrumental case and verbs in -ся.",
+  "briefing": {
+    "title": "Being, becoming and things that happen by themselves",
+    "blocks": [
+      {"kind": "text", "text": "In the present, a job needs no verb and stays in the nominative. With быть in the past or future, and after стать, рабо́тать, оказа́ться and явля́ться, the role goes into the instrumental."},
+      {"kind": "table", "rows": [
+        ["meaning", "sentence", "case of the role"],
+        ["is now", "Он стажёр.", "nominative"],
+        ["used to be", "Ра́ньше он был стажёром.", "instrumental"],
+        ["will become", "Он ста́нет руководи́телем.", "instrumental"],
+        ["works as", "Он рабо́тает перево́дчиком.", "instrumental"],
+        ["is (formal)", "Он явля́ется сотру́дником отде́ла.", "instrumental"]
+      ]},
+      {"kind": "text", "text": "The ending -ся often removes the person who acts. Someone starts the meeting: начина́ет совеща́ние. The meeting starts: совеща́ние начина́ется. Other verbs, such as смея́ться, exist only with -ся."},
+      {"kind": "example", "ru": "Руководи́тель начина́ет совеща́ние в де́сять.", "en": "The manager starts the meeting at ten."},
+      {"kind": "example", "ru": "Совеща́ние начина́ется в де́сять.", "en": "The meeting starts at ten."},
+      {"kind": "tip", "text": "The endings -тся and -ться sound exactly the same: 'tsa', with no soft sign to be heard. Saying a careful soft 't' there is a quick way to reveal that you learned the word from paper."}
+    ]
+  },
+  "words": [
+    {"id": "s3u03w01", "ru": "руководи́тель", "en": "manager, head", "pos": "noun", "hint": "Neutral and official. Нача́льник is the everyday 'boss'.", "gender": "m", "pair": null},
+    {"id": "s3u03w02", "ru": "сотру́дник", "en": "employee, member of staff", "pos": "noun", "hint": "Со- 'together' plus труд 'labour'.", "gender": "m", "pair": null},
+    {"id": "s3u03w03", "ru": "совеща́ние", "en": "work meeting", "pos": "noun", "hint": "Related to сове́т, 'advice, council'. A meeting with friends is встре́ча.", "gender": "n", "pair": null},
+    {"id": "s3u03w04", "ru": "отде́л", "en": "department", "pos": "noun", "hint": "Also a section of a shop.", "gender": "m", "pair": null},
+    {"id": "s3u03w05", "ru": "отчёт", "en": "report", "pos": "noun", "hint": "Written or spoken. You report о чём: отчёт о пое́здке.", "gender": "m", "pair": null},
+    {"id": "s3u03w06", "ru": "до́лжность", "en": "post, position", "pos": "noun", "hint": "Shares a root with до́лжен, 'must'.", "gender": "f", "pair": null},
+    {"id": "s3u03w07", "ru": "обя́занность", "en": "duty, responsibility", "pos": "noun", "hint": "In a job description it is plural: обя́занности.", "gender": "f", "pair": null},
+    {"id": "s3u03w08", "ru": "о́пыт", "en": "experience", "pos": "noun", "hint": "Also a scientific experiment. Experience has no plural.", "gender": "m", "pair": null},
+    {"id": "s3u03w09", "ru": "коллекти́в", "en": "team, all the staff together", "pos": "noun", "hint": "Cognate of 'collective'. Job adverts love дру́жный коллекти́в, 'a friendly team'.", "gender": "m", "pair": null},
+    {"id": "s3u03w10", "ru": "зарпла́та", "en": "salary, pay", "pos": "noun", "hint": "Short for за́работная пла́та.", "gender": "f", "pair": null},
+    {"id": "s3u03w11", "ru": "стажёр", "en": "trainee, intern", "pos": "noun", "hint": "Compare the French 'stage', a work placement.", "gender": "m", "pair": null},
+    {"id": "s3u03w12", "ru": "повыше́ние", "en": "promotion, rise", "pos": "noun", "hint": "Contains the root of вы́ше, 'higher'.", "gender": "n", "pair": null},
+    {"id": "s3u03w13", "ru": "про́пуск", "en": "entry pass", "pos": "noun", "hint": "From пропуска́ть, 'to let through'. Passes in the plural: пропуска́.", "gender": "m", "pair": null},
+    {"id": "s3u03w14", "ru": "срок", "en": "deadline, time limit", "pos": "noun", "hint": "В срок means 'on time'.", "gender": "m", "pair": null},
+    {"id": "s3u03w15", "ru": "сро́чный", "en": "urgent", "pos": "adj", "hint": "From срок: the time limit is close.", "gender": null, "pair": null},
+    {"id": "s3u03w16", "ru": "станови́ться", "en": "to become", "pos": "verb", "hint": "Takes the instrumental. The perfective стать has no -ся.", "gender": null, "pair": "стать"},
+    {"id": "s3u03w17", "ru": "явля́ться", "en": "to be (formal)", "pos": "verb", "hint": "For documents and speeches. In conversation it sounds stiff.", "gender": null, "pair": null},
+    {"id": "s3u03w18", "ru": "ока́зываться", "en": "to turn out to be", "pos": "verb", "hint": "For surprises: он оказа́лся нача́льником.", "gender": null, "pair": "оказа́ться"},
+    {"id": "s3u03w19", "ru": "назнача́ть", "en": "to schedule; to appoint", "pos": "verb", "hint": "Meetings and people alike: назна́чить встре́чу, назна́чить дире́ктора.", "gender": null, "pair": "назна́чить"},
+    {"id": "s3u03w20", "ru": "увольня́ться", "en": "to quit, to resign", "pos": "verb", "hint": "Shares a root with во́ля, 'freedom'. Without -ся it means 'to dismiss'.", "gender": null, "pair": "уво́литься"},
+    {"id": "s3u03w21", "ru": "устра́иваться", "en": "to get a job; to settle in", "pos": "verb", "hint": "Usually устро́иться на рабо́ту.", "gender": null, "pair": "устро́иться"},
+    {"id": "s3u03w22", "ru": "справля́ться", "en": "to cope, to manage", "pos": "verb", "hint": "Takes с plus the instrumental: спра́виться с рабо́той.", "gender": null, "pair": "спра́виться"},
+    {"id": "s3u03w23", "ru": "руководи́ть", "en": "to be in charge of, to run", "pos": "verb", "hint": "Рука́ 'hand' plus води́ть 'to lead'. Takes the instrumental.", "gender": null, "pair": null},
+    {"id": "s3u03w24", "ru": "обсужда́ть", "en": "to discuss", "pos": "verb", "hint": "Takes a direct object, with no preposition.", "gender": null, "pair": "обсуди́ть"}
+  ],
+  "sentences": [
+    {"id": "s3u03s01", "ru": "Че́рез год он стал руководи́телем отде́ла.", "en": "A year later he became head of the department.", "focus": "руководи́телем", "distractors": ["руководи́тель", "руководи́теля", "руководи́телю"]},
+    {"id": "s3u03s02", "ru": "Ра́ньше она́ рабо́тала перево́дчиком в небольшо́м коллекти́ве.", "en": "She used to work as a translator in a small team.", "focus": "перево́дчиком", "distractors": ["перево́дчик", "перево́дчика", "перево́дчику"]},
+    {"id": "s3u03s03", "ru": "Совеща́ние начина́ется в де́вять и зака́нчивается в по́лдень.", "en": "The meeting starts at nine and ends at noon.", "focus": "начина́ется", "distractors": ["начина́ет", "начина́ют", "начина́ться"]},
+    {"id": "s3u03s04", "ru": "Но́вый стажёр неожи́данно оказа́лся о́пытным специали́стом.", "en": "The new trainee unexpectedly turned out to be an experienced specialist.", "focus": "специали́стом", "distractors": ["специали́ст", "специали́ста", "специали́сту"]},
+    {"id": "s3u03s05", "ru": "Она́ уво́лилась и устро́илась в другу́ю компа́нию.", "en": "She quit and got a job at another company.", "focus": "уво́лилась", "distractors": ["уво́лила", "уво́лился", "уво́литься"]},
+    {"id": "s3u03s06", "ru": "К сожале́нию, стажёр не спра́вился с рабо́той в срок.", "en": "Unfortunately, the trainee did not manage the work on time.", "focus": "рабо́той", "distractors": ["рабо́ту", "рабо́ты", "рабо́те"]},
+    {"id": "s3u03s07", "ru": "Кто руководи́т отде́лом, пока́ А́нна в командиро́вке?", "en": "Who runs the department while Anna is on a business trip?", "focus": "отде́лом", "distractors": ["отде́л", "отде́ла", "отде́лу"]},
+    {"id": "s3u03s08", "ru": "По́сле повыше́ния его́ зарпла́та ста́ла намно́го вы́ше.", "en": "After the promotion his salary became much higher.", "focus": "повыше́ния", "distractors": ["повыше́нию", "повыше́ние", "повыше́нием"]},
+    {"id": "s3u03s09", "ru": "Встре́чу назна́чили на пя́тницу, а отчёт ещё не гото́в.", "en": "The meeting has been set for Friday, and the report is not ready yet.", "focus": "пя́тницу", "distractors": ["пя́тнице", "пя́тница", "пя́тницей"]},
+    {"id": "s3u03s10", "ru": "На совеща́нии мы обсуди́ли но́вые обя́занности сотру́дников.", "en": "At the meeting we discussed the new duties of the staff.", "focus": "сотру́дников", "distractors": ["сотру́дники", "сотру́дникам", "сотру́дниками"]},
+    {"id": "s3u03s11", "ru": "Без про́пуска вас да́же в о́фис не пу́стят.", "en": "Without a pass they will not even let you into the office.", "focus": "про́пуска", "distractors": ["про́пуск", "про́пуску", "про́пуском"]},
+    {"id": "s3u03s12", "ru": "Э́та до́лжность счита́ется ску́чной, но для леге́нды она́ идеа́льна.", "en": "This post is considered boring, but for a cover story it is ideal.", "focus": "ску́чной", "distractors": ["ску́чная", "ску́чную", "ску́чно"]}
+  ],
+  "drills": [
+    {"id": "s3u03d1", "kind": "transformation", "instruction": "Say that they became this. Use the past of стать.",
+     "model": {"cue": "Он стажёр.", "answer": "Он стал стажёром."},
+     "items": [
+       {"cue": "Она́ юри́ст.", "answer": "Она́ ста́ла юри́стом.", "distractors": ["Она́ ста́ла юри́ст.", "Она́ ста́ла юри́ста.", "Она́ стал юри́стом."]},
+       {"cue": "Он наш руководи́тель.", "answer": "Он стал на́шим руководи́телем.", "distractors": ["Он стал на́шего руководи́теля.", "Он стал наш руководи́тель.", "Он стал на́шему руководи́телю."]},
+       {"cue": "Они́ колле́ги.", "answer": "Они́ ста́ли колле́гами.", "distractors": ["Они́ ста́ли колле́ги.", "Они́ стал колле́гами.", "Они́ ста́ли колле́г."]},
+       {"cue": "Она́ учи́тельница.", "answer": "Она́ ста́ла учи́тельницей.", "distractors": ["Она́ ста́ла учи́тельницу.", "Она́ ста́ла учи́тельница.", "Она́ ста́ла учи́тельнице."]},
+       {"cue": "Рабо́та сро́чная.", "answer": "Рабо́та ста́ла сро́чной.", "distractors": ["Рабо́та ста́ла сро́чную.", "Рабо́та ста́ла сро́чно.", "Рабо́та стал сро́чной."]},
+       {"cue": "Мы друзья́.", "answer": "Мы ста́ли друзья́ми.", "distractors": ["Мы ста́ли друзе́й.", "Мы ста́ли друзья́м.", "Мы ста́ли друзья́."]}
+     ]},
+    {"id": "s3u03d2", "kind": "transformation", "instruction": "Drop the person and let it happen by itself. Keep the present tense.",
+     "model": {"cue": "Мы начина́ем уро́к.", "answer": "Уро́к начина́ется."},
+     "items": [
+       {"cue": "Они́ зака́нчивают совеща́ние.", "answer": "Совеща́ние зака́нчивается.", "distractors": ["Совеща́ние зака́нчивает.", "Совеща́ние зако́нчилось.", "Совеща́ние зака́нчиваются."]},
+       {"cue": "Он открыва́ет дверь.", "answer": "Дверь открыва́ется.", "distractors": ["Дверь открыва́ются.", "Дверь открыва́ет.", "Дверь откры́лась."]},
+       {"cue": "Мы обсужда́ем отчёт.", "answer": "Отчёт обсужда́ется.", "distractors": ["Отчёт обсужда́лся.", "Отчёт обсужда́ются.", "Отчёт обсужда́ет."]},
+       {"cue": "Она́ закрыва́ет о́фис.", "answer": "О́фис закрыва́ется.", "distractors": ["О́фис закрыва́ет.", "О́фис закрыва́ются.", "О́фис закры́лся."]},
+       {"cue": "Он меня́ет пла́ны.", "answer": "Пла́ны меня́ются.", "distractors": ["Пла́ны меня́ется.", "Пла́ны меня́лись.", "Пла́ны меня́ться."]},
+       {"cue": "Мы продолжа́ем рабо́ту.", "answer": "Рабо́та продолжа́ется.", "distractors": ["Рабо́та продолжа́лась.", "Рабо́та продолжа́ет.", "Рабо́та продолжа́ются."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s3u03i", "title": "By the coffee machine", "setting": "Two colleagues, five minutes before an unexpected meeting.",
+    "lines": [
+      {"speaker": "А", "ru": "Сего́дня совеща́ние? В календаре́ ничего́ нет.", "en": "Is there a meeting today? There is nothing in the calendar."},
+      {"speaker": "Б", "ru": "Да, сро́чное. Его́ назна́чили полчаса́ наза́д.", "en": "Yes, an urgent one. It was scheduled half an hour ago."},
+      {"speaker": "А", "ru": "И что бу́дем обсужда́ть?", "en": "And what are we going to discuss?"},
+      {"speaker": "Б", "ru": "Наш отчёт. А ещё у нас но́вый руководи́тель.", "en": "Our report. Also, we have a new manager."},
+      {"speaker": "А", "ru": "Как? Па́вел Ильи́ч уво́лился?", "en": "What? Has Pavel Ilyich quit?"},
+      {"speaker": "Б", "ru": "Нет, он тепе́рь руководи́т други́м отде́лом.", "en": "No, he runs another department now."},
+      {"speaker": "А", "ru": "И кто же стал но́вым руководи́телем?", "en": "So who has become the new manager?"},
+      {"speaker": "Б", "ru": "Тот «стажёр», кото́рому ты вчера́ объясня́л, как рабо́тает кофемаши́на.", "en": "That 'trainee' you were teaching to use the coffee machine yesterday."}
+    ],
+    "questions": [
+      {"q": "When was the meeting scheduled?", "choices": ["Half an hour ago", "Yesterday evening", "Last week"], "answer": 0},
+      {"q": "What happened to Pavel Ilyich?", "choices": ["He quit", "He is on a business trip", "He now runs another department"], "answer": 2},
+      {"q": "Why is this awkward for the first speaker?", "choices": ["He has lost his pass", "He took the new manager for a trainee", "He has not finished the report"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s3u03o", "title": "First day", "setting": "An open-plan office, 9.05 a.m.",
+    "brief": "It is your first day as a trainee translator. Be polite, sound capable without showing off, and keep your work history simple: you used to be a tour guide.",
+    "npc": {"name": "Вади́м Оле́гович", "role": "Head of department"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брое у́тро! Вы, наве́рное, наш но́вый стажёр?", "en": "Good morning! You must be our new trainee?",
+       "replies": [
+         {"ru": "Да. А вы кто?", "en": "Yes. And who are you?", "quality": "ok", "feedback": "Clear, but blunt. With a stranger in an office, guess high.", "next": "n3"},
+         {"ru": "До́брое у́тро! Да, сего́дня мой пе́рвый день.", "en": "Good morning! Yes, today is my first day.", "quality": "good", "feedback": "Friendly, confirms who you are and leaves the next move to him.", "next": "n2"},
+         {"ru": "Да, я явля́юсь стажёр.", "en": "Yes, I am a trainee. (wrong case)", "quality": "bad", "feedback": "Явля́ться needs the instrumental, стажёром, and it is far too formal for a corridor. Just say: да, я стажёр.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Отли́чно. А кем вы рабо́тали ра́ньше?", "en": "Excellent. And what did you do before?",
+       "replies": [
+         {"ru": "Ги́дом. Э́то хоро́ший о́пыт: ка́ждый день но́вые лю́ди.", "en": "I was a tour guide. It is good experience: new people every day.", "quality": "good", "feedback": "He asked кем, you answered in the instrumental: ги́дом. Then one natural detail.", "next": "n4"},
+         {"ru": "Я не хочу́ об э́том говори́ть.", "en": "I do not want to talk about that.", "quality": "bad", "feedback": "A dark past is a poor start for a trainee.", "next": "n4"},
+         {"ru": "По-ра́зному. В основно́м с тури́стами.", "en": "This and that. Mostly with tourists.", "quality": "ok", "feedback": "It fits the story, but he asked for a job and got a fog.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Я Вади́м Оле́гович, руковожу́ э́тим отде́лом.", "en": "I am Vadim Olegovich, I run this department.",
+       "replies": [
+         {"ru": "Пра́вда? Вы не похо́жи на руководи́теля.", "en": "Really? You do not look like a manager.", "quality": "bad", "feedback": "Perfect grammar, short career.", "next": "n2"},
+         {"ru": "Поня́тно.", "en": "I see.", "quality": "ok", "feedback": "Neutral, but a new boss deserves at least о́чень прия́тно.", "next": "n2"},
+         {"ru": "О́чень прия́тно! Прости́те, сего́дня мой пе́рвый день.", "en": "Very pleased to meet you! Sorry, today is my first day.", "quality": "good", "feedback": "A quick apology with a good reason. The mistake is already forgotten.", "next": "n2"}
+       ]},
+      {"id": "n4", "ru": "Ла́дно. В де́сять совеща́ние, и к нему́ ну́жен коро́ткий отчёт. Спра́витесь?", "en": "All right. There is a meeting at ten, and we need a short report for it. Will you manage?",
+       "replies": [
+         {"ru": "Нет, э́то не моя́ обя́занность.", "en": "No, that is not my duty.", "quality": "bad", "feedback": "Maybe so, but not on the first morning and not to the head of department.", "next": "n5"},
+         {"ru": "Попро́бую.", "en": "I will try.", "quality": "ok", "feedback": "Honest, but he asked whether you will manage. Спра́влюсь sounds surer.", "next": "n6"},
+         {"ru": "Спра́влюсь. То́лько скажи́те, о чём он до́лжен быть.", "en": "I will. Just tell me what it should be about.", "quality": "good", "feedback": "You picked up his verb and asked the one useful question.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Вот как? А каки́е, по-ва́шему, у вас обя́занности?", "en": "Is that so? And what are your duties, in your view?",
+       "replies": [
+         {"ru": "Переводи́ть пи́сьма и помога́ть отде́лу. Отчёт то́же сде́лаю.", "en": "To translate letters and help the department. I will do the report too.", "quality": "good", "feedback": "A sensible list and a graceful retreat. Помога́ть takes the dative: отде́лу.", "next": "n6"},
+         {"ru": "Переводи́ть.", "en": "To translate.", "quality": "ok", "feedback": "Correct, but the report is still hanging in the air.", "next": "n6"},
+         {"ru": "Пока́ не зна́ю. Я здесь то́лько для ви́да.", "en": "I do not know yet. I am only here for show.", "quality": "bad", "feedback": "Для ви́да means 'for show'. It is a confession.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ну хорошо́. И ещё одно́: где ваш про́пуск?", "en": "Well, all right. One more thing: where is your pass?",
+       "replies": [
+         {"ru": "Про́пуск? Охра́нник меня́ про́сто не заме́тил.", "en": "Pass? The guard simply did not notice me.", "quality": "bad", "feedback": "Impressive, and very much not what a trainee should say.", "next": "END"},
+         {"ru": "Мне его́ ещё не да́ли. К кому́ мо́жно обрати́ться?", "en": "I have not been given one yet. Who can I speak to?", "quality": "good", "feedback": "Explains the gap and offers to fix it. Обрати́ться к takes the dative.", "next": "END"},
+         {"ru": "У меня́ его́ нет.", "en": "I do not have one.", "quality": "ok", "feedback": "True, but now he has to solve the problem for you.", "next": "END"}
+       ]}
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "s1u04", "stage": 1, "order": 4,
+  "title": "The café", "titleRu": "Кафе́",
+  "goal": "Order food and drink, say what you want and ask for the bill.",
+  "briefing": {
+    "title": "What you order may change its ending",
+    "blocks": [
+      {"kind": "text", "text": "The thing you want, order or see is the object, and Russian marks it. The good news: with food and other things, only the feminine ending changes. -а becomes -у and -я becomes -ю."},
+      {"kind": "table", "rows": [["", "what is it?", "what do you want?"], ["masculine", "суп", "суп"], ["neuter", "молоко́", "молоко́"], ["feminine", "ры́ба", "ры́бу"], ["feminine, stress moves", "вода́", "во́ду"]]},
+      {"kind": "example", "ru": "Мо́жно во́ду, пожа́луйста?", "en": "Can I have some water, please?"},
+      {"kind": "text", "text": "Хоте́ть, 'to want', is irregular, so learn it as a tune: я хочу́, ты хо́чешь, он хо́чет, мы хоти́м, вы хоти́те, они́ хотя́т."},
+      {"kind": "example", "ru": "Я хочу́ сала́т и ры́бу.", "en": "I want a salad and fish."},
+      {"kind": "text", "text": "Кафе́, меню́ and ко́фе are borrowed and never change. Кафе́ and меню́ are neuter. Ко́фе is traditionally masculine."},
+      {"kind": "tip", "text": "Мо́жно plus the item plus пожа́луйста sounds softer than Я хочу́. Use хочу́ with friends and мо́жно with waiters."}
+    ]
+  },
+  "words": [
+    {"id": "s1u04w01", "ru": "хоте́ть", "en": "to want", "pos": "verb", "hint": "Irregular: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т.", "gender": null, "pair": "захоте́ть"},
+    {"id": "s1u04w02", "ru": "мо́жно", "en": "may I, can I have", "pos": "adv", "hint": "As an answer, мо́жно means 'yes, you may'.", "gender": null, "pair": null},
+    {"id": "s1u04w03", "ru": "пожа́луйста", "en": "please; you are welcome", "pos": "part", "hint": "Said quickly it sounds like 'pa-ZHAL-sta'.", "gender": null, "pair": null},
+    {"id": "s1u04w04", "ru": "ещё", "en": "more, another, also", "pos": "adv", "hint": "Hold up an empty cup and say Ещё ко́фе, пожа́луйста.", "gender": null, "pair": null},
+    {"id": "s1u04w05", "ru": "и́ли", "en": "or", "pos": "conj", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u04w06", "ru": "вку́сно", "en": "tasty, it tastes good", "pos": "adv", "hint": "From вкус, 'taste'. Say it to the cook and make a friend.", "gender": null, "pair": null},
+    {"id": "s1u04w07", "ru": "кафе́", "en": "café", "pos": "noun", "hint": "Never changes: в кафе́.", "gender": "n", "pair": null},
+    {"id": "s1u04w08", "ru": "меню́", "en": "menu", "pos": "noun", "hint": "Never changes. Stress on the end.", "gender": "n", "pair": null},
+    {"id": "s1u04w09", "ru": "официа́нт", "en": "waiter", "pos": "noun", "hint": "A waitress is официа́нтка.", "gender": "m", "pair": null},
+    {"id": "s1u04w10", "ru": "счёт", "en": "bill, check", "pos": "noun", "hint": "Related to счита́ть, 'to count'.", "gender": "m", "pair": null},
+    {"id": "s1u04w11", "ru": "ко́фе", "en": "coffee", "pos": "noun", "hint": "Traditionally masculine, and it never changes.", "gender": "m", "pair": null},
+    {"id": "s1u04w12", "ru": "чай", "en": "tea", "pos": "noun", "hint": "Same origin as 'chai'.", "gender": "m", "pair": null},
+    {"id": "s1u04w13", "ru": "вода́", "en": "water", "pos": "noun", "hint": "When you order it, the stress jumps: во́ду.", "gender": "f", "pair": null},
+    {"id": "s1u04w14", "ru": "сок", "en": "juice", "pos": "noun", "hint": "Think of a shirt soaked in juice.", "gender": "m", "pair": null},
+    {"id": "s1u04w15", "ru": "молоко́", "en": "milk", "pos": "noun", "hint": "It sounds a little like 'milk', which helps. Only the last о is a clear o.", "gender": "n", "pair": null},
+    {"id": "s1u04w16", "ru": "са́хар", "en": "sugar", "pos": "noun", "hint": "Same distant origin as 'sugar'.", "gender": "m", "pair": null},
+    {"id": "s1u04w17", "ru": "хлеб", "en": "bread", "pos": "noun", "hint": "The final б sounds like п.", "gender": "m", "pair": null},
+    {"id": "s1u04w18", "ru": "сыр", "en": "cheese", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s1u04w19", "ru": "суп", "en": "soup", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s1u04w20", "ru": "сала́т", "en": "salad", "pos": "noun", "hint": null, "gender": "m", "pair": null},
+    {"id": "s1u04w21", "ru": "ры́ба", "en": "fish", "pos": "noun", "hint": "Order ры́бу.", "gender": "f", "pair": null},
+    {"id": "s1u04w22", "ru": "мя́со", "en": "meat", "pos": "noun", "hint": null, "gender": "n", "pair": null},
+    {"id": "s1u04w23", "ru": "ку́рица", "en": "chicken", "pos": "noun", "hint": "Order ку́рицу.", "gender": "f", "pair": null},
+    {"id": "s1u04w24", "ru": "пи́цца", "en": "pizza", "pos": "noun", "hint": "Order пи́ццу.", "gender": "f", "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u04s01", "ru": "Мо́жно ко́фе, пожа́луйста?", "en": "Can I have a coffee, please?", "focus": "Мо́жно", "distractors": ["Хоте́ть", "Хо́чет", "Вку́сно"]},
+    {"id": "s1u04s02", "ru": "Я хочу́ суп и сала́т.", "en": "I want soup and a salad.", "focus": "хочу́", "distractors": ["хо́чешь", "хо́чет", "хоте́ть"]},
+    {"id": "s1u04s03", "ru": "Мо́жно во́ду, пожа́луйста?", "en": "Can I have some water, please?", "focus": "во́ду", "distractors": ["вода́", "воде́", "водо́й"]},
+    {"id": "s1u04s04", "ru": "Я хочу́ ры́бу, а не мя́со.", "en": "I want fish, not meat.", "focus": "ры́бу", "distractors": ["ры́ба", "ры́бе", "ры́бой"]},
+    {"id": "s1u04s05", "ru": "Ты хо́чешь чай и́ли ко́фе?", "en": "Do you want tea or coffee?", "focus": "хо́чешь", "distractors": ["хочу́", "хо́чет", "хоти́те"]},
+    {"id": "s1u04s06", "ru": "И́ра в кафе́. Она́ хо́чет пи́ццу.", "en": "Ira is in a café. She wants pizza.", "focus": "пи́ццу", "distractors": ["пи́цца", "пи́цце", "пи́ццей"]},
+    {"id": "s1u04s07", "ru": "Вы хоти́те сок и́ли во́ду?", "en": "Do you want juice or water?", "focus": "хоти́те", "distractors": ["хо́чешь", "хоти́м", "хотя́т"]},
+    {"id": "s1u04s08", "ru": "Извини́те, мо́жно счёт?", "en": "Excuse me, can I have the bill?", "focus": "счёт", "distractors": ["счёта", "счёту", "счётом"]},
+    {"id": "s1u04s09", "ru": "Мы хоти́м хлеб и сыр.", "en": "We want bread and cheese.", "focus": "хоти́м", "distractors": ["хоти́те", "хотя́т", "хочу́"]},
+    {"id": "s1u04s10", "ru": "Спаси́бо, всё о́чень вку́сно!", "en": "Thank you, everything is very tasty!", "focus": "вку́сно", "distractors": ["вку́сный", "вку́сная", "вку́сную"]},
+    {"id": "s1u04s11", "ru": "Мо́жно ку́рицу и чай?", "en": "Can I have chicken and tea?", "focus": "ку́рицу", "distractors": ["ку́рица", "ку́рице", "ку́рицей"]},
+    {"id": "s1u04s12", "ru": "Где меню́? Вот оно́.", "en": "Where is the menu? Here it is.", "focus": "оно́", "distractors": ["он", "она́", "его́"]}
+  ],
+  "drills": [
+    {"id": "s1u04d1", "kind": "substitution", "instruction": "Order it politely.",
+     "model": {"cue": "суп", "answer": "Мо́жно суп, пожа́луйста?"},
+     "items": [
+       {"cue": "вода́", "answer": "Мо́жно во́ду, пожа́луйста?", "distractors": ["Мо́жно вода́, пожа́луйста?", "Мо́жно воде́, пожа́луйста?", "Мо́жно водо́й, пожа́луйста?"]},
+       {"cue": "ры́ба", "answer": "Мо́жно ры́бу, пожа́луйста?", "distractors": ["Мо́жно ры́ба, пожа́луйста?", "Мо́жно ры́бе, пожа́луйста?", "Мо́жно ры́бой, пожа́луйста?"]},
+       {"cue": "чай", "answer": "Мо́жно чай, пожа́луйста?", "distractors": ["Хоте́ть чай, пожа́луйста?", "Мо́жно ча́ем, пожа́луйста?", "Мо́жно ча́е, пожа́луйста?"]},
+       {"cue": "пи́цца", "answer": "Мо́жно пи́ццу, пожа́луйста?", "distractors": ["Мо́жно пи́цца, пожа́луйста?", "Мо́жно пи́цце, пожа́луйста?", "Мо́жно пи́ццей, пожа́луйста?"]},
+       {"cue": "молоко́", "answer": "Мо́жно молоко́, пожа́луйста?", "distractors": ["Мо́жно молоку́, пожа́луйста?", "Мо́жно молоке́, пожа́луйста?", "Мо́жно молоко́м, пожа́луйста?"]},
+       {"cue": "ку́рица", "answer": "Мо́жно ку́рицу, пожа́луйста?", "distractors": ["Мо́жно ку́рица, пожа́луйста?", "Мо́жно ку́рице, пожа́луйста?", "Мо́жно ку́рицей, пожа́луйста?"]}
+     ]},
+    {"id": "s1u04d2", "kind": "response", "instruction": "Say what each person wants. Watch the verb and the ending.",
+     "model": {"cue": "Что хо́чет Анто́н? (суп)", "answer": "Он хо́чет суп."},
+     "items": [
+       {"cue": "Что ты хо́чешь? (вода́)", "answer": "Я хочу́ во́ду.", "distractors": ["Я хочу́ вода́.", "Я хо́чет во́ду.", "Ты хо́чешь во́ду."]},
+       {"cue": "Что хо́чет И́ра? (ры́ба)", "answer": "Она́ хо́чет ры́бу.", "distractors": ["Он хо́чет ры́бу.", "Она́ хо́чет ры́ба.", "Она́ хо́чешь ры́бу."]},
+       {"cue": "Что хо́чет врач? (сала́т)", "answer": "Врач хо́чет сала́т.", "distractors": ["Врач хо́чет сала́ту.", "Врач хотя́т сала́т.", "Врач хочу́ сала́т."]},
+       {"cue": "Что хотя́т Анто́н и А́нна? (пи́цца)", "answer": "Они́ хотя́т пи́ццу.", "distractors": ["Они́ хо́чет пи́ццу.", "Они́ хотя́т пи́цца.", "Они́ хоти́м пи́ццу."]},
+       {"cue": "Что вы хоти́те, А́нна Петро́вна? (сок)", "answer": "Я хочу́ сок.", "distractors": ["Вы хоти́те сок.", "Я хоти́м сок.", "Я хочу́ со́ком."]},
+       {"cue": "Что мы хоти́м? (ку́рица)", "answer": "Мы хоти́м ку́рицу.", "distractors": ["Мы хотя́т ку́рицу.", "Мы хоти́м ку́рица.", "Мы хочу́ ку́рицу."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u04i", "title": "Table by the window", "setting": "A quiet café. A waiter is serving the woman at the next table.",
+    "lines": [
+      {"speaker": "А", "ru": "До́брый день! Вот меню́.", "en": "Good afternoon! Here is the menu."},
+      {"speaker": "Б", "ru": "Спаси́бо. Мо́жно ко́фе и во́ду?", "en": "Thank you. Can I have a coffee and some water?"},
+      {"speaker": "А", "ru": "Да, хорошо́. Суп и́ли сала́т хоти́те?", "en": "Yes, of course. Would you like soup or a salad?"},
+      {"speaker": "Б", "ru": "Сала́т, пожа́луйста. Суп не хочу́.", "en": "A salad, please. I don't want soup."},
+      {"speaker": "А", "ru": "Вот ко́фе. Са́хар? Молоко́?", "en": "Here is the coffee. Sugar? Milk?"},
+      {"speaker": "Б", "ru": "Молоко́, пожа́луйста. О, о́чень вку́сно!", "en": "Milk, please. Oh, very tasty!"},
+      {"speaker": "А", "ru": "Спаси́бо! Ещё ко́фе?", "en": "Thank you! Another coffee?"},
+      {"speaker": "Б", "ru": "Нет, спаси́бо. Мо́жно счёт?", "en": "No, thank you. Can I have the bill?"}
+    ],
+    "questions": [
+      {"q": "What does the woman eat?", "choices": ["Soup", "A salad", "Soup and a salad"], "answer": 1},
+      {"q": "How does she take her coffee?", "choices": ["With milk", "With sugar", "With milk and sugar"], "answer": 0},
+      {"q": "What does she ask for at the end?", "choices": ["Another coffee", "The menu", "The bill"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s1u04o", "title": "The right order", "setting": "A small café at lunchtime. Someone at another table is listening for your order.",
+    "brief": "Your contact will know you by your order: fish and tea. Order politely, like a regular, and leave quietly.",
+    "npc": {"name": "Ми́ша", "role": "Waiter"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый день! Вы хоти́те меню́?", "en": "Good afternoon! Would you like a menu?",
+       "replies": [
+         {"ru": "Да, пожа́луйста. Спаси́бо!", "en": "Yes, please. Thank you!", "quality": "good", "feedback": "Polite and effortless. Regulars do not need long sentences.", "next": "n2"},
+         {"ru": "Да, я хо́чет меню́.", "en": "(wrong form) Yes, I wants a menu.", "quality": "bad", "feedback": "Хо́чет belongs to он and она́. For я it is хочу́.", "next": "n2"},
+         {"ru": "Да, хочу́.", "en": "Yes, I do.", "quality": "ok", "feedback": "Correct, but bare. Пожа́луйста would soften it.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Вот меню́. Что вы хоти́те?", "en": "Here is the menu. What would you like?",
+       "replies": [
+         {"ru": "Я хочу́ ры́бу.", "en": "I want fish.", "quality": "ok", "feedback": "Right signal, right ending. Мо́жно is softer than хочу́ with a waiter.", "next": "n4"},
+         {"ru": "Мо́жно мя́со, пожа́луйста?", "en": "Can I have meat, please?", "quality": "bad", "feedback": "Lovely manners, wrong signal. Your contact is waiting to hear ры́бу.", "next": "n3"},
+         {"ru": "Мо́жно ры́бу, пожа́луйста?", "en": "Can I have fish, please?", "quality": "good", "feedback": "Ры́ба turns into ры́бу, and someone across the room puts down a newspaper.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Мя́со? Хм. А ры́ба о́чень вку́сная!", "en": "Meat? Hm. But the fish is very good!",
+       "replies": [
+         {"ru": "Хорошо́, мо́жно ры́бу, пожа́луйста?", "en": "All right, can I have the fish, please?", "quality": "good", "feedback": "You took the hint and fixed the order without fuss.", "next": "n4"},
+         {"ru": "Да? Ры́бу!", "en": "Really? Fish!", "quality": "ok", "feedback": "The ending is right, but it sounds like a command.", "next": "n4"},
+         {"ru": "Нет, я хочу́ мя́со.", "en": "No, I want meat.", "quality": "bad", "feedback": "Correct Russian. He offered you a second chance and you sent it back to the kitchen.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Хорошо́. А чай и́ли ко́фе?", "en": "All right. And tea or coffee?",
+       "replies": [
+         {"ru": "Ко́фе, пожа́луйста.", "en": "Coffee, please.", "quality": "bad", "feedback": "Perfectly said, but the signal is fish and tea.", "next": "n5"},
+         {"ru": "Чай, пожа́луйста.", "en": "Tea, please.", "quality": "good", "feedback": "Чай is masculine, so nothing changes. The tea half of the signal is in place.", "next": "n5"},
+         {"ru": "Чай. Я не хочу́ ко́фе!", "en": "Tea. I don't want coffee!", "quality": "ok", "feedback": "The right drink, but the protest draws more attention than the order.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Вот, пожа́луйста. Всё вку́сно?", "en": "Here you are. Is everything tasty?",
+       "replies": [
+         {"ru": "Да, спаси́бо, о́чень вку́сно!", "en": "Yes, thank you, very tasty!", "quality": "good", "feedback": "Exactly what a happy regular says.", "next": "n6"},
+         {"ru": "Да.", "en": "Yes.", "quality": "ok", "feedback": "Enough, but a little cold. О́чень вку́сно costs nothing.", "next": "n6"},
+         {"ru": "Да, о́чень прия́тно!", "en": "Yes, nice to meet you!", "quality": "bad", "feedback": "О́чень прия́тно is for meeting people. For food, say о́чень вку́сно.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Спаси́бо! Ещё чай и́ли ко́фе?", "en": "Thank you! More tea or coffee?",
+       "replies": [
+         {"ru": "Нет. Счёт!", "en": "No. The bill!", "quality": "ok", "feedback": "He will bring it, but he will also remember you. Add мо́жно.", "next": "END"},
+         {"ru": "Нет, спаси́бо. Мо́жно счёт, пожа́луйста?", "en": "No, thank you. Can I have the bill, please?", "quality": "good", "feedback": "Polite, ordinary, forgettable. That is the highest praise here.", "next": "END"},
+         {"ru": "Нет, спаси́бо. Мо́жно ваш па́спорт?", "en": "No, thank you. Can I see your passport?", "quality": "bad", "feedback": "That is a line for passport control. In a café you want счёт.", "next": "END"}
+       ]}
+    ]
+  }
+}

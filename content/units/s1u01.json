@@ -1,0 +1,146 @@
+{
+  "id": "s1u01", "stage": 1, "order": 1,
+  "title": "First contact", "titleRu": "Пе́рвый конта́кт",
+  "goal": "Greet people, give your name and choose between ты and вы.",
+  "briefing": {
+    "title": "Why Russian skips 'am', 'is' and 'are'",
+    "blocks": [
+      {"kind": "text", "text": "Russian has no word for am, is or are in the present tense. Put the person next to the name and the sentence is finished."},
+      {"kind": "example", "ru": "Я Анто́н.", "en": "I am Anton."},
+      {"kind": "table", "rows": [["", "who", "whom (with зову́т)"], ["I", "я", "меня́"], ["you, informal", "ты", "тебя́"], ["he", "он", "его́"], ["she", "она́", "её"], ["we", "мы", "нас"], ["you, formal or plural", "вы", "вас"], ["they", "они́", "их"]]},
+      {"kind": "text", "text": "To give a name, Russians usually say 'me they call Anna'. The person is the one being called, so я turns into меня́. That is why 'Я зову́т' is always wrong."},
+      {"kind": "example", "ru": "Меня́ зову́т А́нна.", "en": "My name is Anna."},
+      {"kind": "text", "text": "Use ты with friends, children and people who offer it. Use вы with strangers, older people, officials and any group."},
+      {"kind": "tip", "text": "When in doubt, use вы and wait. Let the other person suggest ты. Starting formal never blows a cover, starting too friendly sometimes does."}
+    ]
+  },
+  "words": [
+    {"id": "s1u01w01", "ru": "приве́т", "en": "hi", "pos": "phrase", "hint": "For people you call ты.", "gender": null, "pair": null},
+    {"id": "s1u01w02", "ru": "здра́вствуйте", "en": "hello (formal or to a group)", "pos": "phrase", "hint": "The first в is silent. Literally a wish: be healthy.", "gender": null, "pair": null},
+    {"id": "s1u01w03", "ru": "до́брое у́тро", "en": "good morning", "pos": "phrase", "hint": "До́брое, because у́тро is neuter.", "gender": null, "pair": null},
+    {"id": "s1u01w04", "ru": "до́брый день", "en": "good afternoon", "pos": "phrase", "hint": "Literally 'good day'. Safe with anyone during working hours.", "gender": null, "pair": null},
+    {"id": "s1u01w05", "ru": "до́брый ве́чер", "en": "good evening", "pos": "phrase", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u01w06", "ru": "пока́", "en": "bye", "pos": "phrase", "hint": "Informal. The same word also means 'for now'.", "gender": null, "pair": null},
+    {"id": "s1u01w07", "ru": "до свида́ния", "en": "goodbye", "pos": "phrase", "hint": "Literally 'until the meeting'. Polite and neutral.", "gender": null, "pair": null},
+    {"id": "s1u01w08", "ru": "я", "en": "I", "pos": "pron", "hint": "Small letter in the middle of a sentence.", "gender": null, "pair": null},
+    {"id": "s1u01w09", "ru": "ты", "en": "you (one person, informal)", "pos": "pron", "hint": "One friend, one child, one relative.", "gender": null, "pair": null},
+    {"id": "s1u01w10", "ru": "он", "en": "he", "pos": "pron", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u01w11", "ru": "она́", "en": "she", "pos": "pron", "hint": "Он plus а. The ending -а often marks the feminine.", "gender": null, "pair": null},
+    {"id": "s1u01w12", "ru": "мы", "en": "we", "pos": "pron", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u01w13", "ru": "вы", "en": "you (formal or plural)", "pos": "pron", "hint": "One stranger or any group.", "gender": null, "pair": null},
+    {"id": "s1u01w14", "ru": "они́", "en": "they", "pos": "pron", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u01w15", "ru": "меня́ зову́т", "en": "my name is", "pos": "phrase", "hint": "Literally 'they call me'.", "gender": null, "pair": null},
+    {"id": "s1u01w16", "ru": "как вас зову́т?", "en": "what is your name? (formal)", "pos": "phrase", "hint": "Literally 'how do they call you?'", "gender": null, "pair": null},
+    {"id": "s1u01w17", "ru": "как тебя́ зову́т?", "en": "what is your name? (informal)", "pos": "phrase", "hint": "Same question, but to someone you call ты.", "gender": null, "pair": null},
+    {"id": "s1u01w18", "ru": "о́чень прия́тно", "en": "nice to meet you", "pos": "phrase", "hint": "Literally 'very pleasant'. Say it right after the names.", "gender": null, "pair": null},
+    {"id": "s1u01w19", "ru": "извини́те", "en": "excuse me, sorry", "pos": "phrase", "hint": "Good for stopping a stranger and for apologising.", "gender": null, "pair": null},
+    {"id": "s1u01w20", "ru": "да", "en": "yes", "pos": "part", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u01w21", "ru": "нет", "en": "no", "pos": "part", "hint": "Sounds like 'nyet'.", "gender": null, "pair": null},
+    {"id": "s1u01w22", "ru": "спаси́бо", "en": "thank you", "pos": "phrase", "hint": "Grew out of an old wish, 'may God save you'.", "gender": null, "pair": null},
+    {"id": "s1u01w23", "ru": "как дела́?", "en": "how are things?", "pos": "phrase", "hint": "A short answer is enough: хорошо́.", "gender": null, "pair": null},
+    {"id": "s1u01w24", "ru": "хорошо́", "en": "well, fine, OK", "pos": "adv", "hint": "Only the last о sounds like o. The first two weaken towards a.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u01s01", "ru": "Меня́ зову́т А́нна.", "en": "My name is Anna.", "focus": "Меня́", "distractors": ["Я", "Мне", "Мной"]},
+    {"id": "s1u01s02", "ru": "Здра́вствуйте! Как вас зову́т?", "en": "Hello! What is your name?", "focus": "вас", "distractors": ["вы", "вам", "ва́ми"]},
+    {"id": "s1u01s03", "ru": "Приве́т! Как тебя́ зову́т?", "en": "Hi! What is your name?", "focus": "тебя́", "distractors": ["ты", "тебе́", "тобо́й"]},
+    {"id": "s1u01s04", "ru": "Я Анто́н, а она́ А́нна.", "en": "I am Anton, and she is Anna.", "focus": "она́", "distractors": ["он", "мы", "они́"]},
+    {"id": "s1u01s05", "ru": "О́чень прия́тно, я И́ра.", "en": "Nice to meet you, I am Ira.", "focus": "я", "distractors": ["меня́", "мне", "мной"]},
+    {"id": "s1u01s06", "ru": "Извини́те, вы Макси́м?", "en": "Excuse me, are you Maxim?", "focus": "вы", "distractors": ["вас", "вам", "ва́ми"]},
+    {"id": "s1u01s07", "ru": "До́брый ве́чер, А́нна Петро́вна!", "en": "Good evening, Anna Petrovna!", "focus": "До́брый", "distractors": ["До́брая", "До́брое", "До́брые"]},
+    {"id": "s1u01s08", "ru": "До́брое у́тро! Как дела́?", "en": "Good morning! How are things?", "focus": "До́брое", "distractors": ["До́брый", "До́брая", "До́брые"]},
+    {"id": "s1u01s09", "ru": "Как дела́? Спаси́бо, хорошо́.", "en": "How are things? Fine, thank you.", "focus": "хорошо́", "distractors": ["хоро́ший", "хоро́шая", "хоро́шую"]},
+    {"id": "s1u01s10", "ru": "До́брый день! Мы Анто́н и И́ра.", "en": "Good afternoon! We are Anton and Ira.", "focus": "Мы", "distractors": ["Я", "Она́", "Нас"]},
+    {"id": "s1u01s11", "ru": "Его́ зову́т Макси́м.", "en": "His name is Maxim.", "focus": "Его́", "distractors": ["Он", "Ему́", "Она́"]},
+    {"id": "s1u01s12", "ru": "Спаси́бо, до свида́ния!", "en": "Thank you, goodbye!", "focus": "свида́ния", "distractors": ["свида́ние", "свида́нию", "свида́нием"]}
+  ],
+  "drills": [
+    {"id": "s1u01d1", "kind": "substitution", "instruction": "Give the name of the person in the cue.",
+     "model": {"cue": "он, Макси́м", "answer": "Его́ зову́т Макси́м."},
+     "items": [
+       {"cue": "я, А́нна", "answer": "Меня́ зову́т А́нна.", "distractors": ["Я зову́т А́нна.", "Мне зову́т А́нна.", "Тебя́ зову́т А́нна."]},
+       {"cue": "она́, И́ра", "answer": "Её зову́т И́ра.", "distractors": ["Она́ зову́т И́ра.", "Его́ зову́т И́ра.", "Ей зову́т И́ра."]},
+       {"cue": "вы, А́нна Петро́вна", "answer": "Вас зову́т А́нна Петро́вна.", "distractors": ["Вы зову́т А́нна Петро́вна.", "Вам зову́т А́нна Петро́вна.", "Нас зову́т А́нна Петро́вна."]},
+       {"cue": "они́, Оле́г и И́ра", "answer": "Их зову́т Оле́г и И́ра.", "distractors": ["Они́ зову́т Оле́г и И́ра.", "Им зову́т Оле́г и И́ра.", "Её зову́т Оле́г и И́ра."]},
+       {"cue": "мы, Анто́н и А́нна", "answer": "Нас зову́т Анто́н и А́нна.", "distractors": ["Мы зову́т Анто́н и А́нна.", "Нам зову́т Анто́н и А́нна.", "Меня́ зову́т Анто́н и А́нна."]},
+       {"cue": "ты, Оле́г", "answer": "Тебя́ зову́т Оле́г.", "distractors": ["Ты зову́т Оле́г.", "Тебе́ зову́т Оле́г.", "Вас зову́т Оле́г."]}
+     ]},
+    {"id": "s1u01d2", "kind": "response", "instruction": "Answer the line you hear. Match its tone.",
+     "model": {"cue": "Приве́т, Анто́н!", "answer": "Приве́т, И́ра!"},
+     "items": [
+       {"cue": "Здра́вствуйте! Как вас зову́т?", "answer": "Здра́вствуйте! Меня́ зову́т А́нна.", "distractors": ["Здра́вствуйте! Я зову́т А́нна.", "До свида́ния! Меня́ зову́т А́нна.", "Здра́вствуйте! Вас зову́т А́нна."]},
+       {"cue": "Как дела́?", "answer": "Спаси́бо, хорошо́.", "distractors": ["Спаси́бо, хоро́шая.", "О́чень прия́тно.", "Меня́ зову́т И́ра."]},
+       {"cue": "Меня́ зову́т Макси́м.", "answer": "О́чень прия́тно, я И́ра.", "distractors": ["О́чень прия́тно, меня́ И́ра.", "Спаси́бо, хорошо́, до свида́ния.", "О́чень прия́тно, ты И́ра."]},
+       {"cue": "Извини́те, вы А́нна?", "answer": "Да, я А́нна.", "distractors": ["Да, вы А́нна.", "Да, меня́ А́нна.", "Нет, я А́нна."]},
+       {"cue": "Приве́т! Как тебя́ зову́т?", "answer": "Приве́т! Меня́ зову́т Анто́н.", "distractors": ["Приве́т! Тебя́ зову́т Анто́н.", "Пока́! Меня́ зову́т Анто́н.", "Приве́т! Я зову́т Анто́н."]},
+       {"cue": "Спаси́бо, до свида́ния!", "answer": "До свида́ния, А́нна Петро́вна!", "distractors": ["Здра́вствуйте, А́нна Петро́вна!", "Как дела́, А́нна Петро́вна?", "До́брый день, А́нна Петро́вна!"]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u01i", "title": "Platform four", "setting": "A railway platform. A man with a small suitcase is looking for someone he has never met.",
+    "lines": [
+      {"speaker": "А", "ru": "Извини́те, вы И́ра?", "en": "Excuse me, are you Ira?"},
+      {"speaker": "Б", "ru": "Нет, меня́ зову́т А́нна. А вас?", "en": "No, my name is Anna. And yours?"},
+      {"speaker": "А", "ru": "Макси́м. О́чень прия́тно.", "en": "Maxim. Nice to meet you."},
+      {"speaker": "Б", "ru": "О́чень прия́тно. А вот И́ра!", "en": "Nice to meet you. And here is Ira!"},
+      {"speaker": "В", "ru": "Приве́т! Ты Макси́м?", "en": "Hi! Are you Maxim?"},
+      {"speaker": "А", "ru": "Да, я Макси́м. До́брый ве́чер!", "en": "Yes, I am Maxim. Good evening!"},
+      {"speaker": "Б", "ru": "Пока́, И́ра! До свида́ния, Макси́м!", "en": "Bye, Ira! Goodbye, Maxim!"}
+    ],
+    "questions": [
+      {"q": "Who is the man looking for?", "choices": ["Anna", "Ira", "Maxim"], "answer": 1},
+      {"q": "Who says ты to him?", "choices": ["Anna", "Both women", "Ira"], "answer": 2},
+      {"q": "What part of the day is it?", "choices": ["Evening", "Morning", "Afternoon"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s1u01o", "title": "The new neighbour", "setting": "A stairwell, 7 p.m. You have keys in your hand and a very alert neighbour in front of you.",
+    "brief": "Your cover name is Sasha. Be friendly, stay formal, keep the name straight and reveal nothing else.",
+    "npc": {"name": "Тама́ра Петро́вна", "role": "Neighbour"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте! Вы наш но́вый сосе́д?", "en": "Hello! Are you our new neighbour?",
+       "replies": [
+         {"ru": "Здра́вствуйте! Да, о́чень прия́тно.", "en": "Hello! Yes, nice to meet you.", "quality": "good", "feedback": "The polite greeting matches hers, and the answer is short and warm.", "next": "n2"},
+         {"ru": "Приве́т! Да.", "en": "Hi! Yes.", "quality": "ok", "feedback": "Understood, but приве́т is too casual for an older stranger.", "next": "n2"},
+         {"ru": "Да, до свида́ния!", "en": "Yes, goodbye!", "quality": "bad", "feedback": "До свида́ния ends a conversation. Running from a neighbour is how rumours start.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "О́чень прия́тно! Я Тама́ра Петро́вна. А вас как зову́т?", "en": "Nice to meet you! I am Tamara Petrovna. And what is your name?",
+       "replies": [
+         {"ru": "Я Са́ша.", "en": "I am Sasha.", "quality": "ok", "feedback": "Correct and clear. Меня́ зову́т is a little more polite with someone older.", "next": "n4"},
+         {"ru": "Я зову́т Са́ша.", "en": "(broken) I they call Sasha.", "quality": "bad", "feedback": "With зову́т you need меня́, not я: they call me Sasha.", "next": "n4"},
+         {"ru": "Меня́ зову́т Са́ша. О́чень прия́тно.", "en": "My name is Sasha. Nice to meet you.", "quality": "good", "feedback": "The standard introduction, word for word what a local would say.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Уже́ до свида́ния? Я Тама́ра Петро́вна. А как вас зову́т?", "en": "Goodbye already? I am Tamara Petrovna. And what is your name?",
+       "replies": [
+         {"ru": "Вас зову́т Са́ша.", "en": "Your name is Sasha.", "quality": "bad", "feedback": "Вас means you, so you have just told her that she is Sasha. Say меня́.", "next": "n4"},
+         {"ru": "Извини́те! Меня́ зову́т Са́ша.", "en": "Sorry! My name is Sasha.", "quality": "good", "feedback": "A quick apology and a full answer. The exit is forgotten.", "next": "n4"},
+         {"ru": "Са́ша.", "en": "Sasha.", "quality": "ok", "feedback": "It answers the question, but a bare name sounds curt after your fast goodbye.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Са́ша? Хоро́шее и́мя! Как ва́ши дела́?", "en": "Sasha? A good name! How are things with you?",
+       "replies": [
+         {"ru": "Спаси́бо, хорошо́. А у тебя́?", "en": "Fine, thank you. And you? (informal)", "quality": "bad", "feedback": "Good sentence, wrong person. Тебя́ is the ты form, and she has been saying вы to you.", "next": "n5"},
+         {"ru": "Спаси́бо, хорошо́. А у вас?", "en": "Fine, thank you. And you?", "quality": "good", "feedback": "You thank her, answer and return the question politely.", "next": "n5"},
+         {"ru": "Хорошо́.", "en": "Fine.", "quality": "ok", "feedback": "Correct, but it closes the door. Add спаси́бо and ask back.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "У меня́ то́же хорошо́. Вы Па́ша, да?", "en": "I am fine too. You are Pasha, right?",
+       "replies": [
+         {"ru": "Нет, меня́ зову́т Са́ша.", "en": "No, my name is Sasha.", "quality": "good", "feedback": "Calm and complete. One name, every time.", "next": "n6"},
+         {"ru": "Да, я Па́ша.", "en": "Yes, I am Pasha.", "quality": "bad", "feedback": "Fluent, and it sinks the legend. A minute ago you were Sasha.", "next": "n7"},
+         {"ru": "Нет. Са́ша!", "en": "No. Sasha!", "quality": "ok", "feedback": "You kept the name, but it comes out a bit sharp. A full sentence is softer.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Ах да, Са́ша! Извини́те. До свида́ния!", "en": "Oh yes, Sasha! Sorry. Goodbye!",
+       "replies": [
+         {"ru": "Пока́!", "en": "Bye!", "quality": "ok", "feedback": "Friendly, but пока́ belongs with people you call ты.", "next": "END"},
+         {"ru": "До свида́ния, Тама́ра Петро́вна!", "en": "Goodbye, Tamara Petrovna!", "quality": "good", "feedback": "Name plus patronymic is exactly the respect she expects.", "next": "END"},
+         {"ru": "Здра́вствуйте, Тама́ра Петро́вна!", "en": "Hello, Tamara Petrovna!", "quality": "bad", "feedback": "That is a greeting. She is leaving, so answer до свида́ния.", "next": "END"}
+       ]},
+      {"id": "n7", "ru": "Па́ша? Не Са́ша? Хм. Ну, до свида́ния!", "en": "Pasha? Not Sasha? Hm. Well, goodbye!",
+       "replies": [
+         {"ru": "Пока́, Тама́ра!", "en": "Bye, Tamara!", "quality": "bad", "feedback": "Too familiar twice over: пока́, and no patronymic. The name problem is still open too.", "next": "END"},
+         {"ru": "До свида́ния!", "en": "Goodbye!", "quality": "ok", "feedback": "Polite, but she leaves with two names in her head.", "next": "END"},
+         {"ru": "Извини́те, я Са́ша! До свида́ния!", "en": "Sorry, I am Sasha! Goodbye!", "quality": "good", "feedback": "You repaired the legend before she reached her door.", "next": "END"}
+       ]}
+    ]
+  }
+}

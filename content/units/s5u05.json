@@ -1,0 +1,141 @@
+{
+  "id": "s5u05", "stage": 5, "order": 5,
+  "title": "Analyst's desk", "titleRu": "Стол анали́тика",
+  "goal": "Write and defend a sober analytical note: verbal nouns, bookish prepositions and fixed collocations.",
+  "briefing": {
+    "title": "Verbs talk, nouns report",
+    "blocks": [
+      {"kind": "text", "text": "In conversation Russians tell you who did what. In a report the action turns into a noun and the doer steps back into the genitive or disappears. This is nominalisation, and it is the quickest way to sound like someone with a desk and a stamp."},
+      {"kind": "table", "rows": [["spoken: a verb", "written: a noun"], ["це́ны вы́росли", "рост цен"], ["мы сравни́ли да́нные", "сравне́ние да́нных"], ["он отказа́лся от встре́чи", "его́ отка́з от встре́чи"], ["когда́ гото́вили отчёт", "при подгото́вке отчёта"]]},
+      {"kind": "text", "text": "A plain object becomes a genitive. Other government often survives: управля́ть отде́лом gives управле́ние отде́лом, влия́ть на вы́бор gives влия́ние на вы́бор. A few nouns choose their own pattern: доверя́ть исто́чнику, but дове́рие к исто́чнику."},
+      {"kind": "example", "ru": "По ме́ре поступле́ния но́вых да́нных карти́на меня́лась.", "en": "As new data came in, the picture kept changing."},
+      {"kind": "example", "ru": "Ввиду́ отсу́тствия возраже́ний реше́ние при́нято.", "en": "In the absence of objections, the decision is adopted."},
+      {"kind": "tip", "text": "Ввиду́ as one word means 'in view of' and takes the genitive. In име́ть в виду́ it is two words. Native readers notice this one."},
+      {"kind": "tip", "text": "Stop at three genitives in a row. After that, turn one noun back into a verb. Good analysts are dense, not airless."}
+    ]
+  },
+  "words": [
+    {"id": "s5u05w01", "ru": "предпосы́лка", "en": "precondition, prerequisite", "pos": "noun", "hint": "Usually plural with для: предпосы́лки для ро́ста, what was in place before.", "gender": "f", "pair": null},
+    {"id": "s5u05w02", "ru": "взаимосвя́зь", "en": "interrelation", "pos": "noun", "hint": "Взаи́мный (mutual) plus связь (link). Взаимосвя́зь ме́жду A и B.", "gender": "f", "pair": null},
+    {"id": "s5u05w03", "ru": "закономе́рность", "en": "regular pattern", "pos": "noun", "hint": "Зако́н (law) is inside: something that recurs as if by law.", "gender": "f", "pair": null},
+    {"id": "s5u05w04", "ru": "совоку́пность", "en": "totality, aggregate", "pos": "noun", "hint": "По совоку́пности при́знаков: judging by all the signs taken together.", "gender": "f", "pair": null},
+    {"id": "s5u05w05", "ru": "составля́ющая", "en": "component", "pos": "noun", "hint": "Declines like an adjective: без э́той составля́ющей.", "gender": "f", "pair": null},
+    {"id": "s5u05w06", "ru": "допуще́ние", "en": "working assumption", "pos": "noun", "hint": "From допусти́ть, to allow: something you allow to be true for now.", "gender": "n", "pair": null},
+    {"id": "s5u05w07", "ru": "разбро́с", "en": "spread, scatter", "pos": "noun", "hint": "Related to разброса́ть, to scatter. Разбро́с цен is a price range.", "gender": "m", "pair": null},
+    {"id": "s5u05w08", "ru": "сво́дка", "en": "summary report", "pos": "noun", "hint": "Facts brought together. You also hear it in сво́дка пого́ды.", "gender": "f", "pair": null},
+    {"id": "s5u05w09", "ru": "первопричи́на", "en": "root cause", "pos": "noun", "hint": "Пе́рвый plus причи́на: the cause behind all the other causes.", "gender": "f", "pair": null},
+    {"id": "s5u05w10", "ru": "достове́рность", "en": "reliability, authenticity", "pos": "noun", "hint": "Ве́ра (belief) is inside: worthy of belief.", "gender": "f", "pair": null},
+    {"id": "s5u05w11", "ru": "неодноро́дный", "en": "heterogeneous, uneven", "pos": "adj", "hint": "Не + оди́н + род: not of one kind.", "gender": null, "pair": null},
+    {"id": "s5u05w12", "ru": "сопостави́мый", "en": "comparable", "pos": "adj", "hint": "Takes с and the instrumental: сопостави́мый с про́шлым го́дом.", "gender": null, "pair": null},
+    {"id": "s5u05w13", "ru": "исче́рпывающий", "en": "exhaustive", "pos": "adj", "hint": "From исче́рпать, to scoop dry. Common with отве́т and информа́ция.", "gender": null, "pair": null},
+    {"id": "s5u05w14", "ru": "ко́свенный", "en": "indirect, circumstantial", "pos": "adj", "hint": "Ко́свенные ули́ки are circumstantial evidence. Oblique cases are ко́свенные too.", "gender": null, "pair": null},
+    {"id": "s5u05w15", "ru": "обусло́вить", "en": "to bring about, to condition", "pos": "verb", "hint": "Most often as a short participle: обусло́влен plus the instrumental.", "gender": null, "pair": "обусло́вливать"},
+    {"id": "s5u05w16", "ru": "вы́явить", "en": "to detect, to bring to light", "pos": "verb", "hint": "Вы- (out) plus the root of я́вный, evident.", "gender": null, "pair": "выявля́ть"},
+    {"id": "s5u05w17", "ru": "просле́живаться", "en": "to be traceable", "pos": "verb", "hint": "След (trace) is inside. Said of trends and links, not of people.", "gender": null, "pair": null},
+    {"id": "s5u05w18", "ru": "исходи́ть", "en": "to proceed from (a premise)", "pos": "verb", "hint": "In this sense imperfective only, with из: исходи́ть из фа́ктов.", "gender": null, "pair": null},
+    {"id": "s5u05w19", "ru": "разграни́чить", "en": "to draw a line between", "pos": "verb", "hint": "Грани́ца (border) is the relative to remember.", "gender": null, "pair": "разграни́чивать"},
+    {"id": "s5u05w20", "ru": "ввиду́", "en": "in view of", "pos": "prep", "hint": "One word, genitive, official in tone.", "gender": null, "pair": null},
+    {"id": "s5u05w21", "ru": "по ме́ре", "en": "as, in step with", "pos": "prep", "hint": "Followed by a verbal noun in the genitive: по ме́ре ро́ста.", "gender": null, "pair": null},
+    {"id": "s5u05w22", "ru": "примени́тельно к", "en": "with reference to, as applied to", "pos": "prep", "hint": "Dative after к. Useful for limiting a claim.", "gender": null, "pair": null},
+    {"id": "s5u05w23", "ru": "подве́ргнуть сомне́нию", "en": "to call into question", "pos": "phrase", "hint": "Literally 'subject to doubt', so the doubt is in the dative.", "gender": null, "pair": "подверга́ть сомне́нию"},
+    {"id": "s5u05w24", "ru": "ввести́ в заблужде́ние", "en": "to mislead", "pos": "phrase", "hint": "Блужда́ть is to wander lost. You lead someone into it, so accusative.", "gender": null, "pair": "вводи́ть в заблужде́ние"}
+  ],
+  "sentences": [
+    {"id": "s5u05s01", "ru": "По ме́ре накопле́ния да́нных ста́ла просле́живаться любопы́тная закономе́рность: курье́р опа́здывал то́лько по вто́рникам.", "en": "As data accumulated, a curious pattern began to show: the courier was late only on Tuesdays.", "focus": "накопле́ния", "distractors": ["накопле́нию", "накопле́нием", "накопле́ние"]},
+    {"id": "s5u05s02", "ru": "Ввиду́ отсу́тствия прямы́х доказа́тельств прихо́дится опира́ться на ко́свенные при́знаки.", "en": "In the absence of direct proof, one has to rely on indirect signs.", "focus": "отсу́тствия", "distractors": ["отсу́тствию", "отсу́тствием", "отсу́тствие"]},
+    {"id": "s5u05s03", "ru": "Ана́лиз маршру́та на́чали с сопоставле́ния биле́тов и расска́зов двух проводни́ц.", "en": "The route analysis began with a comparison of the tickets and the accounts of two conductors.", "focus": "сопоставле́ния", "distractors": ["сопоставле́нием", "сопоставле́нию", "сопоставле́ние"]},
+    {"id": "s5u05s04", "ru": "Достове́рность сво́дки подве́ргли сомне́нию уже́ на сле́дующее у́тро по́сле её получе́ния.", "en": "The reliability of the summary was called into question the very morning after it was received.", "focus": "сомне́нию", "distractors": ["сомне́ние", "сомне́нием", "сомне́ния"]},
+    {"id": "s5u05s05", "ru": "Мы исходи́ли из допуще́ния, что все свиде́тели ви́дели одного́ и того́ же челове́ка.", "en": "We proceeded from the assumption that all the witnesses had seen one and the same person.", "focus": "допуще́ния", "distractors": ["допуще́нию", "допуще́нием", "допуще́ние"]},
+    {"id": "s5u05s06", "ru": "Разбро́с показа́ний обусло́влен не злым у́мыслом, а плохи́м освеще́нием на платфо́рме.", "en": "The spread in the statements is due not to ill intent but to poor lighting on the platform.", "focus": "плохи́м освеще́нием", "distractors": ["плохо́го освеще́ния", "плохо́му освеще́нию", "плохо́е освеще́ние"]},
+    {"id": "s5u05s07", "ru": "Сле́дует чётко разграни́чивать фа́кты и их толкова́ние, ина́че отчёт введёт чита́теля в заблужде́ние.", "en": "Facts and their interpretation should be clearly separated, otherwise the report will mislead the reader.", "focus": "заблужде́ние", "distractors": ["заблужде́нии", "заблужде́нию", "заблужде́нием"]},
+    {"id": "s5u05s08", "ru": "Примени́тельно к небольши́м города́м э́тот ме́тод даёт заме́тно бо́лее то́чные результа́ты.", "en": "As applied to small towns, this method gives noticeably more accurate results.", "focus": "небольши́м города́м", "distractors": ["небольши́х городо́в", "небольши́ми города́ми", "небольши́е города́"]},
+    {"id": "s5u05s09", "ru": "Вы́явленные расхожде́ния объясня́ются неодноро́дным соста́вом гру́ппы, а не оши́бкой наблюда́теля.", "en": "The discrepancies found are explained by the uneven make-up of the group, not by observer error.", "focus": "неодноро́дным соста́вом", "distractors": ["неодноро́дного соста́ва", "неодноро́дному соста́ву", "неодноро́дный соста́в"]},
+    {"id": "s5u05s10", "ru": "Первопричи́ну отка́за исто́чника от встре́чи так и не удало́сь установи́ть.", "en": "The root cause of the source's refusal to meet was never established.", "focus": "от встре́чи", "distractors": ["на встре́чу", "встре́чей", "к встре́че"]},
+    {"id": "s5u05s11", "ru": "Исче́рпывающий отве́т возмо́жен лишь при нали́чии сопостави́мых да́нных за не́сколько лет.", "en": "An exhaustive answer is possible only if comparable data for several years are available.", "focus": "нали́чии", "distractors": ["нали́чие", "нали́чия", "нали́чием"]},
+    {"id": "s5u05s12", "ru": "Совоку́пность э́тих фа́кторов и создала́ предпосы́лки для успе́шной рабо́ты в но́вом коллекти́ве.", "en": "It was the combination of these factors that created the preconditions for successful work in the new team.", "focus": "создала́", "distractors": ["со́здал", "со́здало", "со́здали"]}
+  ],
+  "drills": [
+    {"id": "s5u05d1", "kind": "transformation", "instruction": "Turn the sentence into a noun phrase for a report heading.",
+     "model": {"cue": "Це́ны вы́росли.", "answer": "рост цен"},
+     "items": [
+       {"cue": "Срок сократи́ли.", "answer": "сокраще́ние сро́ка", "distractors": ["сокраще́ние сро́ком", "сокраще́ние сро́ку", "сокраще́ние срок"]},
+       {"cue": "Он отказа́лся от встре́чи.", "answer": "его́ отка́з от встре́чи", "distractors": ["его́ отка́з встре́чи", "его́ отка́з на встре́чу", "отка́з ему́ во встре́че"]},
+       {"cue": "Докла́д влия́ет на вы́бор.", "answer": "влия́ние докла́да на вы́бор", "distractors": ["влия́ние докла́дом на вы́бор", "влия́ние докла́да вы́бора", "влия́ние вы́бора на докла́д"]},
+       {"cue": "Колле́ги доверя́ют исто́чнику.", "answer": "дове́рие колле́г к исто́чнику", "distractors": ["дове́рие колле́г на исто́чник", "дове́рие колле́г исто́чника", "дове́рие исто́чника к колле́гам"]},
+       {"cue": "Ма́рта управля́ет отде́лом.", "answer": "управле́ние отде́лом", "distractors": ["управле́ние отде́лу", "управле́ние над отде́лом", "управле́ние за отде́лом"]},
+       {"cue": "Прове́рку заверши́ли.", "answer": "заверше́ние прове́рки", "distractors": ["заверше́ние прове́рку", "заверше́ние прове́ркой", "прове́рка заверше́ния"]}
+     ]},
+    {"id": "s5u05d2", "kind": "substitution", "instruction": "Swap in the new reason. Ввиду́ takes the genitive.",
+     "model": {"cue": "плоха́я пого́да", "answer": "Встре́ча отменена́ ввиду́ плохо́й пого́ды."},
+     "items": [
+       {"cue": "но́вые обстоя́тельства", "answer": "Встре́ча отменена́ ввиду́ но́вых обстоя́тельств.", "distractors": ["Встре́ча отменена́ ввиду́ но́вым обстоя́тельствам.", "Встре́ча отменена́ ввиду́ но́выми обстоя́тельствами.", "Встре́ча отменена́ ввиду́ но́вые обстоя́тельства."]},
+       {"cue": "по́здний час", "answer": "Встре́ча отменена́ ввиду́ по́зднего ча́са.", "distractors": ["Встре́ча отменена́ ввиду́ по́зднему ча́су.", "Встре́ча отменена́ ввиду́ по́здним ча́сом.", "Встре́ча отменена́ ввиду́ по́здний час."]},
+       {"cue": "отсу́тствие кво́рума", "answer": "Встре́ча отменена́ ввиду́ отсу́тствия кво́рума.", "distractors": ["Встре́ча отменена́ ввиду́ отсу́тствию кво́рума.", "Встре́ча отменена́ ввиду́ отсу́тствием кво́рума.", "Встре́ча отменена́ ввиду́ отсу́тствие кво́рума."]},
+       {"cue": "противоречи́вые све́дения", "answer": "Встре́ча отменена́ ввиду́ противоречи́вых све́дений.", "distractors": ["Встре́ча отменена́ ввиду́ противоречи́вые све́дения.", "Встре́ча отменена́ ввиду́ противоречи́вым све́дениям.", "Встре́ча отменена́ ввиду́ противоречи́выми све́дениями."]},
+       {"cue": "внеза́пный отъе́зд", "answer": "Встре́ча отменена́ ввиду́ внеза́пного отъе́зда.", "distractors": ["Встре́ча отменена́ ввиду́ внеза́пному отъе́зду.", "Встре́ча отменена́ ввиду́ внеза́пный отъе́зд.", "Встре́ча отменена́ ввиду́ внеза́пным отъе́здом."]},
+       {"cue": "боле́знь докла́дчика", "answer": "Встре́ча отменена́ ввиду́ боле́зни докла́дчика.", "distractors": ["Встре́ча отменена́ ввиду́ боле́знью докла́дчика.", "Встре́ча отменена́ ввиду́ боле́знь докла́дчика.", "Встре́ча отменена́ ввиду́ боле́зни докла́дчику."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s5u05i", "title": "The tulip hypothesis", "setting": "Two analysts go over a draft report while the tea gets cold.",
+    "lines": [
+      {"speaker": "Реги́на", "ru": "Ва́ша сво́дка безупре́чна по фо́рме, но вы́вод из неё не сле́дует.", "en": "Your summary is faultless in form, but the conclusion does not follow from it."},
+      {"speaker": "Глеб", "ru": "Почему́ же? Налицо́ закономе́рность: по́сле ка́ждой встре́чи он покупа́ет жёлтые тюльпа́ны.", "en": "Why not? There is an obvious pattern: after every meeting he buys yellow tulips."},
+      {"speaker": "Реги́на", "ru": "Вы исходи́ли из допуще́ния, что цветы́ и есть сигна́л. А други́е ве́рсии?", "en": "You proceeded from the assumption that the flowers are the signal. What about other explanations?"},
+      {"speaker": "Глеб", "ru": "Призна́ться, други́х ве́рсий я не рассма́тривал.", "en": "I must admit I did not consider any others."},
+      {"speaker": "Реги́на", "ru": "Сопоста́вьте да́ты: все встре́чи приходи́лись на пя́тницу, а по пя́тницам его́ жена́ выступа́ет в теа́тре.", "en": "Compare the dates: all the meetings fell on a Friday, and on Fridays his wife performs at the theatre."},
+      {"speaker": "Глеб", "ru": "То есть совпаде́ние обусло́влено теа́тром, а не конспира́цией?", "en": "So the coincidence is down to the theatre, not to tradecraft?"},
+      {"speaker": "Реги́на", "ru": "Вот и́менно. Ко́свенные при́знаки хороши́, пока́ их не принима́ют за доказа́тельства.", "en": "Exactly. Indirect signs are fine as long as no one takes them for proof."},
+      {"speaker": "Глеб", "ru": "Тогда́ я перепишу́ заключе́ние и вы́несу тюльпа́ны в примеча́ние.", "en": "Then I will rewrite the conclusion and move the tulips to a footnote."}
+    ],
+    "questions": [
+      {"q": "What is Regina's objection to the report?", "choices": ["It is badly formatted", "Its conclusion does not follow from the facts", "It was handed in late"], "answer": 1},
+      {"q": "What most likely explains the tulips?", "choices": ["His wife performs on Fridays", "They are a signal to a contact", "The shop has a Friday discount"], "answer": 0},
+      {"q": "What will Gleb do with the tulips?", "choices": ["Delete them from the report", "Make them the headline", "Mention them only in a note"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s5u05o", "title": "The third table", "setting": "A research bureau, late afternoon. The door is open, the red pen is ready.",
+    "brief": "Your cover is a market analyst. Defend your note in the language of the building: precise, dense and calm.",
+    "npc": {"name": "Вади́м Арка́дьевич", "role": "Head of analysis"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Проходи́те. Ва́шу запи́ску я прочёл. На чём осно́ван гла́вный вы́вод?", "en": "Come in. I have read your note. What is the main conclusion based on?",
+       "replies": [
+         {"ru": "На сопоставле́нии трёх незави́симых исто́чников за оди́н и тот же пери́од.", "en": "On a comparison of three independent sources for one and the same period.", "quality": "good", "feedback": "One verbal noun carries the whole method, and осно́ван на correctly takes the prepositional.", "next": "n2"},
+         {"ru": "Ну, там три исто́чника, и все говоря́т приме́рно одно́ и то же.", "en": "Well, there are three sources in there, and they all say roughly the same thing.", "quality": "ok", "feedback": "He understands, but ну and там belong in the corridor, not in a defence.", "next": "n2"},
+         {"ru": "На сопоставле́ние трёх незави́симых исто́чников.", "en": "On a comparison of three independent sources (wrong case).", "quality": "bad", "feedback": "Осно́ван на takes the prepositional: на сопоставле́нии. A case slip in your first sentence is a poor start.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Допу́стим. А как вы объясня́ете разбро́с цифр в тре́тьей табли́це?", "en": "All right. And how do you explain the spread of figures in the third table?",
+       "replies": [
+         {"ru": "Он большо́й, потому́ что гру́ппы о́чень ра́зные.", "en": "It is large because the groups are very different.", "quality": "ok", "feedback": "True and clear, but it sounds like speech. An analyst would say неодноро́дность групп.", "next": "n3"},
+         {"ru": "Э́ти ци́фры введены́ в сомне́ние соста́вом групп.", "en": "These figures are led into doubt by the make-up of the groups.", "quality": "bad", "feedback": "Two collocations collided: подве́ргнуть сомне́нию and ввести́ в заблужде́ние. He will not let it pass.", "next": "n4"},
+         {"ru": "Он обусло́влен неодноро́дностью групп, о чём ска́зано в примеча́нии.", "en": "It is due to the heterogeneity of the groups, as stated in the footnote.", "quality": "good", "feedback": "Обусло́влен plus the instrumental is exactly the tool for naming a cause.", "next": "n3"}
+       ]},
+      {"id": "n3", "ru": "Хорошо́. А утвержде́ние о сезо́нной закономе́рности вы гото́вы отста́ивать?", "en": "Good. And are you prepared to stand by the claim about a seasonal pattern?",
+       "replies": [
+         {"ru": "Разуме́ется. Э́то абсолю́тная и́стина, спо́рить тут бессмы́сленно.", "en": "Naturally. It is the absolute truth, there is no point arguing.", "quality": "bad", "feedback": "The grammar is fine, the profession is not. No analyst claims absolute truth.", "next": "n5"},
+         {"ru": "С огово́ркой: она́ просле́живается лишь в преде́лах двух после́дних лет.", "en": "With one caveat: it can be traced only within the last two years.", "quality": "good", "feedback": "You limited the claim before he could. Просле́живается is the right verb for a pattern.", "next": "n5"},
+         {"ru": "В о́бщем, да, кака́я-то закономе́рность там есть.", "en": "On the whole, yes, there is some sort of pattern there.", "quality": "ok", "feedback": "Not a mistake, but кака́я-то sounds as if you had not looked closely.", "next": "n5"}
+       ]},
+      {"id": "n4", "ru": "Прости́те, введены́ во что? Сформули́руйте э́то ещё раз.", "en": "Sorry, led into what? Put that another way, please.",
+       "replies": [
+         {"ru": "Достове́рность э́тих цифр мо́жно подве́ргнуть сомне́нию: гру́ппы неодноро́дны.", "en": "The reliability of these figures can be called into question: the groups are heterogeneous.", "quality": "good", "feedback": "The right collocation, the right case, and the reason after a colon. Repaired.", "next": "n5"},
+         {"ru": "Достове́рность э́тих цифр подве́рглась сомне́нием.", "en": "The reliability of these figures was subjected to doubt (wrong case).", "quality": "bad", "feedback": "Подве́ргнуться takes the dative: сомне́нию. Second attempt, second slip.", "next": "n5"},
+         {"ru": "Я хочу́ сказа́ть, что э́тим ци́фрам лу́чше не о́чень доверя́ть.", "en": "I mean that these figures are best not trusted too much.", "quality": "ok", "feedback": "Honest and correct, only the tone is conversational.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Наконе́ц, заголо́вок: «Та́йные причи́ны спро́са». Не сли́шком ли гро́мко?", "en": "Finally, the title: 'The secret causes of demand'. Isn't that a bit loud?",
+       "replies": [
+         {"ru": "Мо́жно и поменя́ть, е́сли вам не нра́вится.", "en": "It can be changed if you don't like it.", "quality": "ok", "feedback": "Grammatical, but a little huffy, and you offered no alternative.", "next": "n6"},
+         {"ru": "Пожа́луй. Предлага́ю нейтра́льный вариа́нт: «Предпосы́лки ро́ста спро́са».", "en": "Perhaps so. I suggest a neutral version: 'Preconditions for the growth of demand'.", "quality": "good", "feedback": "A short chain of genitives, no drama. It already looks filed.", "next": "n6"},
+         {"ru": "Зато́ чита́тель сра́зу клю́нет, в э́том вся фи́шка.", "en": "But the reader will bite straight away, that's the whole trick.", "quality": "bad", "feedback": "Клю́нет and фи́шка are sales talk. They do not suit a sober analyst.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Зна́чит, заголо́вок меня́ем. Когда́ ждать испра́вленный текст?", "en": "So we are changing the title. When can I expect the corrected text?",
+       "replies": [
+         {"ru": "По ме́ре гото́вность табли́ц, к четвергу́.", "en": "As the tables become ready, by Thursday (wrong case).", "quality": "bad", "feedback": "По ме́ре needs the genitive: по ме́ре гото́вности табли́ц.", "next": "END"},
+         {"ru": "Где-то к четвергу́, как всё допишу́.", "en": "Somewhere around Thursday, once I finish writing.", "quality": "ok", "feedback": "Где-то for an approximate time is colloquial: fine between equals, loose for the boss.", "next": "END"},
+         {"ru": "По́сле све́рки после́дних да́нных, то есть к четвергу́.", "en": "After checking the latest data, that is, by Thursday.", "quality": "good", "feedback": "A verbal noun for the step, a plain date for the deadline. He nods and caps the pen.", "next": "END"}
+       ]}
+    ]
+  }
+}

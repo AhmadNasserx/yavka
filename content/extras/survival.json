@@ -1,0 +1,204 @@
+{
+ "phrases": [
+  {
+   "ru": "Извини́те, я не понима́ю.",
+   "en": "Sorry, I do not understand.",
+   "when": "You are lost and it is time to say so"
+  },
+  {
+   "ru": "Повтори́те, пожа́луйста.",
+   "en": "Please repeat.",
+   "when": "You missed it"
+  },
+  {
+   "ru": "Ме́дленнее, пожа́луйста.",
+   "en": "Slower, please.",
+   "when": "The words run together"
+  },
+  {
+   "ru": "Что э́то зна́чит?",
+   "en": "What does this mean?",
+   "when": "One word blocks the whole sentence"
+  },
+  {
+   "ru": "Как э́то бу́дет по-ру́сски?",
+   "en": "How do you say this in Russian?",
+   "when": "You can point at it but not name it"
+  },
+  {
+   "ru": "Напиши́те, пожа́луйста.",
+   "en": "Please write it down.",
+   "when": "Numbers, names and addresses"
+  },
+  {
+   "ru": "Я ещё учу́ ру́сский.",
+   "en": "I am still learning Russian.",
+   "when": "You need a little patience from them"
+  },
+  {
+   "ru": "Одну́ мину́ту.",
+   "en": "One moment.",
+   "when": "You need a few seconds"
+  },
+  {
+   "ru": "Да, коне́чно.",
+   "en": "Yes, of course.",
+   "when": "A quick, friendly yes"
+  },
+  {
+   "ru": "Спаси́бо, до свида́ния!",
+   "en": "Thank you, goodbye!",
+   "when": "You want a short, polite exit"
+  },
+  {
+   "ru": "Подожди́те, я ду́маю.",
+   "en": "Wait, I am thinking.",
+   "when": "They are about to finish your sentence for you"
+  },
+  {
+   "ru": "Не могу́ вспо́мнить сло́во.",
+   "en": "I cannot remember the word.",
+   "when": "The word is on the tip of your tongue"
+  },
+  {
+   "ru": "Говори́те, пожа́луйста, погро́мче.",
+   "en": "Please speak a little louder.",
+   "when": "A noisy street or a bad line"
+  },
+  {
+   "ru": "Я пра́вильно понима́ю?",
+   "en": "Do I understand correctly?",
+   "when": "You have just repeated it in your own words"
+  },
+  {
+   "ru": "Извини́те, э́то моя́ оши́бка.",
+   "en": "Sorry, that is my mistake.",
+   "when": "You got something wrong"
+  },
+  {
+   "ru": "Поправля́йте меня́, пожа́луйста.",
+   "en": "Please correct me.",
+   "when": "You want honest feedback"
+  },
+  {
+   "ru": "Пра́вда? Не мо́жет быть!",
+   "en": "Really? That cannot be!",
+   "when": "They tell you something surprising"
+  },
+  {
+   "ru": "Вот э́то да!",
+   "en": "Wow, that is something!",
+   "when": "You are impressed"
+  },
+  {
+   "ru": "Договори́лись.",
+   "en": "It is a deal.",
+   "when": "You agree on a time, a place or a price"
+  },
+  {
+   "ru": "К сожале́нию, мне пора́.",
+   "en": "Unfortunately, I have to go.",
+   "when": "You want to leave without offence"
+  },
+  {
+   "ru": "Как бы э́то сказа́ть...",
+   "en": "How should I put it...",
+   "when": "You are searching for the right words"
+  },
+  {
+   "ru": "Да́йте поду́мать.",
+   "en": "Let me think.",
+   "when": "They expect an answer right away"
+  },
+  {
+   "ru": "Что вы име́ете в виду́?",
+   "en": "What do you mean?",
+   "when": "You know the words but not the point"
+  },
+  {
+   "ru": "То есть вы не про́тив?",
+   "en": "So you do not mind?",
+   "when": "You want to be sure it was a yes"
+  },
+  {
+   "ru": "Я сейча́с скажу́ по-друго́му.",
+   "en": "Let me say it another way.",
+   "when": "Your first attempt did not land"
+  },
+  {
+   "ru": "Тут вы пра́вы.",
+   "en": "You are right there.",
+   "when": "You accept one point without giving up the rest"
+  },
+  {
+   "ru": "Как интере́сно! А что бы́ло пото́м?",
+   "en": "How interesting! And what happened next?",
+   "when": "You want them to do the talking"
+  },
+  {
+   "ru": "Мне о́чень жаль. Я могу́ чем-то помо́чь?",
+   "en": "I am very sorry. Can I help in any way?",
+   "when": "They share bad news"
+  },
+  {
+   "ru": "Кста́ти, как прошла́ ва́ша пое́здка?",
+   "en": "By the way, how did your trip go?",
+   "when": "You want to change the subject"
+  },
+  {
+   "ru": "Бы́ло прия́тно поговори́ть.",
+   "en": "It was nice talking to you.",
+   "when": "You are closing the conversation warmly"
+  },
+  {
+   "ru": "Хоро́ший вопро́с, сра́зу и не отве́тишь.",
+   "en": "Good question, not one to answer on the spot.",
+   "when": "You need time and want to sound thoughtful"
+  },
+  {
+   "ru": "Е́сли я вас пра́вильно понима́ю, реше́ния пока́ нет.",
+   "en": "If I understand you correctly, there is no decision yet.",
+   "when": "You sum up what they have hinted at"
+  },
+  {
+   "ru": "Дава́йте уточни́м, что́бы избежа́ть недоразуме́ний.",
+   "en": "Let us clarify, to avoid misunderstandings.",
+   "when": "Details matter and both sides are vague"
+  },
+  {
+   "ru": "Пожа́луй, э́то прозвуча́ло ре́зче, чем ну́жно.",
+   "en": "That probably came out more sharply than it should have.",
+   "when": "You need to soften what you just said"
+  },
+  {
+   "ru": "По большо́му счёту вы пра́вы, но есть оди́н нюа́нс.",
+   "en": "By and large you are right, but there is one subtlety.",
+   "when": "You agree, but not quite"
+  },
+  {
+   "ru": "Ничего́ себе́! Впервы́е об э́том слы́шу.",
+   "en": "Well, well! That is the first I have heard of it.",
+   "when": "News you did not see coming"
+  },
+  {
+   "ru": "Позво́льте верну́ться к тому́, что вы сказа́ли ра́ньше.",
+   "en": "Allow me to go back to what you said earlier.",
+   "when": "The talk moved on before you had your say"
+  },
+  {
+   "ru": "Не бу́ду утвержда́ть наверняка́, но похо́же на то.",
+   "en": "I will not swear to it, but it looks that way.",
+   "when": "You want to agree without committing yourself"
+  },
+  {
+   "ru": "Бою́сь, мы говори́м о ра́зных веща́х.",
+   "en": "I am afraid we are talking about different things.",
+   "when": "You notice that you are arguing past each other"
+  },
+  {
+   "ru": "Не сме́ю вас бо́льше заде́рживать.",
+   "en": "I must not keep you any longer.",
+   "when": "A formal, graceful way to leave"
+  }
+ ]
+}

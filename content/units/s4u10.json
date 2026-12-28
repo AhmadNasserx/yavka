@@ -1,0 +1,147 @@
+{
+  "id": "s4u10", "stage": 4, "order": 10,
+  "title": "Field report", "titleRu": "Полево́й отчёт",
+  "goal": "Report environmental findings with numbers in the right case and causes that match their effects.",
+  "briefing": {
+    "title": "Numbers change shape too",
+    "blocks": [
+      {"kind": "text", "text": "Speaking about data means declining numerals, and in 50 to 80 and 200 to 900 both halves change. The kind ones are со́рок, девяно́сто and сто: one form for nominative and accusative, one in -а for everything else."},
+      {"kind": "table", "rows": [
+        ["case", "40", "60", "200", "500"],
+        ["nom., acc.", "со́рок", "шестьдеся́т", "две́сти", "пятьсо́т"],
+        ["genitive", "сорока́", "шести́десяти", "двухсо́т", "пятисо́т"],
+        ["dative", "сорока́", "шести́десяти", "двумста́м", "пятиста́м"],
+        ["instrumental", "сорока́", "шестью́десятью", "двумяста́ми", "пятьюста́ми"],
+        ["prepositional", "сорока́", "шести́десяти", "двухста́х", "пятиста́х"]
+      ]},
+      {"kind": "example", "ru": "Глубина́ о́зера меня́ется от сорока́ до шести́десяти ме́тров.", "en": "The depth of the lake varies from forty to sixty metres."},
+      {"kind": "text", "text": "Causes have a mood. Благодаря́ with the dative is for good results, из-за with the genitive for bad ones. Всле́дствие with the genitive and в связи́ с with the instrumental are neutral and belong in reports."},
+      {"kind": "example", "ru": "Всле́дствие за́сухи река́ обмеле́ла.", "en": "As a result of the drought the river became shallow."},
+      {"kind": "tip", "text": "Caught in front of a number you cannot decline? Say приме́рно instead of о́коло: приме́рно две́сти needs no genitive, о́коло двухсо́т does."}
+    ]
+  },
+  "words": [
+    {"id": "s4u10w01", "ru": "наблюде́ние", "en": "observation, monitoring", "pos": "noun", "hint": "From наблюда́ть, to watch. Used for birds, patients and suspects alike.", "gender": "n", "pair": null},
+    {"id": "s4u10w02", "ru": "измере́ние", "en": "measurement", "pos": "noun", "hint": "From изме́рить, to measure. Also means dimension.", "gender": "n", "pair": null},
+    {"id": "s4u10w03", "ru": "загрязне́ние", "en": "pollution", "pos": "noun", "hint": "Contains грязь, dirt.", "gender": "n", "pair": null},
+    {"id": "s4u10w04", "ru": "вы́брос", "en": "emission, discharge", "pos": "noun", "hint": "From вы́бросить, to throw out. Usually plural: вы́бросы в атмосфе́ру.", "gender": "m", "pair": null},
+    {"id": "s4u10w05", "ru": "окружа́ющая среда́", "en": "the environment", "pos": "phrase", "hint": "Среда́ looks like Wednesday, but the accusative differs: окружа́ющую среду́, в сре́ду.", "gender": null, "pair": null},
+    {"id": "s4u10w06", "ru": "вы́мереть", "en": "to die out, become extinct", "pos": "verb", "hint": "Past tense вы́мер, вы́мерли. Said of species, and jokingly of empty streets.", "gender": null, "pair": "вымира́ть"},
+    {"id": "s4u10w07", "ru": "среднесу́точный", "en": "daily average", "pos": "adj", "hint": "Built from сре́дний, average, and су́тки, a full day and night.", "gender": null, "pair": null},
+    {"id": "s4u10w08", "ru": "погре́шность", "en": "margin of error", "pos": "noun", "hint": "Think of a very small sin: it shares its root with грех.", "gender": "f", "pair": null},
+    {"id": "s4u10w09", "ru": "вы́борка", "en": "sample (statistics)", "pos": "noun", "hint": "From вы́брать, to choose: the people or items you picked.", "gender": "f", "pair": null},
+    {"id": "s4u10w10", "ru": "гипо́теза", "en": "hypothesis", "pos": "noun", "hint": "Cognate, with г where English has h.", "gender": "f", "pair": null},
+    {"id": "s4u10w11", "ru": "приводи́ть к", "en": "to lead to, result in", "pos": "phrase", "hint": "Takes the dative: приводи́ть к оши́бкам. Before a clause: к тому́, что.", "gender": null, "pair": "привести́ к"},
+    {"id": "s4u10w12", "ru": "всле́дствие", "en": "as a result of, owing to", "pos": "prep", "hint": "Takes the genitive. Written as one word, and the last letter is е.", "gender": null, "pair": null},
+    {"id": "s4u10w13", "ru": "в связи́ с", "en": "in connection with, because of", "pos": "phrase", "hint": "Takes the instrumental. The voice of announcements everywhere.", "gender": null, "pair": null},
+    {"id": "s4u10w14", "ru": "благодаря́", "en": "thanks to", "pos": "prep", "hint": "Takes the dative: благодаря́ вам. Keep it for good news.", "gender": null, "pair": null},
+    {"id": "s4u10w15", "ru": "потепле́ние", "en": "warming, rise in temperature", "pos": "noun", "hint": "Built on тепло́, warmth. Глоба́льное потепле́ние is global warming.", "gender": "n", "pair": null},
+    {"id": "s4u10w16", "ru": "за́суха", "en": "drought", "pos": "noun", "hint": "Contains сухо́й, dry. Stress on the first syllable.", "gender": "f", "pair": null},
+    {"id": "s4u10w17", "ru": "паво́док", "en": "flood, high water", "pos": "noun", "hint": "A sudden rise of a river after rain or melting snow.", "gender": "m", "pair": null},
+    {"id": "s4u10w18", "ru": "ледни́к", "en": "glacier", "pos": "noun", "hint": "From лёд, ice. The stress moves to the ending: ледника́.", "gender": "m", "pair": null},
+    {"id": "s4u10w19", "ru": "по́чва", "en": "soil", "pos": "noun", "hint": "Also figurative: the ground under a rumour.", "gender": "f", "pair": null},
+    {"id": "s4u10w20", "ru": "образе́ц", "en": "specimen, sample", "pos": "noun", "hint": "The е drops out: образцы́, образцо́в. Also a model to follow.", "gender": "m", "pair": null},
+    {"id": "s4u10w21", "ru": "да́нные", "en": "data", "pos": "noun", "hint": "Plural only, declines like an adjective: по да́нным, from the data.", "gender": "pl", "pair": null},
+    {"id": "s4u10w22", "ru": "оса́дки", "en": "precipitation, rainfall", "pos": "noun", "hint": "The forecaster's word: rain, snow and hail together.", "gender": "pl", "pair": null},
+    {"id": "s4u10w23", "ru": "запове́дник", "en": "nature reserve", "pos": "noun", "hint": "Related to за́поведь, a commandment: a place you must not touch.", "gender": "m", "pair": null},
+    {"id": "s4u10w24", "ru": "превыша́ть", "en": "to exceed", "pos": "verb", "hint": "Takes a direct object: превыша́ть но́рму. Think of вы́ше, higher.", "gender": null, "pair": "превы́сить"}
+  ],
+  "sentences": [
+    {"id": "s4u10s01", "ru": "Специали́сты взя́ли про́бы воды́ в двухста́х ме́трах от заво́да.", "en": "The specialists took water samples two hundred metres from the factory.", "focus": "двухста́х", "distractors": ["две́сти", "двумста́м", "двухсо́т"]},
+    {"id": "s4u10s02", "ru": "По́сле пяти́десяти измере́ний прибо́р всё ещё пока́зывал те же ци́фры.", "en": "After fifty measurements the instrument was still showing the same figures.", "focus": "пяти́десяти", "distractors": ["пятьдеся́т", "пятью́десятью", "пятидеся́тый"]},
+    {"id": "s4u10s03", "ru": "Всле́дствие до́лгой за́сухи в запове́днике вы́сохло о́коло сорока́ озёр.", "en": "As a result of a long drought about forty lakes in the reserve dried up.", "focus": "сорока́", "distractors": ["со́рок", "сороковы́х", "сорока́м"]},
+    {"id": "s4u10s04", "ru": "У́ровень загрязне́ния превыша́ет но́рму бо́лее чем в три ра́за.", "en": "The level of pollution exceeds the limit more than three times over.", "focus": "но́рму", "distractors": ["но́рма", "но́рме", "но́рмой"]},
+    {"id": "s4u10s05", "ru": "За де́сять лет ледни́к отступи́л на две́сти пятьдеся́т ме́тров.", "en": "In ten years the glacier has retreated by two hundred and fifty metres.", "focus": "две́сти пятьдеся́т", "distractors": ["двухсо́т пяти́десяти", "двумста́м пяти́десяти", "двухста́х пяти́десяти"]},
+    {"id": "s4u10s06", "ru": "Благодаря́ запре́ту на вы́бросы вода́ в реке́ ста́ла заме́тно чи́ще.", "en": "Thanks to the ban on discharges the water in the river has become noticeably cleaner.", "focus": "запре́ту", "distractors": ["запре́та", "запре́том", "запре́те"]},
+    {"id": "s4u10s07", "ru": "Вы́борка состоя́ла из шестисо́т семи́десяти двух жи́телей прибре́жных посёлков.", "en": "The sample consisted of six hundred and seventy-two residents of coastal settlements.", "focus": "шестисо́т", "distractors": ["шестьсо́т", "шестиста́м", "шестьюста́ми"]},
+    {"id": "s4u10s08", "ru": "Ра́зница ме́жду двумя́ измере́ниями не превыша́ет допусти́мую погре́шность.", "en": "The difference between the two measurements does not exceed the permitted margin of error.", "focus": "двумя́", "distractors": ["двум", "два", "о́ба"]},
+    {"id": "s4u10s09", "ru": "Ре́зкое потепле́ние привело́ к тому́, что паво́док начался́ уже́ в ма́рте.", "en": "The sharp rise in temperature meant that the flood began as early as March.", "focus": "тому́", "distractors": ["то", "того́", "том"]},
+    {"id": "s4u10s10", "ru": "В связи́ с паво́дком доро́га к ста́нции закры́та до пя́тницы.", "en": "Because of the flood the road to the station is closed until Friday.", "focus": "паво́дком", "distractors": ["паво́дка", "паво́дку", "паво́дке"]},
+    {"id": "s4u10s11", "ru": "По но́вым да́нным, гипо́теза подтверди́лась в девяно́ста слу́чаях из ста.", "en": "According to new data, the hypothesis was confirmed in ninety cases out of a hundred.", "focus": "девяно́ста", "distractors": ["девяно́сто", "девяно́стах", "девяно́стых"]},
+    {"id": "s4u10s12", "ru": "Из-за перепу́танных образцо́в пришло́сь за́ново провести́ всё иссле́дование.", "en": "Because of the mixed-up samples the whole study had to be done over again.", "focus": "Из-за", "distractors": ["Благодаря́", "Согла́сно", "Вопреки́"]}
+  ],
+  "drills": [
+    {"id": "s4u10d1", "kind": "substitution", "instruction": "Make it approximate: put the number after о́коло, in the genitive.",
+     "model": {"cue": "пятьдеся́т ме́тров", "answer": "О́коло пяти́десяти ме́тров."},
+     "items": [
+       {"cue": "со́рок киломе́тров", "answer": "О́коло сорока́ киломе́тров.", "distractors": ["О́коло со́рок киломе́тров.", "О́коло сорока́ киломе́трам.", "О́коло сороково́го киломе́тров."]},
+       {"cue": "шестьдеся́т гра́дусов", "answer": "О́коло шести́десяти гра́дусов.", "distractors": ["О́коло шестьдеся́т гра́дусов.", "О́коло шестью́десятью гра́дусов.", "О́коло шести́десяти гра́дусам."]},
+       {"cue": "девяно́сто проб", "answer": "О́коло девяно́ста проб.", "distractors": ["О́коло девяно́сто проб.", "О́коло девяно́ста про́бы.", "О́коло девяно́стых проб."]},
+       {"cue": "две́сти образцо́в", "answer": "О́коло двухсо́т образцо́в.", "distractors": ["О́коло две́сти образцо́в.", "О́коло двумста́м образцо́в.", "О́коло двухсо́т образца́м."]},
+       {"cue": "пятьсо́т озёр", "answer": "О́коло пятисо́т озёр.", "distractors": ["О́коло пятьсо́т озёр.", "О́коло пятиста́м озёр.", "О́коло пятисо́т озёра."]},
+       {"cue": "во́семьдесят птиц", "answer": "О́коло восьми́десяти птиц.", "distractors": ["О́коло во́семьдесят птиц.", "О́коло восьмью́десятью птиц.", "О́коло восьми́десяти пти́цы."]}
+     ]},
+    {"id": "s4u10d2", "kind": "response", "instruction": "Name the cause. Bad result: из-за plus genitive. Good result: благодаря́ plus dative.",
+     "model": {"cue": "Река́ обмеле́ла. Причи́на: за́суха.", "answer": "Из-за за́сухи."},
+     "items": [
+       {"cue": "Доро́га закры́та. Причи́на: паво́док.", "answer": "Из-за паво́дка.", "distractors": ["Благодаря́ паво́дку.", "Из-за паво́дком.", "Из-за паво́док."]},
+       {"cue": "Во́здух стал чи́ще. Причи́на: но́вые фи́льтры.", "answer": "Благодаря́ но́вым фи́льтрам.", "distractors": ["Благодаря́ но́вых фи́льтров.", "Из-за но́вых фи́льтров.", "Благодаря́ но́вые фи́льтры."]},
+       {"cue": "Ры́ба исче́зла. Причи́на: загрязне́ние.", "answer": "Из-за загрязне́ния.", "distractors": ["Из-за загрязне́нию.", "Из-за загрязне́ние.", "Благодаря́ загрязне́нию."]},
+       {"cue": "Пти́цы верну́лись. Причи́на: запове́дник.", "answer": "Благодаря́ запове́днику.", "distractors": ["Благодаря́ запове́дника.", "Из-за запове́дника.", "Благодаря́ запове́дником."]},
+       {"cue": "Урожа́й поги́б. Причи́на: моро́зы.", "answer": "Из-за моро́зов.", "distractors": ["Из-за моро́зам.", "Из-за моро́зами.", "Благодаря́ моро́зам."]},
+       {"cue": "Оши́бку нашли́. Причи́на: по́мощь колле́г.", "answer": "Благодаря́ по́мощи колле́г.", "distractors": ["Благодаря́ по́мощь колле́г.", "Из-за по́мощи колле́г.", "Благодаря́ по́мощью колле́г."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u10i", "title": "Salt at the old pier", "setting": "A small research station by a freshwater lake. Two scientists are going over the week's results.",
+    "lines": [
+      {"speaker": "А́нна", "ru": "Тиму́р, ско́лько проб вы взя́ли за неде́лю?", "en": "Timur, how many samples did you take this week?"},
+      {"speaker": "Тиму́р", "ru": "Ро́вно две́сти. Но во́семьдесят придётся вы́бросить.", "en": "Exactly two hundred. But eighty will have to be thrown out."},
+      {"speaker": "А́нна", "ru": "Почему́? Из-за погре́шности прибо́ра?", "en": "Why? Because of the instrument's margin of error?"},
+      {"speaker": "Тиму́р", "ru": "Нет, кто-то переста́вил я́щики, и мы перепу́тали образцы́.", "en": "No, someone moved the boxes and we mixed up the specimens."},
+      {"speaker": "А́нна", "ru": "А соль? Её у́ровень действи́тельно превыша́ет но́рму?", "en": "And the salt? Does its level really exceed the norm?"},
+      {"speaker": "Тиму́р", "ru": "Да, в четы́ре ра́за. Но то́лько у ста́рого прича́ла.", "en": "Yes, four times over. But only by the old pier."},
+      {"speaker": "А́нна", "ru": "Стра́нно. Туда́ же никто́ не хо́дит.", "en": "Strange. Nobody ever goes there."},
+      {"speaker": "Тиму́р", "ru": "Кро́ме рыбака́, кото́рый пря́мо там со́лит весь уло́в.", "en": "Except the fisherman who salts his whole catch right there."}
+    ],
+    "questions": [
+      {"q": "How many samples can still be used?", "choices": ["Eighty", "A hundred and twenty", "Two hundred"], "answer": 1},
+      {"q": "Why must some samples be thrown out?", "choices": ["The instrument broke down", "They were frozen", "They were mixed up when boxes were moved"], "answer": 2},
+      {"q": "What is the likely source of the salt?", "choices": ["A fisherman salting his catch", "A factory upstream", "Sea water"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s4u10o", "title": "The visiting ecologist", "setting": "A research station at the foot of a glacier. The head of the station pours tea and opens a notebook.",
+    "brief": "Your cover is an ecologist on a short visit. Your figures must agree with each other, and so must your endings.",
+    "npc": {"name": "Эльви́ра Ю́рьевна", "role": "Head of the research station"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Здра́вствуйте. Нас предупреди́ли о ва́шем прие́зде. Что вас интересу́ет в пе́рвую о́чередь?", "en": "Hello. We were told you were coming. What interests you first of all?",
+       "replies": [
+         {"ru": "Здра́вствуйте. Да́нные о ка́честве воды́ за после́дние пять лет.", "en": "Hello. The data on water quality for the last five years.", "quality": "good", "feedback": "Topic, period, no hesitation. That is how a specialist asks.", "next": "n2"},
+         {"ru": "Здра́вствуйте. Всего́ понемно́гу.", "en": "Hello. A little of everything.", "quality": "ok", "feedback": "Friendly, but experts are rarely interested in everything.", "next": "n2"},
+         {"ru": "Кто вас предупреди́л? Об э́том никто́ не до́лжен был знать.", "en": "Who told you? Nobody was supposed to know about it.", "quality": "bad", "feedback": "Ecologists announce their visits. Only other professions mind.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Что ж, за пять лет мы иссле́довали шестьдеся́т озёр. Вам нужны́ все?", "en": "Well, in five years we have studied sixty lakes. Do you need all of them?",
+       "replies": [
+         {"ru": "Нет, мне доста́точно шестьдеся́т озёр.", "en": "No, sixty lakes are enough for me.", "quality": "bad", "feedback": "After доста́точно the number declines: шести́десяти озёр. And sixty is all of them anyway.", "next": "n4"},
+         {"ru": "Начнём с десяти́ са́мых загрязнённых.", "en": "Let us start with the ten most polluted.", "quality": "good", "feedback": "Genitive десяти́ after с, and a sensible method. She underlines something approvingly.", "next": "n4"},
+         {"ru": "Да, все.", "en": "Yes, all of them.", "quality": "ok", "feedback": "Possible, but you have just agreed to a very long evening.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Стра́нно. У нас нет секре́тов. А вы, прости́те, из како́го институ́та?", "en": "Odd. We have no secrets here. And which institute are you from, if I may ask?",
+       "replies": [
+         {"ru": "Из столи́чного.", "en": "From one in the capital.", "quality": "ok", "feedback": "An answer, but there are dozens of them and she knows people in most.", "next": "n2"},
+         {"ru": "Из институ́та, кото́рого нет на ка́рте.", "en": "From an institute that is not on the map.", "quality": "bad", "feedback": "Romantic. She is now holding the phone.", "next": "n2"},
+         {"ru": "Из институ́та эколо́гии. И прости́те за неуда́чную шу́тку.", "en": "From the institute of ecology. And forgive the bad joke.", "quality": "good", "feedback": "The question answered, the slip renamed a joke. Neatly repaired.", "next": "n2"}
+       ]},
+      {"id": "n4", "ru": "Вот что стра́нно: вы́бросов ста́ло ме́ньше, но и ры́бы то́же. Как вы э́то объясня́ете?", "en": "Here is the odd thing: there are fewer discharges, but fewer fish too. How do you explain it?",
+       "replies": [
+         {"ru": "Возмо́жно, после́дствия загрязне́ния проявля́ются не сра́зу.", "en": "Perhaps the consequences of the pollution do not show at once.", "quality": "good", "feedback": "A cautious hypothesis with возмо́жно in front. Very scientific.", "next": "n5"},
+         {"ru": "Тру́дно сказа́ть.", "en": "Hard to say.", "quality": "ok", "feedback": "Honest, but an ecologist is expected to offer at least one hypothesis.", "next": "n5"},
+         {"ru": "Ры́ба исче́зла благодаря́ вы́бросам.", "en": "The fish disappeared thanks to the discharges.", "quality": "bad", "feedback": "Благодаря́ thanks somebody. For a bad result you need из-за вы́бросов.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Поня́тно. А кака́я погре́шность у ва́ших прибо́ров?", "en": "I see. And what is the margin of error of your instruments?",
+       "replies": [
+         {"ru": "Небольша́я.", "en": "Small.", "quality": "ok", "feedback": "Right gender, wrong precision. She was hoping for a number.", "next": "n6"},
+         {"ru": "О́коло ста проце́нтов, но мы привы́кли.", "en": "About a hundred per cent, but we are used to it.", "quality": "bad", "feedback": "Beautiful genitive, terrible science.", "next": "n6"},
+         {"ru": "Не бо́лее двух проце́нтов. Могу́ показа́ть протоко́л измере́ний.", "en": "No more than two per cent. I can show you the measurement log.", "quality": "good", "feedback": "Genitive двух after бо́лее, and an offer of paperwork nobody will ever take up.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Отли́чно. За́втра пое́дем к леднику́. Вас встре́тить у гости́ницы?", "en": "Excellent. Tomorrow we go to the glacier. Shall we meet you at the hotel?",
+       "replies": [
+         {"ru": "Не на́до. Я живу́ не там, где ука́зано в анке́те.", "en": "No need. I am not staying where the form says.", "quality": "bad", "feedback": "Up to this point the form was the only thing nobody had checked.", "next": "END"},
+         {"ru": "Спаси́бо, бу́ду у вхо́да в семь утра́, с обору́дованием.", "en": "Thank you, I will be at the entrance at seven in the morning, with the equipment.", "quality": "good", "feedback": "Time, place, equipment. The legend goes to bed early and sleeps well.", "next": "END"},
+         {"ru": "Е́сли вам не тру́дно.", "en": "If it is no trouble.", "quality": "ok", "feedback": "Polite, but it leaves the time and place for her to settle.", "next": "END"}
+       ]}
+    ]
+  }
+}

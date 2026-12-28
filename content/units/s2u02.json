@@ -1,0 +1,153 @@
+{
+  "id": "s2u02", "stage": 2, "order": 2,
+  "title": "Done or doing", "titleRu": "Проце́сс и результа́т",
+  "goal": "Report on errands and make clear whether a job was in progress or is finished.",
+  "briefing": {
+    "title": "Process or result",
+    "blocks": [
+      {"kind": "text", "text": "Most Russian verbs come in pairs. The imperfective shows an action in progress or a habit. The perfective shows one completed action, usually with a result you can see."},
+      {"kind": "table", "rows": [
+        ["", "imperfective", "perfective"],
+        ["it answers", "What was going on? How often?", "What got done?"],
+        ["to repair", "чини́ть", "почини́ть"],
+        ["to decide", "реша́ть", "реши́ть"],
+        ["to collect", "забира́ть", "забра́ть"],
+        ["to find", "находи́ть", "найти́"]
+      ]},
+      {"kind": "example", "ru": "Он чини́л замо́к два часа́.", "en": "He worked on the lock for two hours. (No word on the result.)"},
+      {"kind": "example", "ru": "Он почини́л замо́к.", "en": "He fixed the lock. (It works.)"},
+      {"kind": "text", "text": "Watch the time words. Весь день, до́лго, ча́сто and ка́ждый день go with the imperfective. Наконе́ц and phrases like за час (within an hour) usually point to the perfective. After успе́ть the infinitive is perfective."},
+      {"kind": "tip", "text": "Listen for the aspect when you ask about a job. Я чини́л often means the thing is still broken. Я почини́л means you can use it."}
+    ]
+  },
+  "words": [
+    {"id": "s2u02w01", "ru": "де́ло", "en": "matter, thing to do", "pos": "noun", "hint": "Как дела́? literally asks how your affairs are.", "gender": "n", "pair": null},
+    {"id": "s2u02w02", "ru": "спи́сок", "en": "list", "pos": "noun", "hint": "The second vowel drops out: в спи́ске, on the list.", "gender": "m", "pair": null},
+    {"id": "s2u02w03", "ru": "чини́ть", "en": "to repair", "pos": "verb", "hint": "Я чиню́, but он чи́нит.", "gender": null, "pair": "почини́ть"},
+    {"id": "s2u02w04", "ru": "убира́ть", "en": "to tidy, to clear away", "pos": "verb", "hint": "Perfective future: я уберу́.", "gender": null, "pair": "убра́ть"},
+    {"id": "s2u02w05", "ru": "мыть", "en": "to wash", "pos": "verb", "hint": "For dishes, floors, windows and hands. Я мо́ю.", "gender": null, "pair": "помы́ть"},
+    {"id": "s2u02w06", "ru": "стира́ть", "en": "to do laundry", "pos": "verb", "hint": "Only for clothes and fabric. Dishes need мыть.", "gender": null, "pair": "постира́ть"},
+    {"id": "s2u02w07", "ru": "забыва́ть", "en": "to forget", "pos": "verb", "hint": "It contains быть. Think of something that has stopped being in your head.", "gender": null, "pair": "забы́ть"},
+    {"id": "s2u02w08", "ru": "успева́ть", "en": "to manage in time", "pos": "verb", "hint": "Успе́ть на авто́бус: to be in time for the bus.", "gender": null, "pair": "успе́ть"},
+    {"id": "s2u02w09", "ru": "зака́нчивать", "en": "to finish", "pos": "verb", "hint": "From коне́ц, the end.", "gender": null, "pair": "зако́нчить"},
+    {"id": "s2u02w10", "ru": "проверя́ть", "en": "to check", "pos": "verb", "hint": null, "gender": null, "pair": "прове́рить"},
+    {"id": "s2u02w11", "ru": "реша́ть", "en": "to decide, to solve", "pos": "verb", "hint": "Реша́ть is weighing it up. Реши́ть is the decision itself.", "gender": null, "pair": "реши́ть"},
+    {"id": "s2u02w12", "ru": "теря́ть", "en": "to lose", "pos": "verb", "hint": null, "gender": null, "pair": "потеря́ть"},
+    {"id": "s2u02w13", "ru": "находи́ть", "en": "to find", "pos": "verb", "hint": "Past perfective: нашёл, нашла́, нашли́. To look for something is иска́ть.", "gender": null, "pair": "найти́"},
+    {"id": "s2u02w14", "ru": "забира́ть", "en": "to pick up, to collect", "pos": "verb", "hint": "For parcels, dry cleaning and children from school.", "gender": null, "pair": "забра́ть"},
+    {"id": "s2u02w15", "ru": "выбра́сывать", "en": "to throw out", "pos": "verb", "hint": "Вы- means out. In the perfective the stress jumps onto it.", "gender": null, "pair": "вы́бросить"},
+    {"id": "s2u02w16", "ru": "му́сор", "en": "rubbish", "pos": "noun", "hint": "Singular only, like English 'rubbish'.", "gender": "m", "pair": null},
+    {"id": "s2u02w17", "ru": "химчи́стка", "en": "dry cleaner's", "pos": "noun", "hint": "Short for хими́ческая чи́стка, chemical cleaning.", "gender": "f", "pair": null},
+    {"id": "s2u02w18", "ru": "посы́лка", "en": "parcel", "pos": "noun", "hint": "From посыла́ть, to send.", "gender": "f", "pair": null},
+    {"id": "s2u02w19", "ru": "результа́т", "en": "result", "pos": "noun", "hint": "Cognate. The heart of the perfective aspect.", "gender": "m", "pair": null},
+    {"id": "s2u02w20", "ru": "замо́к", "en": "lock", "pos": "noun", "hint": "Mind the stress: замо́к is a lock, за́мок is a castle.", "gender": "m", "pair": null},
+    {"id": "s2u02w21", "ru": "наконе́ц", "en": "finally, at last", "pos": "adv", "hint": "Built from на and коне́ц, the end.", "gender": null, "pair": null},
+    {"id": "s2u02w22", "ru": "пора́", "en": "it is time to", "pos": "adv", "hint": "Мне пора́: I have to be going.", "gender": null, "pair": null},
+    {"id": "s2u02w23", "ru": "сро́чно", "en": "urgently", "pos": "adv", "hint": "From срок, a deadline.", "gender": null, "pair": null},
+    {"id": "s2u02w24", "ru": "гото́вый", "en": "ready, finished", "pos": "adj", "hint": "Всё гото́во: everything is ready.", "gender": null, "pair": null}
+  ],
+  "sentences": [
+    {"id": "s2u02s01", "ru": "Сосе́д весь день чини́л замо́к.", "en": "The neighbour spent all day repairing the lock.", "focus": "чини́л", "distractors": ["почини́л", "почи́нит", "почини́ть"]},
+    {"id": "s2u02s02", "ru": "Замо́к рабо́тает: сосе́д его́ наконе́ц почини́л.", "en": "The lock works: the neighbour has finally fixed it.", "focus": "почини́л", "distractors": ["чини́л", "чи́нит", "почи́нит"]},
+    {"id": "s2u02s03", "ru": "А́нна ча́сто забыва́ет спи́сок до́ма.", "en": "Anna often leaves the list at home.", "focus": "забыва́ет", "distractors": ["забу́дет", "забы́ла", "забы́ть"]},
+    {"id": "s2u02s04", "ru": "Вчера́ ма́ма за час убрала́ всю кварти́ру.", "en": "Yesterday Mum tidied the whole flat in an hour.", "focus": "убрала́", "distractors": ["убира́ла", "убира́ет", "уберёт"]},
+    {"id": "s2u02s05", "ru": "Он мыл окно́ два часа́.", "en": "He was washing the window for two hours.", "focus": "мыл", "distractors": ["помы́л", "помо́ет", "помы́ть"]},
+    {"id": "s2u02s06", "ru": "Мы сего́дня успе́ли забра́ть посы́лку.", "en": "We managed to pick up the parcel today.", "focus": "забра́ть", "distractors": ["забира́ть", "забра́ли", "заберём"]},
+    {"id": "s2u02s07", "ru": "Ка́ждый ве́чер сосе́д выбра́сывает му́сор.", "en": "Every evening the neighbour takes out the rubbish.", "focus": "выбра́сывает", "distractors": ["вы́бросил", "вы́бросит", "вы́бросить"]},
+    {"id": "s2u02s08", "ru": "Они́ уже́ зако́нчили рабо́ту и ушли́ домо́й.", "en": "They have already finished work and gone home.", "focus": "зако́нчили", "distractors": ["зака́нчивали", "зака́нчивают", "зако́нчат"]},
+    {"id": "s2u02s09", "ru": "Она́ до́лго иска́ла ключ и наконе́ц нашла́.", "en": "She looked for the key for a long time and finally found it.", "focus": "нашла́", "distractors": ["находи́ла", "найти́", "находи́ть"]},
+    {"id": "s2u02s10", "ru": "За́втра я заберу́ костю́м из химчи́стки.", "en": "Tomorrow I will pick up the suit from the dry cleaner's.", "focus": "заберу́", "distractors": ["забра́ть", "забира́ла", "забрала́"]},
+    {"id": "s2u02s11", "ru": "Мы два дня ду́мали и наконе́ц реши́ли.", "en": "We thought for two days and finally decided.", "focus": "реши́ли", "distractors": ["реша́ли", "реши́ть", "реша́ть"]},
+    {"id": "s2u02s12", "ru": "Она́ ка́ждую неде́лю теря́ет ключи́.", "en": "She loses her keys every week.", "focus": "теря́ет", "distractors": ["потеря́ла", "потеря́ет", "потеря́ть"]}
+  ],
+  "drills": [
+    {"id": "s2u02d1", "kind": "transformation", "instruction": "The work was in progress. Now report the finished result.",
+     "model": {"cue": "Он чини́л замо́к.", "answer": "Он почини́л замо́к."},
+     "items": [
+       {"cue": "Он мыл окно́.", "answer": "Он помы́л окно́.", "distractors": ["Он мо́ет окно́.", "Он помо́ет окно́.", "Он помы́ть окно́."]},
+       {"cue": "Она́ стира́ла пальто́.", "answer": "Она́ постира́ла пальто́.", "distractors": ["Она́ постира́ет пальто́.", "Она́ стира́ет пальто́.", "Она́ постира́л пальто́."]},
+       {"cue": "Мы убира́ли ку́хню.", "answer": "Мы убра́ли ку́хню.", "distractors": ["Мы убира́ем ку́хню.", "Мы убрала́ ку́хню.", "Мы уберём ку́хню."]},
+       {"cue": "Они́ реша́ли пробле́му.", "answer": "Они́ реши́ли пробле́му.", "distractors": ["Они́ реша́ют пробле́му.", "Они́ реша́т пробле́му.", "Они́ реши́л пробле́му."]},
+       {"cue": "Он проверя́л спи́сок.", "answer": "Он прове́рил спи́сок.", "distractors": ["Он прове́рит спи́сок.", "Он прове́рила спи́сок.", "Он проверя́ет спи́сок."]},
+       {"cue": "Она́ зака́нчивала рабо́ту.", "answer": "Она́ зако́нчила рабо́ту.", "distractors": ["Она́ зака́нчивает рабо́ту.", "Она́ зако́нчит рабо́ту.", "Она́ зако́нчили рабо́ту."]}
+     ]},
+    {"id": "s2u02d2", "kind": "transformation", "instruction": "Turn one completed act into a habit: add всегда́ and use the present tense.",
+     "model": {"cue": "Он вы́бросил му́сор.", "answer": "Он всегда́ выбра́сывает му́сор."},
+     "items": [
+       {"cue": "Она́ забы́ла спи́сок.", "answer": "Она́ всегда́ забыва́ет спи́сок.", "distractors": ["Она́ всегда́ забы́ла спи́сок.", "Она́ всегда́ забыва́ют спи́сок.", "Она́ всегда́ забы́ть спи́сок."]},
+       {"cue": "Он потеря́л ключ.", "answer": "Он всегда́ теря́ет ключ.", "distractors": ["Он всегда́ потеря́ть ключ.", "Он всегда́ потеря́л ключ.", "Он всегда́ теря́ешь ключ."]},
+       {"cue": "Мы нашли́ вре́мя.", "answer": "Мы всегда́ нахо́дим вре́мя.", "distractors": ["Мы всегда́ нашли́ вре́мя.", "Мы всегда́ нахо́дят вре́мя.", "Мы всегда́ найти́ вре́мя."]},
+       {"cue": "Они́ успе́ли на авто́бус.", "answer": "Они́ всегда́ успева́ют на авто́бус.", "distractors": ["Они́ всегда́ успева́ет на авто́бус.", "Они́ всегда́ успе́ть на авто́бус.", "Они́ всегда́ успе́ли на авто́бус."]},
+       {"cue": "Ты прове́рила замо́к.", "answer": "Ты всегда́ проверя́ешь замо́к.", "distractors": ["Ты всегда́ прове́рила замо́к.", "Ты всегда́ проверя́ет замо́к.", "Ты всегда́ прове́рить замо́к."]},
+       {"cue": "Сосе́д забра́л по́чту.", "answer": "Сосе́д всегда́ забира́ет по́чту.", "distractors": ["Сосе́д всегда́ забира́ют по́чту.", "Сосе́д всегда́ забра́ть по́чту.", "Сосе́д всегда́ забра́л по́чту."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s2u02i", "title": "The missing suit", "setting": "A couple go through the day's errands at the kitchen table.",
+    "lines": [
+      {"speaker": "А", "ru": "Ты забра́л костю́м из химчи́стки?", "en": "Did you pick up the suit from the dry cleaner's?"},
+      {"speaker": "Б", "ru": "Нет, не успе́л. Химчи́стка уже́ была́ закры́та.", "en": "No, I did not make it in time. The dry cleaner's was already closed."},
+      {"speaker": "А", "ru": "А что ты де́лал весь день?", "en": "And what were you doing all day?"},
+      {"speaker": "Б", "ru": "Чини́л замо́к. Три часа́!", "en": "Repairing the lock. For three hours!"},
+      {"speaker": "А", "ru": "И почини́л?", "en": "And did you fix it?"},
+      {"speaker": "Б", "ru": "Да, почини́л. Но потеря́л ключ.", "en": "Yes, I did. But I lost the key."},
+      {"speaker": "А", "ru": "Он на ку́хне. Я его́ нашла́, когда́ мы́ла стол.", "en": "It is in the kitchen. I found it when I was washing the table."},
+      {"speaker": "Б", "ru": "Отли́чно! Тогда́ за́втра у́тром я заберу́ костю́м.", "en": "Excellent! Then I will pick up the suit tomorrow morning."}
+    ],
+    "questions": [
+      {"q": "Why is the suit not at home?", "choices": ["He forgot about it", "He got there too late", "It was not ready"], "answer": 1},
+      {"q": "How long did he work on the lock?", "choices": ["One hour", "Two hours", "Three hours"], "answer": 2},
+      {"q": "Where was the key?", "choices": ["In the kitchen", "In the suit", "At the dry cleaner's"], "answer": 0}
+    ]
+  },
+  "operation": {
+    "id": "s2u02o", "title": "The landlady's list", "setting": "Your rented flat, Sunday noon.",
+    "brief": "The landlady has come to look around. Be precise about what is finished, stay polite, and keep her away from the locked cupboard.",
+    "npc": {"name": "Гали́на Серге́евна", "role": "Landlady"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый день! Я пришла́ прове́рить кварти́ру. Как там наш замо́к?", "en": "Good afternoon! I have come to check the flat. How is our lock?",
+       "replies": [
+         {"ru": "Норма́льно.", "en": "Fine.", "quality": "ok", "feedback": "Clear enough, but a landlady wants to hear that the job is done.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Ма́стер его́ вчера́ почини́л.", "en": "Hello! The repairman fixed it yesterday.", "quality": "good", "feedback": "Почини́л is perfective: the job is done and the lock works.", "next": "n2"},
+         {"ru": "Здра́вствуйте! Ма́стер его́ вчера́ чини́л.", "en": "Hello! The repairman was working on it yesterday.", "quality": "bad", "feedback": "Чини́л says only that he worked on it. She now doubts the result.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Прекра́сно. А кто у вас выбра́сывает му́сор?", "en": "Splendid. And who takes out the rubbish here?",
+       "replies": [
+         {"ru": "Я выбра́сываю его́ ка́ждый ве́чер.", "en": "I take it out every evening.", "quality": "good", "feedback": "Ка́ждый ве́чер is a habit, and the imperfective shows it.", "next": "n4"},
+         {"ru": "Я вы́бросить его́ ка́ждый ве́чер.", "en": "I take it out every evening.", "quality": "bad", "feedback": "That is a bare infinitive, and a perfective one. For a habit say выбра́сываю.", "next": "n4"},
+         {"ru": "Иногда́ я, иногда́ сосе́д.", "en": "Sometimes me, sometimes the neighbour.", "quality": "ok", "feedback": "Honest and natural, but she would prefer a firmer answer.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Чини́л? И что, замо́к рабо́тает и́ли нет?", "en": "Working on it? So does the lock work or not?",
+       "replies": [
+         {"ru": "Ма́стер чи́нит его́ ка́ждый день.", "en": "The repairman repairs it every day.", "quality": "bad", "feedback": "Now it sounds like a lock that never works.", "next": "n4"},
+         {"ru": "Ка́жется, рабо́тает.", "en": "It seems to work.", "quality": "ok", "feedback": "She understands, but ка́жется (it seems) keeps her worried.", "next": "n4"},
+         {"ru": "Рабо́тает. Ма́стер всё почини́л.", "en": "It works. The repairman fixed everything.", "quality": "good", "feedback": "The perfective gives her the result she was waiting for.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Хорошо́. А почему́ э́тот шкаф закры́т?", "en": "Good. And why is this cupboard locked?",
+       "replies": [
+         {"ru": "Там мои́ ста́рые ве́щи. Но я не могу́ найти́ ключ.", "en": "My old things are in there. But I cannot find the key.", "quality": "good", "feedback": "Dull contents and a lost key. Найти́ is right here: you mean the result, not the search.", "next": "n5"},
+         {"ru": "Э́то моё ли́чное де́ло.", "en": "That is a private matter.", "quality": "ok", "feedback": "You are within your rights, but it sounds cold. A boring reason works better.", "next": "n5"},
+         {"ru": "Не на́до! Там секре́т.", "en": "Do not! There is a secret in there.", "quality": "bad", "feedback": "You have just made it the most interesting cupboard in the building.", "next": "n6"}
+       ]},
+      {"id": "n5", "ru": "Поня́тно. А когда́ вы его́ откро́ете?", "en": "I see. And when will you open it?",
+       "replies": [
+         {"ru": "Наве́рное, ско́ро.", "en": "Soon, probably.", "quality": "ok", "feedback": "Polite, but vague. Naming a day sounds more reliable.", "next": "n7"},
+         {"ru": "За́втра откро́ю и сра́зу вам позвоню́.", "en": "I will open it tomorrow and call you straight away.", "quality": "good", "feedback": "Two perfective futures, two clear promises. She can stop asking today.", "next": "n7"},
+         {"ru": "За́втра бу́ду откры́ть.", "en": "I will open it tomorrow.", "quality": "bad", "feedback": "Бу́ду cannot stand before a perfective verb. Say за́втра откро́ю.", "next": "n7"}
+       ]},
+      {"id": "n6", "ru": "Секре́т? Вы шу́тите?", "en": "A secret? Are you joking?",
+       "replies": [
+         {"ru": "Нет, не шучу́.", "en": "No, I am not joking.", "quality": "bad", "feedback": "This was your chance to laugh it off.", "next": "n7"},
+         {"ru": "Коне́чно, шучу́! Там гря́зные ве́щи, сего́дня бу́ду стира́ть.", "en": "Of course I am! There are dirty clothes in there, I will be doing laundry today.", "quality": "good", "feedback": "A laugh and then a dull detail. Nobody wants to inspect laundry.", "next": "n7"},
+         {"ru": "Да, шучу́.", "en": "Yes, I am joking.", "quality": "ok", "feedback": "The joke helps, but she still wonders what is inside.", "next": "n7"}
+       ]},
+      {"id": "n7", "ru": "Ну ла́дно. Мне пора́, у меня́ сего́дня ещё мно́го дел. До свида́ния!", "en": "Well, all right. I must be going, I still have a lot to do today. Goodbye!",
+       "replies": [
+         {"ru": "До свида́ния! Спаси́бо, что зашли́.", "en": "Goodbye! Thank you for dropping by.", "quality": "good", "feedback": "Warm, and still on вы. She leaves in a good mood.", "next": "END"},
+         {"ru": "Дава́й, пока́!", "en": "Bye then!", "quality": "bad", "feedback": "This is how you say goodbye to a friend, not to a landlady you address as вы.", "next": "END"},
+         {"ru": "До свида́ния.", "en": "Goodbye.", "quality": "ok", "feedback": "Perfectly polite. A word of thanks would be remembered.", "next": "END"}
+       ]}
+    ]
+  }
+}

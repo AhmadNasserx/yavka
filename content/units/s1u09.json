@@ -1,0 +1,140 @@
+{
+  "id": "s1u09", "stage": 1, "order": 9,
+  "title": "On the move", "titleRu": "В пути́",
+  "goal": "Say where you are going and how, buy a ticket and follow simple directions.",
+  "briefing": {
+    "title": "Feet or wheels",
+    "blocks": [
+      {"kind": "text", "text": "English is happy with 'go'. Russian wants to know how. Идти́ is on foot, е́хать is by anything with wheels. Both describe a trip under way now, in one direction."},
+      {"kind": "table", "rows": [["", "идти́ (on foot)", "е́хать (by transport)"], ["я", "иду́", "е́ду"], ["ты", "идёшь", "е́дешь"], ["он, она́", "идёт", "е́дет"], ["мы", "идём", "е́дем"], ["вы", "идёте", "е́дете"], ["они́", "иду́т", "е́дут"]]},
+      {"kind": "text", "text": "Being somewhere answers где and takes the prepositional. Going somewhere answers куда́ and takes the accusative after the same в or на. For places, only feminine nouns in -а and -я visibly change: -а becomes -у, -я becomes -ю."},
+      {"kind": "table", "rows": [["Где? (place)", "Куда́? (direction)"], ["в шко́ле", "в шко́лу"], ["на рабо́те", "на рабо́ту"], ["в ба́нке", "в банк"], ["до́ма", "домо́й"], ["там", "туда́"]]},
+      {"kind": "example", "ru": "Я е́ду в центр на авто́бусе.", "en": "I am going to the centre by bus."},
+      {"kind": "tip", "text": "In a crowded bus or metro, a voice behind you may ask Вы выхо́дите? It means 'Are you getting off?' and in practice 'May I get past?'. Say да, or simply step aside."}
+    ]
+  },
+  "words": [
+    {"id": "s1u09w01", "ru": "идти́", "en": "to go (on foot)", "pos": "verb", "hint": "Forms are built on ид-: я иду́, он идёт.", "gender": null, "pair": "пойти́"},
+    {"id": "s1u09w02", "ru": "е́хать", "en": "to go (by transport)", "pos": "verb", "hint": "The х turns into д: я е́ду, ты е́дешь.", "gender": null, "pair": "пое́хать"},
+    {"id": "s1u09w03", "ru": "куда́", "en": "where to", "pos": "adv", "hint": "Asks for a direction. Где asks for a place.", "gender": null, "pair": null},
+    {"id": "s1u09w04", "ru": "туда́", "en": "there (direction)", "pos": "adv", "hint": "The answer to куда́, with the same ending. Think of them as a pair.", "gender": null, "pair": null},
+    {"id": "s1u09w05", "ru": "сюда́", "en": "here (direction)", "pos": "adv", "hint": "Иди́те сюда́ means 'Come here'.", "gender": null, "pair": null},
+    {"id": "s1u09w06", "ru": "домо́й", "en": "home (direction)", "pos": "adv", "hint": "Going home is домо́й, being at home is до́ма.", "gender": null, "pair": null},
+    {"id": "s1u09w07", "ru": "пешко́м", "en": "on foot", "pos": "adv", "hint": "Goes with идти́, never with е́хать.", "gender": null, "pair": null},
+    {"id": "s1u09w08", "ru": "пря́мо", "en": "straight ahead", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u09w09", "ru": "нале́во", "en": "to the left", "pos": "adv", "hint": "На plus лев-, the root of 'left'. Used after a verb of motion.", "gender": null, "pair": null},
+    {"id": "s1u09w10", "ru": "напра́во", "en": "to the right", "pos": "adv", "hint": "На plus прав-, the root of 'right'.", "gender": null, "pair": null},
+    {"id": "s1u09w11", "ru": "бы́стро", "en": "quickly, fast", "pos": "adv", "hint": null, "gender": null, "pair": null},
+    {"id": "s1u09w12", "ru": "авто́бус", "en": "bus", "pos": "noun", "hint": "'By bus' is на авто́бусе.", "gender": "m", "pair": null},
+    {"id": "s1u09w13", "ru": "рабо́та", "en": "work, job", "pos": "noun", "hint": "Always with на: на рабо́те is 'at work', на рабо́ту is 'to work'.", "gender": "f", "pair": null},
+    {"id": "s1u09w14", "ru": "трамва́й", "en": "tram", "pos": "noun", "hint": "From English 'tramway'.", "gender": "m", "pair": null},
+    {"id": "s1u09w15", "ru": "такси́", "en": "taxi", "pos": "noun", "hint": "Never changes its ending: на такси́.", "gender": "n", "pair": null},
+    {"id": "s1u09w16", "ru": "маши́на", "en": "car", "pos": "noun", "hint": "Literally 'machine', but in daily speech simply 'car'.", "gender": "f", "pair": null},
+    {"id": "s1u09w17", "ru": "по́езд", "en": "train", "pos": "noun", "hint": "Related to е́хать and пое́здка, 'trip'.", "gender": "m", "pair": null},
+    {"id": "s1u09w18", "ru": "самолёт", "en": "plane", "pos": "noun", "hint": "Built from сам 'self' and лёт 'flight': it flies by itself.", "gender": "m", "pair": null},
+    {"id": "s1u09w19", "ru": "велосипе́д", "en": "bicycle", "pos": "noun", "hint": "Compare the old English word 'velocipede'.", "gender": "m", "pair": null},
+    {"id": "s1u09w20", "ru": "биле́т", "en": "ticket", "pos": "noun", "hint": "Биле́т на по́езд is a train ticket. Think of a 'billet'.", "gender": "m", "pair": null},
+    {"id": "s1u09w21", "ru": "остано́вка", "en": "stop (bus, tram)", "pos": "noun", "hint": "From останови́ться, 'to stop'.", "gender": "f", "pair": null},
+    {"id": "s1u09w22", "ru": "ста́нция", "en": "station (metro)", "pos": "noun", "hint": "For the metro and small railway stops. A big city railway station is вокза́л.", "gender": "f", "pair": null},
+    {"id": "s1u09w23", "ru": "аэропо́рт", "en": "airport", "pos": "noun", "hint": "Being there is в аэропорту́, with a special ending.", "gender": "m", "pair": null},
+    {"id": "s1u09w24", "ru": "доро́га", "en": "road, way", "pos": "noun", "hint": null, "gender": "f", "pair": null}
+  ],
+  "sentences": [
+    {"id": "s1u09s01", "ru": "Я иду́ в магази́н.", "en": "I am going to the shop.", "focus": "иду́", "distractors": ["идёт", "идём", "иду́т"]},
+    {"id": "s1u09s02", "ru": "Куда́ ты идёшь?", "en": "Where are you going?", "focus": "идёшь", "distractors": ["идёт", "идёте", "иду́"]},
+    {"id": "s1u09s03", "ru": "Они́ е́дут в аэропо́рт.", "en": "They are going to the airport.", "focus": "е́дут", "distractors": ["е́дет", "е́дете", "е́ду"]},
+    {"id": "s1u09s04", "ru": "Мы е́дем на рабо́ту.", "en": "We are going to work.", "focus": "рабо́ту", "distractors": ["рабо́та", "рабо́те", "рабо́той"]},
+    {"id": "s1u09s05", "ru": "А́нна идёт в шко́лу.", "en": "Anna is walking to school.", "focus": "шко́лу", "distractors": ["шко́ла", "шко́ле", "шко́лой"]},
+    {"id": "s1u09s06", "ru": "Я е́ду туда́ на трамва́е.", "en": "I am going there by tram.", "focus": "трамва́е", "distractors": ["трамва́я", "трамва́ю", "трамва́ем"]},
+    {"id": "s1u09s07", "ru": "Сейча́с мы идём домо́й.", "en": "We are going home now.", "focus": "домо́й", "distractors": ["до́ма", "дом", "до́мом"]},
+    {"id": "s1u09s08", "ru": "Вы идёте пешко́м?", "en": "Are you going on foot?", "focus": "идёте", "distractors": ["е́дете", "идёшь", "иду́т"]},
+    {"id": "s1u09s09", "ru": "Маши́на е́дет бы́стро.", "en": "The car is going fast.", "focus": "е́дет", "distractors": ["е́дут", "е́дешь", "е́ду"]},
+    {"id": "s1u09s10", "ru": "Иди́те пря́мо, пото́м нале́во.", "en": "Go straight ahead, then left.", "focus": "нале́во", "distractors": ["ле́вый", "ле́вая", "ле́вое"]},
+    {"id": "s1u09s11", "ru": "У вас есть биле́т на самолёт?", "en": "Do you have a plane ticket?", "focus": "самолёт", "distractors": ["самолёта", "самолёту", "самолётом"]},
+    {"id": "s1u09s12", "ru": "Куда́ е́дет э́тот авто́бус?", "en": "Where is this bus going?", "focus": "э́тот", "distractors": ["э́та", "э́то", "э́ти"]}
+  ],
+  "drills": [
+    {"id": "s1u09d1", "kind": "response", "instruction": "Answer the question. Use the place in brackets.",
+     "model": {"cue": "Куда́ ты идёшь? (магази́н)", "answer": "Я иду́ в магази́н."},
+     "items": [
+       {"cue": "Куда́ ты идёшь? (шко́ла)", "answer": "Я иду́ в шко́лу.", "distractors": ["Я иду́ в шко́ле.", "Я иду́ в шко́ла.", "Я идёт в шко́лу."]},
+       {"cue": "Куда́ ты е́дешь? (рабо́та)", "answer": "Я е́ду на рабо́ту.", "distractors": ["Я е́ду на рабо́те.", "Я е́ду на рабо́та.", "Я е́ду в рабо́ту."]},
+       {"cue": "Куда́ вы е́дете? (аэропо́рт)", "answer": "Мы е́дем в аэропо́рт.", "distractors": ["Мы е́дем в аэропорту́.", "Мы е́дет в аэропо́рт.", "Мы е́дем на аэропо́рт."]},
+       {"cue": "Куда́ он идёт? (ста́нция)", "answer": "Он идёт на ста́нцию.", "distractors": ["Он идёт на ста́нции.", "Он идёт на ста́нция.", "Он иду́т на ста́нцию."]},
+       {"cue": "Куда́ они́ иду́т? (дом)", "answer": "Они́ иду́т домо́й.", "distractors": ["Они́ иду́т до́ма.", "Они́ идёт домо́й.", "Они́ иду́т в до́ме."]},
+       {"cue": "Куда́ ты идёшь? (апте́ка)", "answer": "Я иду́ в апте́ку.", "distractors": ["Я иду́ в апте́ке.", "Я иду́т в апте́ку.", "Я иду́ в апте́ка."]}
+     ]},
+    {"id": "s1u09d2", "kind": "substitution", "instruction": "Feet or wheels? Say how the person is travelling.",
+     "model": {"cue": "я, маши́на", "answer": "Я е́ду на маши́не."},
+     "items": [
+       {"cue": "ты, авто́бус", "answer": "Ты е́дешь на авто́бусе.", "distractors": ["Ты идёшь на авто́бусе.", "Ты е́дешь на авто́буса.", "Ты е́дет на авто́бусе."]},
+       {"cue": "он, велосипе́д", "answer": "Он е́дет на велосипе́де.", "distractors": ["Он идёт на велосипе́де.", "Он е́дет на велосипе́да.", "Он е́дет на велосипе́дом."]},
+       {"cue": "мы, пешко́м", "answer": "Мы идём пешко́м.", "distractors": ["Мы е́дем пешко́м.", "Мы иду́т пешко́м.", "Мы идём на пешко́м."]},
+       {"cue": "они́, трамва́й", "answer": "Они́ е́дут на трамва́е.", "distractors": ["Они́ иду́т на трамва́е.", "Они́ е́дет на трамва́е.", "Они́ е́дут на трамва́я."]},
+       {"cue": "вы, такси́", "answer": "Вы е́дете на такси́.", "distractors": ["Вы идёте на такси́.", "Вы е́дем на такси́.", "Вы е́дут на такси́."]},
+       {"cue": "я, по́езд", "answer": "Я е́ду на по́езде.", "distractors": ["Я иду́ на по́езде.", "Я е́ду на по́езда.", "Я е́дет на по́езде."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s1u09i", "title": "Tram number five", "setting": "A phone call between two people who are supposed to meet.",
+    "lines": [
+      {"speaker": "А", "ru": "Алло́! Ты где?", "en": "Hello! Where are you?"},
+      {"speaker": "Б", "ru": "Я е́ду в центр на трамва́е.", "en": "I am going to the centre by tram."},
+      {"speaker": "А", "ru": "Како́й но́мер?", "en": "What number?"},
+      {"speaker": "Б", "ru": "Но́мер пять.", "en": "Number five."},
+      {"speaker": "А", "ru": "Э́то не тот трамва́й! Он е́дет на вокза́л.", "en": "That is the wrong tram! It goes to the railway station."},
+      {"speaker": "Б", "ru": "Ой! Что де́лать?", "en": "Oh! What do I do?"},
+      {"speaker": "А", "ru": "Выходи́. Пото́м иди́ пря́мо и напра́во.", "en": "Get off. Then go straight ahead and to the right."},
+      {"speaker": "Б", "ru": "Хорошо́. Я уже́ иду́.", "en": "All right. I am on my way."}
+    ],
+    "questions": [
+      {"q": "How is the second speaker travelling at first?", "choices": ["By tram", "By bus", "On foot"], "answer": 0},
+      {"q": "Where does number five go?", "choices": ["To the centre", "To the airport", "To the railway station"], "answer": 2},
+      {"q": "What is the advice after getting off?", "choices": ["Left, then straight ahead", "Straight ahead, then right", "Take a taxi"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s1u09o", "title": "Eight in the morning", "setting": "The street outside your building, in sight of the bus stop. Friday, 8 a.m.",
+    "brief": "You are on your way to meet a contact. For your neighbour Kostya, who calls you ты, it is an ordinary day: you are going to work by bus, and work is close.",
+    "npc": {"name": "Ко́стя", "role": "Friendly neighbour with car keys"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Приве́т! Куда́ ты идёшь?", "en": "Hi! Where are you going?",
+       "replies": [
+         {"ru": "На рабо́ту.", "en": "To work.", "quality": "ok", "feedback": "Natural and correct. A приве́т in return would be warmer.", "next": "n2"},
+         {"ru": "Приве́т! Я иду́ на остано́вку.", "en": "Hi! I am walking to the bus stop.", "quality": "good", "feedback": "Accusative after куда́, and he can see the stop for himself.", "next": "n2"},
+         {"ru": "Приве́т! Я иду́ на остано́вке.", "en": "Hi! I am walking at the bus stop.", "quality": "bad", "feedback": "Остано́вке answers где. For a direction you need на остано́вку.", "next": "n2"}
+       ]},
+      {"id": "n2", "ru": "Поня́тно. Ты е́дешь на рабо́ту на авто́бусе?", "en": "I see. Are you going to work by bus?",
+       "replies": [
+         {"ru": "Нет, я е́ду на вокза́л.", "en": "No, I am going to the railway station.", "quality": "bad", "feedback": "The legend says work. A station sounds like a trip, and trips invite questions.", "next": "n3"},
+         {"ru": "Да, е́ду.", "en": "Yes, I am.", "quality": "ok", "feedback": "Correct. A question back would turn the talk to him.", "next": "n4"},
+         {"ru": "Да, на авто́бусе. А ты?", "en": "Yes, by bus. And you?", "quality": "good", "feedback": "Short, true to the legend, and now he is the topic.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "На вокза́л? У тебя́ есть биле́т на по́езд?", "en": "To the railway station? Do you have a train ticket?",
+       "replies": [
+         {"ru": "Нет, э́то шу́тка. Я е́ду на рабо́ту.", "en": "No, that was a joke. I am going to work.", "quality": "good", "feedback": "The station is gone and the legend is back on its route.", "next": "n4"},
+         {"ru": "Да, я е́ду в Каза́нь.", "en": "Yes, I am going to Kazan.", "quality": "bad", "feedback": "With no suitcase, on a working Friday. He will tell this story to everyone.", "next": "n4"},
+         {"ru": "Нет, биле́та нет.", "en": "No, there is no ticket.", "quality": "ok", "feedback": "Good genitive after нет, but the station is still in the story.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "А я е́ду в центр на маши́не. Е́дем вме́сте?", "en": "I am going to the centre by car. Shall we go together?",
+       "replies": [
+         {"ru": "Спаси́бо, но вот мой авто́бус!", "en": "Thanks, but here is my bus!", "quality": "good", "feedback": "A friendly refusal with a reason he can see.", "next": "n5"},
+         {"ru": "Спаси́бо, но я е́ду пешко́м.", "en": "Thanks, but I am driving on foot.", "quality": "bad", "feedback": "Пешко́м goes with идти́: я иду́ пешко́м. And your legend takes the bus.", "next": "n5"},
+         {"ru": "Нет, спаси́бо.", "en": "No, thank you.", "quality": "ok", "feedback": "Polite. A small reason would make it friendlier.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Ла́дно. А рабо́та далеко́?", "en": "All right. Is work far away?",
+       "replies": [
+         {"ru": "Э́то секре́т.", "en": "That is a secret.", "quality": "bad", "feedback": "Until now it was a commute. Now it is a mystery.", "next": "n6"},
+         {"ru": "Нет, три остано́вки.", "en": "No, three stops.", "quality": "good", "feedback": "Concrete and boring: the perfect answer.", "next": "n6"},
+         {"ru": "Нет.", "en": "No.", "quality": "ok", "feedback": "True, but clipped. Locals measure distance in stops or minutes.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Хорошо́. Мне пора́. Пока́!", "en": "Good. I have to go. Bye!",
+       "replies": [
+         {"ru": "До свида́ния!", "en": "Goodbye!", "quality": "ok", "feedback": "Correct, though a little formal for someone who calls you ты.", "next": "END"},
+         {"ru": "Приве́т!", "en": "Hi!", "quality": "bad", "feedback": "Приве́т opens a conversation. To close one, say пока́.", "next": "END"},
+         {"ru": "Пока́! Хоро́шего дня!", "en": "Bye! Have a good day!", "quality": "good", "feedback": "Warm, casual and gone. Well done.", "next": "END"}
+       ]}
+    ]
+  }
+}

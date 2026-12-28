@@ -1,0 +1,139 @@
+{
+  "id": "s4u04", "stage": 4, "order": 4,
+  "title": "The negotiation", "titleRu": "Перегово́ры",
+  "goal": "Persuade, concede and set conditions using хотя́, несмотря́ на and при усло́вии, что.",
+  "briefing": {
+    "title": "Yes, although, provided that",
+    "blocks": [
+      {"kind": "text", "text": "Negotiation runs on two moves: admitting something that does not help you, and naming the price of your yes. Russian has a ready frame for each, and each frame wants something different after it."},
+      {"kind": "table", "rows": [["frame", "what follows", "example"], ["хотя́", "a clause", "Хотя́ цена́ высо́кая, мы согла́сны."], ["несмотря́ на", "noun, accusative", "Несмотря́ на высо́кую це́ну, мы согла́сны."], ["вопреки́", "noun, dative", "Вопреки́ сове́ту друзе́й, мы согла́сны."], ["при усло́вии, что", "a clause, often future", "Мы согла́сны при усло́вии, что цена́ сни́зится."]]},
+      {"kind": "text", "text": "To put a clause after несмотря́ на, add то что: Несмотря́ на то что цена́ высо́кая. After при усло́вии you can also use a noun in the genitive: при усло́вии предопла́ты."},
+      {"kind": "example", "ru": "Мы усту́пим, но при усло́вии, что вы запла́тите сего́дня.", "en": "We'll give way, but on condition that you pay today."},
+      {"kind": "tip", "text": "Do not combine при усло́вии with е́сли. The word что already does the job. And never give a concession bare: attach a condition in the same breath."}
+    ]
+  },
+  "words": [
+    {"id": "s4u04w01", "ru": "усту́пка", "en": "concession", "pos": "noun", "gender": "f", "pair": null, "hint": "Пойти́ на усту́пки: to make concessions."},
+    {"id": "s4u04w02", "ru": "уступи́ть", "en": "to give way, to concede", "pos": "verb", "gender": null, "pair": "уступа́ть", "hint": "Also what you do with your seat on the metro: уступи́ть ме́сто."},
+    {"id": "s4u04w03", "ru": "вы́года", "en": "benefit, advantage", "pos": "noun", "gender": "f", "pair": null, "hint": "The adjective вы́годный describes a good deal."},
+    {"id": "s4u04w04", "ru": "взаимовы́годный", "en": "mutually beneficial", "pos": "adj", "gender": null, "pair": null, "hint": "Взаи́мный, mutual, plus вы́годный."},
+    {"id": "s4u04w05", "ru": "сде́лка", "en": "deal, transaction", "pos": "noun", "gender": "f", "pair": null, "hint": "From сде́лать. Заключи́ть сде́лку: to close a deal."},
+    {"id": "s4u04w06", "ru": "посре́дник", "en": "intermediary, mediator", "pos": "noun", "gender": "m", "pair": null, "hint": "Same root as среди́ and середи́на: the one in the middle."},
+    {"id": "s4u04w07", "ru": "настоя́ть", "en": "to insist and get one's way", "pos": "verb", "gender": null, "pair": "наста́ивать", "hint": "Настоя́ть на plus the prepositional. Think of standing firmly on your point."},
+    {"id": "s4u04w08", "ru": "убеди́ть", "en": "to convince", "pos": "verb", "gender": null, "pair": "убежда́ть", "hint": "It has no I form in the future. Say смогу́ убеди́ть instead."},
+    {"id": "s4u04w09", "ru": "возраже́ние", "en": "objection", "pos": "noun", "gender": "n", "pair": null, "hint": "Возраже́ний нет: no objections, a common way to agree in meetings."},
+    {"id": "s4u04w10", "ru": "до́вод", "en": "argument, reason given", "pos": "noun", "gender": "m", "pair": null, "hint": "The argument you make, not the one you have. A quarrel is ссо́ра."},
+    {"id": "s4u04w11", "ru": "компроми́сс", "en": "compromise", "pos": "noun", "gender": "m", "pair": null, "hint": "Cognate. Пойти́ на компроми́сс: to compromise."},
+    {"id": "s4u04w12", "ru": "отсро́чка", "en": "extension, postponement", "pos": "noun", "gender": "f", "pair": null, "hint": "From срок, a deadline, pushed away by от."},
+    {"id": "s4u04w13", "ru": "гара́нтия", "en": "guarantee", "pos": "noun", "gender": "f", "pair": null, "hint": "Cognate, with the stress on the second syllable."},
+    {"id": "s4u04w14", "ru": "при усло́вии, что", "en": "provided that, on condition that", "pos": "conj", "gender": null, "pair": null, "hint": "Усло́вие is a condition. A comma always stands before что."},
+    {"id": "s4u04w15", "ru": "несмотря́ на", "en": "despite", "pos": "prep", "gender": null, "pair": null, "hint": "Think of 'not looking at'. Always with the accusative."},
+    {"id": "s4u04w16", "ru": "вопреки́", "en": "contrary to, in defiance of", "pos": "prep", "gender": null, "pair": null, "hint": "Takes the dative: вопреки́ пра́вилам."},
+    {"id": "s4u04w17", "ru": "тем не ме́нее", "en": "nevertheless", "pos": "phrase", "gender": null, "pair": null, "hint": "Literally 'by that not less', very close to the English word."},
+    {"id": "s4u04w18", "ru": "зато́", "en": "but on the plus side", "pos": "conj", "gender": null, "pair": null, "hint": "Introduces the compensation: до́рого, зато́ бы́стро."},
+    {"id": "s4u04w19", "ru": "непрекло́нный", "en": "unyielding, adamant", "pos": "adj", "gender": null, "pair": null, "hint": "Not bending: the root is the same as in поклони́ться, to bow."},
+    {"id": "s4u04w20", "ru": "пойти́ навстре́чу", "en": "to be accommodating, to meet halfway", "pos": "phrase", "gender": null, "pair": "идти́ навстре́чу", "hint": "Takes the dative: пойти́ клие́нту навстре́чу."},
+    {"id": "s4u04w21", "ru": "торгова́ться", "en": "to haggle", "pos": "verb", "gender": null, "pair": null, "hint": "Торгова́ть is to trade. With ся you are fighting over the price."},
+    {"id": "s4u04w22", "ru": "отве́ргнуть", "en": "to reject", "pos": "verb", "gender": null, "pair": "отверга́ть", "hint": "Stronger and more formal than отказа́ться."},
+    {"id": "s4u04w23", "ru": "тре́бование", "en": "demand, requirement", "pos": "noun", "gender": "n", "pair": null, "hint": "From тре́бовать, to demand."},
+    {"id": "s4u04w24", "ru": "договорённость", "en": "arrangement, understanding", "pos": "noun", "gender": "f", "pair": null, "hint": "What exists after you договори́лись. It can be spoken; a догово́р is signed."}
+  ],
+  "sentences": [
+    {"id": "s4u04s01", "ru": "Несмотря́ на серьёзные возраже́ния, посре́дник убеди́л о́бе сто́роны подписа́ть догово́р.", "en": "Despite serious objections, the mediator convinced both sides to sign the contract.", "focus": "серьёзные возраже́ния", "distractors": ["серьёзных возраже́ний", "серьёзным возраже́ниям", "серьёзными возраже́ниями"]},
+    {"id": "s4u04s02", "ru": "Хотя́ наш до́вод был убеди́тельным, партнёры отве́ргли предложе́ние.", "en": "Although our argument was convincing, the partners rejected the offer.", "focus": "Хотя́", "distractors": ["Несмотря́ на", "Вопреки́", "При усло́вии"]},
+    {"id": "s4u04s03", "ru": "Мы пойдём вам навстре́чу при усло́вии, что вы дади́те гара́нтии.", "en": "We will meet you halfway provided that you give guarantees.", "focus": "при усло́вии", "distractors": ["при усло́вие", "при усло́вию", "при усло́вия"]},
+    {"id": "s4u04s04", "ru": "Вопреки́ всем ожида́ниям, непрекло́нный дире́ктор согласи́лся на отсро́чку.", "en": "Contrary to all expectations, the unyielding director agreed to an extension.", "focus": "всем ожида́ниям", "distractors": ["всех ожида́ний", "все ожида́ния", "все́ми ожида́ниями"]},
+    {"id": "s4u04s05", "ru": "Э́та сде́лка не принесёт нам вы́годы, зато́ укрепи́т на́шу репута́цию.", "en": "This deal won't bring us any profit, but it will strengthen our reputation.", "focus": "зато́", "distractors": ["что́бы", "вопреки́", "несмотря́ на"]},
+    {"id": "s4u04s06", "ru": "Он наста́ивал на ски́дке, несмотря́ на то что цена́ была́ справедли́вой.", "en": "He insisted on a discount, even though the price was fair.", "focus": "ски́дке", "distractors": ["ски́дку", "ски́дки", "ски́дкой"]},
+    {"id": "s4u04s07", "ru": "Перегово́ры зашли́ в тупи́к, тем не ме́нее никто́ не отказа́лся от компроми́сса.", "en": "The talks reached a deadlock; nevertheless, no one gave up on a compromise.", "focus": "тем не ме́нее", "distractors": ["при усло́вии", "несмотря́ на", "вопреки́"]},
+    {"id": "s4u04s08", "ru": "Е́сли вы усту́пите в цене́, мы при́мем остальны́е тре́бования.", "en": "If you give way on the price, we will accept the other demands.", "focus": "усту́пите", "distractors": ["усту́пит", "уступи́ть", "усту́пят"]},
+    {"id": "s4u04s09", "ru": "Мы гото́вы пойти́ на усту́пки, но то́лько в обме́н на предопла́ту.", "en": "We are ready to make concessions, but only in exchange for an advance payment.", "focus": "предопла́ту", "distractors": ["предопла́те", "предопла́ты", "предопла́той"]},
+    {"id": "s4u04s10", "ru": "Как бы вы ни торгова́лись, ни́же э́той цены́ мы не опу́стимся.", "en": "However much you haggle, we won't go below this price.", "focus": "ни", "distractors": ["не", "и", "ли"]},
+    {"id": "s4u04s11", "ru": "Взаимовы́годная договорённость возмо́жна при усло́вии по́лного дове́рия ме́жду сторона́ми.", "en": "A mutually beneficial arrangement is possible on condition of complete trust between the parties.", "focus": "по́лного дове́рия", "distractors": ["по́лное дове́рие", "по́лному дове́рию", "по́лным дове́рием"]},
+    {"id": "s4u04s12", "ru": "Несмотря́ на то что вре́мени почти́ не остава́лось, мы не при́няли пе́рвое предложе́ние.", "en": "Even though there was almost no time left, we did not accept the first offer.", "focus": "то", "distractors": ["э́то", "тем", "того́"]}
+  ],
+  "drills": [
+    {"id": "s4u04d1", "kind": "transformation", "instruction": "Compress the хотя́ clause into несмотря́ на plus a noun in the accusative.",
+     "model": {"cue": "Хотя́ шёл дождь, мы вы́шли.", "answer": "Несмотря́ на дождь, мы вы́шли."},
+     "items": [
+       {"cue": "Хотя́ цена́ высо́кая, мы согла́сны.", "answer": "Несмотря́ на высо́кую це́ну, мы согла́сны.", "distractors": ["Несмотря́ на высо́кая цена́, мы согла́сны.", "Несмотря́ на высо́кой цене́, мы согла́сны.", "Несмотря́ на высо́кой цены́, мы согла́сны."]},
+       {"cue": "Хотя́ бы́ли возраже́ния, они́ подписа́ли догово́р.", "answer": "Несмотря́ на возраже́ния, они́ подписа́ли догово́р.", "distractors": ["Несмотря́ на возраже́ний, они́ подписа́ли догово́р.", "Несмотря́ на возраже́ниях, они́ подписа́ли догово́р.", "Несмотря́ возраже́ния, они́ подписа́ли догово́р."]},
+       {"cue": "Хотя́ риск большо́й, он уве́рен.", "answer": "Несмотря́ на большо́й риск, он уве́рен.", "distractors": ["Несмотря́ на большо́м ри́ске, он уве́рен.", "Несмотря́ на большо́го ри́ска, он уве́рен.", "Несмотря́ большо́й риск, он уве́рен."]},
+       {"cue": "Хотя́ она́ си́льно уста́ла, она́ улыба́ется.", "answer": "Несмотря́ на си́льную уста́лость, она́ улыба́ется.", "distractors": ["Несмотря́ на си́льной уста́лости, она́ улыба́ется.", "Несмотря́ на си́льная уста́лость, она́ улыба́ется.", "Несмотря́ си́льную уста́лость, она́ улыба́ется."]},
+       {"cue": "Хотя́ пого́да плоха́я, рейс не отмени́ли.", "answer": "Несмотря́ на плоху́ю пого́ду, рейс не отмени́ли.", "distractors": ["Несмотря́ на плохо́й пого́де, рейс не отмени́ли.", "Несмотря́ на плоха́я пого́да, рейс не отмени́ли.", "Несмотря́ на плохо́й пого́ды, рейс не отмени́ли."]},
+       {"cue": "Хотя́ у нас бы́ли серьёзные разногла́сия, мы договори́лись.", "answer": "Несмотря́ на серьёзные разногла́сия, мы договори́лись.", "distractors": ["Несмотря́ на серьёзных разногла́сиях, мы договори́лись.", "Несмотря́ на серьёзных разногла́сий, мы договори́лись.", "Несмотря́ на серьёзным разногла́сиям, мы договори́лись."]}
+     ]},
+    {"id": "s4u04d2", "kind": "response", "instruction": "Say yes, but name your condition. Use при усло́вии, что and the future.",
+     "model": {"cue": "Вы согла́сны? (дать гара́нтию)", "answer": "Да, при усло́вии, что вы дади́те гара́нтию."},
+     "items": [
+       {"cue": "Вы подпи́шете догово́р? (сни́зить це́ну)", "answer": "Да, при усло́вии, что вы сни́зите це́ну.", "distractors": ["Да, при усло́вии, что вы сни́зить це́ну.", "Да, при усло́вие, что вы сни́зите це́ну.", "Да, при усло́вии, что вы снижа́ли це́ну."]},
+       {"cue": "Вы подождёте? (заплати́ть ава́нс)", "answer": "Да, при усло́вии, что вы запла́тите ава́нс.", "distractors": ["Да, при усло́вии, е́сли вы запла́тите ава́нс.", "Да, при усло́вии, что вы заплати́ть ава́нс.", "Да, при усло́вии, что вы плати́ли ава́нс."]},
+       {"cue": "Вы пойдёте навстре́чу? (соблюда́ть сро́ки)", "answer": "Да, при усло́вии, что вы бу́дете соблюда́ть сро́ки.", "distractors": ["Да, при усло́вии, что вы бу́дете соблюсти́ сро́ки.", "Да, при усло́вии, что вы соблюда́ть сро́ки.", "Да, при усло́вию, что вы бу́дете соблюда́ть сро́ки."]},
+       {"cue": "Вы отзовёте тре́бование? (извини́ться)", "answer": "Да, при усло́вии, что вы извини́тесь.", "distractors": ["Да, при усло́вии, что вы извини́ться.", "Да, при усло́вии, что вы извини́те.", "Да, при усло́вии, что вы извиня́лись."]},
+       {"cue": "Вы вернётесь за стол перегово́ров? (убра́ть журнали́стов)", "answer": "Да, при усло́вии, что вы уберёте журнали́стов.", "distractors": ["Да, при усло́вии, что вы убра́ть журнали́стов.", "Да, при усло́вия, что вы уберёте журнали́стов.", "Да, при усло́вии, что вы убира́ли журнали́стов."]},
+       {"cue": "Вы дади́те отсро́чку? (присла́ть отчёт)", "answer": "Да, при усло́вии, что вы пришлёте отчёт.", "distractors": ["Да, при усло́вии, е́сли вы пришлёте отчёт.", "Да, при усло́вии, что вы присла́ть отчёт.", "Да, при усло́вии, что вы присыла́ли отчёт."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u04i", "title": "Rooms with a leak", "setting": "Two trainees' café needs premises. The owner of an old building names his terms.",
+    "lines": [
+      {"speaker": "А", "ru": "Мои́ тре́бования просты́: опла́та за год вперёд и никаки́х ски́док.", "en": "My demands are simple: a year's payment in advance and no discounts."},
+      {"speaker": "Б", "ru": "Хотя́ помеще́ние нам нра́вится, плати́ть за год вперёд мы не гото́вы.", "en": "Although we like the premises, we are not prepared to pay a year in advance."},
+      {"speaker": "А", "ru": "Тогда́, бою́сь, сде́лки не бу́дет.", "en": "Then I'm afraid there will be no deal."},
+      {"speaker": "Б", "ru": "Подожди́те. Мы запла́тим за полго́да, но при усло́вии, что вы почи́ните кры́шу.", "en": "Wait. We'll pay for half a year, but on condition that you repair the roof."},
+      {"speaker": "А", "ru": "Кры́ша ста́рая, зато́ вид на парк прекра́сный.", "en": "The roof is old, but the view of the park is wonderful."},
+      {"speaker": "Б", "ru": "Несмотря́ на прекра́сный вид, вода́ ка́пает пря́мо на стол.", "en": "Despite the wonderful view, water is dripping right onto the table."},
+      {"speaker": "А", "ru": "Убеди́ли. Полго́да вперёд, а кры́шу я починю́ до пе́рвого числа́.", "en": "You've convinced me. Half a year in advance, and I'll repair the roof by the first of the month."},
+      {"speaker": "Б", "ru": "Договори́лись. И всё э́то мы запи́шем в догово́ре.", "en": "Agreed. And we'll put all of that in the contract."}
+    ],
+    "questions": [
+      {"q": "What does the owner ask for at first?", "choices": ["Payment for half a year", "A guarantee from the bank", "Payment for a whole year in advance"], "answer": 2},
+      {"q": "On what condition will the tenants pay for six months?", "choices": ["The roof is repaired", "The rent goes down", "They get the room facing the park"], "answer": 0},
+      {"q": "How does the owner first answer the complaint about the roof?", "choices": ["He offers a discount", "He praises the view", "He promises a new roof tomorrow"], "answer": 1}
+    ]
+  },
+  "operation": {
+    "id": "s4u04o", "title": "The price of a map", "setting": "An antique shop, a quarter of an hour before closing.",
+    "brief": "You need this old map today, and the dealer must not find out how badly. Give way on small things, and make him pay for every concession.",
+    "npc": {"name": "Арка́дий Льво́вич", "role": "Antique dealer"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "Ка́рта ре́дкая. Пятна́дцать ты́сяч, и ни рублём ме́ньше.", "en": "It's a rare map. Fifteen thousand, and not a rouble less.",
+       "replies": [
+         {"ru": "Хотя́ ка́рта интере́сная, цена́ мне ка́жется завы́шенной.", "en": "Although the map is interesting, the price seems too high to me.", "quality": "good", "feedback": "Concede first, object second. He stays friendly and the price is open again.", "next": "n2"},
+         {"ru": "Э́то до́рого.", "en": "That's expensive.", "quality": "ok", "feedback": "Clear, but every customer says it. It gives him nothing to answer.", "next": "n2"},
+         {"ru": "Беру́ за любы́е де́ньги, она́ мне нужна́ сего́дня!", "en": "I'll take it at any price, I need it today!", "quality": "bad", "feedback": "You have shown him your deadline and your wallet in one sentence.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Зато́ состоя́ние отли́чное, посмотри́те са́ми.", "en": "But the condition is excellent, see for yourself.",
+       "replies": [
+         {"ru": "Ну, не зна́ю.", "en": "Well, I don't know.", "quality": "ok", "feedback": "Doubt helps a little, a concrete до́вод would help more.", "next": "n4"},
+         {"ru": "Несмотря́ на отли́чным состоя́нием, оди́н у́гол по́рван.", "en": "Despite the excellent condition, one corner is torn.", "quality": "bad", "feedback": "Good point, wrong case. Несмотря́ на takes the accusative: на отли́чное состоя́ние.", "next": "n4"},
+         {"ru": "Несмотря́ на отли́чное состоя́ние, оди́н у́гол по́рван.", "en": "Despite the excellent condition, one corner is torn.", "quality": "good", "feedback": "You repeat his praise and then use it against the price.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Сего́дня? Тогда́ два́дцать. Сро́чность то́же сто́ит де́нег.", "en": "Today? Then twenty. Urgency costs money too.",
+       "replies": [
+         {"ru": "Не так уж и сро́чно. Могу́ подожда́ть до воскре́сной я́рмарки.", "en": "It isn't that urgent. I can wait for the Sunday fair.", "quality": "good", "feedback": "You have a rival seller and all the time in the world. The pressure is off you.", "next": "n4"},
+         {"ru": "Два́дцать? Э́то нече́стно.", "en": "Twenty? That's not fair.", "quality": "ok", "feedback": "True, but fairness is a weak argument in an antique shop.", "next": "n4"},
+         {"ru": "Пойми́те, за ней уже́ охо́тятся други́е лю́ди.", "en": "Please understand, other people are already hunting for it.", "quality": "bad", "feedback": "You have just raised the price and made the map much more interesting.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Ла́дно, поговори́м серьёзно. Ско́лько вы предлага́ете?", "en": "All right, let's talk seriously. How much are you offering?",
+       "replies": [
+         {"ru": "Де́сять, при усло́вии, что вы дади́те спра́вку о во́зрасте ка́рты.", "en": "Ten, provided that you give me a certificate of the map's age.", "quality": "good", "feedback": "A number with a condition. Now there are two things to trade instead of one.", "next": "n5"},
+         {"ru": "Пять, и скажи́те спаси́бо.", "en": "Five, and be grateful.", "quality": "bad", "feedback": "Скажи́те спаси́бо is what you say to someone you never want to deal with again.", "next": "n5"},
+         {"ru": "Де́сять.", "en": "Ten.", "quality": "ok", "feedback": "A fair start, but a bare number leaves you nothing else to trade.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "Двена́дцать, и э́то моё после́днее сло́во.", "en": "Twelve, and that is my final word.",
+       "replies": [
+         {"ru": "Ва́ше после́днее сло́во меня́ не интересу́ет.", "en": "Your final word doesn't interest me.", "quality": "bad", "feedback": "Grammatically perfect and rude. He may decide the shop is closed.", "next": "n6"},
+         {"ru": "Хорошо́, я уступлю́, но в обме́н на краси́вую ра́мку.", "en": "All right, I'll give way, but in exchange for a nice frame.", "quality": "good", "feedback": "You conceded on price and got something back. В обме́н на takes the accusative.", "next": "n6"},
+         {"ru": "Ну ла́дно, двена́дцать.", "en": "Oh, all right, twelve.", "quality": "ok", "feedback": "The deal is done, but you gave the last concession away for free.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "С ва́ми интере́сно торгова́ться. А заче́м вам и́менно э́та ка́рта?", "en": "It's interesting to haggle with you. But why do you need this particular map?",
+       "replies": [
+         {"ru": "В пода́рок дя́де. Он собира́ет ста́рые ка́рты.", "en": "As a present for my uncle. He collects old maps.", "quality": "good", "feedback": "Ordinary, warm and impossible to argue with.", "next": "END"},
+         {"ru": "Хотя́ э́то секре́т, на ней отме́чено ме́сто встре́чи.", "en": "Although it's a secret, the meeting place is marked on it.", "quality": "bad", "feedback": "A beautiful concessive clause. The secret, however, was the one thing not for sale.", "next": "END"},
+         {"ru": "Про́сто нра́вится.", "en": "I just like it.", "quality": "ok", "feedback": "Safe but thin, after such a serious fight over the price.", "next": "END"}
+       ]}
+    ]
+  }
+}

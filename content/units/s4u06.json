@@ -1,0 +1,145 @@
+{
+  "id": "s4u06", "stage": 4, "order": 6,
+  "title": "Rules of the house", "titleRu": "Вну́тренний распоря́док",
+  "goal": "Read and use official Russian: say what is required, permitted or forbidden without naming who decided.",
+  "briefing": {
+    "title": "Who made the rule? Nobody says",
+    "blocks": [
+      {"kind": "text", "text": "Official Russian hides the person behind the rule. It uses reflexive verbs (допуска́ется), neuter or agreeing short participles (запрещено́, запрещена́), and a third person plural with no они́. If someone has to obey, that person often stands in the dative: жильца́м сле́дует."},
+      {"kind": "table", "rows": [
+        ["meaning", "on the notice", "in the stairwell"],
+        ["forbidden", "Вход воспреща́ется.", "Сюда́ нельзя́."],
+        ["permitted", "Съёмка разрешена́.", "Снима́ть мо́жно."],
+        ["obliged", "Жильцы́ обя́заны соблюда́ть тишину́.", "Не шуми́те."],
+        ["advised", "Рекоменду́ется прийти́ зара́нее.", "Лу́чше прийти́ зара́нее."]
+      ]},
+      {"kind": "example", "ru": "У нас по́сле оди́ннадцати не шумя́т.", "en": "People do not make noise here after eleven."},
+      {"kind": "text", "text": "To quote the source of a rule, use согла́сно with the dative (согла́сно пра́вилам) or в соотве́тствии с with the instrumental (в соотве́тствии с пра́вилами)."},
+      {"kind": "tip", "text": "You will hear согла́сно with the genitive, even from people behind official desks. The standard form is the dative: согла́сно догово́ру. Getting it right makes you sound like the one who wrote the contract."}
+    ]
+  },
+  "words": [
+    {"id": "s4u06w01", "ru": "наруше́ние", "en": "violation, breach", "pos": "noun", "hint": "From нару́шить, to break a rule. The penalty is за наруше́ние.", "gender": "n", "pair": null},
+    {"id": "s4u06w02", "ru": "соблюда́ть", "en": "to observe, comply with", "pos": "verb", "hint": "Goes with rules, silence, a diet and a deadline.", "gender": null, "pair": "соблюсти́"},
+    {"id": "s4u06w03", "ru": "полномо́чия", "en": "powers, authority", "pos": "noun", "hint": "What an official has and likes to mention: превы́сить свои́ полномо́чия, to exceed one's authority.", "gender": "pl", "pair": null},
+    {"id": "s4u06w04", "ru": "жиле́ц", "en": "resident, tenant", "pos": "noun", "hint": "From жить. The е drops out: жильцы́, жильца́м.", "gender": "m", "pair": null},
+    {"id": "s4u06w05", "ru": "постановле́ние", "en": "resolution, official ruling", "pos": "noun", "hint": null, "gender": "n", "pair": null},
+    {"id": "s4u06w06", "ru": "запре́т", "en": "ban, prohibition", "pos": "noun", "hint": "Takes на plus accusative: запре́т на куре́ние.", "gender": "m", "pair": null},
+    {"id": "s4u06w07", "ru": "отве́тственность", "en": "responsibility, liability", "pos": "noun", "hint": "You carry it: нести́ отве́тственность за что-то.", "gender": "f", "pair": null},
+    {"id": "s4u06w08", "ru": "сле́дует", "en": "one should, it is proper to", "pos": "phrase", "hint": "Impersonal: dative person plus infinitive. Drier than ну́жно.", "gender": null, "pair": null},
+    {"id": "s4u06w09", "ru": "согла́сно", "en": "according to (a rule or document)", "pos": "prep", "hint": "Takes the dative: согла́сно пра́вилам.", "gender": null, "pair": null},
+    {"id": "s4u06w10", "ru": "в соотве́тствии с", "en": "in accordance with", "pos": "phrase", "hint": "Takes the instrumental: в соотве́тствии с догово́ром.", "gender": null, "pair": null},
+    {"id": "s4u06w11", "ru": "допуска́ться", "en": "to be permitted, admissible", "pos": "verb", "hint": "You meet it mostly as допуска́ется or не допуска́ется.", "gender": null, "pair": null},
+    {"id": "s4u06w12", "ru": "подлежа́ть", "en": "to be subject to", "pos": "verb", "hint": "Takes the dative of a noun: подлежи́т прове́рке, is subject to inspection.", "gender": null, "pair": null},
+    {"id": "s4u06w13", "ru": "иск", "en": "lawsuit, claim", "pos": "noun", "hint": "Related to иска́ть, to seek. You file one: пода́ть иск.", "gender": "m", "pair": null},
+    {"id": "s4u06w14", "ru": "судья́", "en": "judge, referee", "pos": "noun", "hint": "Ends in -я but is masculine by default. Also the referee at a match.", "gender": "m", "pair": null},
+    {"id": "s4u06w15", "ru": "со́бственник", "en": "owner, proprietor", "pos": "noun", "hint": "Legal word for whoever owns the flat, not the person renting it.", "gender": "m", "pair": null},
+    {"id": "s4u06w16", "ru": "проголосова́ть", "en": "to vote, cast a vote", "pos": "verb", "hint": "Built on го́лос, which means both voice and vote.", "gender": null, "pair": "голосова́ть"},
+    {"id": "s4u06w17", "ru": "обще́ственный поря́док", "en": "public order", "pos": "phrase", "hint": null, "gender": null, "pair": null},
+    {"id": "s4u06w18", "ru": "возмести́ть", "en": "to compensate, reimburse", "pos": "verb", "hint": "The object is the loss: возмести́ть расхо́ды, to reimburse expenses.", "gender": null, "pair": "возмеща́ть"},
+    {"id": "s4u06w19", "ru": "уще́рб", "en": "damage, loss", "pos": "noun", "hint": "Measured in money or reputation, not in broken bones.", "gender": "m", "pair": null},
+    {"id": "s4u06w20", "ru": "председа́тель", "en": "chair, chairperson", "pos": "noun", "hint": "Think of the person who sits in front: пе́ред and сиде́ть.", "gender": "m", "pair": null},
+    {"id": "s4u06w21", "ru": "вступи́ть в си́лу", "en": "to come into force", "pos": "phrase", "hint": "Literally to step into strength.", "gender": null, "pair": "вступа́ть в си́лу"},
+    {"id": "s4u06w22", "ru": "обжа́ловать", "en": "to appeal against", "pos": "verb", "hint": "Takes a direct object: обжа́ловать реше́ние. Same root as жа́лоба.", "gender": null, "pair": null},
+    {"id": "s4u06w23", "ru": "предусма́тривать", "en": "to provide for, stipulate", "pos": "verb", "hint": "What a contract does: догово́р предусма́тривает штраф.", "gender": null, "pair": "предусмотре́ть"},
+    {"id": "s4u06w24", "ru": "оштрафова́ть", "en": "to fine", "pos": "verb", "hint": "From штраф, a fine. The reason follows за plus accusative.", "gender": null, "pair": "штрафова́ть"}
+  ],
+  "sentences": [
+    {"id": "s4u06s01", "ru": "Согла́сно пра́вилам шуме́ть в до́ме по́сле оди́ннадцати ве́чера запрещено́.", "en": "According to the rules, making noise in the building after eleven at night is forbidden.", "focus": "пра́вилам", "distractors": ["пра́вил", "пра́вила", "пра́вилами"]},
+    {"id": "s4u06s02", "ru": "В подъе́зде не ку́рят: об э́том напи́сано на ка́ждом этаже́.", "en": "There is no smoking in the stairwell: it says so on every floor.", "focus": "ку́рят", "distractors": ["ку́рит", "кури́л", "куря́щие"]},
+    {"id": "s4u06s03", "ru": "Но́вое постановле́ние вступа́ет в си́лу с пе́рвого января́ сле́дующего го́да.", "en": "The new resolution comes into force on the first of January next year.", "focus": "си́лу", "distractors": ["си́ле", "си́лой", "си́лы"]},
+    {"id": "s4u06s04", "ru": "Жильца́м сле́дует предупрежда́ть сосе́дей о ремо́нте не поздне́е чем за неде́лю.", "en": "Residents should warn their neighbours about repairs at least a week in advance.", "focus": "Жильца́м", "distractors": ["Жильцы́", "Жильцо́в", "Жильца́ми"]},
+    {"id": "s4u06s05", "ru": "Э́то помеще́ние не подлежи́т прода́же, хотя́ со́бственник наста́ивает на сде́лке.", "en": "These premises may not be sold, although the owner insists on the deal.", "focus": "прода́же", "distractors": ["прода́жу", "прода́жи", "прода́жей"]},
+    {"id": "s4u06s06", "ru": "За наруше́ние тишины́ мо́гут оштрафова́ть да́же са́мого ве́жливого сосе́да.", "en": "Even the politest neighbour can be fined for making noise during quiet hours.", "focus": "наруше́ние", "distractors": ["наруше́нии", "наруше́нию", "наруше́нием"]},
+    {"id": "s4u06s07", "ru": "В соотве́тствии с догово́ром со́бственник обя́зан возмести́ть уще́рб в тече́ние ме́сяца.", "en": "In accordance with the contract, the owner must compensate for the damage within a month.", "focus": "догово́ром", "distractors": ["догово́ру", "догово́ра", "догово́ре"]},
+    {"id": "s4u06s08", "ru": "Вход в учрежде́ние без про́пуска не допуска́ется ни при каки́х обстоя́тельствах.", "en": "Entry to the institution without a pass is not permitted under any circumstances.", "focus": "не допуска́ется", "distractors": ["не допуска́ются", "не допуска́ешь", "не допуска́я"]},
+    {"id": "s4u06s09", "ru": "Отве́тственность за сохра́нность веще́й несёт не администра́ция, а сам посети́тель.", "en": "It is not the management but the visitor who is responsible for the safety of belongings.", "focus": "несёт", "distractors": ["ведёт", "везёт", "но́сит"]},
+    {"id": "s4u06s10", "ru": "В э́том до́ме при́нято здоро́ваться со все́ми, да́же с незнако́мыми людьми́.", "en": "In this building it is customary to greet everyone, even strangers.", "focus": "при́нято", "distractors": ["при́нят", "при́няли", "принима́ет"]},
+    {"id": "s4u06s11", "ru": "Жильцы́ почти́ единогла́сно проголосова́ли про́тив запре́та на велосипе́ды в подъе́зде.", "en": "The residents voted almost unanimously against the ban on bicycles in the stairwell.", "focus": "запре́та", "distractors": ["запре́ту", "запре́т", "запре́том"]},
+    {"id": "s4u06s12", "ru": "Догово́ром аре́нды предусмо́трены штра́фы за ка́ждый день заде́ржки опла́ты.", "en": "The lease provides for fines for every day the payment is late.", "focus": "предусмо́трены", "distractors": ["предусмо́трен", "предусмо́трено", "предусмо́трена"]}
+  ],
+  "drills": [
+    {"id": "s4u06d1", "kind": "transformation", "instruction": "Turn the warning into a notice: a noun plus запрещён, запрещена́, запрещено́ or запрещены́.",
+     "model": {"cue": "Сюда́ нельзя́ входи́ть.", "answer": "Вход запрещён."},
+     "items": [
+       {"cue": "Здесь нельзя́ кури́ть.", "answer": "Куре́ние запрещено́.", "distractors": ["Куре́ние запрещён.", "Куре́ние запрещена́.", "Куре́ние запрещены́."]},
+       {"cue": "Здесь нельзя́ фотографи́ровать.", "answer": "Фотосъёмка запрещена́.", "distractors": ["Фотосъёмка запрещено́.", "Фотосъёмка запрещён.", "Фотосъёмка запрещены́."]},
+       {"cue": "Здесь нельзя́ купа́ться.", "answer": "Купа́ние запрещено́.", "distractors": ["Купа́ние запрещена́.", "Купа́ние запрещены́.", "Купа́ние запрещён."]},
+       {"cue": "Здесь нельзя́ ста́вить маши́ну.", "answer": "Стоя́нка запрещена́.", "distractors": ["Стоя́нка запрещён.", "Стоя́нка запрещено́.", "Стоя́нку запрещена́."]},
+       {"cue": "Здесь нельзя́ проходи́ть.", "answer": "Прохо́д запрещён.", "distractors": ["Прохо́д запрещено́.", "Прохо́да запрещён.", "Прохо́д запрещена́."]},
+       {"cue": "Здесь нельзя́ разгова́ривать.", "answer": "Разгово́ры запрещены́.", "distractors": ["Разгово́ры запрещено́.", "Разгово́ры запрещён.", "Разгово́ров запрещены́."]}
+     ]},
+    {"id": "s4u06d2", "kind": "substitution", "instruction": "Say who should do it: the person goes in the dative before сле́дует.",
+     "model": {"cue": "жильцы́, соблюда́ть тишину́", "answer": "Жильца́м сле́дует соблюда́ть тишину́."},
+     "items": [
+       {"cue": "со́бственник, возмести́ть уще́рб", "answer": "Со́бственнику сле́дует возмести́ть уще́рб.", "distractors": ["Со́бственник сле́дует возмести́ть уще́рб.", "Со́бственника сле́дует возмести́ть уще́рб.", "Со́бственнику сле́дует возмести́т уще́рб."]},
+       {"cue": "председа́тель, подписа́ть протоко́л", "answer": "Председа́телю сле́дует подписа́ть протоко́л.", "distractors": ["Председа́тель сле́дует подписа́ть протоко́л.", "Председа́телю сле́дует подпи́шет протоко́л.", "Председа́телем сле́дует подписа́ть протоко́л."]},
+       {"cue": "посети́тели, предъяви́ть про́пуск", "answer": "Посети́телям сле́дует предъяви́ть про́пуск.", "distractors": ["Посети́тели сле́дуют предъяви́ть про́пуск.", "Посети́телей сле́дует предъяви́ть про́пуск.", "Посети́телям сле́дуют предъяви́ть про́пуск."]},
+       {"cue": "учрежде́ние, отве́тить на жа́лобу", "answer": "Учрежде́нию сле́дует отве́тить на жа́лобу.", "distractors": ["Учрежде́ние сле́дует отве́тить на жа́лобу.", "Учрежде́нию сле́дует отве́тит на жа́лобу.", "Учрежде́нием сле́дует отве́тить на жа́лобу."]},
+       {"cue": "судья́, огласи́ть реше́ние", "answer": "Судье́ сле́дует огласи́ть реше́ние.", "distractors": ["Судья́ сле́дует огласи́ть реше́ние.", "Судью́ сле́дует огласи́ть реше́ние.", "Судье́ сле́дует огласи́т реше́ние."]},
+       {"cue": "свиде́тели, яви́ться в суд", "answer": "Свиде́телям сле́дует яви́ться в суд.", "distractors": ["Свиде́тели сле́дуют яви́ться в суд.", "Свиде́телям сле́дует я́вятся в суд.", "Свиде́телями сле́дует яви́ться в суд."]}
+     ]}
+  ],
+  "intercept": {
+    "id": "s4u06i", "title": "First item on the agenda", "setting": "A residents' meeting on the ground floor, ten past seven in the evening.",
+    "lines": [
+      {"speaker": "Председа́тель", "ru": "Начнём. Пе́рвый вопро́с: жа́лоба на шум в три́дцать второ́й кварти́ре.", "en": "Let us begin. First item: a complaint about noise in flat thirty-two."},
+      {"speaker": "Ли́дия", "ru": "Э́то ко мне. Я репети́рую на виолонче́ли, но то́лько до девяти́.", "en": "That is about me. I practise the cello, but only until nine."},
+      {"speaker": "Оле́г", "ru": "Согла́сно пра́вилам шуме́ть запрещено́ по́сле оди́ннадцати. Наруше́ния нет.", "en": "According to the rules, noise is forbidden after eleven. There is no violation."},
+      {"speaker": "Председа́тель", "ru": "Тогда́ почему́ здесь напи́сано, что му́зыка слышна́ в по́лночь?", "en": "Then why does it say here that the music can be heard at midnight?"},
+      {"speaker": "Ли́дия", "ru": "В по́лночь я уже́ сплю. И по́дписи под жа́лобой, ме́жду про́чим, нет.", "en": "At midnight I am already asleep. And there is no signature on the complaint, by the way."},
+      {"speaker": "Председа́тель", "ru": "Зато́ ука́зано то́чное назва́ние сона́ты. А́втор я́вно разбира́ется в му́зыке.", "en": "But it gives the exact name of the sonata. The author clearly knows music."},
+      {"speaker": "Ли́дия", "ru": "Оле́г, а ведь вы то́же игра́ете на виолонче́ли?", "en": "Oleg, you play the cello too, don't you?"},
+      {"speaker": "Оле́г", "ru": "Предлага́ю перейти́ ко второ́му вопро́су.", "en": "I propose we move on to the second item."}
+    ],
+    "questions": [
+      {"q": "Why is Lidia not breaking the rules?", "choices": ["She stops before the quiet hours begin", "She has special permission", "The rules are no longer in force"], "answer": 0},
+      {"q": "What is odd about the complaint?", "choices": ["It arrived twice", "It has no signature but names the sonata", "It is about the wrong building"], "answer": 1},
+      {"q": "How does Oleg react to the last question?", "choices": ["He admits it", "He calls for a vote", "He changes the subject"], "answer": 2}
+    ]
+  },
+  "operation": {
+    "id": "s4u06o", "title": "A complaint has been received", "setting": "Your rented flat, early evening. The chair of the residents' association is at the door.",
+    "brief": "Somebody saw you photographing the courtyard. Stay calm, match his official tone, and leave him with nothing to investigate.",
+    "npc": {"name": "Вади́м Льво́вич", "role": "Chair of the residents' association"},
+    "start": "n1",
+    "nodes": [
+      {"id": "n1", "ru": "До́брый ве́чер. На вас поступи́ла жа́лоба: вы фотографи́ровали двор.", "en": "Good evening. We have received a complaint about you: you were photographing the courtyard.",
+       "replies": [
+         {"ru": "До́брый ве́чер. Да, я снима́ю ста́рые фаса́ды. Ра́зве э́то запрещено́?", "en": "Good evening. Yes, I photograph old façades. Is that forbidden?", "quality": "good", "feedback": "Calm and open. The impersonal запрещено́ hands the question back to the rules.", "next": "n2"},
+         {"ru": "А кто, интере́сно, жа́луется?", "en": "And who is complaining, I wonder?", "quality": "ok", "feedback": "Natural, but it sounds defensive and explains nothing.", "next": "n2"},
+         {"ru": "Вы не име́ете пра́ва меня́ допра́шивать.", "en": "You have no right to interrogate me.", "quality": "bad", "feedback": "Correct Russian, far too sharp. A neighbour with a question has become a man with a suspicion.", "next": "n3"}
+       ]},
+      {"id": "n2", "ru": "Съёмка не запрещена́, но о ней при́нято предупрежда́ть. Для чего́ вам фотогра́фии?", "en": "Taking pictures is not forbidden, but it is customary to give notice. What do you need the photographs for?",
+       "replies": [
+         {"ru": "Для рабо́ты.", "en": "For work.", "quality": "ok", "feedback": "True to your cover, but so short that it invites another question.", "next": "n4"},
+         {"ru": "Э́то секре́тная рабо́та.", "en": "It is secret work.", "quality": "bad", "feedback": "The one adjective you should never volunteer.", "next": "n3"},
+         {"ru": "Для статьи́ об архитекту́ре. В сле́дующий раз обяза́тельно предупрежу́ жильцо́в.", "en": "For an article on architecture. Next time I will be sure to warn the residents.", "quality": "good", "feedback": "A dull reason and respect for custom: при́нято has been heard and answered.", "next": "n4"}
+       ]},
+      {"id": "n3", "ru": "Как председа́тель я обя́зан во всём разобра́ться. У вас есть догово́р аре́нды?", "en": "As chair I am obliged to look into everything. Do you have a lease?",
+       "replies": [
+         {"ru": "Коне́чно, вот он. Мне сле́довало предупреди́ть вас зара́нее.", "en": "Of course, here it is. I should have let you know in advance.", "quality": "good", "feedback": "Мне сле́довало is a graceful official apology. The temperature drops at once.", "next": "n4"},
+         {"ru": "Догово́ра нет, я здесь случа́йно.", "en": "There is no lease, I am here by chance.", "quality": "bad", "feedback": "You opened the door in slippers. Nobody lives somewhere by chance.", "next": "n4"},
+         {"ru": "Есть. Пото́м покажу́.", "en": "I do. I will show you later.", "quality": "ok", "feedback": "Not a lie, but later is a word that worries people with clipboards.", "next": "n4"}
+       ]},
+      {"id": "n4", "ru": "Напомина́ю: за любо́й уще́рб отвеча́ет жиле́ц. Вы чита́ли э́тот пункт?", "en": "Let me remind you: the tenant is liable for any damage. Have you read that clause?",
+       "replies": [
+         {"ru": "Да, согла́сно догово́ра я отвеча́ю за всё.", "en": "Yes, according to the contract I am responsible for everything.", "quality": "bad", "feedback": "Согла́сно takes the dative: согла́сно догово́ру. And 'everything' is a generous promise.", "next": "n5"},
+         {"ru": "Да, в соотве́тствии с догово́ром я несу́ отве́тственность за кварти́ру.", "en": "Yes, in accordance with the contract I am responsible for the flat.", "quality": "good", "feedback": "Instrumental after в соотве́тствии с, and the set phrase нести́ отве́тственность. He nods like a man reading his own notice.", "next": "n5"},
+         {"ru": "Ка́жется, да. Там мно́го пу́нктов.", "en": "I think so. There are a lot of clauses.", "quality": "ok", "feedback": "Human and believable, though a careful tenant would sound surer.", "next": "n5"}
+       ]},
+      {"id": "n5", "ru": "И после́днее. В суббо́ту собра́ние: голосу́ем за но́вые пра́вила.", "en": "One last thing. There is a meeting on Saturday: we are voting on the new rules.",
+       "replies": [
+         {"ru": "Постара́юсь прийти́, е́сли не бу́дет рабо́ты.", "en": "I will try to come, if there is no work.", "quality": "ok", "feedback": "Polite, slightly evasive. He will write a question mark next to your flat.", "next": "n6"},
+         {"ru": "Спаси́бо, приду́. А мо́жно зара́нее прочита́ть прое́кт?", "en": "Thank you, I will come. Could I read the draft in advance?", "quality": "good", "feedback": "Someone who wants to read the draft is his favourite kind of neighbour.", "next": "n6"},
+         {"ru": "Я здесь не живу́, мне всё равно́.", "en": "I do not live here, I do not care.", "quality": "bad", "feedback": "You have just been discussing your own lease. The story now contradicts itself.", "next": "n6"}
+       ]},
+      {"id": "n6", "ru": "Вот прое́кт. Пункт седьмо́й: посторо́нним вход во двор воспреща́ется. Что ска́жете?", "en": "Here is the draft. Clause seven: outsiders are forbidden to enter the courtyard. What do you say?",
+       "replies": [
+         {"ru": "А е́сли посторо́нний уже́ живёт в до́ме?", "en": "And what if the outsider already lives in the building?", "quality": "bad", "feedback": "A fine joke for anyone else. In your position it is a confession.", "next": "END"},
+         {"ru": "Норма́льно, мне подхо́дит.", "en": "Fine, that works for me.", "quality": "ok", "feedback": "Safe, but casual for a man quoting clause numbers, and your visitors are now outsiders.", "next": "END"},
+         {"ru": "Разу́мно. Но сле́дует указа́ть, что го́сти допуска́ются.", "en": "Reasonable. But it should be stated that guests are permitted.", "quality": "good", "feedback": "Impersonal, helpful, and your contact can still come to tea.", "next": "END"}
+       ]}
+    ]
+  }
+}

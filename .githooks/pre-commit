@@ -1,0 +1,8 @@
+#!/bin/sh
+# Refuse commits that are not recorded under the owner's account.
+for who in "$(git var GIT_AUTHOR_IDENT)" "$(git var GIT_COMMITTER_IDENT)"; do
+  case "$who" in
+    "Ahmad Nasser <111495732+AhmadNasserx@users.noreply.github.com>"*) ;;
+    *) echo "Commit refused, wrong identity: ${who%>*}>" >&2; exit 1 ;;
+  esac
+done
