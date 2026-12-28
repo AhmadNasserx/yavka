@@ -219,10 +219,12 @@ fun StampMark(
     modifier: Modifier = Modifier,
     color: Color = Lg.colors.red,
     tilt: Float = -7f,
+    backing: Color = Color.Transparent,
 ) {
     Box(
         modifier = modifier
             .rotate(tilt)
+            .background(backing, Lg.shape.small)
             .border(2.5.dp, color, Lg.shape.small)
             .padding(5.dp)
             .border(1.dp, color, Lg.shape.small)
