@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -100,7 +101,7 @@ private fun SessionFrame(ui: SessionUi, vm: SessionViewModel, onClose: () -> Uni
             }
         },
     ) { padding ->
-        Column(modifier = Modifier.fillMaxSize().padding(padding)) {
+        Column(modifier = Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding)) {
             SessionTopBar(ui = ui, showProgress = ui.phase == Phase.RUNNING, onClose = onClose)
             Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
                 when (ui.phase) {

@@ -1,11 +1,9 @@
 package app.legenda.feature.home
 
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBars
-import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.runtime.CompositionLocalProvider
@@ -62,7 +60,7 @@ fun MainScreen(initialTab: Int, navigate: Navigate) {
                 modifier = Modifier
                     .fillMaxSize()
                     .padding(padding)
-                    .windowInsetsPadding(WindowInsets.statusBars),
+                    .consumeWindowInsets(padding),
             ) {
                 when (tab) {
                     TAB_ROUTE -> RouteTab(
