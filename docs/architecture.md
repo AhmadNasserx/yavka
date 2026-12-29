@@ -1,6 +1,6 @@
 # Yavka: architecture and contracts
 
-Native Android, Kotlin, Jetpack Compose, Glance widgets. Offline: no account, no network, no analytics.
+Native Android, Kotlin, Jetpack Compose, Glance widgets; an iPhone version is in progress, shared through Kotlin Multiplatform (see [iPhone](#iphone)). Offline: no account, no network, no analytics.
 applicationId `app.yavka` (code packages stay under `app.legenda`), display name "Yavka", minSdk 26, compileSdk 37, targetSdk 36, Java 17 bytecode, version 1.0.0.
 
 ## Toolchain (pin exactly, version catalog `gradle/libs.versions.toml`)
@@ -9,20 +9,32 @@ Gradle 9.9.4 wrapper, AGP 9.5.3 (built-in Kotlin: do NOT apply org.jetbrains.kot
 ## Modules
 | Module | Kind | Package | Contains |
 |---|---|---|---|
-| :core:engine | Kotlin JVM | app.legenda.core.engine | models, FSRS, session builder, answer checking, progress rules, routes. Pure, unit tested |
+| :core:engine | Kotlin Multiplatform (JVM, iOS) | app.legenda.core.engine | models, FSRS, session builder, answer checking, progress rules, routes. Pure, unit tested, in `commonMain` |
 | :core:data | Android lib | app.legenda.core.data | content loading, Room, DataStore, repositories, `AppGraph` |
 | :core:audio | Android lib | app.legenda.core.audio | text to speech, radio static, speech recognition, recorder, sound effects, haptics |
-| :core:design | Android lib + Compose | app.legenda.core.design | theme, fonts, components, art, Cyrillic keyboard |
-| :feature:home | Android lib + Compose | app.legenda.feature.home | onboarding, route map, practice hub, archive, file (profile), settings, methods, matchbox album |
+| :core:design | KMP library + Compose (Android, iOS) | app.legenda.core.design | theme, components, art, Cyrillic keyboard in `commonMain`; fonts, reduce motion and day names as `expect`/`actual` |
+| :feature:home | KMP library + Compose (Android, iOS) | app.legenda.feature.home | onboarding, route map, practice hub, archive, file (profile), settings, methods, matchbox album; screens move to `commonMain` one by one |
 | :feature:session | Android lib + Compose | app.legenda.feature.session | exercise player, briefing, debrief |
 | :feature:games | Android lib + Compose | app.legenda.feature.games | cipher (alphabet), numbers station, Kim's tray |
 | :feature:field | Android lib + Compose | app.legenda.feature.field | operation, intercept, shadowing, legend builder and islands |
 | :widget | Android lib | app.legenda.widget | Glance widgets, reminders, workers |
+| :shared | KMP framework, iOS only (static `YavkaShared`) + Compose | app.legenda.shared | the iPhone entry point: `MainViewController`, loading `legend.json`, the cover step |
 | :app | Android app | app.legenda | MainActivity, NavHost, icon, manifest |
 
-Dependencies: engine <- data, audio, design <- feature:*, widget <- app. Features never depend on each other. Features depend on engine, data, audio, design. Course files live in `content/` at the repo root and are added as an assets source directory of :core:data (`units/…`, `extras/…`, `index.json`).
+Dependencies: engine <- data, audio, design <- feature:*, widget <- app. Features never depend on each other. Features depend on engine, data, audio, design. `:shared` depends on engine, design and feature:home only, and has no Android target. Course files live in `content/` at the repo root and are added as an assets source directory of :core:data (`units/…`, `extras/…`, `index.json`).
 
 Build only through `bash tools/gw.sh <tasks>` (serialises concurrent builds). Build your own module, never the whole project, unless you are the integrator.
+
+## iPhone
+The iPhone version is in progress. It shares code with the Android app through Kotlin Multiplatform and draws the shared screens with Compose Multiplatform. Only the cover step exists on iPhone so far: the app opens on that screen, and the intro, personal details and decode quiz are not built for iOS yet.
+
+- **Shared:** the `commonMain` code of `:core:engine` (models, scheduling, sessions, answer checking, progress rules, routes), the `commonMain` code of `:core:design` (theme, components, art) and the iOS-capable parts of `:feature:home`.
+- **Still Android only:** speech, speech recognition, storage (Room and DataStore), reminders, widgets, sound effects and haptics, and every screen that has not moved to `commonMain` yet (session, games, field, most of home).
+- **expect/actual in :core:design:** fonts, reduce motion and day names. The Android actuals stay in `androidMain`; the iOS actuals are in `iosMain`.
+- **Fonts and legend:** the iPhone app reads `rubik.ttf`, `oswald.ttf` and `marck_script.ttf` from the app bundle, from the same files as Android (`core/design/src/androidMain/res/font`). `legend.json` (from `content/extras/legend.json`) is copied to the root of the app bundle and read once by `:shared` as UTF-8, decoded with the same `Json { ignoreUnknownKeys = true }` as `:core:data`. A missing or damaged file shows a message on screen.
+- **Moving a screen:** a new screen moves from `androidMain` to `commonMain` in `:feature:home` or `:core:design`, then gets an entry in `:shared`. Nothing else changes on the Android side.
+- **Building:** on a Mac with Xcode, open `iosApp/iosApp.xcodeproj` and press Run. The Run Script phase builds the framework with `./gradlew :shared:embedAndSignAppleFrameworkForXcode`. Without a Mac, the GitHub workflow `.github/workflows/ios.yml` builds the simulator and device apps and uploads them as artifacts. The Kotlin/Native iOS toolchain is large, so compiling `:shared` for the iOS targets is done on a Mac or by the workflow, not on a Windows machine.
+- **Details:** [`iosApp/README.md`](../iosApp/README.md) covers the Xcode project, the UI tests and the artifacts.
 
 ## Contracts: :core:engine (create exactly; bodies implemented by the module owner)
 ```kotlin

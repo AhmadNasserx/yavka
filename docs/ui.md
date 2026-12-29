@@ -22,7 +22,7 @@ Meaning is fixed: primary = action and selection, black with a red printed edge.
 Stage line colours (light / dark): 1 #CB351D/#F0705A, 2 #E0A012/#F5C54A, 3 #1C1C20/#F1F1EE, 4 #24489E/#86A8F0, 5 #8B1E4E/#E07FA8.
 
 ## Type
-Fonts in :core:design res/font: `rubik.ttf` (variable), `oswald.ttf` (variable), `marck_script.ttf`; sources are in docs/fonts-src (all SIL OFL; ship the licence note in Settings > About).
+Fonts in `core/design/src/androidMain/res/font`: `rubik.ttf` (variable), `oswald.ttf` (variable), `marck_script.ttf`. The iPhone app reads the same files from its bundle. Sources are in docs/fonts-src (all SIL OFL; ship the licence note in Settings > About).
 poster Oswald 600 40/42sp; title Oswald 600 28/32; heading Rubik 600 19/25; body Rubik 400 16/24; bodyStrong Rubik 600 16/24; label Rubik 500 14/20; small Rubik 400 13/18; russianHero Rubik 500 34/44; russian Rubik 500 22/32; cursive Marck Script 34/44 (always strip stress marks). Russian words of the course are always in Rubik so stress marks sit correctly.
 
 ## Shape, space, touch

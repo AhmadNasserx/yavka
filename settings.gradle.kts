@@ -23,6 +23,7 @@ dependencyResolutionManagement {
 rootProject.name = "Yavka"
 
 include(":app")
+include(":shared")
 include(":widget")
 include(":core:engine")
 include(":core:data")

@@ -11,6 +11,8 @@
 
 Yavka (Явка, a secret meeting place) is an Android app that teaches Russian as spy training. You get a cover identity, a raven named Voron as your handler, and a course that runs from your first letter to C1.
 
+An iPhone version is in progress, and so far it has only the cover screen.
+
 It works offline, with no account, no network access and no analytics.
 
 ## Inside the app
@@ -70,10 +72,16 @@ Spoken Russian comes from the phone's own text-to-speech. If the Russian voice i
 Run the tests and check the course files:
 
 ```sh
-./gradlew testDebugUnitTest :core:engine:test
+./gradlew testDebugUnitTest :core:engine:jvmTest :core:design:testAndroidHostTest :feature:home:testAndroidHostTest
 python tools/validate_content.py
 python tools/validate_extras.py
 ```
+
+## Downloads
+
+The GitHub Actions runs keep the builds as artifacts: `Yavka-android` (APK), `Yavka-iphone-unsigned` (IPA) and `Yavka-iphone-simulator` (ZIP). Get them from the **Actions** tab, in the run's **Artifacts** list. For the iPhone files, see [docs/install-iphone.md](docs/install-iphone.md).
+
+An APK from GitHub is signed with a different key than one you build on your own computer, so Android will not install one over the other. Uninstall the copy you have first; that deletes your progress.
 
 ## How the code is laid out
 
@@ -88,6 +96,8 @@ Kotlin and Jetpack Compose, with Glance for the widgets, Room and DataStore for 
 | `core/design` | Theme, components, poster art and Voron |
 | `feature/*` | Home, lessons, games and field work |
 | `widget` | Home screen widgets and reminders |
+| `shared` | The iPhone entry point, a Kotlin framework that draws the shared Compose screens |
+| `iosApp` | The SwiftUI shell and UI tests for iPhone |
 | `content` | The whole course as JSON |
 
 The app was first called Legenda, so the code packages are still named `app.legenda`.

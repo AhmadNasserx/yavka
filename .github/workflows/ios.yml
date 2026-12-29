@@ -1,0 +1,248 @@
+name: iOS
+
+on:
+  push:
+    branches:
+      - ios
+    paths:
+      - "shared/**"
+      - "iosApp/**"
+      - "core/engine/**"
+      - "core/design/**"
+      - "feature/home/**"
+      - "content/extras/legend.json"
+      - "gradle/**"
+      - "gradlew"
+      - "gradlew.bat"
+      - "build.gradle.kts"
+      - "settings.gradle.kts"
+      - "gradle.properties"
+      - ".github/workflows/ios.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ios:
+    name: iPhone build, cover screen test and downloads
+    # xcode-27 is the runner label for the arm64 image whose Xcode (27.x) matches Kotlin 2.5.0.
+    runs-on: xcode-27
+    timeout-minutes: 60
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Cache the Kotlin/Native toolchain
+        uses: actions/cache@v6
+        with:
+          path: ~/.konan
+          key: konan-${{ runner.os }}-${{ hashFiles('gradle/libs.versions.toml', '**/*.gradle.kts') }}
+
+      - name: Make sure gradlew is executable
+        run: |
+          git ls-files -s gradlew
+          test -x gradlew || chmod +x gradlew
+
+      - name: Check the Android SDK has platform 37
+        run: |
+          set -euo pipefail
+          : "${ANDROID_HOME:?ANDROID_HOME is not set on this image}"
+          if ls -d "$ANDROID_HOME"/platforms/android-37* >/dev/null 2>&1; then
+            echo "Platform 37 is installed"
+          else
+            echo "Platform 37 is missing, installing it"
+            set +o pipefail
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null
+            set -o pipefail
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37"
+          fi
+
+      - name: Run the core engine tests on the simulator target
+        run: ./gradlew :core:engine:iosSimulatorArm64Test
+
+      - name: Show the toolchain
+        run: |
+          xcodebuild -version
+          xcrun simctl list runtimes
+          java -version
+
+      - name: Pick and boot an iPhone simulator
+        id: sim
+        run: |
+          set -euo pipefail
+          UDID=$(python3 iosApp/scripts/pick-simulator.py)
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+
+      - name: Build and run the UI tests
+        id: test
+        run: |
+          set -o pipefail
+          xcodebuild test \
+            -project iosApp/iosApp.xcodeproj \
+            -scheme iosApp \
+            -destination "platform=iOS Simulator,id=${UDID}" \
+            -derivedDataPath "${RUNNER_TEMP}/derived-sim" \
+            -resultBundlePath "${RUNNER_TEMP}/ios-ui-tests.xcresult" \
+            CODE_SIGNING_ALLOWED=NO \
+            2>&1 | tee "${RUNNER_TEMP}/xcodebuild.log"
+
+      # Everything from here to the uploads runs only when the UI tests passed.
+      - name: Build the unsigned device app
+        id: device
+        if: steps.test.outcome == 'success'
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -project iosApp/iosApp.xcodeproj \
+            -scheme iosApp \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "${RUNNER_TEMP}/derived-device" \
+            CODE_SIGNING_ALLOWED=NO \
+            2>&1 | tee "${RUNNER_TEMP}/xcodebuild-device.log"
+
+      - name: Package the device app as an unsigned IPA
+        if: steps.test.outcome == 'success'
+        run: |
+          set -euo pipefail
+          APP="${RUNNER_TEMP}/derived-device/Build/Products/Release-iphoneos/Yavka.app"
+          test -d "$APP" || { echo "Device app not found at $APP"; exit 1; }
+          VERSION=$(xcodebuild -project iosApp/iosApp.xcodeproj -scheme iosApp -configuration Release -showBuildSettings | awk '/ MARKETING_VERSION = /{print $3; exit}')
+          test -n "$VERSION" || { echo "MARKETING_VERSION was not found"; exit 1; }
+          for f in rubik.ttf oswald.ttf marck_script.ttf legend.json; do
+            test -f "$APP/$f" || { echo "$f is missing from the app bundle"; exit 1; }
+          done
+          ARCHS=$(lipo -archs "$APP/Yavka")
+          case " $ARCHS " in
+            *" arm64 "*) ;;
+            *) echo "The binary has no arm64 slice, found: $ARCHS"; exit 1 ;;
+          esac
+          STAGE="${RUNNER_TEMP}/ipa-stage"
+          OUT="${RUNNER_TEMP}/ipa-out"
+          rm -rf "$STAGE" "$OUT"
+          mkdir -p "$STAGE/Payload" "$OUT"
+          cp -R "$APP" "$STAGE/Payload/"
+          IPA="$OUT/Yavka-${VERSION}-iphone-unsigned.ipa"
+          ditto -c -k --sequesterRsrc --keepParent "$STAGE/Payload" "$IPA"
+          unzip -l "$IPA" > "${RUNNER_TEMP}/ipa-listing.txt"
+          for f in rubik.ttf oswald.ttf marck_script.ttf legend.json; do
+            grep -q "Payload/Yavka.app/$f\$" "${RUNNER_TEMP}/ipa-listing.txt" || { echo "$f is missing from the IPA"; exit 1; }
+          done
+          echo "Packaged $(basename "$IPA"), binary architectures: $ARCHS"
+
+      - name: Zip the simulator app
+        if: steps.test.outcome == 'success'
+        run: |
+          set -euo pipefail
+          SIM_APP="${RUNNER_TEMP}/derived-sim/Build/Products/Debug-iphonesimulator/Yavka.app"
+          test -d "$SIM_APP" || { echo "Simulator app not found at $SIM_APP"; exit 1; }
+          VERSION=$(xcodebuild -project iosApp/iosApp.xcodeproj -scheme iosApp -configuration Debug -showBuildSettings | awk '/ MARKETING_VERSION = /{print $3; exit}')
+          test -n "$VERSION" || { echo "MARKETING_VERSION was not found"; exit 1; }
+          OUT="${RUNNER_TEMP}/sim-out"
+          rm -rf "$OUT"
+          mkdir -p "$OUT"
+          ditto -c -k --sequesterRsrc --keepParent "$SIM_APP" "$OUT/Yavka-${VERSION}-iphone-simulator.zip"
+          echo "Zipped Yavka-${VERSION}-iphone-simulator.zip"
+
+      - name: Upload the unsigned IPA
+        if: steps.test.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: Yavka-iphone-unsigned
+          path: ${{ runner.temp }}/ipa-out/*.ipa
+          retention-days: 90
+          if-no-files-found: error
+
+      - name: Upload the simulator app
+        if: steps.test.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: Yavka-iphone-simulator
+          path: ${{ runner.temp }}/sim-out/*.zip
+          retention-days: 90
+          if-no-files-found: error
+
+      # Non-fatal: a missing app or a failed build must not hide the error from the test step.
+      - name: Capture the app in light and dark appearance
+        if: always() && steps.sim.outcome == 'success'
+        continue-on-error: true
+        run: |
+          mkdir -p "${RUNNER_TEMP}/screens"
+          xcrun simctl ui "$UDID" appearance light
+          if xcrun simctl launch --terminate-running-process "$UDID" app.yavka; then
+            sleep 15
+            xcrun simctl io "$UDID" screenshot "${RUNNER_TEMP}/screens/app-light.png" \
+              || echo "Could not take the light screenshot"
+          else
+            echo "Could not launch app.yavka in light mode; the app may not have been installed"
+          fi
+          xcrun simctl ui "$UDID" appearance dark
+          if xcrun simctl launch --terminate-running-process "$UDID" app.yavka; then
+            sleep 15
+            xcrun simctl io "$UDID" screenshot "${RUNNER_TEMP}/screens/app-dark.png" \
+              || echo "Could not take the dark screenshot"
+          else
+            echo "Could not launch app.yavka in dark mode; the app may not have been installed"
+          fi
+
+      # Non-fatal, for the same reason as the capture step above.
+      - name: Export the test attachments
+        if: always() && steps.test.outcome != 'skipped'
+        continue-on-error: true
+        run: |
+          if [ -d "${RUNNER_TEMP}/ios-ui-tests.xcresult" ]; then
+            xcrun xcresulttool export attachments \
+              --path "${RUNNER_TEMP}/ios-ui-tests.xcresult" \
+              --output-path "${RUNNER_TEMP}/attachments" \
+              || echo "Attachment export failed"
+          else
+            echo "No result bundle was written"
+          fi
+
+      - name: Upload screenshots and attachments
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ios-screenshots
+          path: |
+            ${{ runner.temp }}/screens
+            ${{ runner.temp }}/attachments
+          retention-days: 7
+          if-no-files-found: warn
+
+      - name: Upload the xcodebuild logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: xcodebuild-log
+          path: |
+            ${{ runner.temp }}/xcodebuild.log
+            ${{ runner.temp }}/xcodebuild-device.log
+          retention-days: 7
+          if-no-files-found: warn
+
+      - name: Upload the result bundle on failure
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ios-xcresult
+          path: ${{ runner.temp }}/ios-ui-tests.xcresult
+          retention-days: 3
+          if-no-files-found: warn
