@@ -9,7 +9,7 @@ SideStore is a free app that installs other apps from a file and renews them on 
 - An iPhone on iOS 15 or later. Yavka itself needs iOS 16.
 - A Windows PC or a Mac, and a USB cable. 32-bit Windows, and Windows 10 on Arm, do not work.
 - A free Apple account. It does not have to be the one the iPhone uses.
-- The Yavka `.ipa` file. In this repository, open **Actions**, choose the latest **iOS** run that passed, and download `Yavka-iphone-unsigned` under **Artifacts**. The repository is private, so ask Ahmad for the file if you cannot open it.
+- The Yavka `.ipa` file from [Releases](https://github.com/AhmadNasserx/yavka/releases/latest).
 
 ## 1. Prepare the computer
 

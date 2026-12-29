@@ -9,20 +9,27 @@
   <a href="docs/media/yavka-film.mp4"><b>Watch the film</b></a> (74 seconds, with sound)
 </p>
 
-Yavka (Явка, a secret meeting place) is an Android app that teaches Russian as spy training. You get a cover identity, a raven named Voron as your handler, and a course that runs from your first letter to C1.
+Yavka (Явка, a secret meeting place) is a free Russian course for Android, dressed as spy training. You get a cover identity, a raven named Voron as your handler, and 48 units that run from your first letter to C1 grammar.
 
-An iPhone version is in progress, and so far it has only the cover screen.
+- **Offline.** The whole course is in the app.
+- **Private.** No account, no ads, no analytics. The app does not ask for internet permission.
+- **Readable from day one.** Every new word shows its sound in English letters: спаси́бо, spa-SEE-ba.
 
-It works offline, with no account, no network access and no analytics.
+## Get it
+
+- **Android** (8.0 or later): download the APK from [Releases](https://github.com/AhmadNasserx/yavka/releases/latest), open it on your phone and allow the install.
+- **iPhone** (in progress): only the cover identity screen so far. To try it, follow [Install on an iPhone](docs/install-iphone.md).
+
+Spoken Russian comes from your phone's own text-to-speech. If the Russian voice is missing, the app offers to install it.
 
 ## Inside the app
 
 <table>
   <tr>
-    <td width="25%" valign="top" align="center"><b>Setup</b><br><img src="docs/media/setup.png" width="100%" alt="Setup asks for a name and birthday, both optional"><br>Voron learns your name and birthday, and remembers both.</td>
     <td width="25%" valign="top" align="center"><b>Cipher</b><br><img src="docs/media/cipher.png" width="100%" alt="The cipher room with the alphabet split into groups"><br>33 letters in six groups, cracked one group at a time.</td>
     <td width="25%" valign="top" align="center"><b>Route</b><br><img src="docs/media/route.png" width="100%" alt="The route, with a unit and its six steps"><br>48 units on one line, six steps in each.</td>
     <td width="25%" valign="top" align="center"><b>Briefing</b><br><img src="docs/media/briefing.png" width="100%" alt="A grammar briefing with a table, examples and a field tip"><br>The grammar on one page, before you need it.</td>
+    <td width="25%" valign="top" align="center"><b>Lesson</b><br><img src="docs/media/lesson.png" width="100%" alt="A new word in print, in handwriting and in English letters, with an example sentence"><br>Each word in print, in handwriting and by sound.</td>
   </tr>
   <tr>
     <td width="25%" valign="top" align="center"><b>Operation</b><br><img src="docs/media/operation.png" width="100%" alt="An operation: a waiter asks a question and three replies are offered"><br>Talk your way through a scene. Bad replies wear your cover thin.</td>
@@ -42,7 +49,9 @@ It works offline, with no account, no network access and no analytics.
 | Network, Сеть | B2 | 10 |
 | Native ground, Своя земля | C1 | 8 |
 
-That is 1,152 words in all. Each Russian word also gets its sound in English letters underneath (спаси́бо, spa-SEE-ba), which can be switched off in Settings. Each unit has three lessons, a timed drill, a radio intercept to listen to, and an operation. Words come back for review just before you would forget them, scheduled with FSRS.
+That is 1,152 words in all. Each unit has three lessons, a timed drill, a radio intercept to listen to, and an operation. Words come back for review just before you would forget them, scheduled with FSRS.
+
+No app makes anyone fluent on its own. Yavka covers grammar to C1, but real C1 takes years of reading and talking with people.
 
 Beside the main line there are:
 
@@ -51,11 +60,15 @@ Beside the main line there are:
 - **Shadowing:** speaking along with the voice at the speed you choose.
 - **Four home screen widgets:** Match, Pocket card, Orders and Next stop.
 
-The exercises borrow from how diplomats and military linguists are trained. The app lists its sources on the methods screen, and [docs/research.md](docs/research.md) has the notes.
+The exercises borrow from published accounts of how diplomats and military linguists are trained. The app lists its sources, and [docs/research.md](docs/research.md) says how strong the evidence is for each method.
 
 ## Voron
 
 Voron reacts when you press him. Tap his head and he leans in, tap a wing and he waves, tap his body and he hops. Four quick taps ruffle his feathers. On your birthday he greets you in Russian.
+
+## Privacy
+
+Your progress, name and birthday stay on your phone. Name and birthday are optional. Speaking exercises use your phone's speech recognition and ask it to work offline. On some phones that service may still send audio to its maker, so you can turn speaking off in Settings.
 
 ## Build it
 
@@ -67,8 +80,6 @@ cd yavka
 ./gradlew :app:installDebug
 ```
 
-Spoken Russian comes from the phone's own text-to-speech. If the Russian voice is missing, the app offers to install it.
-
 Run the tests and check the course files:
 
 ```sh
@@ -77,19 +88,11 @@ python tools/validate_content.py
 python tools/validate_extras.py
 ```
 
-## Downloads
-
-The builds on GitHub are started by hand from the **Actions** tab, never by a push. Each run keeps its files as artifacts: `Yavka-android` (APK), `Yavka-iphone-unsigned` (IPA) and `Yavka-iphone-simulator` (ZIP). They are in the run's **Artifacts** list.
-
-An APK from GitHub is signed with a different key than one you build on your own computer, so Android will not install one over the other. Uninstall the copy you have first; that deletes your progress.
-
-## Install on an iPhone
-
-The iPhone version is in progress and has only the cover screen so far. [Install with SideStore](docs/install-iphone.md) explains how to put the IPA on your phone for free.
+The iPhone app needs a Mac with Xcode. See [iosApp/README.md](iosApp/README.md).
 
 ## How the code is laid out
 
-Kotlin and Jetpack Compose, with Glance for the widgets, Room and DataStore for storage.
+Kotlin and Compose, with Glance for the widgets, and Room and DataStore for storage. The iPhone app shares the engine, the design and its screens through Compose Multiplatform.
 
 | Path | What it holds |
 |---|---|
@@ -107,3 +110,20 @@ Kotlin and Jetpack Compose, with Glance for the widgets, Room and DataStore for 
 The app was first called Legenda, so the code packages are still named `app.legenda`.
 
 More detail: [architecture](docs/architecture.md), [design](docs/ui.md), [writing course content](docs/content-spec.md).
+
+## Contributing
+
+Corrections to the Russian are the most useful help. If a translation, stress mark or pronunciation looks wrong, [open an issue](https://github.com/AhmadNasserx/yavka/issues) with the word and the unit. To change the course itself, read [writing course content](docs/content-spec.md) and run the two checks above.
+
+## Credits
+
+- Fonts: [Rubik](https://github.com/googlefonts/rubik), [Oswald](https://github.com/googlefonts/OswaldFont) and Marck Script, under the SIL Open Font License. The license texts are in [licenses](licenses).
+- Review schedule: the [FSRS](https://github.com/open-spaced-repetition) memory model.
+
+## License
+
+- **Code:** [GNU General Public License v3.0](LICENSE).
+- **Course, Voron and artwork:** [Creative Commons Attribution-ShareAlike 4.0](licenses/CC-BY-SA-4.0.txt). This covers `content`, `art`, `docs/media`, the app icon and the drawings of Voron, wherever they appear in the project. Credit Ahmad Nasser and link to this repository.
+- **Fonts:** SIL Open Font License 1.1, as listed above.
+
+Yavka is an independent project. It is not connected to any intelligence agency, government or language school named in its sources.
