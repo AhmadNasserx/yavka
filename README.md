@@ -75,6 +75,10 @@ python tools/validate_content.py
 python tools/validate_extras.py
 ```
 
+## Install on an iPhone
+
+An iPhone version is in progress and there is nothing to download yet. [Install with SideStore](docs/install-iphone.md) explains how to install it for free once there is.
+
 ## How the code is laid out
 
 Kotlin and Jetpack Compose, with Glance for the widgets, Room and DataStore for storage.
