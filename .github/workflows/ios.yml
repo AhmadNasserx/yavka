@@ -1,23 +1,7 @@
 name: iOS
 
+# Started by hand only, to save Actions minutes.
 on:
-  push:
-    branches:
-      - ios
-    paths:
-      - "shared/**"
-      - "iosApp/**"
-      - "core/engine/**"
-      - "core/design/**"
-      - "feature/home/**"
-      - "content/extras/legend.json"
-      - "gradle/**"
-      - "gradlew"
-      - "gradlew.bat"
-      - "build.gradle.kts"
-      - "settings.gradle.kts"
-      - "gradle.properties"
-      - ".github/workflows/ios.yml"
   workflow_dispatch:
 
 permissions:

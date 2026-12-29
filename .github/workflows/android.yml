@@ -1,15 +1,7 @@
 name: Android
 
+# Started by hand only, to save Actions minutes.
 on:
-  push:
-    branches:
-      - main
-      - ios
-    paths-ignore:
-      - "**/*.md"
-      - "docs/**"
-      - "iosApp/**"
-      - "shared/**"
   workflow_dispatch:
 
 permissions:

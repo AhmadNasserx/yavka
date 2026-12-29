@@ -79,7 +79,7 @@ python tools/validate_extras.py
 
 ## Downloads
 
-The GitHub Actions runs keep the builds as artifacts: `Yavka-android` (APK), `Yavka-iphone-unsigned` (IPA) and `Yavka-iphone-simulator` (ZIP). Get them from the **Actions** tab, in the run's **Artifacts** list.
+The builds on GitHub are started by hand from the **Actions** tab, never by a push. Each run keeps its files as artifacts: `Yavka-android` (APK), `Yavka-iphone-unsigned` (IPA) and `Yavka-iphone-simulator` (ZIP). They are in the run's **Artifacts** list.
 
 An APK from GitHub is signed with a different key than one you build on your own computer, so Android will not install one over the other. Uninstall the copy you have first; that deletes your progress.
 

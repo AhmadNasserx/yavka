@@ -32,7 +32,7 @@ Failures attach the accessibility tree as `debug-description`.
 
 ## Continuous integration
 
-`.github/workflows/ios.yml` runs on pushes to the `ios` branch that touch iPhone-related files, and on demand. It:
+`.github/workflows/ios.yml` runs only when it is started by hand, to save Actions minutes. It:
 
 1. Runs the core engine tests on the simulator target.
 2. Picks an available iPhone simulator with `scripts/pick-simulator.py` and boots it.
