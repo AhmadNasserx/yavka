@@ -38,6 +38,7 @@ import app.legenda.core.audio.TtsStatus
 import app.legenda.core.design.LocalReduceMotion
 import app.legenda.core.design.Lg
 import app.legenda.core.design.PressButton
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.Screen
 import app.legenda.core.design.SpeakerButton
@@ -244,6 +245,7 @@ private fun ColumnScope.VerdictExtras(text: VerdictText, onPlay: (String) -> Uni
         Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Lg.space.xs)) {
                 RussianText(answer, style = Lg.type.russian, color = colors.ink)
+                PronunciationText(ru = answer)
                 text.answerEn?.let { Text(it, style = Lg.type.body, color = colors.inkMuted) }
             }
             text.playRu?.let { ru ->

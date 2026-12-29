@@ -67,6 +67,7 @@ enum class UnitStep { LESSON_1, LESSON_2, LESSON_3, DRILL, INTERCEPT, OPERATION 
 ```
 ```kotlin
 package app.legenda.core.engine.text
+object Pronunciation { fun of(ru: String): String /* how a Russian text is said in English letters, stress capitalised, e.g. спаси́бо -> spa-SEE-ba; pure, no android.* */ }
 object Ru { fun strip(s: String): String  /* remove U+0301 */; fun normalize(s: String): String /* strip, lowercase, ё->е, drop punctuation, collapse spaces */; fun tokens(s: String): List<String> /* words for tile building, punctuation removed, stress kept */ }
 enum class Verdict { EXACT, TYPO, WRONG }  // TYPO: one edit in words of 5+ letters, never when the typo turns it into another inflected ending of <=2 final letters
 object AnswerChecker { fun check(given: String, expected: String): Verdict }
@@ -138,7 +139,7 @@ interface ProgressRepository {
   suspend fun finishCipher(groupId: String); suspend fun setStageUnlocked(stage: Int); suspend fun submitScore(game: String /*station|tray*/, score: Int): Boolean /* new best */
   suspend fun reset() }
 data class LegendProfile(val first: String, val patronymic: String, val surname: String, val gender: String, val townRu: String, val jobRu: String, val slots: Map<String, String> /* "islandId.key" -> option ru */)
-data class AppSettings(val onboarded: Boolean, val dailyGoalXp: Int /*20,40,70,110*/, val reminderHour: Int, val remindersOn: Boolean, val speaking: Boolean, val sounds: Boolean, val haptics: Boolean, val stressMarks: Boolean, val immersion: Boolean /* Russian labels in the UI */, val speechRate: Float, val theme: String /*system|light|dark*/, val legend: LegendProfile?, val realName: String /* "" when not given; DataStore key real_name */, val birthday: LocalDate? /* ISO text under key birthday; invalid text reads as null */)
+data class AppSettings(val onboarded: Boolean, val dailyGoalXp: Int /*20,40,70,110*/, val reminderHour: Int, val remindersOn: Boolean, val speaking: Boolean, val sounds: Boolean, val haptics: Boolean, val stressMarks: Boolean, val pronunciation: Boolean /* English-letter sound line under Russian, default true; DataStore key pronunciation */, val immersion: Boolean /* Russian labels in the UI */, val speechRate: Float, val theme: String /*system|light|dark*/, val legend: LegendProfile?, val realName: String /* "" when not given; DataStore key real_name */, val birthday: LocalDate? /* ISO text under key birthday; invalid text reads as null */)
 interface SettingsRepository { val settings: Flow<AppSettings>; suspend fun update(transform: (AppSettings) -> AppSettings) }
 object Birthday { isToday(birthday: LocalDate?, today: LocalDate): Boolean /* 29 Feb celebrated 28 Feb in other years */; age(birthday, today): Int; check(day, month, year: String, today): BirthdayCheck /* Empty, Partial, Impossible, Future, Valid(date) */; parse(day, month, year, today): LocalDate?; cleanName(raw: String): String /* max 24 code points */ } and `AppDays.localDate()`; pure, in :core:data, unit tested. The name and birthday never leave the phone: AndroidManifest sets allowBackup="false" and has no data extraction rules.
 ```
@@ -174,6 +175,7 @@ data class LgType(val poster, title, heading, body, bodyStrong, label, small, ru
 @Composable fun ProgressStrip(progress: Float, modifier: Modifier = Modifier, color: Color = Lg.colors.primary)
 @Composable fun StatRow / LabelValue(label: String, value: String, modifier: Modifier = Modifier)
 @Composable fun RussianText(text: String, modifier: Modifier = Modifier, style: TextStyle = Lg.type.russian, color: Color = Lg.colors.ink, showStress: Boolean = LocalShowStress.current)
+@Composable fun PronunciationText(ru: String, modifier: Modifier = Modifier, style: TextStyle = Lg.type.label, color: Color = Lg.colors.inkMuted, textAlign: TextAlign? = null)  // English-letter sound of ru under the Russian; draws nothing when the setting is off, the text is blank or has no Cyrillic; hidden from screen readers
 @Composable fun SpeakerButton(onClick: () -> Unit, modifier: Modifier = Modifier, playing: Boolean = false, large: Boolean = false, contentDescription: String = "Play")
 @Composable fun VerdictSheet(visible: Boolean, correct: Boolean, title: String, detail: String?, onContinue: () -> Unit)
 @Composable fun CyrillicKeyboard(onKey: (Char) -> Unit, onBackspace: () -> Unit, onSpace: () -> Unit, modifier: Modifier = Modifier, dimmed: Set<Char> = emptySet())
@@ -184,7 +186,7 @@ data class LgType(val poster, title, heading, body, bodyStrong, label, small, ru
 @Composable fun WeekBars(values: List<Int>, goal: Int, modifier: Modifier = Modifier)
 @Composable fun LgIconView(icon: LgIcon, contentDescription: String?, modifier: Modifier = Modifier, tint: Color = Lg.colors.ink)
 enum class LgIcon { ROUTE, FIELD, ARCHIVE, FILE, BACK, CLOSE, CHECK, LOCK, PLAY, SPEAKER, MIC, RADIO, EYE, KEY, MASK, MATCH, CLOCK, GEAR, SEARCH, BOOK, ARROW, STAR, SHIELD, TRAY, CIPHER, SLOW }
-val LocalShowStress: ProvidableCompositionLocal<Boolean>; val LocalReduceMotion: ProvidableCompositionLocal<Boolean>
+val LocalShowStress: ProvidableCompositionLocal<Boolean>; val LocalShowPronunciation: ProvidableCompositionLocal<Boolean>; val LocalReduceMotion: ProvidableCompositionLocal<Boolean>
 ```
 
 ## Contracts: feature entry points (called by :app)

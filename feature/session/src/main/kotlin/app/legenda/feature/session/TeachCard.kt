@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -19,12 +19,14 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import app.legenda.core.design.CursiveText
 import app.legenda.core.design.Lg
 import app.legenda.core.design.LgIcon
 import app.legenda.core.design.Poster
 import app.legenda.core.design.PosterPattern
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.SpeakerButton
 import app.legenda.core.engine.model.Word
@@ -48,13 +50,14 @@ internal fun TeachCard(item: Exercise.Teach, onPlay: (String, Boolean) -> Unit) 
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val posterHeight = maxHeight * POSTER_SHARE
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+            // The poster is at least half the height, and grows when a long phrase or a large font needs more room.
             Poster(
                 ink = ink,
                 pattern = pattern,
-                modifier = Modifier.fillMaxWidth().height(posterHeight),
+                modifier = Modifier.fillMaxWidth(),
             ) {
                 Column(
-                    modifier = Modifier.fillMaxSize().padding(horizontal = Lg.space.gutter),
+                    modifier = Modifier.fillMaxWidth().heightIn(min = posterHeight).padding(horizontal = Lg.space.gutter),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center,
                 ) {
@@ -70,6 +73,13 @@ internal fun TeachCard(item: Exercise.Teach, onPlay: (String, Boolean) -> Unit) 
                     Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                         CursiveText(text = word.ru, color = on)
                     }
+                    PronunciationText(
+                        ru = word.ru,
+                        modifier = Modifier.fillMaxWidth(),
+                        style = Lg.type.bodyStrong,
+                        color = on,
+                        textAlign = TextAlign.Center,
+                    )
                 }
             }
             if (!LocalVoiceMissing.current) {
@@ -107,6 +117,7 @@ internal fun TeachCard(item: Exercise.Teach, onPlay: (String, Boolean) -> Unit) 
                 item.example?.let { example ->
                     Column(verticalArrangement = Arrangement.spacedBy(Lg.space.xs)) {
                         Text(example.ru, style = Lg.type.russian, color = colors.ink)
+                        PronunciationText(ru = example.ru)
                         Text(example.en, style = Lg.type.body, color = colors.inkMuted)
                     }
                 }

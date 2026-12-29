@@ -23,6 +23,7 @@ import androidx.lifecycle.viewmodel.viewModelFactory
 import app.legenda.core.audio.Audio
 import app.legenda.core.data.AppGraph
 import app.legenda.core.design.LegendaTheme
+import app.legenda.core.design.LocalShowPronunciation
 import app.legenda.core.design.LocalShowStress
 import app.legenda.core.engine.nav.Route
 import app.legenda.nav.LegendaNavHost
@@ -66,7 +67,10 @@ class MainActivity : ComponentActivity() {
             // Onboarding navigates away itself, so the start stays what it was when the app opened.
             val startRoute = remember { if (current.onboarded) Route.Main() else Route.Onboarding }
             LegendaTheme(dark = dark) {
-                CompositionLocalProvider(LocalShowStress provides current.stressMarks) {
+                CompositionLocalProvider(
+                    LocalShowStress provides current.stressMarks,
+                    LocalShowPronunciation provides current.pronunciation,
+                ) {
                     LegendaNavHost(
                         startRoute = startRoute,
                         incomingRoute = incomingRoute.takeIf { current.onboarded },

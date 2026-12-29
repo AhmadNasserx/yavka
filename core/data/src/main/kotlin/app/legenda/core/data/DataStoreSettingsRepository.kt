@@ -40,6 +40,7 @@ private object Keys {
     val SOUNDS = booleanPreferencesKey("sounds")
     val HAPTICS = booleanPreferencesKey("haptics")
     val STRESS_MARKS = booleanPreferencesKey("stress_marks")
+    val PRONUNCIATION = booleanPreferencesKey("pronunciation")
     val IMMERSION = booleanPreferencesKey("immersion")
     val SPEECH_RATE = floatPreferencesKey("speech_rate")
     val THEME = stringPreferencesKey("theme")
@@ -60,6 +61,7 @@ private fun Preferences.toAppSettings(): AppSettings {
         sounds = this[Keys.SOUNDS] ?: defaults.sounds,
         haptics = this[Keys.HAPTICS] ?: defaults.haptics,
         stressMarks = this[Keys.STRESS_MARKS] ?: defaults.stressMarks,
+        pronunciation = this[Keys.PRONUNCIATION] ?: defaults.pronunciation,
         immersion = this[Keys.IMMERSION] ?: defaults.immersion,
         speechRate = this[Keys.SPEECH_RATE] ?: defaults.speechRate,
         theme = this[Keys.THEME]?.takeIf { it in THEMES } ?: defaults.theme,
@@ -80,6 +82,7 @@ private fun MutablePreferences.writeSettings(value: AppSettings) {
     this[Keys.SOUNDS] = value.sounds
     this[Keys.HAPTICS] = value.haptics
     this[Keys.STRESS_MARKS] = value.stressMarks
+    this[Keys.PRONUNCIATION] = value.pronunciation
     this[Keys.IMMERSION] = value.immersion
     this[Keys.SPEECH_RATE] = value.speechRate
     this[Keys.THEME] = value.theme

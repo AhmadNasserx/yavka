@@ -20,6 +20,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
@@ -28,6 +29,7 @@ import app.legenda.core.design.Lg
 import app.legenda.core.design.LgIcon
 import app.legenda.core.design.Panel
 import app.legenda.core.design.PressButton
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.Waveform
@@ -69,6 +71,7 @@ internal fun SpeakItem(
         prompt = {
             EnglishPrompt(item.sentence.en)
             SentenceLine(item.sentence, ui.heard)
+            PronunciationText(ru = item.sentence.ru, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
             PlayRow(item.sentence.ru, onPlay)
         },
         answer = {

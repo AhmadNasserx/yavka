@@ -25,6 +25,8 @@ data class AppSettings(
     val sounds: Boolean,
     val haptics: Boolean,
     val stressMarks: Boolean,
+    /** Shows how each Russian word is said, in English letters, under the Russian text. */
+    val pronunciation: Boolean,
     /** Russian labels in the UI. */
     val immersion: Boolean,
     val speechRate: Float,
@@ -46,6 +48,7 @@ data class AppSettings(
             sounds = true,
             haptics = true,
             stressMarks = true,
+            pronunciation = true,
             immersion = false,
             speechRate = 1f,
             theme = "system",

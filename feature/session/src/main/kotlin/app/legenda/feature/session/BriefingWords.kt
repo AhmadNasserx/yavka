@@ -21,6 +21,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import app.legenda.core.design.Lg
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
@@ -52,6 +53,7 @@ internal fun BriefingWords(words: List<Word>, onPlay: (String, Boolean) -> Unit)
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
                             RussianText(word.ru, style = Lg.type.bodyStrong, color = colors.ink)
+                            PronunciationText(ru = word.ru)
                             Text(word.en, style = Lg.type.small, color = colors.inkMuted)
                         }
                         SpeakerButton(onClick = { onPlay(word.ru, false) }, contentDescription = "Play word")

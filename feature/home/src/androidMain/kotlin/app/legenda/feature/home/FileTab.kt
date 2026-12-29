@@ -25,6 +25,7 @@ import app.legenda.core.design.LgIcon
 import app.legenda.core.design.LgIconView
 import app.legenda.core.design.PressButton
 import app.legenda.core.design.ProgressStrip
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.StreakMatch
 import app.legenda.core.design.WeekBars
@@ -133,7 +134,10 @@ private fun FileBody(content: FileContent, navigate: Navigate) {
         } else {
             content.hardest.forEach { card ->
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    RussianText(card.word.ru, style = Lg.type.russian, color = colors.ink)
+                    Column {
+                        RussianText(card.word.ru, style = Lg.type.russian, color = colors.ink)
+                        PronunciationText(ru = card.word.ru)
+                    }
                     Spacer(Modifier.width(Lg.space.sm))
                     Text(card.word.en, style = Lg.type.small, color = colors.inkMuted)
                 }

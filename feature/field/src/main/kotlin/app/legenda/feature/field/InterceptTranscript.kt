@@ -18,6 +18,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import app.legenda.core.design.Lg
 import app.legenda.core.design.LocalReduceMotion
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
 import app.legenda.core.design.stageColor
@@ -85,6 +86,7 @@ private fun TranscriptRow(
         Column(modifier = Modifier.weight(1f).padding(start = SpeakerIndent * place.coerceAtLeast(0))) {
             Text(line.speaker, style = Lg.type.bodyStrong, color = stageColor(INTERCEPT_STAGE, colors.isDark))
             RussianText(line.ru, style = Lg.type.russian, color = colors.ink)
+            PronunciationText(ru = line.ru)
             if (translations) Text(line.en, style = Lg.type.body, color = colors.inkMuted)
         }
         if (canPlay) {

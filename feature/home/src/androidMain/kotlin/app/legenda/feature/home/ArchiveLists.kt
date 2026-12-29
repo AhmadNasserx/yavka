@@ -26,6 +26,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import app.legenda.core.data.CardInfo
 import app.legenda.core.design.Lg
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
 import app.legenda.core.engine.model.Survival
@@ -105,6 +106,7 @@ private fun WordRow(card: CardInfo, onOpen: () -> Unit) {
     ) {
         Column(modifier = Modifier.weight(1f)) {
             RussianText(card.word.ru, style = Lg.type.russian, color = colors.ink)
+            PronunciationText(ru = card.word.ru)
             Text(card.word.en, style = Lg.type.small, color = colors.inkMuted)
         }
         Spacer(Modifier.width(Lg.space.sm))
@@ -193,6 +195,7 @@ fun LazyListScope.lifelineItems(phrases: Load<List<Survival>>, onSpeak: (String)
                 Spacer(Modifier.width(Lg.space.md))
                 Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Lg.space.xs)) {
                     RussianText(phrase.ru, style = Lg.type.russian, color = Lg.colors.ink)
+                    PronunciationText(ru = phrase.ru)
                     Text(phrase.en, style = Lg.type.body, color = Lg.colors.ink)
                     Text(phrase.whenToUse, style = Lg.type.small, color = Lg.colors.inkMuted)
                 }

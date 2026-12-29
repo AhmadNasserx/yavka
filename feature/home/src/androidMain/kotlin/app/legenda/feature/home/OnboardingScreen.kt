@@ -19,6 +19,7 @@ import app.legenda.core.data.AppGraph
 import app.legenda.core.data.Birthday
 import app.legenda.core.data.BirthdayCheck
 import app.legenda.core.data.LegendProfile
+import app.legenda.core.design.LocalShowPronunciation
 import app.legenda.core.design.LocalShowStress
 import app.legenda.core.design.PressButton
 import app.legenda.core.design.Screen
@@ -76,7 +77,10 @@ fun OnboardingScreen(onDone: () -> Unit) {
     }
 
     Screen(title = null, onBack = null) { padding ->
-        CompositionLocalProvider(LocalShowStress provides true) {
+        CompositionLocalProvider(
+            LocalShowStress provides true,
+            LocalShowPronunciation provides true,
+        ) {
             Box(modifier = Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding)) {
                 when (val ready = loaded) {
                     Load.Loading -> LoadingPlaceholder(modifier = Modifier.fillMaxSize())

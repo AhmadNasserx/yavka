@@ -21,6 +21,7 @@ import app.legenda.core.design.Poster
 import app.legenda.core.design.PosterPattern
 import app.legenda.core.design.PosterSheet
 import app.legenda.core.design.PressButton
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
 import app.legenda.core.engine.model.Letter
@@ -64,6 +65,7 @@ fun LetterCardView(letter: Letter, onPlay: (String) -> Unit, onNext: () -> Unit)
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
                             RussianText(word.ru, color = colors.ink)
+                            PronunciationText(ru = word.ru)
                             Text(word.en, style = Lg.type.small, color = colors.inkMuted)
                         }
                         SpeakerButton(onClick = { onPlay(word.ru) }, contentDescription = "Play ${word.en}")

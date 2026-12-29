@@ -129,6 +129,7 @@ private val StageDark = listOf(
 val LocalLgColors = staticCompositionLocalOf { LightPalette }
 val LocalLgType = staticCompositionLocalOf { LgType() }
 val LocalShowStress = staticCompositionLocalOf { true }
+val LocalShowPronunciation = staticCompositionLocalOf { true }
 val LocalReduceMotion = staticCompositionLocalOf { false }
 
 object Lg {

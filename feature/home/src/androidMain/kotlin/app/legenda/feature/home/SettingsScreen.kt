@@ -97,6 +97,8 @@ fun SettingsScreen(onBack: () -> Unit) {
                     SwitchRow("Haptics", current.haptics, { v -> model.update { it.copy(haptics = v) } })
                     SwitchRow("Stress marks", current.stressMarks, { v -> model.update { it.copy(stressMarks = v) } },
                         supporting = "Show the accent on Russian words.")
+                    SwitchRow("Pronunciation", current.pronunciation, { v -> model.update { it.copy(pronunciation = v) } },
+                        supporting = "How a word sounds, in English letters. Capitals carry the stress.")
                     SwitchRow("Russian labels", current.immersion, { v -> model.update { it.copy(immersion = v) } },
                         supporting = "Tab names in Russian, without stress marks.")
                 }
