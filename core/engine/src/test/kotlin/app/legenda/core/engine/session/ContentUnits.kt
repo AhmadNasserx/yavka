@@ -13,7 +13,7 @@ internal object ContentUnits {
             .map { json.decodeFromString(CourseUnit.serializer(), it.readText(Charsets.UTF_8)) }
     }
 
-    private fun unitsDirectory(): File {
+    fun unitsDirectory(): File {
         var dir: File? = File(System.getProperty("user.dir")).canonicalFile
         while (dir != null) {
             val candidate = File(dir, "content/units")

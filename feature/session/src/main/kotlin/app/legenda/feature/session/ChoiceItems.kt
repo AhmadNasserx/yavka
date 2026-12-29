@@ -22,6 +22,7 @@ import app.legenda.core.audio.TtsStatus
 import app.legenda.core.design.ChoiceCard
 import app.legenda.core.design.Lg
 import app.legenda.core.design.LgIcon
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
@@ -75,6 +76,7 @@ internal fun MeaningItem(
         answer = { ChoiceList(item.choices, item.answer, outcome, russian = false, onChoose = onChoose) },
         prompt = {
             FitText(showRu(item.word.ru), Lg.type.russianHero, Lg.colors.ink, maxSp = PROMPT_WORD_SP, minSp = PROMPT_WORD_MIN_SP)
+            PronunciationText(ru = item.word.ru, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
             PlayRow(item.word.ru, onPlay)
         },
     )

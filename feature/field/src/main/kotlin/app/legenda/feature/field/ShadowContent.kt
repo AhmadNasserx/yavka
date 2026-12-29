@@ -34,6 +34,7 @@ import app.legenda.core.design.LgIcon
 import app.legenda.core.design.LocalShowStress
 import app.legenda.core.design.PressButton
 import app.legenda.core.design.ProgressStrip
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.Tile
 import app.legenda.core.design.Waveform
@@ -81,6 +82,11 @@ fun ShadowBody(state: ShadowUi, actions: ShadowActions, modifier: Modifier = Mod
                     color = Lg.colors.ink,
                     textAlign = TextAlign.Center,
                     modifier = Modifier.fillMaxWidth(),
+                )
+                PronunciationText(
+                    ru = sentence.ru,
+                    modifier = Modifier.fillMaxWidth(),
+                    textAlign = TextAlign.Center,
                 )
                 state.score?.let { score ->
                     Spacer(Modifier.height(Lg.space.md))

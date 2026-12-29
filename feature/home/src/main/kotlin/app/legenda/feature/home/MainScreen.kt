@@ -20,6 +20,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import app.legenda.core.data.AppGraph
+import app.legenda.core.design.LocalShowPronunciation
 import app.legenda.core.design.LocalShowStress
 import app.legenda.core.design.Screen
 import app.legenda.core.engine.nav.Navigate
@@ -53,7 +54,10 @@ fun MainScreen(initialTab: Int, navigate: Navigate) {
             BottomBar(selected = tab, russian = current?.immersion == true, onSelect = { tab = it })
         },
     ) { padding ->
-        CompositionLocalProvider(LocalShowStress provides (current?.stressMarks ?: true)) {
+        CompositionLocalProvider(
+            LocalShowStress provides (current?.stressMarks ?: true),
+            LocalShowPronunciation provides (current?.pronunciation ?: true),
+        ) {
             Box(
                 modifier = Modifier
                     .fillMaxSize()

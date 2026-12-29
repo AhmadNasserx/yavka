@@ -24,6 +24,7 @@ import app.legenda.core.design.Lg
 import app.legenda.core.design.LgIcon
 import app.legenda.core.design.Panel
 import app.legenda.core.design.PressButton
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
@@ -114,6 +115,7 @@ private fun LineRow(index: Int, ru: String, en: String, current: Boolean, voiceR
     ) {
         Column(modifier = Modifier.weight(1f)) {
             RussianText(ru, style = Lg.type.russian, color = colors.ink)
+            PronunciationText(ru = ru)
             Text(en, style = Lg.type.body, color = colors.inkMuted)
         }
         if (voiceReady) {
@@ -160,6 +162,8 @@ fun FadeBody(
                         Row { group.forEach { piece -> FadePiece(piece, ink) } }
                     }
                 }
+                // Only a line shown whole gets its pronunciation: a faded line would give its hidden words away.
+                if (index in peeked) PronunciationText(ru = line)
                 Spacer(Modifier.height(Lg.space.xs))
                 Caption(en.getOrElse(index) { "" })
             }

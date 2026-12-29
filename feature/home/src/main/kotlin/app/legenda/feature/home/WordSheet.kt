@@ -24,6 +24,7 @@ import app.legenda.core.design.LabelValue
 import app.legenda.core.design.Lg
 import app.legenda.core.design.LgIcon
 import app.legenda.core.design.Poster
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
@@ -82,6 +83,7 @@ fun WordSheetContent(
             ) {
                 RussianText(word.ru, style = Lg.type.russianHero, color = LocalContentColor.current)
                 CursiveText(word.ru, color = LocalContentColor.current)
+                PronunciationText(ru = word.ru, style = Lg.type.bodyStrong, color = LocalContentColor.current)
                 Row(horizontalArrangement = Arrangement.spacedBy(Lg.space.xl), verticalAlignment = Alignment.Bottom) {
                     PlayWithLabel(label = "Normal") {
                         SpeakerButton(onClick = { onSpeak(word.ru, 1f) }, contentDescription = "Play at normal speed")
@@ -107,6 +109,7 @@ fun WordSheetContent(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Lg.space.xs)) {
                             RussianText(sentence.ru, style = Lg.type.body, color = colors.ink)
+                            PronunciationText(ru = sentence.ru)
                             Text(sentence.en, style = Lg.type.small, color = colors.inkMuted)
                         }
                         SpeakerButton(

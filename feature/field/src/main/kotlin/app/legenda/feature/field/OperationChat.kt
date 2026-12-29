@@ -17,6 +17,7 @@ import app.legenda.core.design.ChoiceCard
 import app.legenda.core.design.ChoiceState
 import app.legenda.core.design.Lg
 import app.legenda.core.design.ProgressStrip
+import app.legenda.core.design.PronunciationText
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.RussianText
 import app.legenda.core.design.SpeakerButton
@@ -70,6 +71,7 @@ internal fun NpcBubble(name: String, ru: String, en: String?, onPlay: () -> Unit
         Column(modifier = Modifier.weight(1f)) {
             Text(name, style = Lg.type.label, color = colors.inkMuted)
             RussianText(ru, style = Lg.type.russian, color = colors.ink)
+            PronunciationText(ru = ru)
             if (en != null) Text(en, style = Lg.type.body, color = colors.inkMuted)
         }
         SpeakerButton(onClick = onPlay, contentDescription = "Play $name")

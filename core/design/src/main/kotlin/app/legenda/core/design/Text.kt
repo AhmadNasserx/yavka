@@ -4,8 +4,10 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
@@ -13,6 +15,7 @@ import androidx.compose.ui.text.font.FontVariation
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.sp
+import app.legenda.core.engine.text.Pronunciation
 
 private const val STRESS_MARK = "\u0301"
 
@@ -116,6 +119,33 @@ fun RussianText(
         color = color,
     )
 }
+
+/**
+ * How a Russian text is said, in English letters, shown under the Russian. Shows nothing when the
+ * setting is off, the text is blank or it has no Cyrillic. Hidden from screen readers, because the
+ * Russian itself is already read out.
+ */
+@Composable
+fun PronunciationText(
+    ru: String,
+    modifier: Modifier = Modifier,
+    style: TextStyle = Lg.type.label,
+    color: Color = Lg.colors.inkMuted,
+    textAlign: TextAlign? = null,
+) {
+    if (!LocalShowPronunciation.current || !hasCyrillic(ru)) return
+    val latin = remember(ru) { Pronunciation.of(ru) }
+    if (latin.isBlank()) return
+    Text(
+        text = latin,
+        modifier = modifier.clearAndSetSemantics {},
+        style = style,
+        color = color,
+        textAlign = textAlign,
+    )
+}
+
+internal fun hasCyrillic(text: String): Boolean = text.any { it in '\u0400'..'\u04FF' }
 
 /** Cursive script has no stress mark glyphs, so stress marks are always removed here. */
 @Composable

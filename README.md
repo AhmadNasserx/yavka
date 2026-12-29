@@ -40,7 +40,7 @@ It works offline, with no account, no network access and no analytics.
 | Network, Сеть | B2 | 10 |
 | Native ground, Своя земля | C1 | 8 |
 
-That is 1,152 words in all. Each unit has three lessons, a timed drill, a radio intercept to listen to, and an operation. Words come back for review just before you would forget them, scheduled with FSRS.
+That is 1,152 words in all. Each Russian word also gets its sound in English letters underneath (спаси́бо, spa-SEE-ba), which can be switched off in Settings. Each unit has three lessons, a timed drill, a radio intercept to listen to, and an operation. Words come back for review just before you would forget them, scheduled with FSRS.
 
 Beside the main line there are:
 
