@@ -32,6 +32,7 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.time.TimeSource
 import kotlinx.coroutines.delay
 
 enum class VoronMood { IDLE, TALKING, GLAD, ALERT, ASLEEP }
@@ -187,15 +188,21 @@ private val PRESS_SPRING = spring<Float>(
 private class VoronSurface {
     val seconds = mutableFloatStateOf(0f)
     private var origin = Long.MIN_VALUE
+    private var frameSeconds = 0f
+    private var frameMark = TimeSource.Monotonic.markNow()
     private var width = 0f
     private var height = 0f
 
+    /** Seconds at a frame. The first frame carries on from [now], so taps before it keep their place. */
     fun at(nanos: Long): Float {
-        if (origin == Long.MIN_VALUE) origin = nanos
-        return (nanos - origin) / NANOS_PER_SECOND
+        if (origin == Long.MIN_VALUE) origin = nanos - (now() * NANOS_PER_SECOND).toLong()
+        frameSeconds = (nanos - origin) / NANOS_PER_SECOND
+        frameMark = TimeSource.Monotonic.markNow()
+        return frameSeconds
     }
 
-    fun now(): Float = at(System.nanoTime())
+    /** Seconds since the last frame, added to it: the frame clock itself differs between platforms. */
+    fun now(): Float = frameSeconds + frameMark.elapsedNow().inWholeNanoseconds / NANOS_PER_SECOND
 
     fun setSize(size: IntSize) {
         width = size.width.toFloat()
