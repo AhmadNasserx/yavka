@@ -47,11 +47,16 @@ final class CoverScreenTests: XCTestCase {
     func testFemaleSwitchShowsOnCard() {
         openCover()
         XCTAssertNotNil(cardLabel("Male cover"), "Male cover is not on the card before the switch")
-        guard let female = genderButton("Female cover") else {
+        // On a short screen the gender buttons start below the visible part of the page.
+        let scrolled = genderButton("Female cover") == nil
+        if scrolled { app.swipeUp() }
+        guard waitFor(timeout: 5, { self.genderButton("Female cover") != nil }),
+              let female = genderButton("Female cover") else {
             XCTFail("Female cover button is not below the card")
             return
         }
         female.tap()
+        if scrolled { app.swipeDown() }
         let switched = waitFor(timeout: 10) { self.cardLabel("Female cover") != nil }
         XCTAssertTrue(switched, "The card label did not change to Female cover")
         XCTAssertNil(cardLabel("Male cover"), "Male cover is still on the card")
