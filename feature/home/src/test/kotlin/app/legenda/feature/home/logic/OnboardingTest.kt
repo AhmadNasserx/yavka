@@ -29,6 +29,20 @@ class OnboardingTest {
     }
 
     @Test
+    fun sevenScreensWithTheNameStepAfterTheIntro() {
+        assertEquals(7, OnboardingSteps.COUNT)
+        assertEquals(listOf(0, 1, 2, 3, 4, 5, 6), listOf(
+            OnboardingSteps.INTRO,
+            OnboardingSteps.YOU,
+            OnboardingSteps.DECODE,
+            OnboardingSteps.COVER,
+            OnboardingSteps.PLACEMENT,
+            OnboardingSteps.PACE,
+            OnboardingSteps.REMINDER,
+        ))
+    }
+
+    @Test
     fun courseLineStandsAlone() {
         assertEquals("The whole course in about a year.", Pace.TEN.courseLine())
     }

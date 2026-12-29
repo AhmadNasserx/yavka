@@ -2,6 +2,18 @@ package app.legenda.feature.home.logic
 
 import app.legenda.core.engine.model.Pair2
 
+/** The onboarding screens in order. Index 0 is the intro poster; the others carry the progress strip. */
+object OnboardingSteps {
+    const val COUNT = 7
+    const val INTRO = 0
+    const val YOU = 1
+    const val DECODE = 2
+    const val COVER = 3
+    const val PLACEMENT = 4
+    const val PACE = 5
+    const val REMINDER = 6
+}
+
 /** Where the learner starts. Stage 1 is open from the beginning; the others are unlocked on finish. */
 enum class Placement(val stage: Int, val cipherGroupsDone: Boolean) {
     FROM_ZERO(stage = 1, cipherGroupsDone = false),

@@ -104,7 +104,6 @@ internal fun DebriefTop(
                 mood = mood,
                 size = MedallionSize,
                 rim = if (accuracy == FullMarks) colors.ink else colors.mustard,
-                interactive = false,
             )
             Text(
                 text = title,

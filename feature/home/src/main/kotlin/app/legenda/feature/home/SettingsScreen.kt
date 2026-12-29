@@ -11,6 +11,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -23,16 +24,19 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import app.legenda.core.data.AppGraph
 import app.legenda.core.data.AppSettings
+import app.legenda.core.data.Birthday
+import app.legenda.core.data.BirthdayCheck
 import app.legenda.core.design.Lg
 import app.legenda.core.design.PressButton
 import app.legenda.core.design.QuietButton
 import app.legenda.core.design.Screen
 import app.legenda.core.design.Tone
 import app.legenda.feature.home.logic.Pace
+import java.time.LocalDate
 
 private val SPEED_OPTIONS = listOf(0.8f to "Slower", 1.0f to "Normal", 1.2f to "Faster")
 private val THEME_OPTIONS = listOf("system" to "System", "light" to "Light", "dark" to "Dark")
-private const val APP_VERSION_FALLBACK = "Legenda"
+private const val APP_VERSION_FALLBACK = "Yavka"
 
 /** Every setting the app keeps. The audio flags are applied to the player by the app itself. */
 @Composable
@@ -48,7 +52,7 @@ fun SettingsScreen(onBack: () -> Unit) {
             reminderNote = null
         } else {
             model.update { it.copy(remindersOn = false) }
-            reminderNote = "Notifications are off for Legenda. Turn them on in Android settings to get reminders."
+            reminderNote = "Notifications are off for Yavka. Turn them on in Android settings to get reminders."
         }
     }
 
@@ -60,12 +64,17 @@ fun SettingsScreen(onBack: () -> Unit) {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .verticalScroll(rememberScrollState())
                     .padding(padding)
+                    .verticalScroll(rememberScrollState())
                     .padding(horizontal = Lg.space.gutter, vertical = Lg.space.md)
                     .padding(bottom = 24.dp),
                 verticalArrangement = Arrangement.spacedBy(Lg.space.lg),
             ) {
+                YouGroup(
+                    settings = current,
+                    today = model.today(),
+                    onSave = { name, birthday -> model.saveYou(name, birthday) },
+                )
                 GoalAndReminder(
                     settings = current,
                     onGoal = { xp -> model.update { it.copy(dailyGoalXp = xp) } },
@@ -132,6 +141,42 @@ fun SettingsScreen(onBack: () -> Unit) {
     }
 }
 
+/**
+ * The name and birthday, prefilled from the settings. A complete valid date is saved, clearing all
+ * three date fields removes the birthday, and a partial or impossible date keeps the saved one.
+ */
+@Composable
+private fun YouGroup(settings: AppSettings, today: LocalDate, onSave: (String, LocalDate?) -> Unit) {
+    var name by rememberSaveable { mutableStateOf(settings.realName) }
+    var day by rememberSaveable { mutableStateOf(settings.birthday?.dayOfMonth?.toString().orEmpty()) }
+    var month by rememberSaveable { mutableStateOf(settings.birthday?.monthValue?.toString().orEmpty()) }
+    var year by rememberSaveable { mutableStateOf(settings.birthday?.year?.toString().orEmpty()) }
+    val check = Birthday.check(day, month, year, today)
+    val cleaned = Birthday.cleanName(name)
+    val birthday = when (check) {
+        BirthdayCheck.Empty -> null
+        is BirthdayCheck.Valid -> check.date
+        else -> settings.birthday
+    }
+    LaunchedEffect(cleaned, birthday) {
+        onSave(cleaned, birthday)
+    }
+    SettingsGroup("You") {
+        PersonalFields(
+            name = name,
+            onName = { name = it },
+            day = day,
+            onDay = { day = it },
+            month = month,
+            onMonth = { month = it },
+            year = year,
+            onYear = { year = it },
+            check = check,
+            today = today,
+        )
+    }
+}
+
 @Composable
 private fun GoalAndReminder(
     settings: AppSettings,
@@ -174,7 +219,7 @@ private fun AboutGroup() {
     val version = remember(context) { versionName(context) }
     SettingsGroup("About") {
         Text(
-            if (version != null) "Legenda $version" else APP_VERSION_FALLBACK,
+            if (version != null) "Yavka $version" else APP_VERSION_FALLBACK,
             style = Lg.type.bodyStrong,
             color = Lg.colors.ink,
         )

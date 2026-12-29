@@ -31,6 +31,7 @@ import app.legenda.core.design.WeekBars
 import app.legenda.core.engine.nav.Navigate
 import app.legenda.core.engine.nav.Route
 import app.legenda.core.engine.session.SessionKind
+import app.legenda.feature.home.logic.PersonalCopy
 
 /** The File tab: the cover, rank, streak, numbers, an honest level estimate, the hardest words and the entries. */
 @Composable
@@ -75,6 +76,10 @@ private fun FileBody(content: FileContent, navigate: Navigate) {
             jobRu = legend.jobRu,
             jobEn = content.jobEn.orEmpty(),
         )
+    }
+    val realName = content.settings.realName
+    if (realName.isNotEmpty()) {
+        Text(PersonalCopy.knownAs(realName), style = Lg.type.small, color = colors.inkMuted)
     }
     Column(verticalArrangement = Arrangement.spacedBy(Lg.space.sm)) {
         Text("Rank", style = Lg.type.label, color = colors.inkMuted)

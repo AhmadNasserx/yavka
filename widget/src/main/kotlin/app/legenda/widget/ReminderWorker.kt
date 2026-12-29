@@ -16,9 +16,13 @@ import androidx.work.ExistingWorkPolicy
 import androidx.work.ListenableWorker
 import androidx.work.WorkerParameters
 import app.legenda.core.data.AppGraph
+import app.legenda.core.data.AppSettings
+import app.legenda.core.data.Birthday
 import app.legenda.core.data.ProgressState
 import app.legenda.core.engine.nav.Route
 import app.legenda.core.engine.session.SessionKind
+import app.legenda.core.engine.text.Ru
+import java.time.LocalDate
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.first
 
@@ -45,20 +49,37 @@ internal class ReminderWorker(context: Context, params: WorkerParameters) : Coro
         if (store.handledDay() != today) {
             store.markHandled(today)
             val progress = graph.progress.state.first()
-            if (!progress.activeToday && canNotify(context)) {
-                notify(context, progress, today)
+            val birthday = Birthday.isToday(settings.birthday, LocalDate.ofEpochDay(today))
+            if ((birthday || !progress.activeToday) && canNotify(context)) {
+                notify(context, settings, progress, today, birthday)
             }
         }
         Reminders.schedule(context, settings, ExistingWorkPolicy.APPEND_OR_REPLACE)
     }
 
     @SuppressLint("MissingPermission")
-    private fun notify(context: Context, progress: ProgressState, today: Long) {
+    private fun notify(
+        context: Context,
+        settings: AppSettings,
+        progress: ProgressState,
+        today: Long,
+        birthday: Boolean,
+    ) {
         val lines = context.resources.getStringArray(R.array.widget_reminder_lines)
-        val (text, route) = when (val message = ReminderCopy.choose(progress.dueCount, today, lines.size)) {
+        val message = ReminderCopy.choose(
+            dueCount = progress.dueCount,
+            epochDay = today,
+            lineCount = lines.size,
+            birthday = birthday,
+            name = settings.realName,
+            active = progress.activeToday,
+        )
+        val (text, route) = when (message) {
             is ReminderMessage.Due -> context.getString(R.string.widget_reminder_due, message.count) to
                 Route.Session(SessionKind.REVIEW)
             is ReminderMessage.Line -> lines[message.index] to WidgetLinks.nextRoute(progress)
+            is ReminderMessage.Birthday -> birthdayText(context, message, settings.stressMarks) to
+                WidgetLinks.nextRoute(progress)
         }
         ensureChannel(context)
         val pending = PendingIntent.getActivity(
@@ -76,6 +97,16 @@ internal class ReminderWorker(context: Context, params: WorkerParameters) : Coro
             .setAutoCancel(true)
             .build()
         NotificationManagerCompat.from(context).notify(NOTIFICATION_ID, notification)
+    }
+
+    private fun birthdayText(context: Context, message: ReminderMessage.Birthday, stressMarks: Boolean): String {
+        val text = when {
+            message.name.isEmpty() && message.lessonWaits -> context.getString(R.string.widget_reminder_birthday)
+            message.name.isEmpty() -> context.getString(R.string.widget_reminder_birthday_active)
+            message.lessonWaits -> context.getString(R.string.widget_reminder_birthday_named, message.name)
+            else -> context.getString(R.string.widget_reminder_birthday_named_active, message.name)
+        }
+        return if (stressMarks) text else Ru.strip(text)
     }
 
     private fun canNotify(context: Context): Boolean {

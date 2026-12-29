@@ -147,7 +147,7 @@ internal fun choiceState(index: Int, answer: Int, chosen: Int?, answered: Boolea
     else -> ChoiceState.DIMMED
 }
 
-private fun installVoice(context: Context) {
+internal fun installVoice(context: Context) {
     runCatching { context.startActivity(Audio.get(context).installVoiceIntent()) }
 }
 

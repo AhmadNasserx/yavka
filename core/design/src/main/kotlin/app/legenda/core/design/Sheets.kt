@@ -19,7 +19,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -43,17 +42,12 @@ private val EdgeHeight = 6.dp
 private val VoronSize = 64.dp
 private val VoronGap = 12.dp
 
-/** How far Voron's feet reach below the top edge of the sheet; the rest of him stands above it. */
-private val VoronFeet = 18.dp
-
 /**
  * Verdict panel for an answered exercise. Slides up from the bottom of its parent with a fade,
  * or only fades when reduced motion is on. Continue takes focus when the sheet shows and is the
  * only primary action. [extra] adds controls (such as a play button) above Continue.
  *
- * Voron stands on the top edge: his feet sit [VoronFeet] into the sheet. He is a sibling of the
- * clipped sheet rather than part of it, and the enter and exit use unclipped size changes, so the
- * overlap is never cut off.
+ * Voron stays inside the sheet, beside the verdict, so he never covers the answers behind it.
  */
 @Composable
 fun VerdictSheet(
@@ -93,57 +87,52 @@ fun VerdictSheet(
         enter = enter,
         exit = exit,
     ) {
-        Box(modifier = Modifier.fillMaxWidth()) {
-            Column(modifier = Modifier.fillMaxWidth().clip(SheetTopCorners).background(soft)) {
-                Box(modifier = Modifier.fillMaxWidth().height(EdgeHeight).background(ink))
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(
-                            start = Lg.space.gutter,
-                            top = Lg.space.md,
-                            end = Lg.space.gutter,
-                            bottom = Lg.space.lg,
-                        ),
-                    verticalArrangement = Arrangement.spacedBy(Lg.space.sm),
-                ) {
-                    Row(modifier = Modifier.fillMaxWidth()) {
-                        Spacer(Modifier.width(VoronSize + VoronGap))
-                        Column(
-                            modifier = Modifier
-                                .weight(1f)
-                                .semantics { liveRegion = LiveRegionMode.Polite },
-                            verticalArrangement = Arrangement.spacedBy(Lg.space.xs),
-                        ) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                LgIconView(
-                                    icon = if (correct) LgIcon.CHECK else LgIcon.CLOSE,
-                                    contentDescription = null,
-                                    tint = ink,
-                                )
-                                Spacer(Modifier.width(Lg.space.xs))
-                                Text(title, style = Lg.type.title, color = ink)
-                            }
-                            if (detail != null) {
-                                Text(detail, style = Lg.type.body, color = colors.ink)
-                            }
+        Column(modifier = Modifier.fillMaxWidth().clip(SheetTopCorners).background(soft)) {
+            Box(modifier = Modifier.fillMaxWidth().height(EdgeHeight).background(ink))
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(
+                        start = Lg.space.gutter,
+                        top = Lg.space.md,
+                        end = Lg.space.gutter,
+                        bottom = Lg.space.lg,
+                    ),
+                verticalArrangement = Arrangement.spacedBy(Lg.space.sm),
+            ) {
+                Row(modifier = Modifier.fillMaxWidth()) {
+                    Voron(
+                        mood = if (correct) VoronMood.GLAD else VoronMood.ALERT,
+                        modifier = Modifier.size(VoronSize),
+                    )
+                    Spacer(Modifier.width(VoronGap))
+                    Column(
+                        modifier = Modifier
+                            .weight(1f)
+                            .semantics { liveRegion = LiveRegionMode.Polite },
+                        verticalArrangement = Arrangement.spacedBy(Lg.space.xs),
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            LgIconView(
+                                icon = if (correct) LgIcon.CHECK else LgIcon.CLOSE,
+                                contentDescription = null,
+                                tint = ink,
+                            )
+                            Spacer(Modifier.width(Lg.space.xs))
+                            Text(title, style = Lg.type.title, color = ink)
+                        }
+                        if (detail != null) {
+                            Text(detail, style = Lg.type.body, color = colors.ink)
                         }
                     }
-                    extra()
-                    PressButton(
-                        text = "Continue",
-                        onClick = onContinue,
-                        modifier = Modifier.fillMaxWidth().focusRequester(continueFocus),
-                    )
                 }
+                extra()
+                PressButton(
+                    text = "Continue",
+                    onClick = onContinue,
+                    modifier = Modifier.fillMaxWidth().focusRequester(continueFocus),
+                )
             }
-            Voron(
-                mood = if (correct) VoronMood.GLAD else VoronMood.ALERT,
-                modifier = Modifier
-                    .align(Alignment.TopStart)
-                    .offset(x = Lg.space.gutter, y = VoronFeet - VoronSize)
-                    .size(VoronSize),
-            )
         }
     }
 }

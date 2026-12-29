@@ -168,7 +168,7 @@ internal fun rememberMicrophone(onGranted: () -> Unit, onDenied: () -> Unit): ()
 internal fun MicrophoneAsk(onAllow: () -> Unit, onNotNow: () -> Unit) {
     Panel {
         Text(
-            "Legenda uses the microphone only while you speak, to check your Russian. Nothing is recorded or kept.",
+            "Yavka uses the microphone only while you speak, to check your Russian. Nothing is recorded or kept.",
             style = Lg.type.body,
             color = Lg.colors.ink,
         )

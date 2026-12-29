@@ -20,7 +20,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Legenda"
+rootProject.name = "Yavka"
 
 include(":app")
 include(":widget")

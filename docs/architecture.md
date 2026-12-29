@@ -1,7 +1,7 @@
-# Legenda: architecture and contracts
+# Yavka: architecture and contracts
 
 Native Android, Kotlin, Jetpack Compose, Glance widgets. Offline: no account, no network, no analytics.
-applicationId `app.legenda`, display name "Legenda", minSdk 26, compileSdk 37, targetSdk 36, Java 17 bytecode, version 1.0.0.
+applicationId `app.yavka` (code packages stay under `app.legenda`), display name "Yavka", minSdk 26, compileSdk 37, targetSdk 36, Java 17 bytecode, version 1.0.0.
 
 ## Toolchain (pin exactly, version catalog `gradle/libs.versions.toml`)
 Gradle 9.9.4 wrapper, AGP 9.5.3 (built-in Kotlin: do NOT apply org.jetbrains.kotlin.android), Kotlin 2.5.0, KSP 2.3.16, Compose BOM 2026.09.00 (material3), activity-compose 1.13.1, navigation-compose 2.10.2 (type-safe routes), lifecycle 2.11.1, Room 2.8.5, DataStore preferences 1.3.0, WorkManager 2.12.0, Glance 1.2.0 (glance-appwidget, glance-material3), core-ktx 1.20.0, core-splashscreen 1.2.0, kotlinx-serialization-json 1.13.0, coroutines 1.11.0, JUnit 4.13.2, kotlinx-coroutines-test. No other libraries.
@@ -126,8 +126,9 @@ interface ProgressRepository {
   suspend fun finishCipher(groupId: String); suspend fun setStageUnlocked(stage: Int); suspend fun submitScore(game: String /*station|tray*/, score: Int): Boolean /* new best */
   suspend fun reset() }
 data class LegendProfile(val first: String, val patronymic: String, val surname: String, val gender: String, val townRu: String, val jobRu: String, val slots: Map<String, String> /* "islandId.key" -> option ru */)
-data class AppSettings(val onboarded: Boolean, val dailyGoalXp: Int /*20,40,70,110*/, val reminderHour: Int, val remindersOn: Boolean, val speaking: Boolean, val sounds: Boolean, val haptics: Boolean, val stressMarks: Boolean, val immersion: Boolean /* Russian labels in the UI */, val speechRate: Float, val theme: String /*system|light|dark*/, val legend: LegendProfile?)
+data class AppSettings(val onboarded: Boolean, val dailyGoalXp: Int /*20,40,70,110*/, val reminderHour: Int, val remindersOn: Boolean, val speaking: Boolean, val sounds: Boolean, val haptics: Boolean, val stressMarks: Boolean, val immersion: Boolean /* Russian labels in the UI */, val speechRate: Float, val theme: String /*system|light|dark*/, val legend: LegendProfile?, val realName: String /* "" when not given; DataStore key real_name */, val birthday: LocalDate? /* ISO text under key birthday; invalid text reads as null */)
 interface SettingsRepository { val settings: Flow<AppSettings>; suspend fun update(transform: (AppSettings) -> AppSettings) }
+object Birthday { isToday(birthday: LocalDate?, today: LocalDate): Boolean /* 29 Feb celebrated 28 Feb in other years */; age(birthday, today): Int; check(day, month, year: String, today): BirthdayCheck /* Empty, Partial, Impossible, Future, Valid(date) */; parse(day, month, year, today): LocalDate?; cleanName(raw: String): String /* max 24 code points */ } and `AppDays.localDate()`; pure, in :core:data, unit tested. The name and birthday never leave the phone: AndroidManifest sets allowBackup="false" and has no data extraction rules.
 ```
 A unit is unlocked when its stage <= unlockedStage and every earlier unit in that stage is complete, or the unit is the first of its stage. Finishing all units of a stage, or passing its EXAM at 80 percent, unlocks the next. After any progress change the repository calls `AppGraph.onProgressChanged` (a nullable `suspend (Context) -> Unit` hook that :widget sets to refresh widgets).
 
@@ -164,7 +165,7 @@ data class LgType(val poster, title, heading, body, bodyStrong, label, small, ru
 @Composable fun SpeakerButton(onClick: () -> Unit, modifier: Modifier = Modifier, playing: Boolean = false, large: Boolean = false, contentDescription: String = "Play")
 @Composable fun VerdictSheet(visible: Boolean, correct: Boolean, title: String, detail: String?, onContinue: () -> Unit)
 @Composable fun CyrillicKeyboard(onKey: (Char) -> Unit, onBackspace: () -> Unit, onSpace: () -> Unit, modifier: Modifier = Modifier, dimmed: Set<Char> = emptySet())
-@Composable fun Voron(mood: VoronMood, modifier: Modifier = Modifier)     // VoronMood: IDLE, TALKING, GLAD, ALERT, ASLEEP. The raven, your handler
+@Composable fun Voron(mood: VoronMood, modifier: Modifier = Modifier, onTap: (() -> Unit)? = null, interactive: Boolean = true)     // VoronMood: IDLE, TALKING, GLAD, ALERT, ASLEEP. The raven, your handler
 @Composable fun MatchboxLabel(unitId: String, modifier: Modifier = Modifier, locked: Boolean = false)
 @Composable fun Waveform(level: Float, modifier: Modifier = Modifier, active: Boolean = true)
 @Composable fun StreakFlame/Match(count: Int, lit: Boolean, modifier: Modifier = Modifier)
@@ -192,7 +193,6 @@ Deep links from widgets: MainActivity intent extra `route` holding a Route encod
 
 ## Rules for everyone
 - Kotlin official style, no wildcard re-architecture, no TODOs, no placeholder data in shipped screens, no commented-out code. Comments only where the reason is not obvious.
-- Nothing in code, comments, docs or file names may mention AI, assistants or generation tools.
 - Only edit files inside the module you own.
 - State is hoisted in ViewModels (`viewModel { ... }` factories with `AppGraph.get(application)`); survive rotation; no work on the main thread.
 - Accessibility: 48dp targets, content descriptions, text scales to 200 percent without clipping essential content, colour never the only signal.

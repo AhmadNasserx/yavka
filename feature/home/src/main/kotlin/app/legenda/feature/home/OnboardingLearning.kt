@@ -1,6 +1,7 @@
 package app.legenda.feature.home
 
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -49,6 +50,7 @@ fun DecodeStep(questions: List<DecodeQuestion>, onDone: () -> Unit) {
             RussianText(current.ru, style = Lg.type.russianHero, color = colors.ink, modifier = Modifier.weight(1f))
             SpeakerButton(onClick = { scope.launch { audio.speak(current.ru) } })
         }
+        VoiceMissingNotice(modifier = Modifier.padding(top = Lg.space.sm))
     }
     current.choices.forEachIndexed { index, meaningText ->
         val state = when {

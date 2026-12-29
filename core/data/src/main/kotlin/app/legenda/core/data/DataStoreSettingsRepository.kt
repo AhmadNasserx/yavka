@@ -10,6 +10,7 @@ import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import java.time.LocalDate
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
@@ -43,6 +44,8 @@ private object Keys {
     val SPEECH_RATE = floatPreferencesKey("speech_rate")
     val THEME = stringPreferencesKey("theme")
     val LEGEND = stringPreferencesKey("legend")
+    val REAL_NAME = stringPreferencesKey("real_name")
+    val BIRTHDAY = stringPreferencesKey("birthday")
 }
 
 private fun Preferences.toAppSettings(): AppSettings {
@@ -63,6 +66,8 @@ private fun Preferences.toAppSettings(): AppSettings {
         legend = legendRaw?.let { raw ->
             runCatching { legendJson.decodeFromString(LegendProfile.serializer(), raw) }.getOrNull()
         },
+        realName = this[Keys.REAL_NAME] ?: defaults.realName,
+        birthday = this[Keys.BIRTHDAY]?.let { raw -> runCatching { LocalDate.parse(raw) }.getOrNull() },
     )
 }
 
@@ -83,5 +88,12 @@ private fun MutablePreferences.writeSettings(value: AppSettings) {
         remove(Keys.LEGEND)
     } else {
         this[Keys.LEGEND] = legendJson.encodeToString(LegendProfile.serializer(), legend)
+    }
+    this[Keys.REAL_NAME] = value.realName
+    val birthday = value.birthday
+    if (birthday == null) {
+        remove(Keys.BIRTHDAY)
+    } else {
+        this[Keys.BIRTHDAY] = birthday.toString()
     }
 }

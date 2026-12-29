@@ -39,16 +39,28 @@ internal sealed interface ReminderMessage {
     data class Due(val count: Int) : ReminderMessage
 
     data class Line(val index: Int) : ReminderMessage
+
+    /** [name] is empty when the learner gave none. [lessonWaits] is false for someone already active today. */
+    data class Birthday(val name: String, val lessonWaits: Boolean) : ReminderMessage
 }
 
 internal object ReminderCopy {
     const val DUE_THRESHOLD = 5
 
-    /** Due words take over the reminder at [DUE_THRESHOLD]; otherwise a line is picked by day so the copy varies. */
-    fun choose(dueCount: Int, epochDay: Long, lineCount: Int): ReminderMessage =
-        if (dueCount >= DUE_THRESHOLD) {
-            ReminderMessage.Due(dueCount)
-        } else {
-            ReminderMessage.Line(Math.floorMod(epochDay, lineCount.toLong()).toInt())
-        }
+    /**
+     * A birthday takes the reminder first, even over due words and even for someone already active.
+     * Due words take over at [DUE_THRESHOLD]; otherwise a line is picked by day so the copy varies.
+     */
+    fun choose(
+        dueCount: Int,
+        epochDay: Long,
+        lineCount: Int,
+        birthday: Boolean = false,
+        name: String = "",
+        active: Boolean = false,
+    ): ReminderMessage = when {
+        birthday -> ReminderMessage.Birthday(name = name, lessonWaits = !active)
+        dueCount >= DUE_THRESHOLD -> ReminderMessage.Due(dueCount)
+        else -> ReminderMessage.Line(Math.floorMod(epochDay, lineCount.toLong()).toInt())
+    }
 }

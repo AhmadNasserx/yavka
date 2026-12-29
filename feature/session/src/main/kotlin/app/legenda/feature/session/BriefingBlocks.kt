@@ -63,8 +63,9 @@ private fun ExampleBlock(ru: String, en: String, ink: Color, onPlay: (String, Bo
 }
 
 /**
- * A table that fills the width when it fits and scrolls sideways when it is wider. The header row is filled
- * with the stage colour at full strength; its text uses the colour readable on that fill.
+ * A table that fills the width, with its columns shrinking and wrapping to fit. It scrolls sideways only when
+ * its longest words are wider than the screen. The header row is filled with the stage colour at full strength;
+ * its text uses the colour readable on that fill.
  */
 @Composable
 private fun TableBlock(rows: List<List<String>>, ink: Color) {
@@ -114,7 +115,7 @@ private fun TableBlock(rows: List<List<String>>, ink: Color) {
 private fun TipBlock(text: String) {
     val colors = Lg.colors
     Row(verticalAlignment = Alignment.Top, modifier = Modifier.fillMaxWidth()) {
-        Voron(mood = VoronMood.IDLE, modifier = Modifier.size(64.dp), interactive = false)
+        Voron(mood = VoronMood.IDLE, modifier = Modifier.size(64.dp))
         Spacer(Modifier.size(Lg.space.md))
         Column(
             modifier = Modifier

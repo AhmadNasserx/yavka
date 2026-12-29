@@ -1,5 +1,6 @@
 package app.legenda.core.data
 
+import java.time.LocalDate
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -30,6 +31,10 @@ data class AppSettings(
     /** One of system, light, dark. */
     val theme: String,
     val legend: LegendProfile?,
+    /** The learner's own name, cleaned by [Birthday.cleanName]. Empty when not given. */
+    val realName: String,
+    /** The learner's birthday. Null when not given. */
+    val birthday: LocalDate?,
 ) {
     companion object {
         val Defaults = AppSettings(
@@ -45,6 +50,8 @@ data class AppSettings(
             speechRate = 1f,
             theme = "system",
             legend = null,
+            realName = "",
+            birthday = null,
         )
     }
 }

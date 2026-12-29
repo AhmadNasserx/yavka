@@ -40,9 +40,9 @@ private fun Gallery() {
                 .verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(Lg.space.md),
         ) {
-            Text("Легенда", style = Lg.type.poster, color = Lg.colors.ink)
+            Text("Явка", style = Lg.type.poster, color = Lg.colors.ink)
             RussianText("Маршру\u0301т", style = Lg.type.russianHero)
-            CursiveText("Легенда")
+            CursiveText("Явка")
             PressButton(text = "Continue: Lesson 2", onClick = {}, icon = LgIcon.PLAY)
             PressButton(text = "Wrong answer, retry", onClick = {}, tone = Tone.RED)
             PressButton(text = "Pass the crossing", onClick = {}, tone = Tone.MUSTARD)

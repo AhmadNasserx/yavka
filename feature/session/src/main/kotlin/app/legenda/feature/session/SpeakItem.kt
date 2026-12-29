@@ -121,7 +121,7 @@ private const val SENTENCE_MIN_SP = 22
 private fun MicrophoneAsk(onAllow: () -> Unit, onNotNow: () -> Unit) {
     Panel {
         Text(
-            "Legenda uses the microphone only while you talk, to check your Russian.",
+            "Yavka uses the microphone only while you talk, to check your Russian.",
             style = Lg.type.body,
             color = Lg.colors.ink,
         )

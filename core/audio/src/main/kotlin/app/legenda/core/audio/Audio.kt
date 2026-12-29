@@ -2,10 +2,12 @@ package app.legenda.core.audio
 
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.media.AudioFocusRequest
 import android.media.AudioManager
 import android.os.Handler
 import android.os.Looper
+import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import app.legenda.core.engine.text.Ru
 import java.util.concurrent.atomic.AtomicInteger
@@ -84,8 +86,16 @@ class Audio private constructor(private val appContext: Context) {
         radio = null
     }
 
-    fun installVoiceIntent(): Intent =
-        Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    /** Opens the engine's voice data install, aimed at the engine the app speaks through. */
+    fun installVoiceIntent(): Intent {
+        val intent = Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        val handlers = appContext.packageManager
+            .queryIntentActivities(intent, PackageManager.MATCH_DEFAULT_ONLY)
+            .map { it.activityInfo.packageName }
+        val chosen = Settings.Secure.getString(appContext.contentResolver, Settings.Secure.TTS_DEFAULT_SYNTH)
+        InstallerChooser.pick(chosen, handlers)?.let { intent.setPackage(it) }
+        return intent
+    }
 
     /** Synthesised PCM, no audio files. Silent when [soundsOn] is false or the ringer is in silent mode. */
     fun effect(e: Effect) {

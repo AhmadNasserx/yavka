@@ -12,29 +12,37 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import app.legenda.core.audio.Audio
 import app.legenda.core.design.Lg
 import app.legenda.core.design.LgIcon
 import app.legenda.core.design.LgIconView
+import app.legenda.core.design.LocalShowStress
 import app.legenda.core.design.Poster
 import app.legenda.core.design.PosterPattern
 import app.legenda.core.design.PressButton
 import app.legenda.core.design.ProgressStrip
+import app.legenda.core.design.RussianText
+import app.legenda.core.design.SpeakerButton
 import app.legenda.core.design.StreakMatch
 import app.legenda.core.design.Tone
 import app.legenda.core.design.VoronMedallion
 import app.legenda.core.design.VoronMood
 import app.legenda.core.engine.progress.DailyOrder
+import app.legenda.core.engine.text.Ru
 import app.legenda.feature.home.logic.Format
 import app.legenda.feature.home.logic.VoiceMood
+import kotlinx.coroutines.launch
 
 fun VoiceMood.toVoron(): VoronMood = when (this) {
     VoiceMood.IDLE -> VoronMood.IDLE
@@ -76,7 +84,12 @@ fun RouteHeaderPoster(header: RouteHeader, accentStage: Int) {
                 Text(header.rankTitle, style = Lg.type.heading)
             }
             VoronMedallion(mood = header.voice.mood.toVoron(), size = 120.dp)
-            Text(header.voice.line, style = Lg.type.heading, textAlign = TextAlign.Center)
+            val line = header.voice.line
+            Text(
+                if (LocalShowStress.current) line else Ru.strip(line),
+                style = Lg.type.heading,
+                textAlign = TextAlign.Center,
+            )
             Row {
                 Text("${header.xpToday}", style = Lg.type.poster, modifier = Modifier.alignByBaseline())
                 Spacer(Modifier.width(Lg.space.sm))
@@ -155,6 +168,25 @@ private fun OrderRow(order: DailyOrder) {
             style = Lg.type.small,
             color = colors.inkMuted,
         )
+    }
+}
+
+private const val BIRTHDAY_RU = "С днём рожде́ния"
+
+/** Mustard block on the learner's birthday: the Russian greeting, spoken on request, and the age. */
+@Composable
+fun BirthdayPanel(age: Int, modifier: Modifier = Modifier) {
+    val colors = Lg.colors
+    val context = LocalContext.current.applicationContext
+    val audio = Audio.get(context)
+    val scope = rememberCoroutineScope()
+    TintedPanel(tint = colors.mustardSoft, modifier = modifier) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            RussianText(BIRTHDAY_RU, modifier = Modifier.weight(1f))
+            SpeakerButton(onClick = { scope.launch { audio.speak(BIRTHDAY_RU) } })
+        }
+        Text("It means happy birthday. You are $age today.", style = Lg.type.body, color = colors.ink)
+        VoiceMissingNotice()
     }
 }
 

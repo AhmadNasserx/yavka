@@ -52,7 +52,7 @@ internal fun StatePanel(
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         if (mood != null) {
-            Voron(mood = mood, modifier = Modifier.size(120.dp), interactive = false)
+            Voron(mood = mood, modifier = Modifier.size(120.dp))
             Spacer(Modifier.size(Lg.space.lg))
         }
         Column(

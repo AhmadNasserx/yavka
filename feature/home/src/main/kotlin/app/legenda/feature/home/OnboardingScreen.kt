@@ -1,6 +1,7 @@
 package app.legenda.feature.home
 
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
@@ -15,13 +16,17 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import app.legenda.core.data.AppGraph
+import app.legenda.core.data.Birthday
+import app.legenda.core.data.BirthdayCheck
 import app.legenda.core.data.LegendProfile
 import app.legenda.core.design.LocalShowStress
 import app.legenda.core.design.PressButton
 import app.legenda.core.design.Screen
 import app.legenda.feature.home.logic.DecodeQuiz
 import app.legenda.feature.home.logic.IdentityDeal
+import app.legenda.feature.home.logic.OnboardingSteps
 import app.legenda.feature.home.logic.Pace
+import app.legenda.feature.home.logic.PersonalCopy
 import app.legenda.feature.home.logic.Placement
 
 /** Where the reminder stands: not asked yet, granted, or refused. */
@@ -31,6 +36,7 @@ private const val DEFAULT_HOUR = 19
 
 private val STEP_LINES = listOf(
     "You have a new name to learn. And a language.",
+    "First, the real you. What shall I call you when nobody is listening?",
     "Three words you can already read. Tell me what they say.",
     "Choose the cover you will answer to. Shuffle until one fits.",
     "Where are you now? Pick the honest answer. Nobody grades this.",
@@ -39,7 +45,7 @@ private val STEP_LINES = listOf(
 )
 
 /**
- * Six steps. Every answer is kept while the learner moves back and forth, and through a rotation.
+ * Seven steps. Every answer is kept while the learner moves back and forth, and through a rotation.
  * Nothing is written until the last step.
  */
 @Composable
@@ -50,7 +56,11 @@ fun OnboardingScreen(onDone: () -> Unit) {
     val saving by model.saving.collectAsStateWithLifecycle()
     val saveError by model.saveError.collectAsStateWithLifecycle()
 
-    var step by rememberSaveable { mutableIntStateOf(0) }
+    var step by rememberSaveable { mutableIntStateOf(OnboardingSteps.INTRO) }
+    var realName by rememberSaveable { mutableStateOf("") }
+    var day by rememberSaveable { mutableStateOf("") }
+    var month by rememberSaveable { mutableStateOf("") }
+    var year by rememberSaveable { mutableStateOf("") }
     var placementIndex by rememberSaveable { mutableIntStateOf(-1) }
     var paceIndex by rememberSaveable { mutableIntStateOf(Pace.DEFAULT.ordinal) }
     var gender by rememberSaveable { mutableStateOf("m") }
@@ -67,7 +77,7 @@ fun OnboardingScreen(onDone: () -> Unit) {
 
     Screen(title = null, onBack = null) { padding ->
         CompositionLocalProvider(LocalShowStress provides true) {
-            Box(modifier = Modifier.fillMaxSize().padding(padding)) {
+            Box(modifier = Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding)) {
                 when (val ready = loaded) {
                     Load.Loading -> LoadingPlaceholder(modifier = Modifier.fillMaxSize())
                     is Load.Failed -> FailedNote(message = ready.message, onRetry = model::retry)
@@ -76,21 +86,50 @@ fun OnboardingScreen(onDone: () -> Unit) {
                         val pack = reference.legend
                         val placement = Placement.entries.getOrNull(placementIndex)
                         val pace = Pace.entries[paceIndex]
-                        val back: () -> Unit = { step = (step - 1).coerceAtLeast(0) }
+                        val today = model.today()
+                        val name = Birthday.cleanName(realName)
+                        val check = Birthday.check(day, month, year, today)
+                        val back: () -> Unit = { step = (step - 1).coerceAtLeast(OnboardingSteps.INTRO) }
                         val next: () -> Unit = { step = (step + 1).coerceAtMost(ONBOARDING_STEPS - 1) }
-                        if (step == 0) {
-                            IntroPoster(line = STEP_LINES[0], onStart = next)
+                        if (step == OnboardingSteps.INTRO) {
+                            IntroPoster(line = STEP_LINES[OnboardingSteps.INTRO], onStart = next)
                         } else {
                             when (step) {
-                                1 -> OnboardingFrame(step = step, line = STEP_LINES[step], onBack = back) {
+                                OnboardingSteps.YOU -> OnboardingFrame(
+                                    step = step,
+                                    line = STEP_LINES[step],
+                                    onBack = back,
+                                    primary = {
+                                        val skipping = name.isEmpty() && check == BirthdayCheck.Empty
+                                        PressButton(
+                                            text = if (skipping) "Skip" else "Continue",
+                                            onClick = next,
+                                            enabled = !PersonalCopy.blocksContinue(check),
+                                        )
+                                    },
+                                ) {
+                                    PersonalFields(
+                                        name = realName,
+                                        onName = { realName = it },
+                                        day = day,
+                                        onDay = { day = it },
+                                        month = month,
+                                        onMonth = { month = it },
+                                        year = year,
+                                        onYear = { year = it },
+                                        check = check,
+                                        today = today,
+                                    )
+                                }
+                                OnboardingSteps.DECODE -> OnboardingFrame(step = step, line = STEP_LINES[step], onBack = back) {
                                     DecodeStep(
                                         questions = DecodeQuiz.questions(reference.decode),
                                         onDone = next,
                                     )
                                 }
-                                2 -> OnboardingFrame(
+                                OnboardingSteps.COVER -> OnboardingFrame(
                                     step = step,
-                                    line = STEP_LINES[step],
+                                    line = if (name.isEmpty()) STEP_LINES[step] else PersonalCopy.coverLine(name),
                                     onBack = back,
                                     primary = { PressButton(text = "This cover", onClick = next) },
                                 ) {
@@ -106,7 +145,7 @@ fun OnboardingScreen(onDone: () -> Unit) {
                                         onGender = { gender = it },
                                     )
                                 }
-                                3 -> OnboardingFrame(
+                                OnboardingSteps.PLACEMENT -> OnboardingFrame(
                                     step = step,
                                     line = STEP_LINES[step],
                                     onBack = back,
@@ -114,7 +153,7 @@ fun OnboardingScreen(onDone: () -> Unit) {
                                 ) {
                                     PlacementStep(selected = placementIndex, onSelect = { placementIndex = it })
                                 }
-                                4 -> OnboardingFrame(
+                                OnboardingSteps.PACE -> OnboardingFrame(
                                     step = step,
                                     line = STEP_LINES[step],
                                     onBack = back,
@@ -150,6 +189,8 @@ fun OnboardingScreen(onDone: () -> Unit) {
                                                             slots = emptyMap(),
                                                         ),
                                                         groups = reference.cipherGroups,
+                                                        realName = name,
+                                                        birthday = (check as? BirthdayCheck.Valid)?.date,
                                                         onDone = onDone,
                                                     )
                                                 }

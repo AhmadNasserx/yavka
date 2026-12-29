@@ -16,7 +16,8 @@ object IslandText {
     private const val MASCULINE = "m"
     private const val GENDER_PREFIX = "g:"
     private const val SENTENCE_END = ".!?…"
-    private val PLACEHOLDER = Regex("\\{([^{}]*)}")
+    // Every brace is escaped: Android's ICU regex engine rejects a bare "}" that the desktop JVM accepts.
+    private val PLACEHOLDER = Regex("\\{([^\\{\\}]*)\\}")
 
     /**
      * Fills the built-in legend slots, the island slots and {g:masculine|feminine} in one line.

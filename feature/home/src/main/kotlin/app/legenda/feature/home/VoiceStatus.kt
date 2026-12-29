@@ -25,11 +25,33 @@ fun VoiceStatus(modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val audio = Audio.get(context.applicationContext)
     val status by audio.ttsStatus.collectAsStateWithLifecycle()
-    var note by rememberSaveable { mutableStateOf<String?>(null) }
     LifecycleResumeEffect(Unit) {
         audio.refresh()
         onPauseOrDispose { }
     }
+    VoiceLine(status = status, showInstall = status == TtsStatus.MISSING_VOICE, modifier = modifier)
+}
+
+/**
+ * For a screen that needs the voice: nothing while the voice is ready or being checked, otherwise the
+ * line with an install action. It never refreshes the engine. A refresh on composition would turn
+ * UNAVAILABLE into CHECKING, hide this notice and bring it back again. MainActivity refreshes on resume.
+ */
+@Composable
+fun VoiceMissingNotice(modifier: Modifier = Modifier) {
+    val context = LocalContext.current
+    val audio = Audio.get(context.applicationContext)
+    val status by audio.ttsStatus.collectAsStateWithLifecycle()
+    if (status != TtsStatus.MISSING_VOICE && status != TtsStatus.UNAVAILABLE) return
+    VoiceLine(status = status, showInstall = true, modifier = modifier)
+}
+
+/** The stateless part: a status line, an optional install action and a note when the installer is missing. */
+@Composable
+private fun VoiceLine(status: TtsStatus, showInstall: Boolean, modifier: Modifier) {
+    val context = LocalContext.current
+    val audio = Audio.get(context.applicationContext)
+    var note by rememberSaveable { mutableStateOf<String?>(null) }
     val colors = Lg.colors
     val line = when (status) {
         TtsStatus.CHECKING -> "Checking the Russian voice."
@@ -39,7 +61,7 @@ fun VoiceStatus(modifier: Modifier = Modifier) {
     }
     Row(modifier = modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Text(line, style = Lg.type.small, color = colors.ink, modifier = Modifier.weight(1f))
-        if (status == TtsStatus.MISSING_VOICE) {
+        if (showInstall) {
             QuietButton(
                 text = "Install",
                 onClick = {

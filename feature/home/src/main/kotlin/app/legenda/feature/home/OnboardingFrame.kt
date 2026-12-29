@@ -35,8 +35,9 @@ import app.legenda.core.design.Tone
 import app.legenda.core.design.Voron
 import app.legenda.core.design.VoronMedallion
 import app.legenda.core.design.VoronMood
+import app.legenda.feature.home.logic.OnboardingSteps
 
-internal const val ONBOARDING_STEPS = 6
+internal const val ONBOARDING_STEPS = OnboardingSteps.COUNT
 
 /** Step 1: a full red poster with rays. Voron in a medallion, the line in poster type, Start pinned below. */
 @Composable
@@ -92,19 +93,23 @@ fun OnboardingFrame(
                 modifier = Modifier
                     .fillMaxWidth()
                     .statusBarsPadding()
-                    .padding(start = 8.dp, end = Lg.space.gutter, bottom = Lg.space.md),
+                    .padding(end = Lg.space.gutter, bottom = SHEET_OVERLAP + Lg.space.md),
                 verticalArrangement = Arrangement.spacedBy(Lg.space.sm),
             ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
+                // The 48dp back touch target starts 8dp in, so its icon sits close to the gutter.
+                Row(modifier = Modifier.padding(start = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                     if (step > 0) {
                         PosterBackButton(onBack = onBack)
                     }
                     Spacer(Modifier.weight(1f))
                     Text("Step ${step + 1} of $ONBOARDING_STEPS", style = Lg.type.label)
                 }
-                PosterProgress(progress = (step + 1).toFloat() / ONBOARDING_STEPS)
-                Row(verticalAlignment = Alignment.Top) {
-                    Voron(mood = VoronMood.TALKING, modifier = Modifier.size(72.dp), onTap = {})
+                PosterProgress(
+                    progress = (step + 1).toFloat() / ONBOARDING_STEPS,
+                    modifier = Modifier.padding(start = Lg.space.gutter),
+                )
+                Row(modifier = Modifier.padding(start = Lg.space.gutter), verticalAlignment = Alignment.Top) {
+                    Voron(mood = VoronMood.TALKING, modifier = Modifier.size(72.dp))
                     Spacer(Modifier.width(Lg.space.md))
                     Text(line, style = Lg.type.heading, modifier = Modifier.weight(1f).padding(top = Lg.space.sm))
                 }

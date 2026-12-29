@@ -75,7 +75,7 @@ fun RecallBody(state: RecallState, modifier: Modifier = Modifier) {
                 Caption("Listening. Say the line now.")
             }
             !recorded && state.speakOn && !rehearsal.revealed ->
-                Caption("Legenda uses the microphone only while you say the line, to check it. Nothing is kept.")
+                Caption("Yavka uses the microphone only while you say the line, to check it. Nothing is kept.")
             !state.speakOn && !recorded && !rehearsal.revealed ->
                 Caption("Speech check is off. Show the line and rate yourself.")
         }

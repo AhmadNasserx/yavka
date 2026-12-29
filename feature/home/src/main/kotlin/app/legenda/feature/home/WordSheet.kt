@@ -96,6 +96,7 @@ fun WordSheetContent(
             modifier = Modifier.padding(start = Lg.space.gutter, end = Lg.space.gutter, top = Lg.space.lg, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(Lg.space.md),
         ) {
+            VoiceMissingNotice()
             LabelValue("Meaning", word.en)
             word.gender?.let { LabelValue("Gender", genderName(it)) }
             word.pair?.let { LabelValue("Partner verb", it) }

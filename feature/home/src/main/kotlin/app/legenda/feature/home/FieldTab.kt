@@ -4,11 +4,14 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -100,7 +103,10 @@ private fun FieldBoard(content: FieldContent, navigate: Navigate, sideBySide: Bo
         )
         if (sideBySide) {
             rest.chunked(2).forEach { pair ->
-                Row(horizontalArrangement = Arrangement.spacedBy(Lg.space.md)) {
+                Row(
+                    modifier = Modifier.height(IntrinsicSize.Min),
+                    horizontalArrangement = Arrangement.spacedBy(Lg.space.md),
+                ) {
                     pair.forEach { panel ->
                         FieldPoster(
                             panel = panel,
@@ -112,7 +118,7 @@ private fun FieldBoard(content: FieldContent, navigate: Navigate, sideBySide: Bo
                             artSize = ART_PAIR,
                             navigate = navigate,
                             pattern = PosterPattern.DOTS,
-                            modifier = Modifier.weight(1f),
+                            modifier = Modifier.weight(1f).fillMaxHeight(),
                         )
                     }
                     if (pair.size == 1) Spacer(Modifier.weight(1f))
@@ -143,8 +149,10 @@ private fun bestFor(panel: FieldPanel, content: FieldContent): Int? = when (pane
 }
 
 /**
- * One game as a poster. The illustration sits top right; the title is poster type. A closed
- * game is the same poster toned down, with one line saying what opens it.
+ * One game as a poster. The illustration sits top right and the text sits below it, at the bottom
+ * of the tile when there is room. A tile is at least [height] tall and grows for longer text, so the
+ * text never runs over the illustration. A closed game is the same poster toned down, with one line
+ * saying what opens it.
  */
 @Composable
 private fun FieldPoster(
@@ -168,7 +176,6 @@ private fun FieldPoster(
         ink = ink,
         modifier = modifier
             .fillMaxWidth()
-            .height(height)
             .clip(Lg.shape.medium)
             .alpha(if (open) 1f else CLOSED_ALPHA)
             .then(
@@ -181,24 +188,29 @@ private fun FieldPoster(
         pattern = pattern,
         rayCentre = androidx.compose.ui.geometry.Offset(0.8f, 0.1f),
     ) {
-        FieldArt(
-            panel = panel,
-            modifier = Modifier
-                .align(Alignment.TopEnd)
-                .padding(Lg.space.md)
-                .size(artSize),
-        )
         Column(
-            modifier = Modifier.fillMaxSize().padding(Lg.space.lg),
-            verticalArrangement = Arrangement.Bottom,
+            modifier = Modifier
+                .fillMaxSize()
+                .heightIn(min = height)
+                .padding(Lg.space.lg),
+            verticalArrangement = Arrangement.SpaceBetween,
         ) {
-            if (compact && open) {
-                Text(panel.title(), style = Lg.type.heading)
-            } else {
-                Text(panel.title(), style = Lg.type.title)
-                Text(line, style = Lg.type.small)
+            FieldArt(
+                panel = panel,
+                modifier = Modifier
+                    .align(Alignment.End)
+                    .size(artSize),
+            )
+            Column(modifier = Modifier.padding(top = Lg.space.sm)) {
+                if (compact) {
+                    Text(panel.title(), style = Lg.type.heading)
+                    if (!open) Text(line, style = Lg.type.small)
+                } else {
+                    Text(panel.title(), style = Lg.type.title)
+                    Text(line, style = Lg.type.small)
+                }
+                BestLine(best = best, open = open, compact = compact)
             }
-            BestLine(best = best, open = open, compact = compact)
         }
     }
 }

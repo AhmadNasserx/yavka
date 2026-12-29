@@ -4,7 +4,9 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import app.legenda.core.data.AppGraph
 import app.legenda.core.data.AppSettings
+import app.legenda.core.data.Birthday
 import app.legenda.core.data.ProgressState
+import app.legenda.core.data.localDate
 import app.legenda.core.engine.model.CourseIndex
 import app.legenda.core.engine.model.UnitStep
 import app.legenda.core.engine.progress.DailyOrder
@@ -15,11 +17,17 @@ import app.legenda.feature.home.logic.RouteLine
 import app.legenda.feature.home.logic.RouteLineBuilder
 import app.legenda.feature.home.logic.RouteVoice
 import app.legenda.feature.home.logic.VoiceState
+import java.time.Duration
+import java.time.Instant
+import java.time.ZoneId
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.stateIn
 
 data class RouteReference(val index: CourseIndex, val cipherGroups: List<String>)
@@ -49,6 +57,8 @@ data class RouteContent(
     val unlockedStage: Int,
     /** The stage of the current station, which colours the header poster. */
     val accentStage: Int,
+    /** The learner's age on their birthday today, null on any other day. */
+    val birthdayAge: Int? = null,
 )
 
 class RouteViewModel(private val graph: AppGraph) : ViewModel() {
@@ -62,12 +72,21 @@ class RouteViewModel(private val graph: AppGraph) : ViewModel() {
     /** Set when the learner chooses "Not now" on the cipher. Kept for this visit only. */
     private val cipherSkipped = MutableStateFlow(false)
 
+    /** Emits now and again at each local midnight, so the day-based lines and the birthday follow the date. */
+    private val midnights: Flow<Unit> = flow {
+        while (true) {
+            emit(Unit)
+            delay(millisUntilTomorrow(graph.clock.nowMillis()))
+        }
+    }
+
     val content: StateFlow<Load<RouteContent>> = combine(
         reference.state,
         graph.progress.state,
         graph.settings.settings,
         cipherSkipped,
-    ) { ref, progress, settings, skipped ->
+        midnights,
+    ) { ref, progress, settings, skipped, _ ->
         when (ref) {
             Load.Loading -> Load.Loading
             is Load.Failed -> Load.Failed(ref.message)
@@ -99,12 +118,16 @@ class RouteViewModel(private val graph: AppGraph) : ViewModel() {
         )
         val rank = progress.rank
         val next = progress.nextRank
+        val today = graph.days.localDate()
+        val birthday = Birthday.isToday(settings.birthday, today)
         val voice = RouteVoice.of(
             VoiceState(
                 part = DayPart.at(graph.clock.nowMillis()),
                 activeToday = progress.activeToday,
                 streak = progress.streak.count,
-                epochDay = graph.days.today(),
+                epochDay = today.toEpochDay(),
+                name = settings.realName,
+                birthday = birthday,
             ),
         )
         return RouteContent(
@@ -134,10 +157,19 @@ class RouteViewModel(private val graph: AppGraph) : ViewModel() {
                 is LineItem.StageHeader -> item.stage.number
                 else -> 1
             },
+            birthdayAge = settings.birthday?.takeIf { birthday }?.let { Birthday.age(it, today) },
         )
+    }
+
+    private fun millisUntilTomorrow(nowMillis: Long): Long {
+        val zone = ZoneId.systemDefault()
+        val now = Instant.ofEpochMilli(nowMillis).atZone(zone)
+        val midnight = now.toLocalDate().plusDays(1).atStartOfDay(zone)
+        return Duration.between(now, midnight).toMillis().coerceAtLeast(MIN_TICK_MS)
     }
 
     private companion object {
         const val STOP_MS = 5_000L
+        const val MIN_TICK_MS = 1_000L
     }
 }

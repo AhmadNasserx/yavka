@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "app.legenda"
+        applicationId = "app.yavka"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

@@ -33,10 +33,11 @@ private const val FOOT_RIGHT_GLAD =
     "M130 203 C131 197 126 194 121 196 C119 192 112 192 110 196 C105 194 100 197 101 203 Z"
 
 private const val TAIL =
-    "M130,182 L166,196 L155,200 L163,209 L146,207 L148,214 L122,203 Z"
+    "M122,168 L138,182 L166,194 L155,198 L163,207 L146,205 L147,211 L106,189 Z"
 
+/** The tail as it is drawn in the glad art, which is shifted 9 units up. */
 private const val TAIL_GLAD =
-    "M130 173 L166 187 L155 191 L163 200 L146 198 L148 205 L122 194 Z"
+    "M122 159 L138 173 L166 185 L155 189 L163 198 L146 196 L147 202 L106 180 Z"
 
 private const val BODY =
     "M100,122 C130,122 146,146 145,172 C144,193 126,203 100,203 C74,203 56,193 55,172 C54,146 70,122 100,122 Z"
@@ -53,29 +54,8 @@ private const val BIB_GLAD =
 private const val WING_LEFT =
     "M66.000,140.000 C49.000,144.000 38.000,160.000 38.000,181.000 L47.000,176.000 L48.000,188.000 L57.000,180.000 L61.000,189.000 C70.000,176.000 73.000,156.000 66.000,140.000 Z"
 
-private const val WING_LEFT_GLAD =
-    "M66.032 136.978 C68.692 119.718 57.978 103.525 38.507 95.658 L39.771 105.876 L28.27 102.308 L32.316 113.649 L22.473 113.987 C31.155 127.201 48.575 137.475 66.032 136.978 Z"
-
-private const val WING_LEFT_ALERT =
-    "M67.336,141.631 C51.005,135.441 32.939,142.555 21.196,159.964 L31.453,160.852 L25.572,171.360 L37.507,169.760 L35.790,179.458 C50.521,173.713 64.192,158.810 67.336,141.631 Z"
-
-private const val WING_LEFT_ASLEEP =
-    "M65.449,139.698 C49.402,146.590 41.347,164.257 44.994,184.938 L52.989,178.451 L56.057,190.095 L63.531,180.653 L69.033,188.822 C75.639,174.457 75.121,154.240 65.449,139.698 Z"
-
 private const val WING_RIGHT =
     "M134.000,140.000 C151.000,144.000 162.000,160.000 162.000,181.000 L153.000,176.000 L152.000,188.000 L143.000,180.000 L139.000,189.000 C130.000,176.000 127.000,156.000 134.000,140.000 Z"
-
-private const val WING_RIGHT_TALK =
-    "M134.290,146.174 C129.841,129.286 138.804,112.062 157.346,102.203 L157.156,112.497 L168.221,107.747 L165.383,119.449 L175.207,118.755 C167.954,132.805 151.704,144.843 134.290,146.174 Z"
-
-private const val WING_RIGHT_GLAD =
-    "M133.968 136.978 C131.308 119.718 142.022 103.525 161.493 95.658 L160.229 105.876 L171.73 102.308 L167.684 113.649 L177.527 113.987 C168.845 127.201 151.425 137.475 133.968 136.978 Z"
-
-private const val WING_RIGHT_ALERT =
-    "M132.664,141.631 C148.995,135.441 167.061,142.555 178.804,159.964 L168.547,160.852 L174.428,171.360 L162.493,169.760 L164.210,179.458 C149.479,173.713 135.808,158.810 132.664,141.631 Z"
-
-private const val WING_RIGHT_ASLEEP =
-    "M134.551,139.698 C150.598,146.590 158.653,164.257 155.006,184.938 L147.011,178.451 L143.943,190.095 L136.469,180.653 L130.967,188.822 C124.361,174.457 124.879,154.240 134.551,139.698 Z"
 
 private const val TUFT =
     "M80,36 C75,24 79,12 90,5 C89,13 92,17 97,17 C98,9 104,3 113,1 C109,9 111,14 117,16 C122,21 124,28 122,37 Z"
@@ -158,6 +138,7 @@ private const val TONGUE =
 private const val TONGUE_GLAD =
     "M91 116 C94 112 106 112 109 116 C107 121 104 123.5 100 123.5 C96 123.5 93 121 91 116 Z"
 
+/** The wings are always the idle paths, drawn last so they sit in front of the head. */
 internal val voronIdleLayers = listOf(
     VoronLayerSpec(VoronPart.LEG_LEFT, Color(0xFFC98A12), LEG_LEFT),
     VoronLayerSpec(VoronPart.LEG_RIGHT, Color(0xFFC98A12), LEG_RIGHT),
@@ -166,8 +147,6 @@ internal val voronIdleLayers = listOf(
     VoronLayerSpec(VoronPart.TAIL, Color(0xFF17171A), TAIL),
     VoronLayerSpec(VoronPart.BODY, Color(0xFF17171A), BODY),
     VoronLayerSpec(VoronPart.BIB, Color(0xFF45454C), BIB),
-    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT),
-    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT),
     VoronLayerSpec(VoronPart.TUFT, Color(0xFF17171A), TUFT),
     VoronLayerSpec(VoronPart.HEAD, Color(0xFF17171A), HEAD),
     VoronLayerSpec(VoronPart.EYE_LEFT, Color(0xFFF5F5F2), EYE_LEFT),
@@ -176,6 +155,8 @@ internal val voronIdleLayers = listOf(
     VoronLayerSpec(VoronPart.PUPIL_RIGHT, Color(0xFF17171A), PUPIL_RIGHT),
     VoronLayerSpec(VoronPart.BEAK_BOTTOM, Color(0xFFC98A12), BEAK_BOTTOM),
     VoronLayerSpec(VoronPart.BEAK_TOP, Color(0xFFF2B51D), BEAK_TOP),
+    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT),
+    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT),
 )
 
 internal val voronTalkLayers = listOf(
@@ -186,8 +167,6 @@ internal val voronTalkLayers = listOf(
     VoronLayerSpec(VoronPart.TAIL, Color(0xFF17171A), TAIL),
     VoronLayerSpec(VoronPart.BODY, Color(0xFF17171A), BODY),
     VoronLayerSpec(VoronPart.BIB, Color(0xFF45454C), BIB),
-    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT),
-    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT_TALK),
     VoronLayerSpec(VoronPart.TUFT, Color(0xFF17171A), TUFT),
     VoronLayerSpec(VoronPart.HEAD, Color(0xFF17171A), HEAD),
     VoronLayerSpec(VoronPart.EYE_LEFT, Color(0xFFF5F5F2), EYE_LEFT),
@@ -197,6 +176,8 @@ internal val voronTalkLayers = listOf(
     VoronLayerSpec(VoronPart.MOUTH, Color(0xFF8E2413), MOUTH),
     VoronLayerSpec(VoronPart.TONGUE, Color(0xFFE8836E), TONGUE),
     VoronLayerSpec(VoronPart.BEAK_TOP, Color(0xFFF2B51D), BEAK_TOP),
+    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT),
+    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT),
 )
 
 internal val voronGladLayers = listOf(
@@ -207,8 +188,6 @@ internal val voronGladLayers = listOf(
     VoronLayerSpec(VoronPart.TAIL, Color(0xFF17171A), TAIL_GLAD),
     VoronLayerSpec(VoronPart.BODY, Color(0xFF17171A), BODY_GLAD),
     VoronLayerSpec(VoronPart.BIB, Color(0xFF45454C), BIB_GLAD),
-    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT_GLAD),
-    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT_GLAD),
     VoronLayerSpec(VoronPart.TUFT, Color(0xFF17171A), TUFT_GLAD),
     VoronLayerSpec(VoronPart.HEAD, Color(0xFF17171A), HEAD_GLAD),
     VoronLayerSpec(VoronPart.EYE_LEFT, Color(0xFFF5F5F2), EYE_LEFT_GLAD),
@@ -216,6 +195,8 @@ internal val voronGladLayers = listOf(
     VoronLayerSpec(VoronPart.MOUTH, Color(0xFF8E2413), MOUTH_GLAD),
     VoronLayerSpec(VoronPart.TONGUE, Color(0xFFE8836E), TONGUE_GLAD),
     VoronLayerSpec(VoronPart.BEAK_TOP, Color(0xFFF2B51D), BEAK_TOP_GLAD),
+    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT),
+    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT),
 )
 
 internal val voronAlertLayers = listOf(
@@ -226,8 +207,6 @@ internal val voronAlertLayers = listOf(
     VoronLayerSpec(VoronPart.TAIL, Color(0xFF17171A), TAIL),
     VoronLayerSpec(VoronPart.BODY, Color(0xFF17171A), BODY),
     VoronLayerSpec(VoronPart.BIB, Color(0xFF45454C), BIB),
-    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT_ALERT),
-    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT_ALERT),
     VoronLayerSpec(VoronPart.TUFT, Color(0xFF17171A), TUFT),
     VoronLayerSpec(VoronPart.HEAD, Color(0xFF17171A), HEAD),
     VoronLayerSpec(VoronPart.EYE_LEFT, Color(0xFFF5F5F2), EYE_LEFT_ALERT),
@@ -236,6 +215,8 @@ internal val voronAlertLayers = listOf(
     VoronLayerSpec(VoronPart.PUPIL_RIGHT, Color(0xFF17171A), PUPIL_RIGHT_ALERT),
     VoronLayerSpec(VoronPart.BEAK_BOTTOM, Color(0xFFC98A12), BEAK_BOTTOM),
     VoronLayerSpec(VoronPart.BEAK_TOP, Color(0xFFF2B51D), BEAK_TOP),
+    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT),
+    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT),
 )
 
 internal val voronAsleepLayers = listOf(
@@ -246,12 +227,12 @@ internal val voronAsleepLayers = listOf(
     VoronLayerSpec(VoronPart.TAIL, Color(0xFF17171A), TAIL),
     VoronLayerSpec(VoronPart.BODY, Color(0xFF17171A), BODY),
     VoronLayerSpec(VoronPart.BIB, Color(0xFF45454C), BIB),
-    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT_ASLEEP),
-    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT_ASLEEP),
     VoronLayerSpec(VoronPart.TUFT, Color(0xFF17171A), TUFT_ASLEEP),
     VoronLayerSpec(VoronPart.HEAD, Color(0xFF17171A), HEAD_ASLEEP),
     VoronLayerSpec(VoronPart.EYE_LEFT, Color(0xFFF5F5F2), EYE_LEFT_ASLEEP),
     VoronLayerSpec(VoronPart.EYE_RIGHT, Color(0xFFF5F5F2), EYE_RIGHT_ASLEEP),
     VoronLayerSpec(VoronPart.BEAK_BOTTOM, Color(0xFFC98A12), BEAK_BOTTOM_ASLEEP),
     VoronLayerSpec(VoronPart.BEAK_TOP, Color(0xFFF2B51D), BEAK_TOP_ASLEEP),
+    VoronLayerSpec(VoronPart.WING_LEFT, Color(0xFF45454C), WING_LEFT),
+    VoronLayerSpec(VoronPart.WING_RIGHT, Color(0xFF45454C), WING_RIGHT),
 )

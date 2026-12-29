@@ -149,7 +149,7 @@ private fun GroupRow(index: Int, group: HubGroup, pattern: PosterPattern, ink: C
         ) {
             Box(Modifier.fillMaxSize().padding(horizontal = Lg.space.md, vertical = Lg.space.sm), contentAlignment = Alignment.CenterStart) {
                 Text(
-                    text = group.letters.joinToString(" "),
+                    text = letterLines(group.letters).joinToString("\n"),
                     style = Lg.type.poster.copy(fontSize = 30.sp, lineHeight = 32.sp),
                 )
             }
@@ -164,6 +164,15 @@ private fun GroupRow(index: Int, group: HubGroup, pattern: PosterPattern, ink: C
         }
     }
 }
+
+/** Up to five letters stay on one line; more are split into two balanced lines, the first the longer. */
+internal fun letterLines(letters: List<String>): List<String> {
+    if (letters.size <= MAX_LETTERS_ON_ONE_LINE) return listOf(letters.joinToString(" "))
+    val firstLine = (letters.size + 1) / 2
+    return listOf(letters.take(firstLine), letters.drop(firstLine)).map { it.joinToString(" ") }
+}
+
+private const val MAX_LETTERS_ON_ONE_LINE = 5
 
 @Composable
 private fun StateMark(done: Boolean, recommended: Boolean) {

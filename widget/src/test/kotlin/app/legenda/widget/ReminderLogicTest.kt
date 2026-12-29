@@ -104,4 +104,35 @@ class ReminderLogicTest {
         val line = ReminderCopy.choose(dueCount = 0, epochDay = -1, lineCount = 6) as ReminderMessage.Line
         assertEquals(5, line.index)
     }
+
+    @Test
+    fun birthdayTakesTheReminderOverDueWords() {
+        val message = ReminderCopy.choose(dueCount = 9, epochDay = 1, lineCount = 6, birthday = true, name = "Anna")
+        assertEquals(ReminderMessage.Birthday(name = "Anna", lessonWaits = true), message)
+    }
+
+    @Test
+    fun activeUserOnTheBirthdayIsStillReminded() {
+        val message = ReminderCopy.choose(
+            dueCount = 0,
+            epochDay = 1,
+            lineCount = 6,
+            birthday = true,
+            name = "Anna",
+            active = true,
+        )
+        assertEquals(ReminderMessage.Birthday(name = "Anna", lessonWaits = false), message)
+    }
+
+    @Test
+    fun birthdayWithoutANameHasNoName() {
+        val message = ReminderCopy.choose(dueCount = 0, epochDay = 1, lineCount = 6, birthday = true)
+        assertEquals(ReminderMessage.Birthday(name = "", lessonWaits = true), message)
+    }
+
+    @Test
+    fun activityDoesNotChangeTheOrdinaryChoice() {
+        val message = ReminderCopy.choose(dueCount = 0, epochDay = 1, lineCount = 6, name = "Anna", active = true)
+        assertEquals(ReminderMessage.Line(1), message)
+    }
 }

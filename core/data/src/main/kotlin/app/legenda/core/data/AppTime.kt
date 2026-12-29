@@ -20,3 +20,6 @@ fun interface AppDays {
         val System: AppDays = AppDays { LocalDate.now(ZoneId.systemDefault()).toEpochDay() }
     }
 }
+
+/** The calendar day from [AppDays.today]. */
+fun AppDays.localDate(): LocalDate = LocalDate.ofEpochDay(today())

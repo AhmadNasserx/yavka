@@ -15,7 +15,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -37,6 +36,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import app.legenda.core.audio.Audio
+import app.legenda.core.audio.TtsStatus
 import app.legenda.core.data.AppGraph
 import app.legenda.core.design.Lg
 import app.legenda.core.engine.nav.Navigate
@@ -67,6 +67,7 @@ fun ArchiveTab(navigate: Navigate, listState: LazyListState) {
     val filter = ArchiveFilter.entries[filterIndex]
     val now = model.nowMillis()
     val audio = Audio.get(context)
+    val ttsStatus by audio.ttsStatus.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
     val gutter = Lg.space.gutter
     val fading = (words as? Load.Ready)?.value?.count { ArchiveRules.matches(ArchiveFilter.FADING, it.state, now) } ?: 0
@@ -115,15 +116,7 @@ fun ArchiveTab(navigate: Navigate, listState: LazyListState) {
                             .semantics { contentDescription = "Search words" },
                         singleLine = true,
                         label = { Text("Search in Russian or English", style = Lg.type.small) },
-                        colors = OutlinedTextFieldDefaults.colors(
-                            focusedBorderColor = Lg.colors.primary,
-                            unfocusedBorderColor = Lg.colors.line,
-                            focusedTextColor = Lg.colors.ink,
-                            unfocusedTextColor = Lg.colors.ink,
-                            cursorColor = Lg.colors.primary,
-                            focusedContainerColor = Lg.colors.raised,
-                            unfocusedContainerColor = Lg.colors.raised,
-                        ),
+                        colors = lgFieldColors(),
                     )
                 }
                 item(key = "filters") {
@@ -137,7 +130,14 @@ fun ArchiveTab(navigate: Navigate, listState: LazyListState) {
                 wordItems(words, query, filter, now) { openWord = it }
             }
             Segment.BRIEFINGS -> briefingItems(briefings) { navigate(Route.Briefing(unitId = it)) }
-            Segment.LIFELINES -> lifelineItems(phrases) { text -> scope.launch { audio.speak(text) } }
+            Segment.LIFELINES -> {
+                if (ttsStatus == TtsStatus.MISSING_VOICE || ttsStatus == TtsStatus.UNAVAILABLE) {
+                    item(key = "lifelines-voice") {
+                        VoiceMissingNotice(modifier = Modifier.padding(start = gutter, end = gutter, top = Lg.space.sm))
+                    }
+                }
+                lifelineItems(phrases) { text -> scope.launch { audio.speak(text) } }
+            }
         }
     }
 

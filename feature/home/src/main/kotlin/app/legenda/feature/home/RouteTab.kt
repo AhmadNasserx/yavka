@@ -96,7 +96,7 @@ private fun RouteList(
 ) {
     val gutter = Lg.space.gutter
     val dark = Lg.colors.isDark
-    val leading = if (content.fading > 0) 3 else 2
+    val leading = (if (content.fading > 0) 3 else 2) + if (content.birthdayAge != null) 1 else 0
     val lineIndex = content.line.currentKey?.let { key -> content.line.items.indexOfFirst { it.key == key } } ?: -1
     val stationsBefore = if (lineIndex > 0) content.line.items.take(lineIndex).count { it is LineItem.UnitStation } else 0
     val barHeight = with(LocalDensity.current) { SLIM_BAR_CLEARANCE.roundToPx() }
@@ -113,6 +113,15 @@ private fun RouteList(
     ) {
         item(key = "header") {
             RouteHeaderPoster(header = content.header, accentStage = content.accentStage)
+        }
+        val birthdayAge = content.birthdayAge
+        if (birthdayAge != null) {
+            item(key = "birthday") {
+                BirthdayPanel(
+                    age = birthdayAge,
+                    modifier = Modifier.padding(start = gutter, end = gutter, top = Lg.space.lg),
+                )
+            }
         }
         item(key = "orders") {
             OrdersStrip(

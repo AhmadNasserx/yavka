@@ -4,11 +4,13 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import app.legenda.core.data.AppGraph
 import app.legenda.core.data.LegendProfile
+import app.legenda.core.data.localDate
 import app.legenda.core.engine.model.LegendPack
 import app.legenda.core.engine.model.Pair2
 import app.legenda.feature.home.logic.OnboardingPlan
 import app.legenda.feature.home.logic.Pace
 import app.legenda.feature.home.logic.Placement
+import java.time.LocalDate
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -40,6 +42,8 @@ class OnboardingViewModel(private val graph: AppGraph) : ViewModel() {
 
     fun retry() = reference.retry()
 
+    fun today(): LocalDate = graph.days.localDate()
+
     /**
      * Writes the placement, then the settings in one go, and only then leaves. Nothing is written
      * on the way, so a failure leaves the learner where they were.
@@ -51,6 +55,8 @@ class OnboardingViewModel(private val graph: AppGraph) : ViewModel() {
         remindersOn: Boolean,
         legend: LegendProfile,
         groups: List<String>,
+        realName: String,
+        birthday: LocalDate?,
         onDone: () -> Unit,
     ) {
         if (saving.value) return
@@ -68,6 +74,8 @@ class OnboardingViewModel(private val graph: AppGraph) : ViewModel() {
                         reminderHour = hour,
                         remindersOn = remindersOn,
                         legend = legend,
+                        realName = realName,
+                        birthday = birthday,
                     )
                 }
                 saving.value = false

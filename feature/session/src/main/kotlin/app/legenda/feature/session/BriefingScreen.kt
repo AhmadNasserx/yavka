@@ -27,6 +27,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import app.legenda.core.audio.Audio
+import app.legenda.core.audio.TtsStatus
 import app.legenda.core.design.Lg
 import app.legenda.core.design.MatchboxLabel
 import app.legenda.core.design.PressButton
@@ -73,6 +75,8 @@ private fun BriefingBody(unit: CourseUnit, done: Set<UnitStep>, vm: BriefingView
     val onPlay: (String, Boolean) -> Unit = { text, slow -> vm.play(text, slow) }
     val finished = done.containsAll(UnitStep.entries)
     val labelSize = LABEL_WIDTH to LABEL_HEIGHT
+    val context = LocalContext.current
+    val ttsStatus by Audio.get(context).ttsStatus.collectAsStateWithLifecycle()
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -116,6 +120,9 @@ private fun BriefingBody(unit: CourseUnit, done: Set<UnitStep>, vm: BriefingView
             modifier = Modifier.fillMaxWidth().padding(horizontal = Lg.space.gutter),
             verticalArrangement = Arrangement.spacedBy(Lg.space.lg),
         ) {
+            if (ttsStatus == TtsStatus.MISSING_VOICE || ttsStatus == TtsStatus.UNAVAILABLE) {
+                VoiceMissing(onInstall = { installVoice(context) })
+            }
             Text("Goal", style = Lg.type.label, color = colors.inkMuted)
             Text(unit.goal, style = Lg.type.heading, color = ink)
             unit.briefing.blocks.forEach { block -> BriefingBlockView(block = block, ink = ink, onPlay = onPlay) }
