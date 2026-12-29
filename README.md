@@ -79,9 +79,13 @@ python tools/validate_extras.py
 
 ## Downloads
 
-The GitHub Actions runs keep the builds as artifacts: `Yavka-android` (APK), `Yavka-iphone-unsigned` (IPA) and `Yavka-iphone-simulator` (ZIP). Get them from the **Actions** tab, in the run's **Artifacts** list. For the iPhone files, see [docs/install-iphone.md](docs/install-iphone.md).
+The GitHub Actions runs keep the builds as artifacts: `Yavka-android` (APK), `Yavka-iphone-unsigned` (IPA) and `Yavka-iphone-simulator` (ZIP). Get them from the **Actions** tab, in the run's **Artifacts** list.
 
 An APK from GitHub is signed with a different key than one you build on your own computer, so Android will not install one over the other. Uninstall the copy you have first; that deletes your progress.
+
+## Install on an iPhone
+
+The iPhone version is in progress and has only the cover screen so far. [Install with SideStore](docs/install-iphone.md) explains how to put the IPA on your phone for free.
 
 ## How the code is laid out
 
